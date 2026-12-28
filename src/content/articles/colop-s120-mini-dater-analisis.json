@@ -1,0 +1,228 @@
+{
+  "id": 127,
+  "slug": "colop-s120-mini-dater-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "fechadores-y-numeradores",
+  "title": "Colop S120 Mini Dater: Análisis del Fechador Compacto de 4 mm",
+  "metaDescription": "Analizamos el Colop S120 Mini Dater: dígitos más grandes (4 mm) que el Trodat 4810, recambio E/10 y excelente relación calidad-precio.",
+  "primaryKeyword": "colop s120 mini dater",
+  "secondaryKeywords": [
+    "fechador colop s120",
+    "recambio colop s120",
+    "mini fechador 4mm"
+  ],
+  "searchIntentSummary": "Análisis comercial del Colop S120 Mini Dater.",
+  "amazonBrandsModels": [
+    "Colop S120 Mini Dater",
+    "Trodat Printy 4810",
+    "Shiny S-300"
+  ],
+  "stampSpecBadge": {
+    "category": "Fechador Automático Compacto",
+    "impressionSize": "Altura de dígitos 4 mm (ancho aproximado 22–24 mm)",
+    "replacementPad": "Colop E/10 (disponible en negro, azul, rojo y bicolor)",
+    "idealSurface": "Papel estándar, albaranes, facturas y etiquetas mate de 70–120 g/m²",
+    "keyAlert": "Formato español DD MMM AAAA (ej. 15 ENE 2027); comprueba el idioma del mes antes de pedir"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "readTime": "8 min de lectura",
+  "wordCount": 1515,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Colop S120 Mini Dater es la mejor opción si buscas un fechador automático de bolsillo con dígitos de 4 mm, más legibles que los de 3,8 mm de su rival directo (Trodat 4810) y con un precio habitualmente inferior. Su almohadilla de repuesto E/10 ofrece miles de impresiones limpias, aunque su carcasa plástica ligera está pensada para uso diario moderado en oficina o comercio, no para golpeo industrial continuo.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Colop S120 Mini Dater vs. Trodat Printy 4810 vs. Shiny S-300",
+    "headers": [
+      "Modelo",
+      "Altura de fecha",
+      "Recambio de almohadilla",
+      "Bandas de año",
+      "Perfil de uso"
+    ],
+    "rows": [
+      [
+        "Colop S120 Mini Dater",
+        "4,0 mm",
+        "Colop E/10",
+        "12 años consecutivos",
+        "Oficina, recepción y almacén ligero"
+      ],
+      [
+        "Trodat Printy 4810",
+        "3,8 mm",
+        "Trodat 6/4910",
+        "12 años consecutivos",
+        "Uso diario frecuente con carcasa ecológica"
+      ],
+      [
+        "Shiny S-300",
+        "3,0 – 4,0 mm (según versión)",
+        "Shiny S-300-7",
+        "10–12 años",
+        "Alternativa económica para archivo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Colop S120 Mini Dater",
+      "badge": "Dígitos más legibles (4 mm)",
+      "bestFor": "Sellar fechas de entrada, caducidad o recepción con lectura rápida sin placa de texto",
+      "category": "Fechador automático compacto",
+      "impressionSize": "Solo fecha de 4 mm de altura (aprox. 24 × 4 mm)",
+      "inkOrMaterial": "Carcasa ABS ligera con bandas de caucho vulcanizado",
+      "priceRange": "11 € – 16 €",
+      "keySpecs": [
+        "Altura de caracteres de 4 mm: superior a la media de mini fechadores",
+        "Ruedas dentadas protegidas para cambiar día, mes y año sin mancharse",
+        "Almohadilla reemplazable Colop E/10 con tinta base agua de secado rápido",
+        "Ventana frontal transparente para alinear la fecha sobre casillas pequeñas"
+      ],
+      "pros": [
+        "Tipografía ligeramente más alta y abierta que facilita leer copias escaneadas",
+        "Recorrido de prensado suave que no fatiga la muñeca al sellar 30 albaranes seguidos",
+        "Excelente relación calidad-precio y recambios E/10 muy fáciles de encontrar"
+      ],
+      "cons": [
+        "No permite añadir texto personalizado encima o debajo de la fecha",
+        "La carcasa Compact Line es más ligera que un fechador metálico de uso intensivo"
+      ],
+      "analysis": "El Colop S120 Mini Dater destaca en un detalle que se agradece desde el primer día: sus dígitos miden 4 mm reales de altura con un trazo bien definido. En facturas con cuadrículas estrechas o albaranes autocopiativos, esa décima extra frente a otros mini fechadores evita que el 3, el 8 o el 6 se confundan tras pasar por un escáner de oficina. El ajuste de las bandas se realiza mediante ruedas laterales estriadas que mantienen los dedos lejos de la tinta, y la sustitución del tampón E/10 toma menos de cinco segundos gracias a la pestaña lateral de extracción. Es un sello honesto, compacto y preciso para mesas con poco espacio.",
+      "queryES": "Colop S120 Mini Dater fechador",
+      "queryUS": "Colop S120 Mini Dater date stamp"
+    },
+    {
+      "name": "Trodat Printy 4810 Fechador Automático",
+      "badge": "Rival directo más compacto",
+      "bestFor": "Quienes priorizan plástico reciclado neutro en carbono y ergonomía minimalista",
+      "category": "Fechador automático compacto",
+      "impressionSize": "Solo fecha de 3,8 mm de altura",
+      "inkOrMaterial": "Carcasa fabricada con plástico reciclado posconsumo",
+      "priceRange": "12 € – 18 €",
+      "keySpecs": [
+        "Altura de caracteres de 3,8 mm en formato DD MMM AAAA",
+        "Recambio Trodat 6/4910 con zonas de agarre limpias",
+        "Base transparente con marcas de centrado para casillas estrechas",
+        "Fabricación neutra en CO2 dentro de la gama Printy 4.0"
+      ],
+      "pros": [
+        "Estructura muy rígida que apenas oscila al presionar rápido",
+        "Almohadilla 6/4910 disponible en packs de 2 y 3 unidades a buen precio",
+        "Tapa inferior o bloqueo sencillo para guardarlo en estuches"
+      ],
+      "cons": [
+        "Caracteres ligeramente más pequeños (3,8 mm) que el Colop S120",
+        "Algunas unidades vendidas online traen los meses en inglés (JAN/FEB) si no se verifica el listado"
+      ],
+      "analysis": "El Trodat Printy 4810 es el competidor histórico del Colop S120 y comparte prácticamente el mismo volumen de escritorio. Su punto fuerte radica en la solidez del chasis Printy 4.0 y en la base transparente que deja ver con total claridad dónde caerá la fecha. Sin embargo, sus números de 3,8 mm resultan algo más compactos que los 4 mm del Colop S120, y al comprarlo en Amazon conviene revisar en el título o en las preguntas si el formato de mes está en español (ENE, FEB, MAR) o en inglés.",
+      "queryES": "Trodat Printy 4810 fechador automatico",
+      "queryUS": "Trodat Printy 4810 self inking date stamp"
+    },
+    {
+      "name": "Shiny S-300 Mini Fechador Automático",
+      "badge": "Alternativa económica",
+      "bestFor": "Puestos secundarios de archivo o uso esporádico con presupuesto ajustado",
+      "category": "Fechador automático económico",
+      "impressionSize": "Fecha de 3,0 a 4,0 mm según edición",
+      "inkOrMaterial": "Plástico ABS estándar con ruedas de ajuste abiertas",
+      "priceRange": "8 € – 13 €",
+      "keySpecs": [
+        "Sistema autoentintable clásico con almohadilla Shiny S-300-7",
+        "Cuerpo ligero con ventana superior de identificación",
+        "Compatible con tintas base agua estándar para papel de oficina"
+      ],
+      "pros": [
+        "Suele costar entre un 20 % y un 30 % menos que Colop o Trodat",
+        "Recambios económicos fáciles de localizar en papelería técnica"
+      ],
+      "cons": [
+        "Tacto de muelle algo más ruidoso y menos progresivo",
+        "Las ruedas de giro pueden resultar algo duras durante las primeras semanas"
+      ],
+      "analysis": "El Shiny S-300 cumple correctamente cuando necesitas equipar varios puestos de archivo o almacén sin disparar el presupuesto. Aunque el accionamiento del mecanismo basculante no tiene la suavidad amortiguada del Colop S120, sus bandas de goma imprimen con nitidez sobre papel de 80 g/m². Es una compra sensata como segundo fechador de respaldo o para sellar lotes puntuales.",
+      "queryES": "Shiny S-300 mini fechador",
+      "queryUS": "Shiny S-300 mini dater stamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tamano-4mm-y-legibilidad",
+      "heading": "Por qué 4 mm de altura marcan la diferencia en oficina",
+      "level": 2,
+      "paragraphs": [
+        "A simple vista, pasar de 3,8 mm a 4 mm parece irrelevante, pero en el día a día administrativo se nota de inmediato. Muchos formularios bancarios, albaranes de transporte y libros de registro utilizan papel reciclado o autocopiativo donde la tinta se expande ligeramente por capilaridad. Un dígito de 4 mm con buen espaciado interno mantiene abiertos los bucles del 6, del 8 y del 9 incluso cuando la almohadilla está recién entintada.",
+        "Además, si en tu empresa digitalizáis las facturas a 200 o 300 ppp en blanco y negro, el contraste de la tipografía del Colop S120 facilita que los programas de reconocimiento óptico (OCR) lean la fecha de recepción sin confundir el mes."
+      ]
+    },
+    {
+      "id": "almohadilla-e10-y-colores",
+      "heading": "Almohadilla Colop E/10: duración, colores y cambio limpio",
+      "level": 2,
+      "paragraphs": [
+        "El Colop S120 utiliza exclusivamente el cartucho de tinta Colop E/10. Viene impregnado de fábrica con tinta base agua no tóxica, homologada para durar entre 3.000 y 5.000 impresiones según la presión de sellado y la absorción del papel.",
+        "Para cambiar la almohadilla sin mancharte, presiona ligeramente el cuerpo superior unos 3 mm hacia abajo, desliza el cartucho viejo empujándolo por el lateral y encaja el nuevo E/10 hasta oír un clic suave. Puedes elegir repuestos en negro, azul, rojo, verde o violeta, además de almohadillas vírgenes sin tinta si necesitas cargar tinta especial para papel satinado."
+      ],
+      "callout": {
+        "label": "Atención al idioma de los meses",
+        "text": "Antes de finalizar la compra online, verifica que la descripción indique formato español (ENE, FEB, ABR, AGO, DIC) o numérico (si prefieres formato ISO/numérico sin letras). Muchos vendedores internacionales envían por defecto la versión inglesa (JAN, APR, AUG, DEC)."
+      }
+    },
+    {
+      "id": "mantenimiento-bandas-y-errores",
+      "heading": "Cómo ajustar la fecha sin mancharse y alargar la vida de las bandas",
+      "level": 2,
+      "paragraphs": [
+        "Nunca gires las bandas de goma con los dedos directamente sobre los números: aunque el sello esté en reposo, siempre queda residuo de tinta que acabará en tus yemas y transferirá manchas a la carcasa. Utiliza únicamente las ruedecillas dentadas laterales.",
+        "Si el fechador se va a quedar guardado varios meses sin uso, evita dejarlo bloqueado con las bandas presionadas contra la almohadilla; déjalo en su posición natural de descanso para no deformar el caucho ni aplastar el fieltro del cartucho E/10."
+      ],
+      "bullets": [
+        "Presión ideal: un toque firme y vertical de medio segundo es suficiente; apretar con fuerza excesiva emborrona los bordes de los números.",
+        "Si trabajas sobre papel estucado o etiquetas brillantes, usa una almohadilla E/10 virgen cargada con tinta de secado rápido compatible con caucho.",
+        "Guarda un cartucho E/10 de repuesto en un cajón cerrado: su vida útil en envase sellado supera los tres años."
+      ]
+    },
+    {
+      "id": "cuando-elegir-s120-o-subir-gama",
+      "heading": "¿Cuándo basta el Colop S120 y cuándo necesitas un fechador con texto o metálico?",
+      "level": 2,
+      "paragraphs": [
+        "El Colop S120 está diseñado para estampar únicamente la fecha. Si necesitas que aparezca la palabra RECIBIDO, PAGADO, CONTABILIZADO o el NIF de la empresa junto a la fecha, este modelo se queda corto y te conviene pasar a un fechador con placa de texto como el Colop S260 o el Trodat 4750.",
+        "Del mismo modo, si en un centro logístico selláis más de 300 bultos diarios a gran velocidad, un chasis de plástico ligero acabará sufriendo holguras antes que un fechador de armazón metálico de gama profesional (como la serie Classic de Colop o Professional de Trodat)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: ¿vale la pena el Colop S120 Mini Dater?",
+    "paragraphs": [
+      "Si buscas un fechador automático compacto, limpio y económico exclusivamente para poner la fecha en documentos de oficina, almacén o consulta, el Colop S120 Mini Dater es una compra redonda. Su ventaja de 4 mm de altura de dígito le da una legibilidad superior frente a alternativas del mismo tamaño, y los recambios Colop E/10 garantizan continuidad durante años.",
+      "Solo deberías descartarlo si necesitas texto personalizado acompañando a la fecha (en cuyo caso elige un fechador con placa de 45 × 24 mm) o si el uso va a ser industrial intensivo de cientos de golpes diarios."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué recambio de tinta usa exactamente el Colop S120?",
+      "answer": "Utiliza el cartucho de almohadilla Colop E/10. Está disponible en negro, azul, rojo, verde, violeta y en versión virgen sin entintar."
+    },
+    {
+      "question": "¿Cuántos años trae la banda del Colop S120 Mini Dater?",
+      "answer": "La banda de años cubre 12 años consecutivos a partir del año de fabricación del lote, tiempo suficiente para amortizar sobradamente el sello."
+    },
+    {
+      "question": "¿Sirve el Colop S120 para sellar fechas de caducidad en envases plásticos?",
+      "answer": "Con la almohadilla estándar E/10 no, porque lleva tinta base agua que resbala sobre plástico o metal. Para envases no porosos necesitarías una almohadilla E/10 virgen y tinta solvente de secado rápido compatible."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-fechadores-automaticos",
+    "mejores-numeradores-automaticos-metalicos",
+    "reiner-b6k-numerador-analisis",
+    "como-configurar-saltos-repeticion-numerador-automatico"
+  ]
+}

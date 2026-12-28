@@ -1,0 +1,185 @@
+{
+  "id": 286,
+  "slug": "como-conservar-almacenar-sellos-caucho",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sellos-automaticos-oficina",
+  "title": "Cómo Almacenar Sellos de Caucho para Evitar que se Deformen o Resequen",
+  "metaDescription": "Temperatura, humedad, luz UV y posición correcta de reposo para que la goma vulcanizada y la almohadilla interna duren más de 10 años.",
+  "primaryKeyword": "como guardar sellos de caucho",
+  "secondaryKeywords": [
+    "cuidar sello caucho",
+    "goma sello endurecida",
+    "mantenimiento sellos oficina"
+  ],
+  "searchIntentSummary": "Guía de conservación y prevención de deterioro del caucho.",
+  "amazonBrandsModels": [
+    "Trodat Printy 4912",
+    "Colop Printer 30"
+  ],
+  "stampSpecBadge": {
+    "category": "Conservación y Almacenamiento de Sellos",
+    "impressionSize": "Válido para sellos automáticos, de madera y clear",
+    "replacementPad": "Almohadillas Trodat 6/4912 / Colop E/30",
+    "idealSurface": "Cajón cerrado seco entre 15 °C y 25 °C lejos de ventanas",
+    "keyAlert": "Nunca guardes un sello automático con el pestillo bloqueado durante semanas: aplasta la goma contra la almohadilla y hunde la espuma"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-20",
+  "publishedAt": "2027-04-20",
+  "updatedAt": "2027-04-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1062,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para que un sello de caucho y su almohadilla duren más de 10 años, guárdalo en un lugar oscuro entre 15 °C y 25 °C, lejos de radiadores y ventanas con sol directo (la radiación UV cristaliza la goma). En sellos automáticos, libera siempre el bloqueo lateral para que la placa de caucho repose separada o suavemente apoyada sin comprimir la espuma interna.",
+  "products": [
+    {
+      "name": "Trodat Printy 4912 (47 × 18 mm)",
+      "badge": "Fácil de conservar",
+      "bestFor": "Oficinas que buscan un sello con almohadilla intercambiable y larga vida útil",
+      "category": "Sello automático de caucho láser",
+      "impressionSize": "47 × 18 mm",
+      "inkOrMaterial": "Carcasa de plástico reciclado + caucho vulcanizado resistente",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "Almohadilla 6/4912 con doble pestaña para extraerla sin tocar la tinta",
+        "Botón de bloqueo exclusivo para el cambio de cartucho (no para almacenar)",
+        "Caucho de alta densidad resistente a la humedad ambiental estándar",
+        "Tapa inferior opcional según edición para proteger la base"
+      ],
+      "pros": [
+        "Si la almohadilla se seca tras años sin uso, basta sustituir el cartucho por 5 €",
+        "El mecanismo abierto permite limpiar pelusas de la goma con facilidad"
+      ],
+      "cons": [
+        "Si se deja al sol junto a una ventana, el plástico y la tinta se degradan rápido"
+      ],
+      "analysis": "El Trodat Printy 4912 está diseñado para durar más de una década en una mesa de despacho si se respetan dos normas básicas: no dejarlo bajo la luz solar directa y no almacenarlo con el freno puesto. Su caucho grabado con láser mantiene el relieve afilado incluso tras decenas de miles de estampaciones y, si pasa un año guardado en un cajón, basta cambiar la almohadilla 6/4912 para que vuelva a estampar como el primer día.",
+      "queryES": "Trodat Printy 4912 personalizado",
+      "queryUS": "Trodat Printy 4912 custom stamp"
+    },
+    {
+      "name": "Colop Printer 30 (47 × 18 mm)",
+      "badge": "Tapa protectora disponible",
+      "bestFor": "Sellos que se guardan en maletines o mesas con polvo ambiental",
+      "category": "Sello automático estándar",
+      "impressionSize": "47 × 18 mm",
+      "inkOrMaterial": "Carcasa ABS + goma vulcanizada",
+      "priceRange": "17 € – 24 €",
+      "keySpecs": [
+        "Bloqueo lateral pensado para transporte o cambio de almohadilla E/30",
+        "Carcasa cerrada que protege el cartucho de tinta del polvo de taller",
+        "Base estable para almacenar de pie sobre la mesa de trabajo",
+        "Ventana panorámica protegida contra arañazos"
+      ],
+      "pros": [
+        "Muy resistente a cambios moderados de temperatura en almacenes",
+        "Fácil desmontaje de la almohadilla para comprobar el estado de la espuma"
+      ],
+      "cons": [
+        "La tinta base agua puede espesarse si se guarda cerca de estufas o calefactores"
+      ],
+      "analysis": "El Colop Printer 30 comparte la durabilidad del estándar de 47 × 18 mm con una estructura cerrada que resguarda bastante bien la almohadilla interna del polvo en suspensión. Guardado en posición vertical dentro de un cajón o sobre su base en la estantería, conserva la humedad de la tinta durante meses entre usos ocasionales.",
+      "queryES": "Colop Printer 30 personalizado",
+      "queryUS": "Colop Printer 30 custom stamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "enemigos-del-caucho-uv-calor",
+      "heading": "Los cuatro enemigos que endurecen o deforman el caucho",
+      "level": 2,
+      "paragraphs": [
+        "El caucho natural vulcanizado y los polímeros fotopoliméricos sufren oxidación acelerada cuando se exponen a condiciones ambientales extremas. Una goma que pierde elasticidad deja estampaciones irregulares porque ya no se adapta a las microondas del papel."
+      ],
+      "table": {
+        "caption": "Factores de deterioro y condiciones óptimas de almacenamiento",
+        "headers": [
+          "Factor ambiental",
+          "Daño que provoca",
+          "Condición óptima"
+        ],
+        "rows": [
+          [
+            "Luz solar directa (UV)",
+            "Cristaliza y agrieta la goma; decolora la tinta",
+            "Cajón opaco o caja cerrada sin sol"
+          ],
+          [
+            "Calor (>30 °C / radiadores)",
+            "Evapora la tinta y deforma sellos de polímero",
+            "Temperatura estable de 15 °C a 25 °C"
+          ],
+          [
+            "Presión prolongada (bloqueado)",
+            "Hunde la espuma de la almohadilla y aplasta letras",
+            "Mecanismo suelto en reposo natural"
+          ],
+          [
+            "Polvo y pelusa de papel",
+            "Crea costra en los huecos de letras pequeñas",
+            "Limpiar goma tras uso intensivo y tapar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "posicion-correcta-sellos-automaticos",
+      "heading": "Posición de reposo en sellos automáticos: el error del bloqueo",
+      "level": 2,
+      "paragraphs": [
+        "Casi todos los sellos automáticos (Trodat, Colop, Shiny) incluyen un pestillo lateral para comprimir el sello a la mitad. Muchos usuarios creen que ese pestillo sirve para guardarlo en el cajón, cuando en realidad está pensado únicamente para cambiar la almohadilla o transportarlo unas horas en un maletín.",
+        "Si dejas el sello bloqueado a mitad de recorrido durante meses, los resortes permanecen en tensión y, peor aún, en algunos modelos la placa de goma presiona continuamente contra la espuma de tinta, creando un surco permanente que hará que las letras centrales salgan sin tinta en el futuro. Guárdalo siempre desbloqueado y apoyado en posición vertical."
+      ],
+      "callout": {
+        "label": "Cómo guardar sellos de madera y clear",
+        "text": "Los sellos de madera deben apoyarse con la goma hacia arriba o de lado (nunca con el peso del mango aplastando el relieve). Los sellos transparentes clear deben volver siempre a su lámina de acetato original para que no pierdan adherencia ni cojan polvo."
+      }
+    },
+    {
+      "id": "limpieza-periodica-sin-danar-goma",
+      "heading": "Cómo limpiar pelusa y tinta seca sin dañar el relieve",
+      "level": 2,
+      "paragraphs": [
+        "Con el uso sobre cartón reciclado o papel kraft, las fibras sueltas del papel se mezclan con la tinta y se acumulan dentro de las letras cerradas como la 'e', la 'a' o el '8'. Si notas que esas letras salen rellenas de tinta, no rasques con un alfiler ni un cúter porque cortarás la goma.",
+        "Comprime el sello automático, bloquéalo un momento y pasa un cepillo de dientes suave ligeramente humedecido en agua tibia con jabón neutro (si es tinta de oficina) o utiliza cinta adhesiva de pintor presionándola sobre la goma seca para levantar la pelusa atrapada."
+      ]
+    },
+    {
+      "id": "recuperar-sello-guardado-anos",
+      "heading": "¿Se puede recuperar un sello guardado durante años?",
+      "level": 2,
+      "paragraphs": [
+        "Si la goma sigue flexible al tacto cuando la tocas con la yema del dedo, el sello es 100 % recuperable: extrae la almohadilla vieja (que estará seca como una piedra), limpia la goma con un paño húmedo e inserta un cartucho nuevo. Si al tocar la goma notas que está rígida como plástico quebradizo o se deshace en migas, el caucho está caducado y tendrás que encargar solo una placa de goma nueva."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor guardar los sellos automáticos boca arriba o de pie?",
+      "answer": "En posición vertical normal (de pie sobre su base). La almohadilla interna está diseñada para retener la tinta por capilaridad y no gotea en esa postura."
+    },
+    {
+      "question": "¿Puedo guardar sellos en un trastero o furgoneta?",
+      "answer": "No es recomendable en verano o invierno extremos. En una furgoneta al sol se superan los 50 °C, lo que evapora la tinta en días y puede deformar las piezas de plástico y fotopolímero."
+    },
+    {
+      "question": "¿Cada cuánto conviene limpiar la goma de un sello de oficina?",
+      "answer": "Cada 2 o 3 meses si lo usas a diario sobre papel normal, o cada semana si estampas sobre cartón corrugado o bolsas kraft que sueltan mucha fibra."
+    },
+    {
+      "question": "¿Sirve el aceite o vaselina para hidratar un sello de caucho reseco?",
+      "answer": "No. El aceite hincha el caucho natural, lo vuelve blando y hace que la tinta base agua resbale sobre la goma."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-automaticos-personalizados",
+    "trodat-printy-4912-analisis",
+    "trodat-professional-5204-analisis",
+    "mejores-sellos-imprentilla-diy-componibles"
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "id": 139,
+  "slug": "speedball-lino-cutter-set-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "maquinas-y-fabricacion-de-sellos",
+  "title": "Speedball Lino Cutter Set: Análisis de la Gubia con Cuchillas Intercambiables",
+  "metaDescription": "Evaluamos el clásico mango rojo de Speedball con 5 cuchillas guardadas en el interior: ideal para empezar a carvar sellos por menos de 20 €/$.",
+  "primaryKeyword": "speedball lino cutter gubias",
+  "secondaryKeywords": [
+    "gubia speedball principiantes",
+    "cuchillas carvar goma",
+    "kit linograbado economico"
+  ],
+  "searchIntentSummary": "Reseña comercial de Speedball Lino Cutter.",
+  "amazonBrandsModels": [
+    "Speedball Lino Cutter Set",
+    "Mikisyo Power Grip Gubias",
+    "Speedball Speedy-Carve"
+  ],
+  "stampSpecBadge": {
+    "category": "Kit de Carvado de Sellos para Principiantes",
+    "impressionSize": "5 cuchillas intercambiables (#1, #2, #3, #5 en V/U y #6 cuchilla recta)",
+    "replacementPad": "Cuchillas de repuesto Speedball de acero templado",
+    "idealSurface": "Goma blanda Speedball Speedy-Carve, bloques Factis y linóleo tradicional",
+    "keyAlert": "Al apretar la virola metálica para sujetar la cuchilla, asegúrate de que el mandril interno esté alineado o la hoja bailará al tallar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-06",
+  "publishedAt": "2027-02-06",
+  "updatedAt": "2027-02-06",
+  "readTime": "7 min de lectura",
+  "wordCount": 1307,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Speedball Lino Cutter Set es la herramienta de entrada más recomendable para empezar a carvar sellos hechos a mano por menos de 20 €. Su mango rojo hueco guarda en el interior cinco cuchillas de acero intercambiables que cubren desde contornos finos (#1) hasta vaciado amplio de fondos (#5), aunque si te enamoras de la técnica y pasas a sellos muy detallados acabarás agradeciendo gubias japonesas de mango fijo como Mikisyo.",
+  "comparisonTable": {
+    "caption": "Comparativa para carvar sellos: Speedball Lino Cutter vs. Mikisyo Power Grip vs. Set Escolar Genérico",
+    "headers": [
+      "Herramienta",
+      "Tipo de cuchillas",
+      "Comodidad de filo",
+      "Precio aproximado",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Speedball Lino Cutter Set",
+        "5 cuchillas intercambiables (almacenadas en el mango)",
+        "Buena en goma blanda (Speedy-Carve)",
+        "13 € – 19 €",
+        "Principiantes, talleres y proyectos ocasionales"
+      ],
+      [
+        "Mikisyo Power Grip (Set 5–7 uds)",
+        "Gubias japonesas fijas de acero laminado",
+        "Excelente (corte sin tirones en detalle fino)",
+        "32 € – 48 €",
+        "Sellos botánicos finos y uso frecuente"
+      ],
+      [
+        "Set genérico sin marca",
+        "Cuchillas estampadas finas",
+        "Irregular (suelen venir poco afiladas)",
+        "7 € – 11 €",
+        "Solo pruebas puntuales infantiles"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Speedball Lino Cutter Set (Mango Rojo + 5 Cuchillas)",
+      "badge": "Mejor kit de inicio",
+      "bestFor": "Quienes quieren probar el carvado de sellos sin gastar en un juego profesional caro",
+      "category": "Gubia con cuchillas intercambiables",
+      "impressionSize": "Incluye cuchillas #1 (V fina), #2 (V ancha), #3 (U pequeña), #5 (U grande) y #6 (cuchilla)",
+      "inkOrMaterial": "Mango ergonómico de plástico duro con mandril metálico roscado",
+      "priceRange": "13 € – 19 €",
+      "keySpecs": [
+        "Tapa trasera desenroscable para guardar las 5 cuchillas dentro del propio mango",
+        "Cuchillas de acero fabricadas en EE. UU. con afilado limpio de fábrica",
+        "Mandril de apriete rápido compatible con todos los recambios Speedball",
+        "Peso ligero que reduce la fatiga al vaciar bloques de goma rosa"
+      ],
+      "pros": [
+        "Todo en uno: imposible perder las cuchillas sueltas por la mesa",
+        "Precio imbatible para empezar con 5 perfiles distintos reales",
+        "Cuchillas de repuesto muy fáciles de comprar sueltas (especialmente la #1)"
+      ],
+      "cons": [
+        "Cambiar de cuchilla constantemente entre perfilado (#1) y vaciado (#5) corta el ritmo",
+        "La cuchilla #1 es algo más gruesa que una gubia japonesa triangular de 1 mm"
+      ],
+      "analysis": "El clásico mango rojo de Speedball lleva décadas siendo el primer contacto de miles de ilustradores con el carvado de sellos y el linograbado. Su éxito se apoya en dos aciertos prácticos: el almacenamiento interno de las cinco cuchillas en el propio mango y un acero que corta la goma blanda sin desgarrarla desde el primer día. En goma rosa Speedy-Carve, la cuchilla #1 permite perfilar hojas, letras y contornos con seguridad, mientras que la #5 despeja las zonas amplias en segundos. Su única limitación real es el tiempo que pierdes desenroscando el cabezal cada vez que cambias de perfil.",
+      "queryES": "Speedball Lino Cutter Set gubia carvado",
+      "queryUS": "Speedball Lino Cutter Set handle 5 blades"
+    },
+    {
+      "name": "Mikisyo Power Grip Set de 5 Gubias Japonesas",
+      "badge": "Salto a nivel avanzado",
+      "bestFor": "Quienes ya carvan sellos habitualmente y buscan trazos microscópicos sin cambiar puntas",
+      "category": "Juego de gubias fijas profesionales",
+      "impressionSize": "5 mangos individuales (incluye V fina de 1,5 mm y U de precisión)",
+      "inkOrMaterial": "Acero japonés de dos capas con mango ergonómico tipo lápiz",
+      "priceRange": "34 € – 46 €",
+      "keySpecs": [
+        "Cada perfil tiene su propio mango listo para coger al vuelo",
+        "Filo japonés extremadamente agudo que no requiere fuerza al empujar",
+        "Mango estrecho ideal para sujetarlo como un bolígrafo en detalles pequeños"
+      ],
+      "pros": [
+        "Cero pérdidas de tiempo cambiando cuchillas",
+        "Permite carvar letras pequeñas y texturas botánicas mucho más finas"
+      ],
+      "cons": [
+        "Cuesta más del doble que el Speedball Lino Cutter",
+        "Al tener el filo muy agudo requiere guardarlas con cuidado para no despuntarlas"
+      ],
+      "analysis": "Cuando superas la fase inicial y te descubres pasando tardes enteras carvando sellos botánicos o ex-libris detallados, el set japonés Mikisyo Power Grip marca un antes y un después. Al no tener que desenroscar un mandril cada dos minutos y contar con una gubia en V mucho más estrecha, trabajas el doble de rápido y con mayor control en las curvas cerradas.",
+      "queryES": "Mikisyo Power Grip set gubias carvado sellos",
+      "queryUS": "Mikisyo Power Grip carving tool set"
+    },
+    {
+      "name": "Speedball Speedy-Carve Bloque Rosa (10 × 15 cm)",
+      "badge": "La pareja perfecta",
+      "bestFor": "Carvar sin esfuerzo ni peligro de resbalones con el Speedball Lino Cutter",
+      "category": "Plancha de goma blanda para carvar",
+      "impressionSize": "10 × 15 cm (o formatos A4/A5)",
+      "inkOrMaterial": "Goma sintética rosa flexible tipo borrador de alta densidad",
+      "priceRange": "7 € – 11 €",
+      "keySpecs": [
+        "Textura blanda similar a una goma de borrar escolar pero sin desmigajarse",
+        "No necesita calentarse antes de carvar (a diferencia del linóleo gris duro)",
+        "Admite transferencia de lápiz blando o impresión láser con plancha"
+      ],
+      "pros": [
+        "La cuchilla entra como en mantequilla: reduce muchísimo el riesgo de cortarse",
+        "Se estampa bien incluso sobre superficies ligeramente irregulares"
+      ],
+      "cons": [
+        "Más cara por centímetro cuadrado que las gomas blancas económicas"
+      ],
+      "analysis": "El combo de Speedball Lino Cutter + bloque rosa Speedy-Carve es prácticamente a prueba de principiantes. Al ser una goma elástica y suave, la cuchilla #1 desliza con suavidad sin exigir fuerza de muñeca, evitando que la herramienta resbale hacia la otra mano.",
+      "queryES": "Speedball Speedy Carve bloque goma sellos",
+      "queryUS": "Speedball Speedy-Carve block"
+    }
+  ],
+  "sections": [
+    {
+      "id": "para-que-sirve-cada-cuchilla-speedball",
+      "heading": "Para qué sirve cada una de las 5 cuchillas incluidas",
+      "level": 2,
+      "paragraphs": [
+        "El set Speedball incluye cinco cuchillas numeradas (#1, #2, #3, #5 y #6). Conocer la función exacta de cada una evita frustraciones innecesarias al intentar vaciar un fondo con la punta equivocada:"
+      ],
+      "bullets": [
+        "Cuchilla #1 (V pequeña): tu cuchilla principal para perfilar el contorno exterior de todo el dibujo y trazar líneas finas o nervios de hojas.",
+        "Cuchilla #2 (V grande): ideal para abrir canales medianos alrededor del diseño antes de vaciar o para trazos geométricos rectos.",
+        "Cuchilla #3 (U pequeña): perfecta para redondear esquinas, suavizar huecos curvos y limpiar rebabas cerca del dibujo.",
+        "Cuchilla #5 (U grande): la pala ancha para vaciar rápidamente toda la goma sobrante del exterior sin dejar crestas altas que puedan manchar de tinta.",
+        "Cuchilla #6 (recta tipo bisturí): pensada para recortar el borde exterior del sello o marcar líneas rectas profundas antes de vaciar."
+      ]
+    },
+    {
+      "id": "como-colocar-bien-la-cuchilla",
+      "heading": "Cómo colocar y apretar la cuchilla para que no baile al tallar",
+      "level": 2,
+      "paragraphs": [
+        "Una queja frecuente de quienes estrenan el Speedball Lino Cutter es que la cuchilla se hunde hacia dentro o gira al empujar sobre la goma. Eso ocurre por no encajar correctamente el talón curvo de la cuchilla dentro de la ranura semicircular del mandril.",
+        "Para montarla bien, desenrosca la virola plateada media vuelta, introduce la cuchilla por la ranura curva con la parte cóncava mirando hacia el canal de apoyo (no en el hueco central vacío) y aprieta la tuerca con firmeza usando los dedos. Haz siempre una prueba suave sobre un resto de goma antes de atacar tu dibujo."
+      ],
+      "callout": {
+        "label": "Regla de seguridad número 1",
+        "text": "Sujeta el bloque de goma con la mano contraria SIEMPRE por detrás de la trayectoria de la cuchilla, nunca por delante. Si el bloque es muy pequeño, apóyalo contra un tope de madera sobre la mesa."
+      }
+    },
+    {
+      "id": "cuando-se-queda-corto-speedball",
+      "heading": "¿Cuándo merece la pena dar el salto a gubias fijas?",
+      "level": 2,
+      "paragraphs": [
+        "El Speedball Lino Cutter es fantástico para los primeros 15 o 20 sellos y para talleres ocasionales. Sin embargo, si empiezas a carvar letras invertidas pequeñas, sellos botánicos muy complejos o piezas para vender, notarás dos límites: el tiempo perdido cambiando entre la #1 y la #5, y la imposibilidad de sacar microdetalles por debajo de 1 mm.",
+        "En ese momento, mantener el Speedball con la #5 montada para vaciar fondos y comprar únicamente una gubia fija japonesa en V de 1,5 mm (como Mikisyo o Flexcut) es una mejora intermedia muy económica."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: ¿vale la pena el Speedball Lino Cutter Set?",
+    "paragraphs": [
+      "Por debajo de 20 €, el Speedball Lino Cutter Set es la mejor puerta de entrada posible al carvado de sellos. Tiene acero fiable, cinco perfiles útiles guardados dentro del mango y recambios económicos fáciles de encontrar.",
+      "Combínalo con una plancha blanda tipo Speedball Speedy-Carve o Factis para disfrutar desde el primer sello sin pelearte con linóleo duro."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cómo saco las cuchillas que vienen guardadas dentro del mango?",
+      "answer": "Desenrosca la tapa roja del extremo trasero del mango (no la punta metálica). Dentro encontrarás un compartimento hueco con las cinco cuchillas listas para usar."
+    },
+    {
+      "question": "¿Se pueden afilar las cuchillas de Speedball?",
+      "answer": "Las cuchillas estampadas de Speedball son tan económicas en packs de repuesto que la mayoría de usuarios prefiere sustituir la #1 cuando pierde filo tras muchos sellos, aunque puedes alargar su vida pasándolas por un asentador de cuero con pasta de pulir."
+    },
+    {
+      "question": "¿Sirve este mango para carvar sellos de goma blanca escolar?",
+      "answer": "Sí, funciona perfectamente en goma blanca Factis, goma rosa Speedy-Carve y linóleo tradicional (en linóleo conviene calentarlo un poco antes con secador)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-carvado-sellos-gubias-goma",
+    "silhouette-mint-maquina-sellos-analisis",
+    "como-empezar-carvar-sellos-goma-paso-a-paso",
+    "como-transferir-dibujo-espejo-goma-carvar"
+  ]
+}

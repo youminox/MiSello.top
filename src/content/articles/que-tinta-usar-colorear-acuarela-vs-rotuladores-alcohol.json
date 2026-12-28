@@ -1,0 +1,200 @@
+{
+  "id": 82,
+  "slug": "que-tinta-usar-colorear-acuarela-vs-rotuladores-alcohol",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "estampado-creativo-y-scrapbooking",
+  "title": "Qué Tinta Usar Según Colorees con Acuarela, Rotuladores de Alcohol o Lápices",
+  "metaDescription": "Regla de oro química: tinta base agua (Memento) para rotuladores de alcohol (Copic/Ohuhu) y tinta resistente al agua (Archival/VersaFine) para acuarela.",
+  "primaryKeyword": "que tinta usar para colorear sellos",
+  "secondaryKeywords": [
+    "tinta no se corre con copic",
+    "tinta para acuarela sin correrse",
+    "colorear sellos scrapbooking"
+  ],
+  "searchIntentSummary": "Guía técnica esencial para tarjetería y dibujo.",
+  "amazonBrandsModels": [
+    "Tsukineko Memento",
+    "Ranger Archival Ink"
+  ],
+  "stampSpecBadge": {
+    "category": "Química de Estampación y Coloreado",
+    "impressionSize": "Tampones estándar y formato gota (Dew Drop)",
+    "replacementPad": "Memento Tuxedo Black (alcohol) | Ranger Archival Jet Black (agua)",
+    "idealSurface": "Papel Bristol/Neenah para Copic; papel algodón 300 g/m² para acuarela",
+    "keyAlert": "Los opuestos químicos no se disuelven entre sí: usa tinta base agua para alcohol y tinta solvente/aceite para acuarela"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "readTime": "6 min de lectura",
+  "wordCount": 1207,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La regla de oro para que el contorno negro del sello no se corra al colorear es usar una tinta con química opuesta a la de tu medio de pintura. Si pintas con rotuladores de alcohol (Copic, Ohuhu, Spectrum Noir), usa una tinta base agua como Tsukineko Memento Tuxedo Black. Si pintas con acuarelas, lápices acuarelables o rotuladores base agua, usa una tinta impermeable al agua como Ranger Archival Ink, VersaFine Clair o StazOn.",
+  "products": [
+    {
+      "name": "Tsukineko Memento Tuxedo Black Stamp Pad",
+      "badge": "Estándar para Copic / Ohuhu",
+      "bestFor": "Colorear sellos con rotuladores de base alcohol sin manchar la punta del marcador",
+      "category": "Tinta dye base agua de secado rápido",
+      "impressionSize": "Tampón estándar 96 × 63 mm (y versión Dew Drop)",
+      "inkOrMaterial": "Tinta dye hidrosoluble libre de ácidos",
+      "priceRange": "8 € – 12 €",
+      "keySpecs": [
+        "Secado rápido en cartulina lisa (5 a 10 segundos)",
+        "No reacciona con los disolventes de rotuladores de alcohol",
+        "No tiñe permanentemente los sellos transparentes de fotopolímero"
+      ],
+      "pros": [
+        "Evita el sangrado grisáceo al pasar rotuladores claros sobre líneas negras",
+        "Se limpia al instante con agua o toallita sin alcohol"
+      ],
+      "cons": [
+        "Se corre por completo si le cae una gota de agua o pintura acuarela encima",
+        "El negro requiere 2 pasadas en plataforma MISTI para ser tan intenso como VersaFine"
+      ],
+      "analysis": "Tsukineko Memento Tuxedo Black es el tampón obligatorio en cualquier mesa de tarjetería donde haya rotuladores Copic u Ohuhu. Al ser una tinta dye base agua, el alcohol de los rotuladores no la disuelve ni la arrastra por el papel, manteniendo limpios tanto el dibujo como las delicadas puntas de pincel de tus marcadores. Para un negro sólido y definido en papel liso de 250–300 g/m², basta con entintar dos veces usando una plataforma de estampación.",
+      "queryES": "Tsukineko Memento Tuxedo Black tampon",
+      "queryUS": "Tsukineko Memento Tuxedo Black ink pad"
+    },
+    {
+      "name": "Ranger Archival Ink Jet Black",
+      "badge": "100% impermeable al agua",
+      "bestFor": "Acuarela, tintas Distress con agua, Gouache y rotuladores acuarelables",
+      "category": "Tinta dye permanente base aceite",
+      "impressionSize": "Tampón estándar #0 (95 × 64 mm)",
+      "inkOrMaterial": "Tinta permanente resistente al agua sin ácidos",
+      "priceRange": "9 € – 14 €",
+      "keySpecs": [
+        "Totalmente insoluble al agua una vez seca sobre papel de acuarela",
+        "Resiste lavados repetidos con pincel húmedo sin perder nitidez",
+        "No amarillea ni degrada el papel con el paso de los años"
+      ],
+      "pros": [
+        "Aguanta mucha agua en técnicas húmedo sobre húmedo",
+        "Permite pintar encima en cuestión de 30–60 segundos"
+      ],
+      "cons": [
+        "Se disuelve con rotuladores de alcohol (no la uses con Copic)",
+        "Requiere limpiador específico o aceite suave porque no sale con agua del sello"
+      ],
+      "analysis": "Cuando pasas un pincel cargado de acuarela sobre un sello estampado con tinta escolar, el contorno negro se deshace y ensucia los colores claros. Ranger Archival Ink Jet Black resuelve esto gracias a su formulación permanente resistente al agua: una vez que seca en las fibras del papel de algodón de 300 g/m², puedes aplicar aguadas intensas encima sin que el trazo se mueva ni un milímetro.",
+      "queryES": "Ranger Archival Ink Jet Black tampon",
+      "queryUS": "Ranger Archival Ink Jet Black stamp pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "principio-quimico-opuestos",
+      "heading": "La regla de la química opuesta: por qué se corre tu tinta al colorear",
+      "level": 2,
+      "paragraphs": [
+        "Todas las tintas se disuelven en el mismo tipo de disolvente con el que fueron fabricadas ('lo semejante disuelve a lo semejante'). Si estampas con una tinta base agua y luego pintas encima con acuarela (que lleva agua), reactivas la tinta del sello y tiñes el pincel de gris.",
+        "De forma inversa, si estampas con una tinta solvente o base aceite como StazOn o Ranger Archival y luego coloreas con rotuladores de alcohol (Copic, Ohuhu, Promarker), el alcohol del rotulador disolverá el aceite o la resina del contorno, arrastrando manchas negras dentro de tus colores pastel y estropeando la punta del rotulador."
+      ]
+    },
+    {
+      "id": "tabla-compatibilidad-coloreado",
+      "heading": "Tabla rápida: qué tinta elegir para cada técnica de color",
+      "level": 2,
+      "paragraphs": [
+        "Guarda esta matriz de compatibilidad para acertar siempre antes de estampar tu lámina:"
+      ],
+      "table": {
+        "headers": [
+          "Técnica de coloreado",
+          "Disolvente del medio",
+          "Tinta recomendada",
+          "Tiempo espera antes de pintar"
+        ],
+        "rows": [
+          [
+            "Rotuladores de alcohol (Copic, Ohuhu)",
+            "Alcohol etílico / isopropílico",
+            "Memento Tuxedo Black, Hero Arts Intense Black",
+            "15–30 segundos (o golpe de calor suave)"
+          ],
+          [
+            "Acuarela tradicional / Gouache",
+            "Agua",
+            "Ranger Archival Ink, VersaFine Clair, StazOn",
+            "1–2 minutos (3 min en VersaFine)"
+          ],
+          [
+            "Rotuladores base agua (Tombow, Zig)",
+            "Agua",
+            "Ranger Archival Ink, VersaFine Clair, StazOn",
+            "1–2 minutos"
+          ],
+          [
+            "Lápices de colores secos (Prismacolor, Polychromos)",
+            "Cera / Aceite seco (sin líquido)",
+            "Cualquiera (VersaFine Clair ofrece máximo detalle)",
+            "2 minutos (cuidado con difuminadores con disolvente)"
+          ],
+          [
+            "Distress Ink / Oxide como acuarela",
+            "Agua",
+            "Ranger Archival Ink o embossing con polvo Clear",
+            "1 minuto"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "papel-y-tiempo-secado",
+      "heading": "El papel también importa: evitar el sangrado y cuidar tus rotuladores",
+      "level": 2,
+      "paragraphs": [
+        "Incluso usando Memento Tuxedo Black con rotuladores Copic, si estampas sobre un papel muy poroso y luego saturas la zona con tres capas de rotulador blender, el papel empapado puede ceder ligeramente. Para rotuladores de alcohol, usa cartulina lisa satinada de 250–300 g/m² (como Neenah Classic Crest o papel Bristol liso).",
+        "Para acuarela, en cambio, necesitas papel prensado en frío o grano fino de 300 g/m² con alto porcentaje de algodón. Como ese papel tiene textura rugosa, usa una plataforma de estampación (tipo MISTI) para entintar dos veces con Ranger Archival o VersaFine Clair y conseguir líneas nítidas en los valles del papel."
+      ],
+      "callout": {
+        "label": "Truco del secado previo con pistola de calor",
+        "text": "Si usas VersaFine Clair (que es tinta pigmentada de secado lento) para pintar con acuarela, espera 3 minutos o aplica 5 segundos de pistola de calor antes de tocar el papel con el pincel mojado. Así evitas que la capa superficial de pigmento aún húmeda manche el agua."
+      }
+    },
+    {
+      "id": "tintas-hibridas-todoterreno",
+      "heading": "¿Existe una tinta universal que sirva tanto para agua como para alcohol?",
+      "level": 2,
+      "paragraphs": [
+        "En el mercado existen las llamadas 'tintas híbridas' (como My Favorite Things Extreme Black o Lawn Fawn Jet Black) diseñadas para resistir moderadamente tanto acuarela ligera como rotuladores de alcohol. Funcionan bien en trabajos cotidianos si se dejan secar 5 minutos o se fijan con calor.",
+        "Sin embargo, en lavados de acuarela muy cargados de agua siguen siendo menos fiables que Ranger Archival Ink, y con rotuladores de alcohol muy húmedos siguen exigiendo no frotar directamente sobre la línea negra. Tener un tampón Memento para alcohol y un Archival o VersaFine Clair para agua sigue siendo la combinación profesional más segura."
+      ],
+      "bullets": [
+        "Si haces embossing en caliente transparente sobre cualquier tinta pigmentada, el relieve plástico resultante actúa como barrera física impermeable tanto para agua como para alcohol.",
+        "Para lápices de colores mezclados con aguarrás inodoro (Gamsol/Sansodor), usa Memento Tuxedo Black porque el disolvente del lápiz tampoco disuelve la tinta base agua."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar tinta VersaFine Clair para colorear con rotuladores Copic u Ohuhu?",
+      "answer": "No es recomendable. VersaFine Clair es una tinta pigmentada con base aceite: si pasas la punta de un rotulador de alcohol por encima de las líneas negras, el alcohol disolverá parcialmente el aceite y arrastrará manchas oscuras."
+    },
+    {
+      "question": "¿Por qué se corre la tinta Memento cuando pinto con lápices acuarelables?",
+      "answer": "Porque Memento es una tinta hidrosoluble (base agua). En cuanto pasas el pincel húmedo para activar los lápices acuarelables, el agua disuelve el contorno de Memento. Para lápices acuarelables necesitas Ranger Archival Ink, StazOn o VersaFine Clair."
+    },
+    {
+      "question": "¿Se puede usar tinta StazOn para acuarela?",
+      "answer": "Sí, StazOn es una tinta solvente 100 % impermeable al agua y resiste cualquier lavado de acuarela. Eso sí, recuerda limpiarla del sello con StazOn Cleaner y ten en cuenta que con el tiempo puede teñir los sellos transparentes."
+    },
+    {
+      "question": "¿Qué tinta uso si quiero que el contorno casi desaparezca (técnica no-line coloring)?",
+      "answer": "Para coloreado sin líneas, estampa con una tinta muy clara (tono arena o gris pálido) compatible con tu medio: Memento Desert Sand para rotuladores de alcohol, o Distress Ink Antique Linen / Archival Ink Potting Soil diluido para acuarela."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plataformas-estampacion-scrapbooking",
+    "vaessen-creative-stamp-easy-analisis",
+    "mejores-tintas-scrapbooking-cardmaking",
+    "misti-original-mini-stamp-tool-analisis"
+  ]
+}

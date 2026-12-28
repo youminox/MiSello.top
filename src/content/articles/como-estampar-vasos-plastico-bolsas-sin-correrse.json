@@ -1,0 +1,204 @@
+{
+  "id": 108,
+  "slug": "como-estampar-vasos-plastico-bolsas-sin-correrse",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tintas-y-almohadillas",
+  "title": "Cómo Estampar Vasos de Plástico y Bolsas Take-Away sin que se Corra la Tinta",
+  "metaDescription": "Técnica del soporte cilíndrico interior, presión progresiva de balanceo, tiempo de secado de StazOn/Noris y evitar la grasa de dedos.",
+  "primaryKeyword": "como estampar vasos de plastico con sello",
+  "secondaryKeywords": [
+    "sellar vasos cafe plastico",
+    "truco estampar vasos curvos",
+    "branding cafeterias sellos"
+  ],
+  "searchIntentSummary": "Tutorial en tendencia para cafeterías y comida para llevar.",
+  "amazonBrandsModels": [
+    "Tsukineko StazOn",
+    "Noris Color 191"
+  ],
+  "stampSpecBadge": {
+    "category": "Branding Take-Away en Plástico",
+    "impressionSize": "Vasos curvos PET/PP y bolsas plastificadas",
+    "replacementPad": "Tampón Tsukineko StazOn o tampón fieltro + Noris 191",
+    "idealSurface": "Vasos de café fríos (PET/PP), tapas, bolsas BOPP y kraft laminado",
+    "keyAlert": "Nunca uses sellos automáticos estándar ni tinta base agua sobre plástico: se borra al instante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1176,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para estampar vasos de plástico y bolsas take-away sin que se corra la tinta, necesitas un sello manual de caucho natural (preferiblemente montado en madera plana o tipo cuna) combinado con tinta solvente de secado rápido como Tsukineko StazOn o Noris Color 191. Introduce un cilindro rígido dentro del vaso para que no se hunda, limpia el plástico de grasa y rueda el vaso sobre el sello (o el sello sobre el vaso) en un solo movimiento sin deslizar.",
+  "products": [
+    {
+      "name": "Tampón de Tinta Solvente Tsukineko StazOn (Jet Black)",
+      "badge": "Secado rápido 5–10 seg.",
+      "bestFor": "Estampar vasos de plástico PET/PP, tapas y bolsas satinadas",
+      "category": "Almohadilla de tinta solvente",
+      "impressionSize": "99 × 68 mm (tamaño estándar)",
+      "inkOrMaterial": "Tinta base solvente al alcohol permanente en superficies no porosas",
+      "priceRange": "10 € – 15 €",
+      "keySpecs": [
+        "Secado al tacto en 5 a 10 segundos sobre plástico liso y metal",
+        "Incluye tapa interior protectora de plástico para frenar la evaporación",
+        "Resistente a salpicaduras frías y condensación del vaso una vez curada"
+      ],
+      "pros": [
+        "Lista para usar sin tener que comprar tampón virgen aparte",
+        "Negro intenso de gran nitidez sobre vasos transparentes o blancos"
+      ],
+      "cons": [
+        "Se evapora rápido si olvidas poner la tapa interior tras cada tanda",
+        "No es apta para sellos automáticos convencionales"
+      ],
+      "analysis": "Tsukineko StazOn es la solución más rápida y limpia para cafeterías de especialidad o locales take-away que estampan de 50 a 200 vasos al día. Al venir en un tampón compacto con doble cierre hermético, evita derrames y seca en segundos sobre plástico transparente sin correr el riesgo de manchar las manos del cliente.",
+      "queryES": "Tsukineko StazOn Jet Black tampon",
+      "queryUS": "Tsukineko StazOn Jet Black ink pad"
+    },
+    {
+      "name": "Tinta Técnica Noris Color 191 (50 ml / 250 ml)",
+      "badge": "Ahorro en tiradas largas",
+      "bestFor": "Locales con alto volumen de vasos y bolsas plastificadas",
+      "category": "Tinta industrial base solvente",
+      "impressionSize": "Frasco dosificador + tampón virgen aparte",
+      "inkOrMaterial": "Tinta solvente de secado ultrarrápido (10–20 seg.)",
+      "priceRange": "11 € – 18 €",
+      "keySpecs": [
+        "Formulada para plásticos duros, polietileno, polipropileno y barnices",
+        "Muy económica por cada mil estampaciones frente a tampones pequeños",
+        "Disponible en negro, azul, rojo y blanco opaco"
+      ],
+      "pros": [
+        "Adherencia industrial incluso en plásticos brillantes difíciles",
+        "Botella de 50 ml que rinde para miles de vasos"
+      ],
+      "cons": [
+        "Exige comprar un tampón virgen de fieltro hermético (como Trodat 9052 virgen)",
+        "Olor fuerte a disolvente; usar en zona ventilada"
+      ],
+      "analysis": "Cuando el volumen de tu negocio supera los 300 vasos diarios, los tampones StazOn pequeños se quedan cortos de capacidad. Noris Color 191 permite cargar un tampón de fieltro hermético conforme vas trabajando, manteniendo un coste irrisorio por vaso marcado y una resistencia excelente frente a la condensación de bebidas frías.",
+      "queryES": "tinta Noris Color 191 negra 50ml",
+      "queryUS": "Noris Color 191 fast dry stamp ink"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-corre-la-tinta-en-vasos",
+      "heading": "Por qué se corre o patina la tinta al sellar vasos de plástico",
+      "level": 2,
+      "paragraphs": [
+        "Los vasos transparentes de café frío suelen estar fabricados en PET o polipropileno (PP), plásticos totalmente no porosos que no absorben la tinta base agua. Además, al ser delgados y cónicos, las paredes ceden hacia dentro cuando apoyas el sello, haciendo que la goma resbale lateralmente y cree una sombra doble borrosa.",
+        "A esto se suma la grasa invisible de los dedos al manipular los vasos sin guantes y la humedad ambiental si el local tiene aire acondicionado frío. Limpiar la zona o manipular el vaso solo por el borde inferior y superior elimina el 90 % de los borrones."
+      ]
+    },
+    {
+      "id": "tecnica-del-soporte-cilindrico",
+      "heading": "El truco del soporte interior y cómo rodar el vaso sin doble contorno",
+      "level": 2,
+      "paragraphs": [
+        "Nunca estampes un vaso de plástico sujetándolo al aire ni apoyado directamente sobre la mesa sin relleno interior. Sigue este método de cafetería para clavar el logotipo a la primera:"
+      ],
+      "bullets": [
+        "1. Fabrica un soporte interno: mete dentro del vaso un rodillo de madera, una lata envuelta en papel o un vaso rígido de cristal/acero que encaje justo en las paredes para que el plástico no se hunda.",
+        "2. Sello fijo + vaso rodante (el método más preciso): apoya tu sello de caucho boca arriba sobre la mesa, entíntalo con StazOn dando toques suaves, y rueda el vaso suavemente sobre la goma en un solo movimiento continuo.",
+        "3. Si prefieres estampar con el sello en la mano: usa un sello curvo o estrecho (máximo 4–5 cm de ancho en vasos de 8–12 oz) y balancéalo siguiendo la curvatura del cilindro sin deslizar.",
+        "4. Deja los vasos en fila separados durante 15–20 segundos antes de volver a apilarlos para que el borde inferior del siguiente vaso no arrastre la tinta fresca."
+      ]
+    },
+    {
+      "id": "comparativa-superficies-takeaway",
+      "heading": "Qué tinta y qué sello usar en cada envase de comida para llevar",
+      "level": 2,
+      "paragraphs": [
+        "No todos los envases take-away tienen el mismo tratamiento superficial. Consulta esta tabla para evitar devoluciones o tinta corrida en tus pedidos:"
+      ],
+      "table": {
+        "caption": "Guía de tinta y técnica según el tipo de envase take-away",
+        "headers": [
+          "Tipo de envase",
+          "Porosidad",
+          "Tinta recomendada",
+          "Tiempo de secado seguro"
+        ],
+        "rows": [
+          [
+            "Vasos de plástico frío (PET / PP)",
+            "Nula (liso)",
+            "StazOn o Noris Color 191",
+            "10–20 segundos antes de apilar"
+          ],
+          [
+            "Vasos de cartón con barniz mate",
+            "Baja",
+            "StazOn o tinta híbrida rápida",
+            "5–10 segundos"
+          ],
+          [
+            "Vasos kraft sin recubrimiento / mangas",
+            "Alta",
+            "Tinta base agua estándar (Trodat 7011)",
+            "2–3 segundos"
+          ],
+          [
+            "Bolsas de papel kraft laminado / brillo",
+            "Nula (plastificada)",
+            "StazOn o Noris Color 191",
+            "15 segundos en plano"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-estampar-bolsas-plastificadas",
+      "heading": "Cómo sellar bolsas take-away plastificadas o de papel couché",
+      "level": 2,
+      "paragraphs": [
+        "Muchas bolsas de papel blanco o negro de boutique llevan un laminado plástico mate o brillante que repele la tinta de oficina igual que un vaso de PET. Aquí el soporte no es curvo, pero sí muy resbaladizo: al presionar un sello manual grande sobre laminado brillante, la goma tiende a patinar medio milímetro en el instante del impacto.",
+        "Para evitarlo, utiliza caucho natural vulcanizado (nunca fotopolímero blando, que patina más y se degrada con el solvente), apoya la bolsa sobre una base ligeramente acolchada (como una alfombrilla de goma EVA de 3 mm) y baja el sello completamente perpendicular."
+      ],
+      "callout": {
+        "label": "Cuidado con el alcohol y los geles",
+        "text": "La tinta StazOn y la Noris 191 se disuelven con alcohol etílico o gel hidroalcohólico. Si tus empleados manipulan los vasos recién estampados con manos humedecidas en alcohol, la tinta puede emborronarse."
+      }
+    },
+    {
+      "id": "mantenimiento-del-tampon-solvente",
+      "heading": "Cómo evitar que el tampón StazOn se seque en dos semanas",
+      "level": 2,
+      "paragraphs": [
+        "Las tintas solventes se evaporan incluso mientras estás trabajando si dejas la caja abierta cinco minutos entre cliente y cliente. Cierra siempre la tapa interior transparente de plástico del StazOn inmediatamente después de entintar el sello, y guarda el tampón dentro de una bolsa con cierre zip cuando termine la jornada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un sello automático normal (Trodat Printy) con tinta StazOn para vasos?",
+      "answer": "No es recomendable: el disolvente de StazOn se evapora en pocas horas dentro de la carcasa abierta de un sello automático y puede hinchar o deformar las placas de fotopolímero."
+    },
+    {
+      "question": "¿Es segura la tinta StazOn para marcar vasos de café o cajas de comida?",
+      "answer": "Sí para el exterior del envase (branding externo), pero nunca debe aplicarse en zonas que vayan a estar en contacto directo con alimentos o labios (mantén el sello al menos 3 cm por debajo del borde superior donde bebe el cliente)."
+    },
+    {
+      "question": "¿Por qué mi sello de goma transparente (clear) no coge bien la tinta solvente?",
+      "answer": "Los sellos de caucho rojo o gris vulcanizado retienen y transfieren mucho mejor las tintas solventes sobre plástico curvo que los sellos acrílicos transparentes."
+    },
+    {
+      "question": "¿Cómo limpio el sello si se acumula tinta seca de StazOn?",
+      "answer": "Usa el limpiador específico StazOn Cleaner con un paño suave sin pelusa; el agua sola no disuelve la tinta solvente una vez seca."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tintas-indelebles-y-secado-rapido-sellos",
+    "tsukineko-stazon-tinta-solvente-analisis",
+    "mejores-tampones-almohadillas-sobremesa-sellos",
+    "trodat-7011-tinta-oficina-analisis"
+  ]
+}

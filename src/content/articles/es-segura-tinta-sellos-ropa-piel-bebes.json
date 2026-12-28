@@ -1,0 +1,188 @@
+{
+  "id": 90,
+  "slug": "es-segura-tinta-sellos-ropa-piel-bebes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sellos-textiles-y-portatiles",
+  "title": "¿Es Segura la Tinta de los Sellos de Ropa para la Piel de Bebés?",
+  "metaDescription": "Qué certificaciones dermatológicas (Dermatest) revisar en sellos textiles y dónde estampar exactamente (etiqueta interior o dobladillo).",
+  "primaryKeyword": "es toxica tinta sello ropa bebe",
+  "secondaryKeywords": [
+    "tinta dermatologicamente testada",
+    "sello seguro piel sensible",
+    "donde sellar ropa bebe"
+  ],
+  "searchIntentSummary": "Guía informativa de seguridad para padres.",
+  "amazonBrandsModels": [
+    "Colop Marky",
+    "Trodat Clothing Marker 4911"
+  ],
+  "stampSpecBadge": {
+    "category": "Seguridad Textil y Puericultura",
+    "impressionSize": "38 × 14 mm estándar en sellos textiles",
+    "replacementPad": "Tintas textiles base agua testadas (Colop Marky / Trodat Textil)",
+    "idealSurface": "Etiqueta interior de composición o dobladillo exterior",
+    "keyAlert": "Evita sellar directamente sobre el cuello interior en recién nacidos con dermatitis atópica y espera 24 h antes del primer lavado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1165,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, la tinta de los sellos textiles de marcas europeas reconocidas (como Colop Marky, Trodat Clothing Marker o Mine Stamp) es segura para la ropa de bebés porque utiliza pigmentos base agua libres de metales pesados y disolventes tóxicos, a menudo con certificación Dermatest ('Muy Bueno'). No obstante, por precaución en pieles atópicas, estampa en la etiqueta de composición o el dobladillo exterior y lava la prenda tras 24 horas de secado.",
+  "products": [
+    {
+      "name": "Colop Marky Sello Textil Infantil (Testado Dermatest)",
+      "badge": "Certificación Dermatest",
+      "bestFor": "Padres que buscan garantía dermatológica expresa para ropa de guardería y bebé",
+      "category": "Sello textil componible con certificado",
+      "impressionSize": "38 × 14 mm (3 líneas)",
+      "inkOrMaterial": "Tinta textil negra base agua certificada dermatológicamente",
+      "priceRange": "17 € – 24 €",
+      "keySpecs": [
+        "Tinta evaluada por el instituto independiente alemán Dermatest",
+        "Fórmula base agua sin disolventes aromáticos ni ftalatos",
+        "Incluye 1 metro de cinta termoadhesiva blanca y 20 etiquetas rígidas"
+      ],
+      "pros": [
+        "Transparencia total en seguridad cutánea para tranquilidad de los padres",
+        "La cinta termoadhesiva permite aislar el nombre en prendas oscuras o delicadas"
+      ],
+      "cons": [
+        "Hay que esperar 24 horas antes del primer lavado para fijar el pigmento",
+        "Requiere montar las letras con pinzas la primera vez"
+      ],
+      "analysis": "Colop Marky destaca frente a sellos genéricos sin marca por someter su tinta textil a las pruebas del laboratorio alemán Dermatest, obteniendo la calificación máxima de tolerancia cutánea. Esto garantiza que, incluso si una prenda suda o roza con la piel del bebé, la tinta ya curada no libera sustancias irritantes ni sensibilizantes.",
+      "queryES": "Colop Marky sello ropa dermatest",
+      "queryUS": "Colop Marky clothing stamp kit"
+    },
+    {
+      "name": "Trodat Clothing Marker 4911 (Personalizado)",
+      "badge": "Tinta textil austriaca",
+      "bestFor": "Marcar bodies, baberos y sábanas de cuna con rapidez sin montar letras",
+      "category": "Sello automático textil de placa fija",
+      "impressionSize": "38 × 14 mm",
+      "inkOrMaterial": "Tinta textil Trodat certificada libre de sustancias nocivas",
+      "priceRange": "18 € – 25 €",
+      "keySpecs": [
+        "Tinta de alta resistencia al lavado (hasta 90 °C en algodón) tras 24 h",
+        "Cumple normativa europea de seguridad en artículos infantiles",
+        "Almohadilla reemplazable Trodat 6/4911 Textil"
+      ],
+      "pros": [
+        "Listo para usar nada más abrirlo, con trazo muy limpio en etiquetas estrechas",
+        "Resiste lavados higiénicos a alta temperatura de ropa de bebé"
+      ],
+      "cons": [
+        "El texto es fijo y no se puede cambiar si pasa a otro hermano",
+        "Hay que asegurarse de pedir el modelo textil y no el de oficina"
+      ],
+      "analysis": "Trodat fabrica sus tintas textiles bajo estrictos controles europeos para evitar aminas aromáticas, formaldehído o metales pesados. Su gran ventaja para ropa de bebé es que soporta lavados higiénicos frecuentes a 60 °C o más sin decolorarse ni desprender residuos en el agua de lavado.",
+      "queryES": "Trodat Clothing Marker 4911 sello ropa",
+      "queryUS": "Trodat 4911 clothing marker stamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-lleva-la-tinta-textil-segura",
+      "heading": "Qué diferencia a una tinta textil certificada de una tinta indeleble común",
+      "level": 2,
+      "paragraphs": [
+        "No todas las tintas que no se borran al lavar son seguras para estar cerca de la piel de un bebé. Las tintas industriales permanentes para plásticos o metal (como StazOn o Noris 191/196) utilizan disolventes orgánicos, alcoholes fuertes y resinas pensadas para adherirse a superficies inertes, nunca para prendas infantiles.",
+        "Por el contrario, las tintas textiles de puericultura (Colop Marky, Trodat Textil, Mine Stamp) están formuladas sobre una base acuosa con resinas poliméricas no tóxicas que polimerizan en la fibra al secarse durante 24 horas. Carecen de metales pesados, ftalatos y disolventes agresivos, y cumplen los estándares europeos equivalentes a la seguridad en juguetes y contacto dérmico."
+      ]
+    },
+    {
+      "id": "donde-estampar-ropa-bebe-sin-roces",
+      "heading": "Dónde estampar exactamente en bodies, baberos y pijamas de bebé",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la tinta sea dermatológicamente segura, la piel de un recién nacido (y más aún si tiene tendencia atópica) es mucho más fina y permeable que la de un adulto. Aplicar buenas prácticas de ubicación reduce a cero cualquier posibilidad de roce mecánico o irritación:"
+      ],
+      "table": {
+        "headers": [
+          "Prenda de bebé",
+          "Zona más segura para sellar",
+          "Por qué evitar otras zonas"
+        ],
+        "rows": [
+          [
+            "Body o camiseta interior",
+            "Cara exterior de la etiqueta lateral o dobladillo inferior",
+            "Evita el cuello trasero si el bebé suda o tiene piel atópica"
+          ],
+          [
+            "Babero de guardería",
+            "Reverso inferior o cinta trasera",
+            "Nunca selles la parte delantera superior que el bebé pueda chupar"
+          ],
+          [
+            "Calcetines y manoplas",
+            "Zona del tobillo exterior o planta",
+            "La goma elástica interior roza más con la piel fina"
+          ],
+          [
+            "Sábanas y muselinas de cuna",
+            "Esquina inferior del dobladillo",
+            "Evita el tercio superior donde apoya la cara al dormir"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "peligros-de-sellar-y-poner-al-momento",
+      "heading": "Por qué debes esperar 24 horas y lavar antes de estrenar prendas nuevas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando estampas un body, la tinta está húmeda los primeros minutos y sus resinas fijadoras aún no han completado el curado dentro de la fibra de algodón hasta pasadas 12 a 24 horas. Si vistes al bebé con la prenda recién sellada, el sudor o la fricción pueden transferir pigmento fresco a la piel.",
+        "La rutina ideal al preparar la bolsa de la guardería es: 1) Lava primero la ropa nueva (para eliminar aprestos de fábrica); 2) Estampa el nombre en las etiquetas o dobladillos; 3) Deja secar al aire 24 horas completas; y 4) Si se trata de un recién nacido muy sensible, dale un aclarado rápido o lavado suave antes del primer uso para retirar cualquier mínimo excedente superficial."
+      ],
+      "callout": {
+        "label": "Cuidado con los sellos sin marca en bazares o packs ultra baratos",
+        "text": "Desconfía de sellos textiles sin fabricante identificable ni ficha de seguridad que desprendan un olor químico fuerte a rotulador permanente o disolvente. Exige siempre marcas reconocidas (Colop, Trodat, Mine Stamp) o certificación Dermatest visible."
+      }
+    },
+    {
+      "id": "alternativa-cinta-termoadhesiva",
+      "heading": "La opción cero contacto: estampar sobre cinta termoadhesiva blanca",
+      "level": 2,
+      "paragraphs": [
+        "Si tu bebé tiene dermatitis atópica severa o alergias cutáneas diagnosticadas, la solución más limpia consiste en no estampar el tejido directamente. Usa la cinta termoadhesiva blanca incluida en los kits como Mine Stamp o Colop Marky, estámpala aparte, déjala secar y plánchala sobre la parte exterior del babero, el bolsillo trasero o la etiqueta colgante. De ese modo, la tinta jamás entra en contacto con la piel."
+      ],
+      "bullets": [
+        "No uses sellos textiles para marcar chupetes, tetinas ni cubiertos de silicona: la tinta no agarra en silicona y no es apta para ingestión.",
+        "Guarda siempre el sello en un cajón alto fuera del alcance de los niños pequeños, ya que contiene piezas pequeñas (letras móviles) si es un modelo DIY."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es peligrosa la tinta si el bebé se mete la manga o el babero a la boca?",
+      "answer": "Las tintas textiles certificadas (Colop Marky, Trodat, Mine Stamp) no contienen sustancias tóxicas ni metales pesados, pero no son tintas alimentarias comestibles. Por precaución, nunca estampes en las puntas de los baberos o mangas que el bebé suela morder; sella en el reverso inferior o en la etiqueta lateral."
+    },
+    {
+      "question": "¿Qué significa que la tinta esté certificada por Dermatest?",
+      "answer": "Dermatest es un instituto dermatológico independiente alemán que realiza pruebas clínicas de tolerancia cutánea (patch tests). Que una tinta tenga el sello 'Dermatest Muy Bueno' significa que no ha provocado irritaciones ni reacciones alérgicas en las pruebas controladas."
+    },
+    {
+      "question": "¿Se puede usar tinta normal de oficina Trodat 7011 en la ropa de bebé?",
+      "answer": "No es tóxica, pero tampoco sirve para ropa porque se borrará completamente en el primer lavado al ser soluble al agua y manchará otras prendas en la lavadora."
+    },
+    {
+      "question": "¿Puedo quitar la tinta si mancho accidentalmente la piel del bebé al sellar?",
+      "answer": "Sí, si ocurre un accidente al manipular el sello, lava la piel inmediatamente con agua tibia y jabón neutro suave. Al ser tintas textiles de base acuosa, salen de la piel sin necesidad de disolventes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-para-marcar-ropa-escolar",
+    "colop-marky-sello-textil-analisis",
+    "colop-e-mark-go-sello-digital-analisis",
+    "mejores-sellos-electronicos-impresoras-portatiles"
+  ]
+}

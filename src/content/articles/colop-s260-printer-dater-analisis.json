@@ -1,0 +1,222 @@
+{
+  "id": 143,
+  "slug": "colop-s260-printer-dater-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "fechadores-y-numeradores",
+  "title": "Colop S260 Printer Dater: Análisis del Fechador con Texto 45x24 mm",
+  "metaDescription": "Evaluamos el Colop S260 (45x24 mm): capacidad de texto superior e inferior, versión bicolor E/260/2 y comparativa frente a Trodat 4750.",
+  "primaryKeyword": "colop s260",
+  "secondaryKeywords": [
+    "fechador colop s260",
+    "almohadilla e/260/2",
+    "sello fecha texto colop"
+  ],
+  "searchIntentSummary": "Análisis comercial del Colop S260.",
+  "amazonBrandsModels": [
+    "Colop S260 Printer Dater",
+    "Trodat Printy 4750",
+    "Shiny S-826D"
+  ],
+  "stampSpecBadge": {
+    "category": "Fechador Automático con Texto",
+    "impressionSize": "45 × 24 mm (fecha central de 4 mm + texto superior e inferior)",
+    "replacementPad": "Colop E/2600 (monocolor) o Colop E/2600/2 (bicolor azul/rojo)",
+    "idealSurface": "Albaranes, facturas, partes de entrada, expedientes y recepción de mercancía",
+    "keyAlert": "La versión bicolor (E/2600/2) lleva fecha roja en el centro y texto azul alrededor; exige respetar un margen de 3 mm entre texto y fecha"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1319,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Colop S260 (45 × 24 mm) es uno de los fechadores con placa de texto más equilibrados para oficina y almacén: ofrece 45 mm de ancho para dos líneas de texto arriba y dos abajo rodeando una fecha central de 4 mm, y admite la almohadilla bicolor E/2600/2 (texto azul, fecha roja). Compite cara a cara con el Trodat Printy 4750 destacando por la suavidad de su mecanismo y su ligereza.",
+  "comparisonTable": {
+    "caption": "Comparativa de fechadores con texto: Colop S260 vs. Trodat Printy 4750 vs. Shiny S-826D",
+    "headers": [
+      "Modelo",
+      "Área total de impresión",
+      "Altura de fecha",
+      "Almohadilla / Bicolor",
+      "Líneas de texto libre"
+    ],
+    "rows": [
+      [
+        "Colop S260 Printer Dater",
+        "45 × 24 mm",
+        "4,0 mm",
+        "E/2600 y E/2600/2 (bicolor)",
+        "Hasta 2 arriba + 2 abajo"
+      ],
+      [
+        "Trodat Printy 4750",
+        "41 × 24 mm",
+        "4,0 mm",
+        "6/4750 y 6/4750/2 (bicolor)",
+        "Hasta 2 arriba + 2 abajo"
+      ],
+      [
+        "Shiny S-826D",
+        "41 × 24 mm",
+        "4,0 mm",
+        "S-826D-7 y bicolor",
+        "Hasta 2 arriba + 2 abajo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Colop S260 Printer Dater Personalizado (45 × 24 mm)",
+      "badge": "4 mm extra de ancho",
+      "bestFor": "Sellos de 'RECIBIDO', 'CONTABILIZADO', 'PAGADO' o razón social con fecha central",
+      "category": "Fechador automático con placa de texto",
+      "impressionSize": "45 × 24 mm (fecha central + texto superior e inferior)",
+      "inkOrMaterial": "Carcasa ABS Compact Line con bandas de fecha de 12 años",
+      "priceRange": "22 € – 32 €",
+      "keySpecs": [
+        "Placa de 45 × 24 mm: 4 mm más ancha que el Trodat 4750 para nombres largos",
+        "Compatible con almohadilla monocolor E/2600 y bicolor E/2600/2 (azul/rojo)",
+        "Ruedas protegidas para ajustar día, mes y año sin ensuciarse los dedos",
+        "Ventana superior transparente para identificar el sello de un vistazo"
+      ],
+      "pros": [
+        "Esos 45 mm de ancho evitan tener que abreviar el nombre de la empresa o el CIF",
+        "El contraste bicolor (fecha roja / texto azul) acelera la revisión visual de facturas",
+        "Prensado muy cómodo con muelle suave para tandas de correo diario"
+      ],
+      "cons": [
+        "No permite mover la fecha de sitio: siempre va centrada verticalmente",
+        "Para uso industrial pesado de +200 golpes diarios conviene la serie metálica Classic 2660"
+      ],
+      "analysis": "El Colop S260 (también comercializado dentro de la gama Printer S260) resuelve la limitación clásica de muchos fechadores con texto: el ancho estrecho. Con 45 × 24 mm reales dispones de 4 milímetros adicionales respecto al Trodat 4750, suficientes para escribir palabras largas como 'CONTABILIZADO' o 'DEPARTAMENTO DE COMPRAS' en una sola línea legible arriba y tu CIF o teléfono abajo. Si eliges la almohadilla bicolor E/2600/2, la fecha central aparece automáticamente en rojo intenso mientras el texto perimetral imprime en azul corporativo, haciendo imposible pasar por alto una fecha de vencimiento o entrada.",
+      "queryES": "Colop S260 fechador personalizado",
+      "queryUS": "Colop S260 printer dater custom"
+    },
+    {
+      "name": "Trodat Printy 4750 Fechador con Texto (41 × 24 mm)",
+      "badge": "Alternativa ecológica líder",
+      "bestFor": "Oficinas que prefieren carcasa reciclada y tamaño de base ligeramente más compacto",
+      "category": "Fechador automático con texto",
+      "impressionSize": "41 × 24 mm",
+      "inkOrMaterial": "Plástico reciclado neutro en CO2 con recambio 6/4750",
+      "priceRange": "23 € – 33 €",
+      "keySpecs": [
+        "Placa de 41 × 24 mm con fecha central de 4 mm",
+        "Disponible con almohadilla monocolor 6/4750 o bicolor 6/4750/2",
+        "Base abierta con marcas de posicionamiento"
+      ],
+      "pros": [
+        "Recambios 6/4750 muy fáciles de encontrar en toda España y Latinoamérica",
+        "Chasis firme con bloqueo lateral muy intuitivo"
+      ],
+      "cons": [
+        "4 mm menos de ancho útil que el Colop S260 (41 mm vs 45 mm)"
+      ],
+      "analysis": "El Trodat Printy 4750 es el competidor directo del Colop S260 y ofrece un rendimiento excelente con su recambio bicolor 6/4750/2. La decisión entre ambos suele inclinarse hacia el Colop S260 cuando tu texto superior es largo y agradeces esos 45 mm de ancho, o hacia el Trodat 4750 si ya usas consumibles Trodat en toda la oficina.",
+      "queryES": "Trodat Printy 4750 fechador personalizado",
+      "queryUS": "Trodat Printy 4750 custom date stamp"
+    },
+    {
+      "name": "Shiny S-826D Fechador con Placa de Texto (41 × 24 mm)",
+      "badge": "Opción económica",
+      "bestFor": "Almacenes secundarios o uso ocasional con bajo presupuesto",
+      "category": "Fechador automático económico",
+      "impressionSize": "41 × 24 mm",
+      "inkOrMaterial": "Plástico ABS con cartucho S-826D-7",
+      "priceRange": "16 € – 23 €",
+      "keySpecs": [
+        "Formato 41 × 24 mm con fecha de 4 mm",
+        "Compatible con cartuchos monocolor y bicolor Shiny",
+        "Bloqueo sencillo para cambiar de fecha sin manchar"
+      ],
+      "pros": [
+        "Precio inferior a Colop y Trodat",
+        "Cumple bien en archivo de baja frecuencia"
+      ],
+      "cons": [
+        "Bandas de goma algo más rígidas al girarlas los primeros días"
+      ],
+      "analysis": "El Shiny S-826D es la alternativa económica cuando necesitas un fechador con texto para un puesto auxiliar, aunque en ergonomía y acabado de bandas el Colop S260 se nota más refinado.",
+      "queryES": "Shiny S-826D fechador texto",
+      "queryUS": "Shiny S-826D date stamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-disenar-placa-bicolor-sin-contaminar",
+      "heading": "Cómo diseñar la placa del Colop S260 si usas almohadilla bicolor E/2600/2",
+      "level": 2,
+      "paragraphs": [
+        "La almohadilla bicolor E/2600/2 divide físicamente la esponja en dos zonas separadas por un tabique plástico: un rectángulo rojo en el centro (exactamente para las bandas de la fecha) y un marco azul alrededor para tu placa de texto personalizada.",
+        "Para evitar que una línea de texto toque la zona roja y salga teñida de dos colores mezclados, debes dejar al menos 2,5 a 3 mm de margen libre por encima y por debajo de la banda de fecha. Si ya tienes un texto pegado al borde de la fecha, utiliza exclusivamente la almohadilla monocolor E/2600."
+      ],
+      "callout": {
+        "label": "Atención al formato de idioma",
+        "text": "Al igual que en otros fechadores, comprueba al hacer el pedido que la banda del mes venga en español (ENE, FEB, MAR, ABR...) o en formato numérico, según necesites para tus registros."
+      }
+    },
+    {
+      "id": "cambio-almohadilla-y-mantenimiento-s260",
+      "heading": "Sustitución del cartucho E/2600 y ajuste limpio de la fecha",
+      "level": 2,
+      "paragraphs": [
+        "Para cambiar la fecha sin mancharte de tinta, presiona el sello unos milímetros hacia abajo y activa las trabas laterales de bloqueo para dejar las bandas elevadas y accesibles. Gira las ruedas dentadas por sus bordes estriados (nunca tocando los números de goma) y suelta el bloqueo.",
+        "Cuando toque reponer el cartucho E/2600 (tras unas 4.000 impresiones), desliza la bandeja por el lateral presionando ligeramente el cuerpo del sello. Al insertar la nueva almohadilla bicolor, verifica que la zona roja quede alineada exactamente con la ventana central de la fecha."
+      ]
+    },
+    {
+      "id": "usos-habituales-colop-s260",
+      "heading": "Usos más rentables del Colop S260 en oficina, almacén y clínica",
+      "level": 2,
+      "paragraphs": [
+        "El formato 45 × 24 mm del Colop S260 resulta especialmente práctico para estandarizar flujos de trabajo internos donde cada documento necesita fecha exacta y estado administrativo. En departamentos de contabilidad acelera el punteado de facturas con textos como 'CONTABILIZADO' o 'PAGADO POR BANCO'; en almacenes y logística permite marcar 'REVISADO / CONFORME' junto a la fecha de recepción del transportista.",
+        "También es muy habitual en clínicas, laboratorios y despachos jurídicos para sellar 'COPIA COMPULSADA', 'ENTRADA REGISTRO' o 'CADUCIDAD LOTE' sobre papel poroso. Gracias a sus 45 mm de ancho, la tipografía superior e inferior conserva un cuerpo de 8–9 puntos perfectamente legible incluso al escanear documentos en blanco y negro."
+      ],
+      "bullets": [
+        "No presiones en exceso al sellar sobre pilas gruesas de albaranes: apoya siempre sobre mesa firme.",
+        "Si cambias de año y la banda llega a su último ejercicio tras más de una década de uso, puedes sustituir el cuerpo manteniendo la placa de texto."
+      ]
+    },
+    {
+      "id": "plastico-compact-vs-gama-metalica",
+      "heading": "¿Colop S260 de plástico o serie metálica Colop Classic 2660?",
+      "level": 2,
+      "paragraphs": [
+        "Si en tu puesto selláis entre 5 y 60 documentos al día, el chasis ABS del Colop S260 es más que suficiente, pesa menos en la mano y cuesta aproximadamente la mitad que un fechador metálico. Solo en naves logísticas o registros públicos con cientos de golpes diarios a gran velocidad merece la pena invertir en la versión de armazón de acero Colop Classic 2660."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: ¿Colop S260 o Trodat 4750?",
+    "paragraphs": [
+      "El Colop S260 Printer Dater es la compra más inteligente si quieres un fechador con texto de plástico ligero pero necesitas esos 45 mm de anchura extra para que el nombre de tu empresa o la palabra clave no queden apretados.",
+      "Pídelo con almohadilla bicolor E/2600/2 si gestionas recepción de facturas o albaranes: el contraste entre el texto azul y la fecha roja ahorra errores de lectura cada día."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué referencia exacta de recambio lleva el Colop S260?",
+      "answer": "Lleva el cartucho Colop E/2600 (en monocolor negro, azul, rojo, verde o violeta) o el Colop E/2600/2 para impresión bicolor (azul/rojo)."
+    },
+    {
+      "question": "¿Cuántas líneas de texto caben en el Colop S260?",
+      "answer": "Caben cómodamente hasta 2 líneas encima de la fecha y 2 líneas debajo (4 líneas en total además de la fecha central)."
+    },
+    {
+      "question": "¿Puedo cambiar el texto en el futuro sin tirar el fechador?",
+      "answer": "Sí, la placa de goma personalizada va pegada con cinta adhesiva de doble cara a la base del sello; una imprenta de sellos puede fabricarte solo la placa nueva."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-fechadores-automaticos",
+    "mejores-numeradores-automaticos-metalicos",
+    "reiner-b6k-numerador-analisis",
+    "como-configurar-saltos-repeticion-numerador-automatico"
+  ]
+}

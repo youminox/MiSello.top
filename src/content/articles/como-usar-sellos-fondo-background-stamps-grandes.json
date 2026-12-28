@@ -1,0 +1,174 @@
+{
+  "id": 274,
+  "slug": "como-usar-sellos-fondo-background-stamps-grandes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "estampado-creativo-y-scrapbooking",
+  "title": "Cómo Usar Sellos Grandes de Fondo (6x6 Pulgadas) sin Zonas sin Tinta",
+  "metaDescription": "Por qué usar una plataforma o herramienta de presión deslizante (chucky/press tool) garantiza una estampación uniforme en fondos gigantes.",
+  "primaryKeyword": "como usar sellos grandes de fondo",
+  "secondaryKeywords": [
+    "background stamps trucos",
+    "sello grande no imprime centro",
+    "estampar fondos tarjetas"
+  ],
+  "searchIntentSummary": "Tutorial de técnica avanzada para fondos en tarjetería.",
+  "amazonBrandsModels": [
+    "Tim Holtz Stamp Platform",
+    "Tsukineko VersaFine Clair"
+  ],
+  "stampSpecBadge": {
+    "category": "Técnica para Sellos de Fondo (Background Stamps 6×6\")",
+    "impressionSize": "15,2 × 15,2 cm (6 × 6 pulgadas) en caucho cling o fotopolímero",
+    "replacementPad": "Tampón de tinta pigmentada/híbrida firme (VersaFine Clair / Distress Oxide)",
+    "idealSurface": "Cartulina lisa de 250–300 g/m² o papel acuarela prensado en frío",
+    "keyAlert": "No intentes estampar un sello de 15 × 15 cm con un bloque acrílico de mano: casi siempre deja calvas en el centro"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "readTime": "5 min de lectura",
+  "wordCount": 965,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para estampar sellos grandes de fondo (6×6 pulgadas / 15 × 15 cm) sin que falte tinta en el centro, usa una plataforma con bisagra que permita repetir el entintado (como MISTI o Tim Holtz Stamp Platform) o estampa boca arriba presionando la cartulina contra el sello con una herramienta de presión deslizante (Chucky / Stamp Press) o un rodillo brayer limpio para repartir la fuerza de manera uniforme.",
+  "products": [
+    {
+      "name": "Tim Holtz Stamp Platform (Tonic Studios 21,6 × 21,6 cm)",
+      "badge": "Ideal para fondos 6×6\"",
+      "bestFor": "Estampar sellos de fondo gigantes de caucho cling o clear con doble entintado",
+      "category": "Plataforma de estampación cuadrada",
+      "impressionSize": "21,6 × 21,6 cm con dos lados abiertos",
+      "inkOrMaterial": "Base ABS + tapa acrílica reversible Clear/Rubber + 2 imanes",
+      "priceRange": "38 € – 48 €",
+      "keySpecs": [
+        "Área amplia de 21,6 × 21,6 cm que aloja cómodamente sellos 6×6\" (15,2 × 15,2 cm)",
+        "Tapa reversible para cambiar entre sellos cling de caucho y sellos transparentes",
+        "Dos bordes abiertos para introducir cartulinas grandes sin recortar"
+      ],
+      "pros": [
+        "Permite re-entintar las zonas que hayan salido claras a la primera",
+        "Los dos imanes sujetan la cartulina sin interferir con el sello de fondo"
+      ],
+      "cons": [
+        "Requiere bajar la tapa con ambas manos o usar un press tool deslizante"
+      ],
+      "analysis": "Los sellos de fondo de 15 × 15 cm (tanto de texto antiguo como de tramas geométricas o ladrillo) son prácticamente imposibles de estampar a la primera con un bloque acrílico de mano. Una plataforma amplia como la Tim Holtz Stamp Platform te permite colocar el sello de fondo en la tapa, entintarlo con calma y repetir una segunda pasada en el mismo milímetro si el centro quedó suave.",
+      "queryES": "Tim Holtz Stamp Platform Tonic Studios",
+      "queryUS": "Tim Holtz Stamp Platform Tonic Studios"
+    },
+    {
+      "name": "Tsukineko VersaFine Clair (Tampón de Tejido Firme)",
+      "badge": "Entintado uniforme",
+      "bestFor": "Entintar fondos con tramas finas sin empastar los huecos del dibujo",
+      "category": "Tampón de tinta pigmentada base aceite",
+      "impressionSize": "96 × 63 mm",
+      "inkOrMaterial": "Almohadilla de tejido firme de larga duración",
+      "priceRange": "9 € – 13 €",
+      "keySpecs": [
+        "Superficie firme que no hunde las líneas finas de un fondo de escritura o encaje",
+        "Secado equilibrado que da tiempo a entintar todo un sello de 15 × 15 cm",
+        "Resistente al agua si luego quieres aplicar acuarela encima del fondo"
+      ],
+      "pros": [
+        "Cubre de manera homogénea sin dejar charcos en las esquinas",
+        "No se seca durante los 15 segundos que tardas en entintar un sello XL"
+      ],
+      "cons": [
+        "Tarda unos 10 segundos en secar al tacto sobre cartulina lisa"
+      ],
+      "analysis": "Cuando entintas un sello de 6×6 pulgadas, tardas entre 10 y 15 segundos en pasar el tampón por toda la goma. Si usas una tinta dye de secado ultrarrápido, la primera esquina empieza a secarse antes de que termines la última. VersaFine Clair se mantiene fresca el tiempo justo para estampar el fondo entero con la misma intensidad.",
+      "queryES": "Tsukineko VersaFine Clair tampón",
+      "queryUS": "Tsukineko VersaFine Clair ink pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "metodos-para-sellos-de-fondo",
+      "heading": "Los 2 métodos infalibles: plataforma con bisagra vs. estampado boca arriba",
+      "level": 2,
+      "paragraphs": [
+        "Un bloque acrílico de 15 × 15 cm es pesado, difícil de sujetar con una mano y tiende a flexar ligeramente por el centro, dejando un círculo pálido en medio de la tarjeta. Para resolverlo tienes dos caminos profesionales:",
+        "El primero es usar una plataforma con bisagra (MISTI Original, Tim Holtz o Vaessen Stamp Easy): retiras la espuma si el sello de fondo es de caucho cling, sujetas la cartulina con imanes (o con un trozo de cinta de carrocero enrollada por detrás para que el imán no estorbe al sello gigante) y estampas en dos pasadas suaves.",
+        "El segundo método, cuando no tienes plataforma, es el estampado boca arriba sin bloque: deja el sello de fondo apoyado sobre la mesa mirando hacia arriba, entíntalo con toques del tampón, coloca tu cartulina encima y pasa una hoja limpia de papel protector frotando con un rodillo brayer o con una herramienta deslizante (Chucky / Stamp Press) por toda la superficie."
+      ]
+    },
+    {
+      "id": "herramienta-presion-deslizante",
+      "heading": "Por qué una herramienta de presión deslizante (Press Tool) cambia el juego",
+      "level": 2,
+      "paragraphs": [
+        "Al bajar la tapa de una plataforma sobre un sello de 15 × 15 cm, presionar con las palmas de las manos suele concentrar la fuerza en los nudillos y deja zonas sin contacto. Una herramienta de presión deslizante (conocida en scrap como Stamp Press o Chucky, un disco ergonómico con base de fieltro suave) desliza sin fricción sobre el acrílico de la tapa.",
+        "Al deslizarla en zigzag con una presión moderada, concentras toda la fuerza en un punto móvil de 5 cm que recorre el 100 % del sello, garantizando una transferencia uniforme hasta en cartulinas texturizadas de acuarela."
+      ]
+    },
+    {
+      "id": "comparativa-metodos-fondo",
+      "heading": "Comparativa de técnicas según tu equipo disponible",
+      "level": 2,
+      "paragraphs": [
+        "Elige el método que mejor se adapte a las herramientas que ya tienes en tu escritorio:"
+      ],
+      "table": {
+        "headers": [
+          "Método",
+          "¿Permite re-entintar?",
+          "Uniformidad en el centro",
+          "Truco clave"
+        ],
+        "rows": [
+          [
+            "Plataforma + Press Tool",
+            "Sí (precisión total)",
+            "Excelente (10/10)",
+            "Pegar papel por detrás con cinta de pintor en lugar de imán"
+          ],
+          [
+            "Sello boca arriba + Rodillo",
+            "No",
+            "Muy buena (9/10)",
+            "Poner hoja limpia encima de la tarjeta antes de pasar la mano"
+          ],
+          [
+            "Bloque acrílico 15×15 cm",
+            "No",
+            "Media-Baja (6/10)",
+            "Poner alfombrilla de goma EVA debajo de la cartulina"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Cómo sujetar el papel si el sello ocupa toda la tarjeta",
+        "text": "En sellos de fondo 6×6\" no hay sitio donde poner el imán de la plataforma porque el sello tapa toda la cartulina. La solución es pegar un aro pequeño de cinta washi o cinta de carrocero de baja adherencia en el reverso de la cartulina para fijarla a la base de la plataforma."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no cabe mi sello 6×6 pulgadas en la MISTI Mini?",
+      "answer": "Porque la MISTI Mini mide 15,2 × 12,1 cm de área útil y un sello 6×6\" mide 15,2 × 15,2 cm. Para sellos de fondo completos necesitas la MISTI Original, la Tim Holtz Stamp Platform o trabajar boca arriba."
+    },
+    {
+      "question": "¿Qué hago si mi sello de fondo nuevo tiene zonas que repelen la tinta en bolitas?",
+      "answer": "Si es un sello transparente (clear) nuevo, necesita un «priming» previo: frótalo suavemente con una goma de borrar blanca limpia o estampa primero un par de veces con VersaMark sobre papel sucio para quitar la película de fábrica."
+    },
+    {
+      "question": "¿Se puede usar un tampón mini (1×1 pulgada) para entintar un fondo 6×6\"?",
+      "answer": "Sí, incluso es genial para hacer fondos degradados de varios colores: aplicas tres tonos distintos por franjas sobre el sello y pulverizas una bruma lejana de agua antes de bajar la tapa si usas tintas Distress."
+    },
+    {
+      "question": "¿Cómo guardo los sellos de fondo grandes sin que pierdan adherencia?",
+      "answer": "Guárdalos planos dentro de fundas de plástico transparente o sobre paneles magnéticos/acetato en un archivador vertical, lejos de fuentes de calor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plataformas-estampacion-scrapbooking",
+    "vaessen-creative-stamp-easy-analisis",
+    "mejores-tintas-scrapbooking-cardmaking",
+    "misti-original-mini-stamp-tool-analisis"
+  ]
+}

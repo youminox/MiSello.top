@@ -1,0 +1,188 @@
+{
+  "id": 72,
+  "slug": "cuantos-anos-dura-banda-sello-fechador",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fechadores-y-numeradores",
+  "title": "Cuántos Años Dura un Sello Fechador y Qué Hacer Cuando Caduca el Año",
+  "metaDescription": "Los fechadores traen entre 10 y 12 años en su banda de goma: descubre si se puede cambiar solo la banda o cuándo conviene renovar el aparato.",
+  "primaryKeyword": "cuantos anos dura un sello fechador",
+  "secondaryKeywords": [
+    "cambiar año sello fechador",
+    "fechador año vencido",
+    "duracion bandas fechador"
+  ],
+  "searchIntentSummary": "Guía práctica sobre caducidad de bandas anuales en fechadores.",
+  "amazonBrandsModels": [
+    "Trodat Printy 4810",
+    "Trodat Professional 5430"
+  ],
+  "stampSpecBadge": {
+    "category": "Vida Útil de Fechadores Automáticos",
+    "impressionSize": "Fechas de 3 mm a 4 mm de altura (formatos 4810, 4750, 5430)",
+    "replacementPad": "6/4910 (para 4810) | 6/4750 (para 4750) | 6/50 (para 5430)",
+    "idealSurface": "Albaranes, facturas, registros de entrada y control de lotes",
+    "keyAlert": "Comprueba siempre en la ficha del producto con qué año empieza y termina la banda antes de comprar un fechador"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1247,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un sello fechador automático nuevo trae entre 10 y 12 años consecutivos grabados en su banda rotativa de años (por ejemplo, de 2025 a 2036). Cuando llega el último año de la banda, no existe un recambio oficial rentable de esa cinta de goma suelta en fechadores plásticos domésticos: lo más práctico y económico es sustituir el aparato completo (o aprovechar la placa de texto si usas un modelo con placa intercambiable).",
+  "products": [
+    {
+      "name": "Trodat Printy 4810 Fechador Automático Compacto",
+      "badge": "Fechador básico 12 años",
+      "bestFor": "Solo fecha (DD MES AAAA) en despachos, archivos y tiendas de alimentación",
+      "category": "Fechador automático sin texto",
+      "impressionSize": "Fecha de 3,8 mm de alto (~26 × 4 mm)",
+      "inkOrMaterial": "Carcasa ligera + 4 bandas de goma vulcanizada + almohadilla 6/4910",
+      "priceRange": "10 € – 15 €",
+      "keySpecs": [
+        "Banda de años válida para 12 años consecutivos desde la fabricación",
+        "Fecha en formato español (ENE, FEB, MAR...) o numérico según versión",
+        "Ruedas dentadas protegidas para cambiar el día sin mancharse los dedos",
+        "Almohadilla reemplazable código 6/4910 muy económica"
+      ],
+      "pros": [
+        "Cuesta casi lo mismo que una banda de repuesto suelta, por lo que renovarlo a los 10–12 años es barato",
+        "Muy ligero y rápido para sellar cientos de documentos diarios"
+      ],
+      "cons": [
+        "No incluye placa de texto personalizada alrededor de la fecha",
+        "Si compras stock antiguo en una tienda física puedes recibir un fechador con 2 o 3 años ya pasados"
+      ],
+      "analysis": "El Trodat Printy 4810 es el fechador puro más extendido en oficinas porque concentra 12 años de calendario en una carcasa diminuta. Dado su precio reducido (alrededor de 12 €), está diseñado como herramienta de ciclo completo: cuando la banda anual alcanza su último año, simplemente se sustituye el aparato entero por uno con el nuevo rango de 12 años.",
+      "queryES": "Trodat Printy 4810 fechador",
+      "queryUS": "Trodat Printy 4810 date stamp"
+    },
+    {
+      "name": "Trodat Professional 5430 Fechador Metálico con Placa de Texto",
+      "badge": "Uso intensivo 12 años",
+      "bestFor": "Recepción de mercancías, notarías y registros con texto personalizado + fecha",
+      "category": "Fechador profesional con alma de acero",
+      "impressionSize": "Placa 41 × 24 mm (fecha central de 4 mm)",
+      "inkOrMaterial": "Chasis de acero cepillado + bandas de goma de alta resistencia",
+      "priceRange": "38 € – 52 €",
+      "keySpecs": [
+        "Banda de años de 12 años de duración con ajuste por ruedas metálicas/plásticas robustas",
+        "Admite texto personalizado arriba y abajo de la fecha (ej. RECIBIDO / EMPRESA)",
+        "Almohadilla bicolor 6/50/2 opcional (texto azul + fecha roja)",
+        "Diseñado para soportar más de 100.000 ciclos sin holgura"
+      ],
+      "pros": [
+        "Mecanismo metálico indestructible que llega sin problemas al final de los 12 años",
+        "Si cambia tu empresa antes de que caduque el año, solo cambias la placa de goma"
+      ],
+      "cons": [
+        "Cuando caduca la banda de años a los 12 años, cambiar el bloque de bandas cuesta casi como comprar uno nuevo",
+        "Más pesado que la gama Printy de plástico"
+      ],
+      "analysis": "En oficinas con mucho volumen de sellado diario, un fechador de plástico suele coger holgura antes de llegar al décimo año. El Trodat Professional 5430 garantiza estabilidad mecánica durante los 12 años completos de su banda anual, y su placa de texto inferior y superior permite identificar quién recibió o validó cada documento.",
+      "queryES": "Trodat Professional 5430 fechador",
+      "queryUS": "Trodat Professional 5430 dater"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-duran-10-o-12-anos-las-bandas",
+      "heading": "Por qué los sellos fechadores traen entre 10 y 12 años en la banda",
+      "level": 2,
+      "paragraphs": [
+        "Cada banda giratoria de un fechador es una correa cerrada de caucho vulcanizado con 10 o 12 posiciones (exactamente igual que las dos bandas de las decenas y unidades del día, o la banda de los 12 meses del año). No pueden añadirse 30 años porque la circunferencia de la rueda dentada tendría que ser enorme y no cabría dentro de la carcasa estándar.",
+        "Por esa limitación física, los fabricantes europeos (Trodat, Colop, Shiny) fabrican las cintas anuales en tandas de 10 o 12 años consecutivos. Además, tras una década de uso continuo y miles de golpes contra el papel y la tinta, el caucho de las bandas suele endurecerse o desgastarse ligeramente, coincidiendo con el fin de la vida útil del calendario."
+      ]
+    },
+    {
+      "id": "se-puede-cambiar-la-banda-de-anos",
+      "heading": "¿Se puede cambiar solo la banda de años cuando caduca?",
+      "level": 2,
+      "paragraphs": [
+        "Técnicamente existen bandas de repuesto para ciertos fechadores manuales metálicos de imprenta o numeradores especiales, pero en los sellos fechadores automáticos modernos (Trodat Printy, Trodat Professional, Colop Printer Dater o Shiny) la respuesta práctica es no.",
+        "Desmontar el eje remachado o las ruedas dentadas internas para sacar la cuarta banda de goma requiere herramientas de taller, suele romper las pestañas de plástico tensadas y el coste del repuesto más la mano de obra supera el precio de un fechador nuevo con su almohadilla a estrenar. Solo en fechadores personalizados muy grandes (como el Trodat 5460 o 5480) merece la pena rescatar la placa de goma del logotipo si sigue en buen estado y pegarla en un fechador nuevo."
+      ],
+      "callout": {
+        "label": "Ojo al comprar fechadores de oferta",
+        "text": "Antes de hacer clic en una oferta muy barata de un fechador en Amazon o liquidación de papelería, revisa el año de inicio de la banda. Si compras en 2027 un fechador fabricado en 2021, ya habrás perdido la mitad de sus 10–12 años útiles."
+      }
+    },
+    {
+      "id": "soluciones-de-emergencia-si-caduco-hoy",
+      "heading": "Qué hacer si hoy es 2 de enero y tu fechador se quedó en el año pasado",
+      "level": 2,
+      "paragraphs": [
+        "Si acabas de descubrir en la oficina que la banda de tu fechador terminaba en el año anterior y necesitas seguir sellando albaranes mientras llega el nuevo, tienes dos soluciones temporales rápidas:"
+      ],
+      "table": {
+        "caption": "Opciones cuando caduca la banda de años de un fechador",
+        "headers": [
+          "Situación",
+          "Solución inmediata",
+          "Viabilidad"
+        ],
+        "rows": [
+          [
+            "Fechador con placa personalizada",
+            "Gira la banda de años a un hueco en blanco (si lo tiene) y escribe el año a bolígrafo",
+            "Temporal (1–2 semanas)"
+          ],
+          [
+            "Sello automático sin hueco en blanco",
+            "Tapa con cinta adhesiva fina (celo) solo los dígitos del año en la goma para no estampar el año viejo",
+            "Emergencia (hay que vigilar que no manche)"
+          ],
+          [
+            "Solución definitiva",
+            "Comprar fechador nuevo y reutilizar si acaso la almohadilla si está nueva",
+            "Recomendada (12 € – 45 €)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "alternativas-que-no-caducan-nunca",
+      "heading": "Alternativas sin fecha de caducidad para talleres y oficinas",
+      "level": 2,
+      "paragraphs": [
+        "Si sellas fechas de caducidad muy lejanas (por ejemplo, +5 años) o no quieres volver a preocuparte porque caduque el año de la banda, existen dos alternativas sin límite temporal:",
+        "La primera son los fechadores numéricos de ruedas libres de 6 u 8 dígitos (como los sellos de bandas numéricas continuas de 0 a 9), donde tú mismo compones cualquier año futuro (2035, 2040, 2050). La segunda son los sellos digitales portátiles como el Colop e-mark, que toman la fecha automáticamente del reloj del móvil mediante Bluetooth y pueden imprimir el año que quieras indefinidamente."
+      ],
+      "bullets": [
+        "Fechador estándar (12 años): el más rápido para el día a día de oficina.",
+        "Sello numérico de bandas 0–9: ideal para fechas de caducidad futuras o códigos de lote.",
+        "Sello digital portátil (Colop e-mark): actualización automática diaria sin mover ruedas a mano."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos años suelen durar los fechadores Trodat y Colop?",
+      "answer": "La gran mayoría de fechadores automáticos Trodat y Colop actuales incorporan 12 años consecutivos en la banda del año (algunos modelos económicos o manuales antiguos traían 10 años)."
+    },
+    {
+      "question": "¿Puedo pedir un sello fechador con años a partir del próximo año si compro en diciembre?",
+      "answer": "Sí, los fabricantes actualizan sus lotes anualmente, aunque los sellos fabricados en cualquier mes del año en curso suelen incluir al menos 10–11 años por delante."
+    },
+    {
+      "question": "¿Si compro un fechador nuevo con placa personalizada, puedo aprovechar la goma del viejo?",
+      "answer": "Si tu fechador viejo tiene la goma de texto en perfecto estado y compras exactamente el mismo modelo de fechador, puedes despegar con cuidado la placa de goma vieja, limpiar el adhesivo y pegarla en el nuevo con cinta de doble cara fina."
+    },
+    {
+      "question": "¿Cómo se gira la banda del año sin romperse las uñas ni mancharse?",
+      "answer": "En Trodat Printy y Professional las ruedas dentadas llevan una cubierta protectora o bordes estriados limpios. Baja ligeramente el sello para liberar la tensión de la almohadilla si está muy duro, y gira las ruedas siempre en el mismo sentido."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-fechadores-automaticos",
+    "mejores-numeradores-automaticos-metalicos",
+    "reiner-b6k-numerador-analisis",
+    "trodat-printy-4810-analisis"
+  ]
+}

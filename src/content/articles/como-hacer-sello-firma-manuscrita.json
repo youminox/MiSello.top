@@ -1,0 +1,185 @@
+{
+  "id": 262,
+  "slug": "como-hacer-sello-firma-manuscrita",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sellos-automaticos-oficina",
+  "title": "Cómo Crear un Sello con tu Firma Manuscrita Real (Escaneo y Trazos)",
+  "metaDescription": "Cómo firmar en papel blanco con rotulador calibrado 0.5 mm, escanear a 600 DPI y evitar problemas legales al delegar el sello de firma.",
+  "primaryKeyword": "sello con firma manuscrita",
+  "secondaryKeywords": [
+    "hacer sello de mi firma",
+    "sello firma autografa",
+    "escanear firma para sello"
+  ],
+  "searchIntentSummary": "Guía práctica y legal para sellos de firma.",
+  "amazonBrandsModels": [
+    "Trodat Printy 4911",
+    "Trodat Printy 4912"
+  ],
+  "stampSpecBadge": {
+    "category": "Sello Automático de Firma Manuscrita",
+    "impressionSize": "Trodat 4911 (38 × 14 mm) o Trodat 4912 (47 × 18 mm)",
+    "replacementPad": "Trodat 6/4911 o 6/4912 (tinta azul documental recomendada)",
+    "idealSurface": "Albaranes, autorizaciones internas, diplomas, libros dedicados y certificados",
+    "keyAlert": "Un sello de firma NO sustituye la firma autógrafa ni el certificado digital en contratos bancarios o escrituras"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "readTime": "5 min de lectura",
+  "wordCount": 975,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para crear un sello de firma manuscrita que imprima con trazo limpio y natural, firma sobre un folio blanco liso usando un rotulador calibrado negro de 0,5 a 0,7 mm (nunca lápiz ni bolígrafo fino). Escanea la firma a 600 DPI en blanco y negro puro, limpia el fondo en tu editor sin adelgazar los cruces de la rúbrica y elige un sello automático de tinta azul documental como el Trodat Printy 4911 o 4912.",
+  "products": [
+    {
+      "name": "Trodat Printy 4911 Personalizado (38 × 14 mm)",
+      "badge": "Firma compacta",
+      "bestFor": "Firmas pequeñas o solo rúbrica sin texto adicional debajo",
+      "category": "Sello automático de firma",
+      "impressionSize": "38 × 14 mm",
+      "inkOrMaterial": "Carcasa compacta con almohadilla azul o negra 6/4911",
+      "priceRange": "15 € – 22 €",
+      "keySpecs": [
+        "Tamaño contenido que encaja en los recuadros estrechos de «Firma» de cualquier albarán",
+        "Ventana inferior transparente para clavar la firma justo encima de la línea punteada",
+        "Tinta azul documental estándar para distinguir la firma del texto impreso en negro"
+      ],
+      "pros": [
+        "Muy manejable para llevar en el maletín o guardar bajo llave en el cajón",
+        "Recambios 6/4911 disponibles en cualquier papelería"
+      ],
+      "cons": [
+        "Si tu firma es muy ancha o incluye nombre + cargo debajo, puede quedar justa"
+      ],
+      "analysis": "El Trodat Printy 4911 es el formato más habitual cuando solo quieres estampar tu rúbrica manuscrita dentro de casillas estándar de formularios, recibos escolares o albaranes de entrega. Al pedirlo con almohadilla azul documental (6/4911 azul), la impresión imita de forma muy convincente el trazo de un bolígrafo azul.",
+      "queryES": "Trodat Printy 4911 sello firma personalizado",
+      "queryUS": "Trodat Printy 4911 custom signature stamp"
+    },
+    {
+      "name": "Trodat Printy 4912 Personalizado (47 × 18 mm)",
+      "badge": "Firma + Nombre/Cargo",
+      "bestFor": "Firmas amplias o combinaciones de firma manuscrita con nombre y número de colegiado",
+      "category": "Sello automático de firma profesional",
+      "impressionSize": "47 × 18 mm",
+      "inkOrMaterial": "Carcasa estándar con almohadilla 6/4912",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "Anchura de 47 mm ideal para firmas estiradas con rúbrica larga",
+        "Altura de 18 mm suficiente para añadir debajo el nombre completo y el cargo o DNI",
+        "Base con muescas de centrado milimétrico"
+      ],
+      "pros": [
+        "Evita tener que reducir demasiado la firma y perder detalle en los lazos",
+        "Muy estable sobre el escritorio para uso diario en secretaría"
+      ],
+      "cons": [
+        "Demasiado alto para casillas muy estrechas de ciertos recibos bancarios"
+      ],
+      "analysis": "Si tu firma tiene trazos altos o quieres incluir «Fdo.: Nombre Apellidos · Director Técnico» debajo de la rúbrica, el Trodat Printy 4912 te da el margen necesario para que el grabado láser mantenga el grosor natural de tu letra sin apretar el diseño.",
+      "queryES": "Trodat Printy 4912 sello personalizado",
+      "queryUS": "Trodat Printy 4912 custom stamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-escribir-firma-para-sello",
+      "heading": "Paso 1: Qué bolígrafo usar y cómo firmar para que el láser lo copie bien",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al encargar un sello de firma es firmar en un papel cuadriculado con un bolígrafo Bic normal de punta fina. El bolígrafo deja trazos irregulares con huecos blancos en medio de la tinta y líneas de apenas 0,2 mm que el láser apenas puede sostener en goma.",
+        "Para un resultado profesional, usa un folio blanco liso de 90–100 g/m² sin rayas ni marcas de agua y firma con un rotulador calibrado negro de pigmento (0,5 mm o 0,7 mm, tipo Pilot V5, Uni Pin 0.5 o Edding 1800) o un rotulador de punta fina tipo Pentel Sign Pen si prefieres variación de grosor. Haz cinco o seis firmas seguidas a tu tamaño natural y elige la más equilibrada y limpia."
+      ]
+    },
+    {
+      "id": "escaneo-y-preparacion-archivo",
+      "heading": "Paso 2: Escaneo a 600 DPI, limpieza y elección de color de tinta",
+      "level": 2,
+      "paragraphs": [
+        "Escanea la hoja elegida a 600 DPI (o haz una foto con buena luz natural sin sombras) y recorta dejando un pequeño margen blanco alrededor. En cualquier editor de imagen (GIMP, Photoshop o Canva con ajuste de contraste), lleva los niveles al máximo contraste hasta que el papel sea blanco puro (#FFFFFF) y el trazo negro sólido (#000000).",
+        "Aunque hayas firmado con rotulador negro para conseguir el mejor contraste al escanear, recuerda que puedes encargar el sello con almohadilla de tinta azul documental: es el color más recomendado para sellos de firma porque destaca sobre documentos impresos en negro y evita que parezca una fotocopia."
+      ],
+      "table": {
+        "headers": [
+          "Parámetro",
+          "Recomendado",
+          "Qué evitar",
+          "Motivo técnico"
+        ],
+        "rows": [
+          [
+            "Útil de escritura",
+            "Rotulador calibrado 0,5 – 0,7 mm negro",
+            "Lápiz, pluma seca o boli 0,3 mm",
+            "Garantiza un trazo continuo >0,35 mm en goma"
+          ],
+          [
+            "Soporte de firma",
+            "Folio blanco liso sin textura",
+            "Papel cuadriculado o reciclado gris",
+            "Evita tener que borrar rayas píxel a píxel"
+          ],
+          [
+            "Resolución de archivo",
+            "600 DPI (PNG / SVG / PDF)",
+            "Captura de pantalla borrosa de WhatsApp",
+            "Evita bordes pixelados en las curvas"
+          ],
+          [
+            "Color de tinta del sello",
+            "Azul documental (o negro)",
+            "Tinta roja o verde en documentos serios",
+            "Aporta aspecto auténtico y legible en archivo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "validez-legal-y-seguridad-sello-firma",
+      "heading": "Validez legal y precauciones al delegar un sello de firma",
+      "level": 2,
+      "paragraphs": [
+        "Es fundamental tener claro el alcance jurídico de un sello de firma. En España y Latinoamérica, un sello con firma facsímil no tiene la misma validez legal que una firma autógrafa realizada de puño y letra ni que una firma electrónica cualificada ante un tribunal, banco o notaría.",
+        "Su uso legítimo y práctico se centra en agilizar tareas internas y administrativas de bajo riesgo: visto bueno de albaranes en almacén, firma de circulares escolares, diplomas de asistencia, tarjetas de felicitación de empresa o dedicatorias en serie de libros. Si un documento implica obligaciones económicas, contratos o poderes, firma siempre a mano o con certificado digital."
+      ],
+      "bullets": [
+        "Guarda el sello bajo llave si lo utilizas en una oficina con acceso público.",
+        "Si delegas su uso en secretaría para albaranes internos, lleva un registro de qué documentos pueden sellarse.",
+        "Nunca uses un sello de firma en cheques, pagarés o contratos mercantiles."
+      ],
+      "callout": {
+        "label": "Alternativa combinada muy práctica",
+        "text": "Si necesitas que el sello acredite quién recibió un paquete o revisó un parte, añade debajo de tu firma la palabra «Por autorización» o tu número de colegiado/empleado."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer un sello con mi firma usando solo el móvil?",
+      "answer": "Sí. Firma con rotulador negro de 0,5 mm sobre papel blanco, fotografía con luz natural uniforme (sin flash directo) y usa una app de escaneo en modo «Documento blanco y negro» antes de enviarlo al fabricante."
+    },
+    {
+      "question": "¿Qué tamaño de sello es mejor para una firma: 4911 o 4912?",
+      "answer": "Mide tu firma real en el folio con una regla. Si mide menos de 35 × 12 mm, elige el Trodat 4911 (38 × 14 mm); si es más ancha o lleva tu nombre debajo, elige el Trodat 4912 (47 × 18 mm)."
+    },
+    {
+      "question": "¿Tiene validez legal un contrato sellado con mi firma?",
+      "answer": "No ante una impugnación judicial o bancaria, salvo que exista un acuerdo previo expreso o normativa específica, porque cualquiera que tenga el sello físico puede estamparlo sin tu consentimiento."
+    },
+    {
+      "question": "¿Se puede hacer un sello de firma con tinta invisible o UV?",
+      "answer": "Sí, existen almohadillas sin entintar que puedes recargar con tinta UV fluorescente para controles internos antifraude, aunque para documentos diarios lo estándar es tinta azul documental."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-automaticos-personalizados",
+    "trodat-printy-4912-analisis",
+    "trodat-professional-5204-analisis",
+    "mejores-sellos-imprentilla-diy-componibles"
+  ]
+}

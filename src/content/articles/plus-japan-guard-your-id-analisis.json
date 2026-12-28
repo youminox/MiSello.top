@@ -1,0 +1,215 @@
+{
+  "id": 129,
+  "slug": "plus-japan-guard-your-id-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "sellos-textiles-y-portatiles",
+  "title": "Plus Japan Guard Your ID (Keshipon): Análisis del Sello Oculta Datos",
+  "metaDescription": "Probamos el rodillo sello de privacidad Plus Japan Guard Your ID para tapar direcciones en cajas de Amazon y facturas sin trituradora de papel.",
+  "primaryKeyword": "plus japan guard your id",
+  "secondaryKeywords": [
+    "sello privacidad datos",
+    "rodillo ocultar direcciones",
+    "sello anti robo identidad"
+  ],
+  "searchIntentSummary": "Análisis comercial del superventas Plus Japan Guard Your ID.",
+  "amazonBrandsModels": [
+    "Plus Japan Guard Your ID",
+    "Trodat ID Protector"
+  ],
+  "stampSpecBadge": {
+    "category": "Rodillo de Privacidad Antirrobo",
+    "impressionSize": "Ancho de banda 15 mm (estándar) o 26 mm (Wide)",
+    "replacementPad": "Cartucho Plus Japan IS-004CM / IS-007CM según ancho",
+    "idealSurface": "Papel mate de facturas, sobres bancarios y etiquetas térmicas de paquetería",
+    "keyAlert": "La tinta oleosa pigmentada requiere 10–15 segundos de secado sobre etiquetas térmicas satinadas de Amazon o correos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "7 min de lectura",
+  "wordCount": 1396,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El rodillo Plus Japan Guard Your ID (Keshipon) es una herramienta rápida y eficaz para ocultar nombres, direcciones y números de cuenta en facturas o cajas de envío sin tener que usar una trituradora de papel. Su patrón de caracteres aleatorios superpuestos bloquea la lectura tanto a simple vista como al trasluz, aunque sobre etiquetas térmicas brillantes conviene esperar unos segundos antes de pasar el dedo.",
+  "comparisonTable": {
+    "caption": "Comparativa de rodillos de privacidad: Plus Japan Guard Your ID vs. Trodat ID Protector",
+    "headers": [
+      "Modelo",
+      "Ancho de cobertura",
+      "Sistema de tinta",
+      "Extras integrados",
+      "Recarga disponible"
+    ],
+    "rows": [
+      [
+        "Plus Japan Guard Your ID (Standard / Wide)",
+        "15 mm / 26 mm",
+        "Tinta pigmentada oleosa resistente al agua y luz",
+        "Tapa protectora abatible o retráctil",
+        "Cartucho intercambiable (hasta 50 m de rodado)"
+      ],
+      [
+        "Plus Japan Guard Your ID Mini / Con Cúter",
+        "15 mm",
+        "Tinta pigmentada oleosa",
+        "Cúter cerámico lateral para abrir cajas (según versión)",
+        "Cartucho IS-004CM"
+      ],
+      [
+        "Trodat ID Protector",
+        "25 mm",
+        "Tinta indeleble certificada DIN ISO 14145-2",
+        "Versión Plus con abrecajas cerámico integrado",
+        "Cartucho de recambio / bote de tinta específico"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Plus Japan Guard Your ID Roller (Keshipon)",
+      "badge": "El original japonés",
+      "bestFor": "Ocultar direcciones en cajas de cartón, extractos bancarios y recetas médicas en segundos",
+      "category": "Rodillo sello oculta datos",
+      "impressionSize": "Banda continua de 15 mm o 26 mm (versión Wide)",
+      "inkOrMaterial": "Carcasa ergonómica con rodillo de caucho y patrón tipográfico denso",
+      "priceRange": "11 € – 17 €",
+      "keySpecs": [
+        "Patrón propietario de letras superpuestas (no una simple barra negra sólida)",
+        "Tinta pigmentada base aceite resistente al agua, alcohol y decoloración",
+        "Rendimiento aproximado de 50 metros lineales por cartucho (unas 1.000 pasadas)",
+        "Disponible en formato de 15 mm para líneas únicas y 26 mm para bloques de dirección"
+      ],
+      "pros": [
+        "El patrón de letras confunde el ojo humano incluso mirando el papel a contraluz",
+        "Permite reciclar papel y cartón directamente en el contenedor azul sin triturarlo",
+        "Mucho más silencioso y limpio que una destructora de papel doméstica"
+      ],
+      "cons": [
+        "Sobre etiquetas adhesivas muy plastificadas tarda unos segundos en fijarse",
+        "La versión de 15 mm requiere dos pasadas si la etiqueta tiene un bloque grande de texto"
+      ],
+      "analysis": "Plus Japan popularizó este concepto bajo el nombre Keshipon y su diseño sigue siendo brillante por una razón óptica muy simple: una franja negra sólida deja ver la tipografía impresa debajo cuando inclinas el papel frente a una lámpara, mientras que un entramado denso de caracteres negros de distintos grosores rompe por completo la forma de las letras originales. Al rodar suavemente sobre una etiqueta de envío o un extracto bancario, cubre hasta 50 metros lineales con una tinta pigmentada oscura que no se borra con agua. Si recibes mucha paquetería semanal, la versión Wide de 26 mm ahorra la mitad de pasadas.",
+      "queryES": "Plus Japan Guard Your ID rodillo privacidad",
+      "queryUS": "Plus Japan Guard Your ID roller stamp"
+    },
+    {
+      "name": "Trodat ID Protector (Rodillo Confidencial)",
+      "badge": "Alternativa europea RGPD",
+      "bestFor": "Quienes buscan ancho fijo de 25 mm y tinta certificada de archivo",
+      "category": "Rodillo de privacidad RGPD",
+      "impressionSize": "Banda ancha de 25 mm",
+      "inkOrMaterial": "Plástico resistente con cartucho recargable y versión con cúter cerámico",
+      "priceRange": "12 € – 18 €",
+      "keySpecs": [
+        "Ancho de banda de 25 mm válido para cubrir hasta 4–5 líneas de texto de golpe",
+        "Tinta negra indeleble resistente al agua, disolventes suaves y rayos UV",
+        "Disponible en versión ID Protector+ con hoja cerámica retráctil abrecajas"
+      ],
+      "pros": [
+        "Ancho generoso de serie sin tener que buscar la versión Wide",
+        "Patrón específico diseñado para impedir reconstrucción visual"
+      ],
+      "cons": [
+        "Cuerpo ligeramente más voluminoso para llevar en un estuche pequeño",
+        "Menor variedad de colores de carcasa que Plus Japan"
+      ],
+      "analysis": "El Trodat ID Protector es la respuesta europea directa al Guard Your ID, enfocada al cumplimiento práctico del RGPD tanto en casa como en despachos. Su banda de 25 mm cubre de una sola pasada la mayoría de etiquetas de mensajería y cabeceras de nóminas. La variante con cúter cerámico integrado resulta especialmente cómoda en la entrada de casa o en el almacén para abrir la caja y tachar la etiqueta con la misma herramienta.",
+      "queryES": "Trodat ID Protector rodillo confidencial",
+      "queryUS": "Trodat ID Protector roller stamp"
+    },
+    {
+      "name": "Plus Japan Cartucho de Recambio Guard Your ID",
+      "badge": "Mantenimiento económico",
+      "bestFor": "Extender la vida útil del rodillo tras agotar los primeros 50 metros",
+      "category": "Recambio de tinta en rodillo",
+      "impressionSize": "Compatible con versiones Standard (15 mm) o Wide (26 mm)",
+      "inkOrMaterial": "Cartucho sellado con rodillo entintado nuevo",
+      "priceRange": "6 € – 9 €",
+      "keySpecs": [
+        "Sustitución en 5 segundos sin tocar la tinta con los dedos",
+        "Renueva tanto el depósito de tinta como la superficie del rodillo",
+        "Conservación hermética hasta 2 años cerrado"
+      ],
+      "pros": [
+        "Evita tener que comprar un aparato entero nuevo",
+        "Garantiza la misma densidad de negro que el primer día"
+      ],
+      "cons": [
+        "Hay que fijarse bien en elegir el ancho exacto (IS-004CM vs Wide)"
+      ],
+      "analysis": "Una de las grandes ventajas del sistema Guard Your ID frente a rodillos genéricos desechables es que la carcasa exterior se reutiliza indefinidamente. Al cambiar el cartucho, no solo repones la tinta pigmentada sino también la banda impresora, recuperando la nitidez original del patrón.",
+      "queryES": "Plus Japan recambio Guard Your ID",
+      "queryUS": "Plus Japan Guard Your ID refill cartridge"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-patron-letras-mejor-que-negro",
+      "heading": "Por qué un patrón de letras oculta mejor que un rotulador negro",
+      "level": 2,
+      "paragraphs": [
+        "Si alguna vez has tachado una dirección con un rotulador permanente grueso, habrás comprobado que al girar el papel hacia la luz se sigue leyendo perfectamente el texto original por diferencia de brillo entre la tinta de impresora y la del rotulador.",
+        "El rodillo Guard Your ID soluciona este fallo óptico mediante un patrón geométrico de caracteres tipográficos superpuestos en varios ángulos. Al combinar trazos curvos y rectos de distinta densidad, el cerebro y las cámaras de teléfono pierden las referencias de contorno de las letras ocultas. Además, permite reciclar el papel en el contenedor azul sin contaminarlo con tiras diminutas de trituradora que a menudo acaban rechazadas en planta."
+      ]
+    },
+    {
+      "id": "rendimiento-en-etiquetas-termicas",
+      "heading": "Cómo rinde en etiquetas térmicas de Amazon, Correos y mensajería",
+      "level": 2,
+      "paragraphs": [
+        "Las etiquetas de paquetería actuales suelen ser térmicas directas con un ligero recubrimiento protector semicouché. En ese soporte la tinta oleosa de Plus Japan no se absorbe al instante como en un folio de 80 g/m².",
+        "Para conseguir una cobertura opaca perfecta sin emborronar, pasa el rodillo a velocidad moderada con presión constante —sin repasar dos veces en húmedo— y deja secar 10 a 15 segundos antes de apilar otra caja encima. Si el plástico protector de la etiqueta es muy brillante, funciona mejor hacer una pasada firme, esperar 5 segundos y, si hace falta, dar una segunda pasada ligera."
+      ],
+      "callout": {
+        "label": "Precaución con códigos de barras y QR",
+        "text": "Si tapas una etiqueta de envío para reutilizar una caja, pasa el rodillo también en diagonal sobre el código de barras y el código QR: los escáneres logísticos leen líneas verticales intactas aunque hayas tachado el texto de la dirección."
+      }
+    },
+    {
+      "id": "cuanto-dura-y-como-recargar",
+      "heading": "Autonomía real y sustitución del cartucho",
+      "level": 2,
+      "paragraphs": [
+        "Un cartucho estándar ofrece alrededor de 50 metros de rodado continuo. Traducido a un hogar que recibe 4 o 5 paquetes a la semana y destruye extractos mensuales, eso equivale a más de un año y medio de uso antes de notar que la tinta pierde intensidad.",
+        "Cuando el patrón empiece a verse grisáceo, abre las pestañas laterales del cabezal, extrae el cartucho gastado y encaja el repuesto nuevo. No intentes rellenar el rodillo con tinta de sello de oficina base agua: es incompatible con la fórmula oleosa de Keshipon y formará gotas que manchan la tapa."
+      ],
+      "bullets": [
+        "Cierra siempre la tapa o retrae el cabezal tras cada uso para evitar que el polvo se pegue al rodillo.",
+        "No lo presiones con fuerza excesiva: el propio peso de la mano basta para transferir la tinta uniformemente.",
+        "Si tienes niños en casa, elige modelos con bloqueo de tapa para evitar manchas accidentales en muebles."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión de compra: ¿Standard de 15 mm o Wide de 26 mm?",
+    "paragraphs": [
+      "El Plus Japan Guard Your ID merece su fama de superventas porque cumple exactamente lo que promete de forma rápida, silenciosa y limpia. Si lo vas a usar sobre todo para tachar líneas sueltas en facturas, DNI o recetas, la versión clásica de 15 mm es más maniobrable y cabe en cualquier lapicero.",
+      "En cambio, si tu objetivo principal son las etiquetas grandes de cajas de Amazon y mensajería urgente, elige directamente la versión Wide de 26 mm (o el Trodat ID Protector de 25 mm): cubrirás el bloque de nombre, calle y teléfono en la mitad de tiempo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funciona sobre papel satinado o plástico de bolsas de envío?",
+      "answer": "Sobre papel satinado o etiquetas térmicas funciona bien si dejas secar 10–15 segundos sin tocarlo. Sobre plástico de polietileno liso (bolsas grises de mensajería) la tinta tarda mucho más y puede correrse al roce; en ese caso conviene despegar la etiqueta o usar rotulador de aceite."
+    },
+    {
+      "question": "¿Cuánto dura la tinta de un Plus Japan Guard Your ID?",
+      "answer": "Cada cartucho rinde unos 50 metros lineales de impresión, lo que equivale aproximadamente a 800–1.000 pasadas de 5 cm."
+    },
+    {
+      "question": "¿Se puede leer lo que hay debajo al trasluz?",
+      "answer": "Con una pasada uniforme sobre papel estándar de oficina es prácticamente ilegible incluso a contraluz gracias al patrón de letras densas superpuestas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-para-marcar-ropa-escolar",
+    "colop-marky-sello-textil-analisis",
+    "colop-e-mark-go-sello-digital-analisis",
+    "como-marcar-ropa-oscura-sello-textil"
+  ]
+}

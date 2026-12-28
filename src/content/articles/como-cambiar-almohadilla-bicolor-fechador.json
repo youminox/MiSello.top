@@ -1,0 +1,209 @@
+{
+  "id": 104,
+  "slug": "como-cambiar-almohadilla-bicolor-fechador",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fechadores-y-numeradores",
+  "title": "Cómo Cambiar una Almohadilla Bicolor (Azul/Rojo) sin Mezclar los Colores",
+  "metaDescription": "Técnica exacta para sustituir recambios bicolores 6/4750/2 o E/260/2 y evitar que la fecha roja contamine la placa de texto azul.",
+  "primaryKeyword": "como cambiar almohadilla fechador bicolor",
+  "secondaryKeywords": [
+    "recambio bicolor trodat",
+    "tinta fecha roja texto azul",
+    "almohadilla dos colores"
+  ],
+  "searchIntentSummary": "Tutorial de cambio de cartucho bicolor en fechadores con placa.",
+  "amazonBrandsModels": [
+    "Trodat 6/4750/2",
+    "Trodat Printy 4750"
+  ],
+  "stampSpecBadge": {
+    "category": "Mantenimiento de Fechadores Bicolores",
+    "impressionSize": "41 × 24 mm (Trodat 4750) / 45 × 24 mm (Colop 260)",
+    "replacementPad": "Trodat 6/4750/2 · Colop E/260/2 (Azul/Rojo)",
+    "idealSurface": "Facturas, albaranes y registros de entrada",
+    "keyAlert": "Nunca reentintes a mano una almohadilla bicolor: la tinta roja migra al fieltro azul por capilaridad"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1216,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cambiar una almohadilla bicolor sin mezclar los colores, presiona el sello unos milímetros hasta desbloquear los botones laterales, extrae el cartucho viejo tirando de las pestañas plásticas laterales y limpia primero los restos de tinta en las bandas centrales de la fecha con un papel seco. Introduce el recambio nuevo (6/4750/2 o E/260/2) en la orientación exacta que indica la carcasa y desbloquea el mecanismo.",
+  "products": [
+    {
+      "name": "Recambio Bicolor Trodat 6/4750/2 (Azul/Rojo)",
+      "badge": "Recambio oficial",
+      "bestFor": "Fechadores automáticos Trodat Printy 4750 y 4750/L",
+      "category": "Almohadilla bicolor de sustitución",
+      "impressionSize": "41 × 24 mm (ventana central roja + marco azul)",
+      "inkOrMaterial": "Doble esponja separada por tabique plástico con tinta ISO 14145-2",
+      "priceRange": "7 € – 11 € (pack 1 o 2 uds.)",
+      "keySpecs": [
+        "Tabique central termosellado que aísla la zona roja de la fecha",
+        "Asas laterales ergonómicas para cambio limpio sin mancharse",
+        "Compatible con versiones Printy 4750 modernas y anteriores"
+      ],
+      "pros": [
+        "Mantiene la fecha en rojo vivo y el texto superior/inferior en azul nítido",
+        "Ahorra tiempo frente a intentar rellenar dos zonas con botes"
+      ],
+      "cons": [
+        "Si las bandas de goma del fechador están sucias de tinta azul vieja, mancharán el recambio nuevo"
+      ],
+      "analysis": "La almohadilla Trodat 6/4750/2 incorpora una pared plástica interna que separa físicamente la esponja central roja (donde apoyan los dígitos de la fecha) de la esponja periférica azul (donde apoya la placa de texto). Esta barrera evita que ambas tintas se mezclen dentro del cartucho, garantizando miles de impresiones bicolores limpias siempre que limpies las bandas antes de montarla.",
+      "queryES": "Trodat 6/4750/2 almohadilla bicolor",
+      "queryUS": "Trodat 6/4750/2 two color ink pad"
+    },
+    {
+      "name": "Fechador Automático Trodat Printy 4750 Bicolor",
+      "badge": "Fechador con placa",
+      "bestFor": "Registros de entrada/salida, contabilidad y recepción de mercancía",
+      "category": "Sello fechador autoentintable",
+      "impressionSize": "41 × 24 mm (2 líneas arriba + fecha + 2 líneas abajo)",
+      "inkOrMaterial": "Carcasa ABS reciclado / Almohadilla 6/4750/2",
+      "priceRange": "24 € – 34 €",
+      "keySpecs": [
+        "Fecha central de 4 mm en español (DD MMM AAAA) con ruedas protegidas",
+        "Espacio para texto personalizado arriba y abajo de la fecha",
+        "Visor transparente inferior para encuadrar en casillas de albarán"
+      ],
+      "pros": [
+        "Cambia de fecha en segundos sin mancharte los dedos gracias a las cubiertas de rueda",
+        "Recambios bicolores 6/4750/2 disponibles todo el año en Amazon"
+      ],
+      "cons": [
+        "El área de texto alrededor de la fecha es compacta (máximo 2 líneas por lado)"
+      ],
+      "analysis": "El Trodat Printy 4750 es el fechador bicolor más extendido en oficinas y almacenes. Su diseño encaja la placa de texto alrededor de las bandas de la fecha y facilita el bloqueo lateral a media carrera para sustituir el cartucho 6/4750/2 en apenas diez segundos.",
+      "queryES": "Trodat Printy 4750 fechador personalizado",
+      "queryUS": "Trodat Printy 4750 custom dater stamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-mezclan-los-colores",
+      "heading": "Por qué se contaminan el rojo y el azul en un fechador bicolor",
+      "level": 2,
+      "paragraphs": [
+        "En un fechador con placa (como el Trodat 4750 o el Colop Printer S 260), la zona central de las bandas de la fecha estampa en rojo y el texto superior e inferior en azul. Aunque el cartucho nuevo lleva un tabique separador entre ambas esponjas, el color suele terminar mezclándose por dos motivos evitables.",
+        "El primero es girar el sello al revés al insertar la almohadilla nueva: aunque suelen llevar guías asimétricas, forzarla o dejarla mal asentada hace que la placa toque el fieltro rojo. El segundo es reentintar el cartucho viejo con botes de tinta líquida: al echar una gota de más, la tinta rebosa por encima del tabique divisor y convierte la zona roja en un violeta oscuro sucio."
+      ]
+    },
+    {
+      "id": "pasos-cambio-almohadilla-bicolor",
+      "heading": "Cómo sustituir el recambio 6/4750/2 o E/260/2 paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Sigue esta secuencia exacta sobre un folio en blanco para que la primera impresión tras el cambio salga con los dos colores perfectamente definidos:"
+      ],
+      "bullets": [
+        "1. Baja el sello unos 5 mm hasta que la placa de goma se separe de la almohadilla y pulsa los dos botones laterales de bloqueo (o desliza el seguro trasero en Colop).",
+        "2. Empuja el cartucho agotado por un lateral sujetándolo siempre de las orejetas de plástico para no mancharte los dedos.",
+        "3. Antes de meter el recambio nuevo, bloquea el sello en posición de estampación (abajo del todo) o limpia suavemente con un bastoncillo seco los dígitos de goma de la fecha para retirar restos de tinta vieja mezclada.",
+        "4. Abre el recambio bicolor nuevo (6/4750/2 o E/260/2) y comprueba la muesca guía: la franja roja central debe quedar alineada exactamente debajo de las ruedas de la fecha.",
+        "5. Desliza el cartucho hasta escuchar el clic de tope, presiona el sello para liberar el bloqueo lateral y haz 3 estampaciones de prueba en un papel borrador."
+      ]
+    },
+    {
+      "id": "compatibilidades-trodat-colop-shiny",
+      "heading": "Tabla de códigos exactos de almohadillas bicolores en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "Cada serie de fechador exige su código específico porque la posición de la ventana roja varía según el ancho de la fecha y la altura de la placa de texto. Consulta esta tabla antes de pedir tu recambio:"
+      ],
+      "table": {
+        "caption": "Códigos oficiales de recambios bicolores (Azul/Rojo) por modelo",
+        "headers": [
+          "Modelo de fechador",
+          "Código de almohadilla bicolor",
+          "Medida de impresión",
+          "Equivalente monocromo (solo negro/azul)"
+        ],
+        "rows": [
+          [
+            "Trodat Printy 4750 / 4750/L",
+            "Trodat 6/4750/2",
+            "41 × 24 mm",
+            "Trodat 6/4750"
+          ],
+          [
+            "Trodat Printy 4727",
+            "Trodat 6/4727/2",
+            "60 × 40 mm",
+            "Trodat 6/4727"
+          ],
+          [
+            "Trodat Professional 5430",
+            "Trodat 6/50/2",
+            "41 × 24 mm",
+            "Trodat 6/50"
+          ],
+          [
+            "Trodat Professional 5460",
+            "Trodat 6/56/2",
+            "56 × 33 mm",
+            "Trodat 6/56"
+          ],
+          [
+            "Colop Printer S 260 / 2660",
+            "Colop E/260/2",
+            "45 × 24 mm",
+            "Colop E/260"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-que-arruinan-el-bicolor",
+      "heading": "Errores comunes al cambiar o usar un fechador de dos colores",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno es intentar ahorrar recargando una almohadilla bicolor con botes de tinta azul y roja: el fieltro antiguo ya está aplastado por la presión de la fecha y el exceso de líquido salta el tabique central en cuestión de horas, tiñendo las letras azules de morado.",
+        "También conviene vigilar la altura de la placa de texto personalizada. Si alguna línea del texto superior queda demasiado pegada a las bandas de la fecha (a menos de 1,5 mm), la goma del texto puede rozar la esponja roja al girar y manchar la primera letra."
+      ],
+      "callout": {
+        "label": "Limpieza rápida de bandas",
+        "text": "Si notas que un dígito concreto de la fecha sale violáceo, gira las ruedas de fecha un par de vueltas pasando un papel absorbente seco por las gomas hasta eliminar el exceso de tinta azul acumulada."
+      }
+    },
+    {
+      "id": "cuando-pasar-a-monocromo",
+      "heading": "Cuándo merece la pena cambiar de bicolor a almohadilla de un solo color",
+      "level": 2,
+      "paragraphs": [
+        "Si en tu oficina la fecha se desgasta mucho antes que el texto (algo normal cuando se cambia de día a diario pero se estampa siempre lo mismo), verás que la parte roja se queda seca mientras la azul sigue cargada. En esos casos, puedes sustituir el recambio bicolor por su equivalente monocromo (por ejemplo, pasar del 6/4750/2 al 6/4750 negro o azul), que cuesta algo menos y permite reentintar con bote único sin miedo a mezclar colores."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner una almohadilla bicolor en un fechador que venía de un solo color?",
+      "answer": "Sí, siempre que el modelo admita la versión '/2' (por ejemplo Trodat 4750 o Professional 5430) y la placa de texto deje suficiente separación alrededor de la fecha para no tocar la esponja roja."
+    },
+    {
+      "question": "¿Por qué la fecha sale de color morado oscuro en lugar de rojo?",
+      "answer": "Porque la tinta azul de la placa o de un reentintado previo ha contaminado la esponja roja. La única solución definitiva es limpiar las bandas de goma de la fecha y poner un cartucho bicolor nuevo."
+    },
+    {
+      "question": "¿Cuántas estampaciones dura un recambio bicolor 6/4750/2?",
+      "answer": "Rinde entre 3.000 y 4.500 impresiones nítidas en papel de oficina de 80 g/m², aunque la zona roja de la fecha suele agotarse algo antes si sellas albaranes muy continuos."
+    },
+    {
+      "question": "¿Hay que quitar algún plástico protector del recambio nuevo antes de meterlo?",
+      "answer": "No llevan plástico sobre la esponja, solo vienen dentro de un blíster o bolsita sellada. Sácalo de la bolsa y deslízalo directamente en el sello sujetándolo por los laterales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-fechadores-automaticos",
+    "mejores-numeradores-automaticos-metalicos",
+    "reiner-b6k-numerador-analisis",
+    "trodat-printy-4810-analisis"
+  ]
+}

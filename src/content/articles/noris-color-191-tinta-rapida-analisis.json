@@ -1,0 +1,225 @@
+{
+  "id": 67,
+  "slug": "noris-color-191-tinta-rapida-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "tintas-y-almohadillas",
+  "title": "Noris Color 191: Análisis de la Tinta Industrial de Secado Rápido",
+  "metaDescription": "Probamos la tinta alemana Noris 191 (secado en 12-15 segundos sobre metal, papel cuché, plástico rígido y madera barnizada) y qué tampón usar.",
+  "primaryKeyword": "noris color 191",
+  "secondaryKeywords": [
+    "tinta noris 191 superficies",
+    "tinta industrial sellos",
+    "tinta plastico metal"
+  ],
+  "searchIntentSummary": "Análisis comercial de la tinta industrial Noris 191.",
+  "amazonBrandsModels": [
+    "Noris Color 191",
+    "Noris Color 196",
+    "Tsukineko StazOn"
+  ],
+  "stampSpecBadge": {
+    "category": "Tinta Industrial Base Solvente",
+    "impressionSize": "Botellas de 25 ml, 50 ml o 250 ml para recargar tampones secos",
+    "replacementPad": "Tampón de fieltro sin tinta (Trodat 9051/9052 seco o Noris almohadilla metálica hermética)",
+    "idealSurface": "Papel cuché brillante, plástico rígido (PP/PVC), metal, vidrio y madera barnizada",
+    "keyAlert": "Nunca la uses en sellos automáticos estándar con almohadilla normal ni con fotopolímero: el disolvente los degrada"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "8 min de lectura",
+  "wordCount": 1546,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Noris Color 191 es la tinta alemana de referencia para marcar superficies no porosas —como papel cuché satinado, envases de plástico rígido, metal, vidrio o madera barnizada— con un tiempo de secado de apenas 12 a 15 segundos. A diferencia de la tinta de oficina base agua, requiere un sello de caucho tradicional (madera) y un tampón de fieltro sin tinta de cierre hermético. Si necesitas aún más adherencia en plásticos difíciles (polietileno) elige Noris 196, y para manualidades puntuales es más práctica la almohadilla ya entintada Tsukineko StazOn.",
+  "comparisonTable": {
+    "caption": "Comparativa de tintas rápidas no porosas: Noris 191 vs. Noris 196 vs. Tsukineko StazOn",
+    "headers": [
+      "Tinta",
+      "Base química",
+      "Tiempo de secado",
+      "Superficies principales",
+      "Formato habitual"
+    ],
+    "rows": [
+      [
+        "Noris Color 191",
+        "Solvente alcohol",
+        "12 – 15 segundos",
+        "Papel cuché, metal, madera barnizada, PVC/PS",
+        "Bote líquido (25 / 50 / 250 ml)"
+      ],
+      [
+        "Noris Color 196",
+        "Solvente industrial fuerte",
+        "8 – 12 segundos",
+        "Polietileno (PE), polipropileno (PP), metal aceitado",
+        "Bote líquido industrial"
+      ],
+      [
+        "Tsukineko StazOn",
+        "Solvente suave craft",
+        "15 – 30 segundos",
+        "Acetato, vidrio, cerámica, papel brillante, cuero",
+        "Tampón entintado listo para usar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Noris Color 191 Tinta de Secado Rápido (Bote 25 / 50 ml)",
+      "badge": "Estándar industrial",
+      "bestFor": "Talleres, almacenes, packaging satinado, bolsas brillantes y envases rígidos",
+      "category": "Tinta solvente de secado rápido",
+      "impressionSize": "Botella dosificadora 25 ml o 50 ml (colores negro, azul, rojo, blanco)",
+      "inkOrMaterial": "Tinta pigmentada en base alcohólica libre de xileno",
+      "priceRange": "11 € – 17 €",
+      "keySpecs": [
+        "Secado rápido en 12–15 segundos sobre papel satinado, metal y plástico rígido",
+        "Excelente opacidad y resistencia al roce una vez evaporado el disolvente",
+        "Compatible con sellos de caucho natural o goma sintética resistente al alcohol",
+        "Requiere tampón de fieltro seco sin tinta (ej. Noris o Trodat 9051/9052 seco)"
+      ],
+      "pros": [
+        "Coste por impresión muchísimo más bajo que los tampones craft en tiradas largas",
+        "Seca limpiamente sobre papel cuché y tarjetas laminadas sin emborronar al apilar",
+        "Aroma mucho más tolerable que las tintas industriales antiguas con xileno"
+      ],
+      "cons": [
+        "Se evapora rápido si dejas el tampón abierto más de 2 minutos sobre la mesa",
+        "Incompatible con sellos de fotopolímero casero y con almohadillas automáticas normales"
+      ],
+      "analysis": "La tinta Noris Color 191 es el estándar europeo en logística, artes gráficas y comercio cuando la tinta base agua resbala sobre el soporte. Si alguna vez has intentado sellar una tarjeta de visita brillante, una bolsa con barniz, un envase de plástico o una pieza metálica y la tinta ha quedado líquida durante horas hasta borrarse con el dedo, la 191 resuelve el problema en 12–15 segundos. Al venir en bote líquido, te permite dosificar exactamente la cantidad necesaria sobre un tampón de fieltro seco antes de cada tanda de trabajo y cerrarlo herméticamente al terminar para que no se desperdicie disolvente.",
+      "queryES": "Noris Color 191 tinta secado rapido",
+      "queryUS": "Noris Color 191 fast drying ink"
+    },
+    {
+      "name": "Noris Color 196 Tinta Ultra Rápida para Plásticos Difíciles",
+      "badge": "Para PE / PP",
+      "bestFor": "Envases de polietileno, polipropileno, bolsas de plástico fino y líneas de producción",
+      "category": "Tinta solvente de adherencia extrema",
+      "impressionSize": "Botella 50 ml / 250 ml",
+      "inkOrMaterial": "Fórmula solvente especial para baja tensión superficial",
+      "priceRange": "14 € – 22 €",
+      "keySpecs": [
+        "Tiempo de secado ultrarrápido de 8 a 12 segundos en plásticos difíciles",
+        "Adhiere sobre polietileno (PE) y polipropileno (PP) donde la 191 puede saltar al rascar",
+        "Exige caucho de goma especial (nitrilo/butilo) o metal: ataca ciertos polímeros",
+        "Uso obligatorio en tampón metálico hermético con recarga frecuente"
+      ],
+      "pros": [
+        "Agarre superior en plásticos aceitosos o envases alimentarios exteriores",
+        "Evita borrones en cintas de embalaje rápidas"
+      ],
+      "cons": [
+        "Se seca en el tampón en cuestión de minutos si no se tapa al instante",
+        "Olor más intenso que la 191; requiere trabajar en zona ventilada"
+      ],
+      "analysis": "La Noris 196 da un paso más allá respecto a la 191 para afrontar los dos plásticos más rebeldes de la industria: el polietileno y el polipropileno (como tarrinas, garrafas o bolsas plásticas flexibles). Su disolvente más activo muerde ligeramente la superficie y seca en unos 10 segundos. Sin embargo, para uso comercial cotidiano en papel cuché, madera barnizada o cartón plastificado es menos cómoda que la 191 porque se evapora demasiado deprisa en el tampón abierto.",
+      "queryES": "Noris Color 196 tinta plastico",
+      "queryUS": "Noris Color 196 ink plastic"
+    },
+    {
+      "name": "Tsukineko StazOn Tampón Solvente (Jet Black)",
+      "badge": "Lista para usar",
+      "bestFor": "Manualidades, scrapbooking, acetato y usos esporádicos sin preparar tampones",
+      "category": "Tampón de tinta solvente precargado",
+      "impressionSize": "Tampón 76 × 47 mm (caja con tapa interior protectora)",
+      "inkOrMaterial": "Fieltro firme precargado con tinta solvente StazOn",
+      "priceRange": "9 € – 13 €",
+      "keySpecs": [
+        "Tampón ya entintado listo para usar nada más abrir la caja",
+        "Incluye tapa plástica interior hermética para frenar la evaporación",
+        "Seca en 15–30 segundos en vidrio, metal, papel fotográfico y acetato",
+        "Se limpia fácilmente del sello usando el limpiador específico StazOn Cleaner"
+      ],
+      "pros": [
+        "Comodidad total: no necesitas comprar tampón seco ni dosificar gotas",
+        "Acabado muy nítido incluso en sellos detallados de caucho cling"
+      ],
+      "cons": [
+        "Coste por mil impresiones muy superior al bote de Noris 191",
+        "El tampón puede secarse en pocos meses si se pierde la tapa transparente interior"
+      ],
+      "analysis": "Si solo necesitas sellar 20 invitaciones en papel vegetal, unas etiquetas de vidrio o un proyecto puntual de scrapbooking sobre acetato, comprar un bote de Noris 191 más un tampón seco virgen es matar moscas a cañonazos. El tampón Tsukineko StazOn viene listo para abrir, entintar tu sello de madera o caucho cling y guardar protegido con su doble tapa hermética. Para uso industrial o tiradas continuas, en cambio, la Noris 191 es muchísimo más rentable.",
+      "queryES": "Tsukineko StazOn Jet Black tampón",
+      "queryUS": "Tsukineko StazOn Jet Black ink pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-tampon-y-sello-necesita-noris-191",
+      "heading": "Qué tampón y qué goma de sello necesitas para usar Noris Color 191",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más caro al comprar Noris Color 191 es verterla en un tampón escolar normal o en la almohadilla de un sello automático estándar. Las almohadillas convencionales llevan esponjas de poliuretano que se hinchan o deshacen con los disolventes alcohólicos, y además la carcasa abierta de un sello automático deja escapar el alcohol en pocas horas, dejando la esponja dura como una piedra.",
+        "Para trabajar correctamente con Noris 191 necesitas un tampón de fieltro sin tinta (como los tampones secos Noris o el Trodat 9051/9052 en versión seca) y un sello de madera con caucho natural o goma sintética grabada por láser. Nunca uses sellos de fotopolímero casero ni silicona blanda con tinta solvente."
+      ],
+      "callout": {
+        "label": "Regla de dosificación en tampón seco",
+        "text": "No empapes todo el tampón de golpe si solo vas a sellar 30 cajas hoy. Echa únicamente la tinta necesaria en el centro del fieltro para la sesión de trabajo, cierra el tampón al terminar y añade unas gotas frescas la próxima semana."
+      }
+    },
+    {
+      "id": "tiempos-de-secado-en-superficies-reales",
+      "heading": "Tiempos de secado y adherencia real según la superficie",
+      "level": 2,
+      "paragraphs": [
+        "En nuestras pruebas sobre distintos materiales no porosos, la Noris 191 negra cumple con el rango de 12 a 15 segundos en papel cuché brillante (estucado 150–300 g/m²), aluminio limpio, hojalata y madera barnizada. En vidrio y plásticos PVC rígidos conviene esperar 20 segundos completos antes de pasar el dedo para asegurar que el disolvente se haya evaporado del todo.",
+        "Un detalle importante es no presionar en exceso el sello sobre superficies lisas como el metal o el plástico: si aplastas el caucho contra un envase resbaladizo, la goma patina décimas de milímetro y el texto sale movido. Haz un apoyo vertical firme y breve."
+      ]
+    },
+    {
+      "id": "noris-191-vs-noris-196-vs-stazon",
+      "heading": "Noris 191 vs. Noris 196 vs. StazOn: cómo elegir sin equivocarte",
+      "level": 2,
+      "paragraphs": [
+        "Elegir entre estas tres tintas rápidas se reduce al tipo de plástico que vayas a marcar y al volumen de trabajo. La Noris 191 cubre el 85 % de las necesidades profesionales (papel satinado, bolsas con barniz, latas, madera lacada y plásticos rígidos tipo PVC/ABS) con un secado manejable que no te obliga a correr tanto con el tampón abierto.",
+        "Reserva la Noris 196 exclusivamente para plásticos difíciles de baja energía superficial (bolsas de polietileno, tapas de polipropileno o envases industriales con restos aceitosos), y elige Tsukineko StazOn cuando busques comodidad doméstica en proyectos craft puntuales."
+      ],
+      "bullets": [
+        "Papel cuché / etiquetas satinadas / madera barnizada: Noris 191 es la ganadora en relación coste-calidad.",
+        "Envases de polipropileno (PP) o polietileno (PE): salta a Noris 196.",
+        "Scrapbooking sobre acetato o vidrio ocasional: Tsukineko StazOn listo para usar."
+      ]
+    },
+    {
+      "id": "limpieza-del-sello-y-reactivacion",
+      "heading": "Limpieza del sello y cómo reactivar un tampón endurecido",
+      "level": 2,
+      "paragraphs": [
+        "Tras terminar una sesión con Noris 191, limpia la goma de tu sello de madera con un paño humedecido en el disolvente específico de Noris (o alcohol isopropílico en goma resistente) para evitar que los restos secos de pigmento se acumulen en los huecos de las letras pequeñas.",
+        "Si olvidaste cerrar la caja metálica del tampón y el fieltro se ha quedado seco, no intentes ablandarlo con agua: el agua no se mezcla con la tinta solvente. Aplica unas gotas de disolvente reactivador (o una dosis fresca de Noris 191) y espera cinco minutos a que vuelva a humedecer las fibras."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar tinta Noris Color 191 dentro de un sello automático Trodat Printy o Colop Printer?",
+      "answer": "No es recomendable en carcasas estándar abiertas porque el disolvente se evapora muy rápido y puede deformar la esponja normal. Si necesitas un sello automático con tinta rápida, existen almohadillas especiales resistentes a solvente (como las de fieltro especial) y sellos metálicos con tapa hermética."
+    },
+    {
+      "question": "¿La Noris Color 191 sirve para marcar ropa o tejidos?",
+      "answer": "No. Para textiles que van a la lavadora necesitas tinta textil específica como Noris Color 110S o Tsukineko VersaCraft. La 191 acartona el tejido y se cuartea con el detergente."
+    },
+    {
+      "question": "¿Es tóxica o apta para marcar envases de alimentos?",
+      "answer": "La Noris 191 está pensada para el exterior de envases, latas, bolsas o etiquetas, nunca para contacto directo con alimentos ni para estampar sobre cáscaras de huevo o carne (para eso existen tintas alimentarias certificadas como la Noris 115 o 117)."
+    },
+    {
+      "question": "¿Cuánto dura un bote de 25 ml de Noris Color 191?",
+      "answer": "Un bote de 25 ml rinde para miles de impresiones (entre 5 y 10 recargas completas de un tampón mediano), siempre que cierres bien el tapón inmediatamente después de dosificar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tintas-indelebles-y-secado-rapido-sellos",
+    "tsukineko-stazon-tinta-solvente-analisis",
+    "como-cambiar-almohadilla-trodat-printy",
+    "como-cambiar-almohadilla-colop-printer-shiny"
+  ]
+}

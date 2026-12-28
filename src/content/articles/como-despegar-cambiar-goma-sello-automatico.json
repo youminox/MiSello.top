@@ -1,0 +1,189 @@
+{
+  "id": 166,
+  "slug": "como-despegar-cambiar-goma-sello-automatico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sellos-automaticos-oficina",
+  "title": "Cómo Cambiar la Placa de Goma de un Sello Automático Reutilizando la Carcasa",
+  "metaDescription": "Ahorra comprando solo la placa de caucho nueva: cómo despegar la goma vieja, limpiar residuos y pegar el nuevo texto con espuma doble cara.",
+  "primaryKeyword": "como cambiar la goma de un sello automatico",
+  "secondaryKeywords": [
+    "cambiar texto sello trodat",
+    "reutilizar carcasa sello",
+    "cinta doble cara sello"
+  ],
+  "searchIntentSummary": "Guía de mantenimiento y ahorro reutilizando monturas automáticas.",
+  "amazonBrandsModels": [
+    "Trodat Printy 4912",
+    "Colop Printer 30"
+  ],
+  "stampSpecBadge": {
+    "category": "Mantenimiento de Sellos Automáticos",
+    "impressionSize": "Placas de caucho de 2,3 mm (ej. 38×14 mm, 47×18 mm, 58×22 mm)",
+    "replacementPad": "Almohadilla nueva recomendada al cambiar la placa (6/4912 o E/30)",
+    "idealSurface": "Carcasas Trodat Printy, Trodat Professional, Colop Printer y Shiny",
+    "keyAlert": "Si cambias solo la goma pero dejas la almohadilla vieja hundida, el texto nuevo saldrá cortado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-19",
+  "publishedAt": "2027-02-19",
+  "updatedAt": "2027-02-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1199,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cambiar la placa de goma de un sello automático reutilizando la carcasa, presiona el sello hasta la mitad y bloquéalo con los pestillos laterales para exponer el plato porta-textos. Despega el caucho viejo con un cúter plano o espátula fina, limpia los restos de pegamento con alcohol isopropílico, cambia también la almohadilla interna si tiene surcos marcados y pega la nueva placa de 2,3 mm centrada con cinta doble cara fina (sin espuma).",
+  "products": [
+    {
+      "name": "Trodat Printy 4912 (Carcasa 47 × 18 mm Reutilizable)",
+      "badge": "Fácil acceso al plato",
+      "bestFor": "Reemplazar placas de texto cuando cambia el domicilio fiscal o teléfono",
+      "category": "Sello automático estándar",
+      "impressionSize": "47 × 18 mm (recambio 6/4912)",
+      "inkOrMaterial": "Carcasa reciclada + plato plano de plástico",
+      "priceRange": "14 € – 23 €",
+      "keySpecs": [
+        "Bloqueo lateral sencillo que deja el plato giratorio totalmente accesible",
+        "Superficie lisa del plato que facilita despegar la goma antigua sin dañar el plástico",
+        "Admite cualquier placa estándar de caucho de 2,3 mm cortada a 47 × 18 mm",
+        "Almohadilla 6/4912 intercambiable en el mismo movimiento"
+      ],
+      "pros": [
+        "Cambiar solo la goma y la almohadilla ahorra entre un 45 % y un 60 % frente a comprar sello completo",
+        "El plástico robusto soporta múltiples cambios de placa durante años"
+      ],
+      "cons": [
+        "Si el sello tiene más de 8–10 años de uso muy intenso, los muelles pueden estar cedidos"
+      ],
+      "analysis": "El Trodat Printy 4912 está diseñado pensando en la reutilización. Su plato porta-gomas gira hacia abajo al presionar parcialmente la carcasa y queda firme al activar el seguro lateral, permitiéndote trabajar con comodidad con ambas manos. Encargar únicamente la placa de caucho nueva con los datos actualizados y montarla en casa lleva menos de tres minutos.",
+      "queryES": "Trodat Printy 4912 recambio goma",
+      "queryUS": "Trodat Printy 4912 replacement text plate"
+    },
+    {
+      "name": "Colop Printer 30 (47 × 18 mm) — Montura Duradera",
+      "badge": "Mecanismo muy estable",
+      "bestFor": "Reutilizar carcasas corporativas en oficinas y despachos",
+      "category": "Sello automático estándar",
+      "impressionSize": "47 × 18 mm (recambio E/30)",
+      "inkOrMaterial": "ABS de alta resistencia + plato plano",
+      "priceRange": "15 € – 24 €",
+      "keySpecs": [
+        "Topes laterales de bloqueo rápido para mantenimiento limpio",
+        "Visor superior extraíble para cambiar también la tarjeta de muestra impresa",
+        "Compatible con placas de goma de 2,3 mm y cinta doble cara fina",
+        "Estructura interna muy resistente al desgaste por miles de ciclos"
+      ],
+      "pros": [
+        "Su visor superior amplio facilita actualizar el papel de muestra del nuevo texto",
+        "Mecanismo suave que alarga la vida útil de la carcasa tras varios cambios de goma"
+      ],
+      "cons": [
+        "Requiere retirar la almohadilla E/30 antes de limpiar el plato con alcohol para no mancharla"
+      ],
+      "analysis": "En el Colop Printer 30, actualizar el sello al cambiar de oficina o de logotipo es igual de sencillo que en Trodat. Además de renovar la goma inferior y la almohadilla E/30, puedes levantar la ventana transparente superior de 360° para colocar un papelito impreso con el diseño nuevo, dejando el sello como recién salido de fábrica.",
+      "queryES": "Colop Printer 30 sello",
+      "queryUS": "Colop Printer 30 self inking stamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-vale-la-pena-reutilizar-carcasa",
+      "heading": "Cuándo compensa cambiar solo la goma y cuándo comprar sello nuevo",
+      "level": 2,
+      "paragraphs": [
+        "Cuando cambias de domicilio fiscal, número de teléfono, correo o logotipo, tirar un sello automático Trodat o Colop que funciona perfectamente es tirar dinero. Una placa de caucho grabada a medida cuesta entre 6 € y 11 €, menos de la mitad que un sello completo.",
+        "Solo conviene comprar una carcasa nueva si el tamaño del nuevo texto ya no cabe en el plato actual (por ejemplo, pasar de 4 a 7 líneas), si el muelle de retorno hace ruido metálico o rasca al bajar, o si las pestañas de plástico del bloqueo están rotas."
+      ]
+    },
+    {
+      "id": "paso-a-paso-despegar-y-pegar-goma",
+      "heading": "Paso a paso: cómo despegar la goma vieja y montar la nueva sin torcerla",
+      "level": 2,
+      "paragraphs": [
+        "Sigue este procedimiento ordenado sobre un folio sucio para no mancharte las manos con tinta vieja:"
+      ],
+      "bullets": [
+        "1. Retira primero la almohadilla de tinta: presiona 3 mm, bloquea la carcasa y saca el cartucho (6/4912 o E/30) para no rozarlo con las manos.",
+        "2. Bloquea el plato boca arriba: vuelve a soltar el seguro o presiona la carcasa hasta abajo del todo y bloquéala para que el plato con la goma quede expuesto hacia fuera (o dale la vuelta al sello apoyado sobre la mesa).",
+        "3. Despega el caucho viejo: introduce con cuidado la punta plana de un cúter o espátula entre la goma vieja y el plástico del plato y ve tirando despacio hasta retirarla entera.",
+        "4. Limpia los restos de adhesivo: frota el plato de plástico con un algodón empapado en alcohol isopropílico (nunca acetona, que derrite el plástico ABS) hasta dejarlo seco y sin grumos.",
+        "5. Pega la placa nueva: si la placa nueva no trae adhesivo trasero, coloca tiras de cinta doble cara fina (0,15–0,2 mm, sin espuma) cubriendo el plato. Retira el papel protector y centra la goma nueva mirando los bordes del plato."
+      ]
+    },
+    {
+      "id": "por-que-cambiar-almohadilla-a-la-vez",
+      "heading": "El error invisible: por qué debes cambiar también la almohadilla interna",
+      "level": 2,
+      "paragraphs": [
+        "Incluso si tu almohadilla antigua todavía tiene tinta, llevar años presionando el texto viejo ha dejado surcos microscópicos grabados en su espuma.",
+        "Al montar una placa de goma con un texto completamente distinto encima de una almohadilla hundida con las letras antiguas, las letras nuevas que caigan justo sobre los surcos viejos no recibirán tinta y saldrán cortadas o pálidas. Por 4 €–6 €, pon siempre una almohadilla nueva al cambiar de placa."
+      ],
+      "table": {
+        "caption": "Lista de comprobación para renovar un sello automático",
+        "headers": [
+          "Elemento",
+          "¿Se reutiliza?",
+          "Motivo técnico"
+        ],
+        "rows": [
+          [
+            "Carcasa y muelle",
+            "Sí (si no tiene holgura)",
+            "Soporta más de 50.000 ciclos sin perder alineación"
+          ],
+          [
+            "Placa de caucho (2,3 mm)",
+            "No (placa nueva)",
+            "Encargada a medida en láser con los datos nuevos"
+          ],
+          [
+            "Almohadilla de tinta",
+            "No (recambio nuevo)",
+            "La espuma vieja tiene la huella hundida del texto anterior"
+          ],
+          [
+            "Adhesivo de montaje",
+            "Cinta doble cara fina",
+            "Nunca uses cinta con espuma de 2 mm en sellos automáticos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuidado-con-el-grosor-del-adhesivo",
+      "heading": "Qué cinta adhesiva usar (y por qué NO debes usar pegamento líquido)",
+      "level": 2,
+      "paragraphs": [
+        "Evita a toda costa el pegamento instantáneo (cianocrilato) o la cola de contacto: si pones una gota de más y rebosa hacia las letras, arruinarás la goma, y cuando quieras volver a cambiarla en el futuro no podrás despegarla sin romper el plato.",
+        "Usa cinta adhesiva de doble cara ultrafina de buena calidad (como 3M 467MP o similar de 0,15 mm) o láminas adhesivas específicas para sellos. Nunca pongas espuma acolchada de 2 mm dentro de un sello automático, porque aumentará el grosor total y el sello chocará contra la almohadilla sin girar."
+      ],
+      "callout": {
+        "label": "No olvides la etiqueta superior",
+        "text": "Después de pegar la goma nueva, estampa el sello una vez sobre una tarjeta blanca, recórtala a la medida de la ventana superior transparente e insértala en la tapa para saber de un vistazo qué sello estás cogiendo y en qué orientación."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Dónde puedo encargar solo la placa de goma sin carcasa?",
+      "answer": "En la mayoría de tiendas especializadas en sellos online y en muchos vendedores de Amazon puedes pedir «solo placa de goma personalizada» indicando el modelo exacto de tu carcasa (por ejemplo Trodat 4912 o Colop 30)."
+    },
+    {
+      "question": "¿Qué hago si pegué la goma nueva al revés (boca abajo)?",
+      "answer": "En la primera media hora antes de que el adhesivo cure del todo, puedes levantar una esquina despacio con un cúter plano sin doblar la goma, despegarla con suavidad y volver a pegarla en la posición correcta."
+    },
+    {
+      "question": "¿Sirve esto también para sellos fechadores con placa de texto (como Trodat 4850 o 5460)?",
+      "answer": "Sí, exactamente igual. Despegas la placa de goma exterior que rodea el hueco central de la fecha, limpias el plato metálico o plástico y pegas la nueva placa troquelada alrededor de la ventana central."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-automaticos-personalizados",
+    "trodat-printy-4912-analisis",
+    "trodat-professional-5204-analisis",
+    "mejores-sellos-imprentilla-diy-componibles"
+  ]
+}

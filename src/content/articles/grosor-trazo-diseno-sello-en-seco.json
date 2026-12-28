@@ -1,0 +1,199 @@
+{
+  "id": 256,
+  "slug": "grosor-trazo-diseno-sello-en-seco",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "relieve-seco-y-ex-libris",
+  "title": "Reglas de Diseño para Sello en Seco: Grosor de Línea y Contraste",
+  "metaDescription": "Por qué las masas sólidas grandes aplastan el papel sin relieve y cómo usar líneas limpias y tipografías abiertas en troqueles de 41 mm.",
+  "primaryKeyword": "diseno para sello en seco relieve",
+  "secondaryKeywords": [
+    "como diseñar sello relieve",
+    "errores logo embosser",
+    "texto minimo sello seco"
+  ],
+  "searchIntentSummary": "Guía técnica de preparación de archivos para sellos en seco.",
+  "amazonBrandsModels": [
+    "Trodat Ideal Seal",
+    "Shiny Embosser EM"
+  ],
+  "stampSpecBadge": {
+    "category": "Diseño Vectorial para Troquelado en Relieve",
+    "impressionSize": "Diámetro estándar de 41 mm (circular) o 50 × 25 mm (rectangular)",
+    "replacementPad": "Pinzas intercambiables macho/hembra de Delrin o latón",
+    "idealSurface": "Papel de 80 a 160 g/m² (tenazas estándar) o hasta 300 g/m² (prensa pesada)",
+    "keyAlert": "Un sello en seco no imprime tinta: si llenas un círculo entero de masa sólida, el papel se aplasta plano sin volumen"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "5 min de lectura",
+  "wordCount": 995,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para diseñar un sello en seco (embosser) que marque un relieve nítido, trabaja siempre en archivo vectorial 100 % blanco y negro sin degradados ni sombras. Mantén un grosor mínimo de trazo de 0,35 mm (1 pt), evita masas sólidas de más de 4 mm de ancho que aplastan el papel y usa tipografías de palo seco o serif abiertas de al menos 7–8 puntos en troqueles de 41 mm.",
+  "products": [
+    {
+      "name": "Trodat Ideal Seal Tenaza de Relieve (41 mm)",
+      "badge": "Precisión mecánica",
+      "bestFor": "Ex-libris, papelería de boda y sellado notarial sobre papel de 80–160 g/m²",
+      "category": "Tenaza de sello en seco",
+      "impressionSize": "Diámetro circular de 41 mm",
+      "inkOrMaterial": "Cuerpo metálico con mordazas intercambiables de polímero técnico",
+      "priceRange": "32 € – 45 €",
+      "keySpecs": [
+        "Mecanismo de palanca desmultiplicada que requiere un 30 % menos de fuerza",
+        "Marcas de alineación en la base para centrar el relieve en la esquina o borde",
+        "Permite intercambiar el cartucho porta-troquel si tienes varios logotipos"
+      ],
+      "pros": [
+        "Relieve uniforme en todo el perímetro de 41 mm sin morder el papel",
+        "Sirve tanto como tenaza manual portátil como apoyada sobre la mesa"
+      ],
+      "cons": [
+        "En cartulinas superiores a 180–200 g/m² el relieve pierde profundidad"
+      ],
+      "analysis": "La Trodat Ideal Seal de 41 mm es el estándar de oficina y papelería para validar archivos vectoriales bien preparados. Su sistema de pinza macho-hembra copia con fidelidad trazos desde 0,35 mm y textos circulares en el anillo exterior, siempre que no se sature el centro con rellenos pesados.",
+      "queryES": "Trodat Ideal Seal sello en seco",
+      "queryUS": "Trodat Ideal Seal embosser 41mm"
+    },
+    {
+      "name": "Shiny Embosser EM / ED Heavy Duty (41 mm)",
+      "badge": "Para papel grueso",
+      "bestFor": "Tarjetas de visita, invitaciones de 200–250 g/m² y uso repetitivo en despacho",
+      "category": "Prensa de relieve en seco",
+      "impressionSize": "Diámetro de 41 mm (también disponible en 50 mm)",
+      "inkOrMaterial": "Chasis de acero fundido con palanca de sobremesa o mano",
+      "priceRange": "38 € – 52 €",
+      "keySpecs": [
+        "Mayor recorrido y presión de cierre que las tenazas ligeras de mano",
+        "Alcance de garganta profundo para entrar más adentro en la hoja",
+        "Mordazas calibradas para evitar desgarros en papeles de algodón"
+      ],
+      "pros": [
+        "Marca con claridad en invitaciones y cartulinas donde una tenaza básica patina",
+        "Estabilidad excelente apoyada sobre el escritorio"
+      ],
+      "cons": [
+        "Más pesada y menos cómoda para llevar en el bolso o maletín"
+      ],
+      "analysis": "Cuando el diseño incluye un marco fino completo y tipografía elegante sobre papel de invitación grueso (180–250 g/m²), la Shiny EM/ED ofrece la presión extra necesaria para que la fibra del papel se estire y forme el escalón tridimensional sin perder detalle en los vértices.",
+      "queryES": "Shiny Embosser sello en seco",
+      "queryUS": "Shiny EM embosser seal stamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-fallan-masas-solidas",
+      "heading": "Por qué las masas sólidas grandes arruinan un sello en seco",
+      "level": 2,
+      "paragraphs": [
+        "En un sello de caucho con tinta, un círculo negro sólido de 15 mm imprime una mancha negra intensa. En un sello en seco no hay tinta: el efecto visual nace únicamente de la sombra que proyecta el escalón entre la zona hundida y la zona elevada del papel.",
+        "Si envías un logotipo con una gran superficie maciza (por ejemplo, una letra muy gruesa o un escudo completamente relleno), la mordaza macho empuja toda esa área contra la hembra a la vez. La presión se reparte sobre demasiados milímetros cuadrados, el papel no se estira y el resultado es una zona plana apenas marcada y llena de arrugas alrededor. Convertir las masas sólidas en contornos (outlines) o tramas de líneas paralelas multiplica la nitidez del relieve."
+      ]
+    },
+    {
+      "id": "reglas-tecnicas-grosor-tipografia",
+      "heading": "Parámetros exactos de grosor, tipografía y márgenes en 41 mm",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de sellos en seco de Amazon y papelería trabajan con un disco de 41 mm de diámetro (o placas rectangulares de 50 × 25 mm). Dentro de ese espacio físico, respeta siempre estas cotas mínimas para que la fresadora CNC o el grabado láser produzca una pinza macho-hembra limpia:"
+      ],
+      "table": {
+        "headers": [
+          "Elemento del diseño",
+          "Mínimo recomendado",
+          "Óptimo para 41 mm",
+          "Qué ocurre si no se cumple"
+        ],
+        "rows": [
+          [
+            "Grosor de línea (trazo positivo)",
+            "0,30 mm (0,85 pt)",
+            "0,40 – 0,80 mm",
+            "El diente de plástico/metal se rompe o no marca"
+          ],
+          [
+            "Espacio negativo entre líneas",
+            "0,35 mm",
+            "0,50 mm o más",
+            "Las dos líneas se funden y rasgan el papel"
+          ],
+          [
+            "Tamaño de fuente (palo seco)",
+            "7 pt (en mayúsculas)",
+            "8,5 – 11 pt",
+            "Las contraformas (o, e, a) se cierran"
+          ],
+          [
+            "Tamaño de fuente (caligráfica)",
+            "11 pt (trazo engrosado)",
+            "13 – 16 pt",
+            "Desaparecen los enlaces finos de las letras"
+          ],
+          [
+            "Margen de seguridad al borde",
+            "1,5 mm",
+            "2 – 2,5 mm",
+            "El borde exterior corta el papel"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-preparar-archivo-vectorial",
+      "heading": "Cómo preparar el archivo antes de pedir el troquel personalizado",
+      "level": 2,
+      "paragraphs": [
+        "Exporta siempre tu diseño en formato vectorial puro (SVG, PDF vectorial, AI o EPS) a escala real 1:1 (exactamente 41 × 41 mm). Si trabajas en Canva o Photoshop, guarda un PNG en blanco y negro puro a 600–1200 ppp sin bordes suavizados en gris, aunque la vectorización previa en Illustrator o Inkscape ofrece bordes mucho más limpios.",
+        "Convierte todos los textos a curvas o trazados para evitar que la imprenta sustituya tu tipografía por otra al abrir el archivo. Por último, recuerda indicar la orientación de inserción del papel (arriba, abajo, izquierda o derecha) si el sello se va a usar en el borde inferior de cartas o en la esquina lateral de libros ex-libris."
+      ],
+      "bullets": [
+        "No envíes fotografías ni logotipos con degradados de color o sombras paralelas.",
+        "Si tu logo tiene un texto curvo circular, deja al menos 1 mm de separación entre las letras (tracking +50) para que no se monten al troquelar.",
+        "Pide orientación «Bottom» (abajo) para cabeceras inferiores de folios y «Right» o «Left» para laterales de páginas."
+      ],
+      "callout": {
+        "label": "Prueba casera infalible antes de fabricar",
+        "text": "Imprime tu diseño a tamaño real (41 mm) en un folio normal y míralo desde medio metro de distancia. Si las letras pequeñas ya cuestan de leer en tinta negra, en relieve sin tinta serán prácticamente ilegibles."
+      }
+    },
+    {
+      "id": "errores-gramaje-papel",
+      "heading": "Relación entre el diseño y el gramaje del papel",
+      "level": 2,
+      "paragraphs": [
+        "Incluso un archivo vectorial perfecto puede quedar mal si el papel no acompaña. En papeles muy finos (menos de 70 g/m²), las líneas demasiado juntas tienden a perforar la fibra como un sello de correos. Por encima de 180 g/m², una tenaza manual convencional no tiene palanca suficiente para definir detalles de 0,3 mm.",
+        "El punto dulce para cualquier sello en seco estándar se sitúa entre 90 y 150 g/m² (papel verjurado, algodón ligero o sobres de boda de 120 g/m²). Si necesitas marcar cartulina de 250–300 g/m², simplifica el dibujo aumentando el grosor de línea a 0,6 mm y utiliza una prensa de sobremesa o pega etiquetas redondas de papel de 100 g/m² previamente troqueladas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Tengo que enviar el diseño en espejo (invertido) para un sello en seco?",
+      "answer": "No. Envía siempre el archivo en lectura normal (derecha a izquierda legible). El fabricante se encarga de generar automáticamente la cara macho en positivo y la cara hembra en espejo para el troquel."
+    },
+    {
+      "question": "¿Se puede hacer un sello en seco con una fotografía o retrato?",
+      "answer": "No con una fotografía directa con tonos grises. Primero hay que convertir el retrato en una ilustración lineal (estilo grabado o silueta de alto contraste) en blanco y negro puro."
+    },
+    {
+      "question": "¿Qué orientación debo pedir si quiero sellar el pico de un sobre de boda?",
+      "answer": "Para la solapa triangular de un sobre, la orientación estándar es «Bottom» (el diseño entra desde abajo del sello), de modo que al introducir la punta del sobre en la tenaza el texto quede derecho."
+    },
+    {
+      "question": "¿Puedo usar el mismo diseño en un sello en seco y en un sello de lacre?",
+      "answer": "El lacre admite relieves algo más profundos y masas pequeñas, mientras que el sello en seco exige líneas más limpias y abiertas. Un diseño optimizado para sello en seco funciona de maravilla también en lacre."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-en-seco-relieve-embosser",
+    "trodat-ideal-seal-tenaza-relieve-analisis",
+    "mejores-sellos-ex-libris-personalizados-libros",
+    "shiny-embosser-em-ed-analisis"
+  ]
+}

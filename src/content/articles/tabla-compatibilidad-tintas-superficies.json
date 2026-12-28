@@ -1,0 +1,268 @@
+{
+  "id": 92,
+  "slug": "tabla-compatibilidad-tintas-superficies",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tintas-y-almohadillas",
+  "title": "Tabla Maestra de Tintas para Sellos Según Superficie (Papel, Plástico, Metal)",
+  "metaDescription": "Cruza 12 superficies (papel bond, cuché, Kraft, PET, PE, vidrio, madera, tela, cuero, huevos, piel y cerámica) con su tinta y tampón exactos.",
+  "primaryKeyword": "que tinta usar para cada superficie sello",
+  "secondaryKeywords": [
+    "tinta para papel brillante",
+    "tinta para vidrio madera",
+    "guia tintas estampado"
+  ],
+  "searchIntentSummary": "Guía pilar informativa de referencia técnica.",
+  "amazonBrandsModels": [
+    "Tsukineko StazOn",
+    "Noris Color 191",
+    "Trodat 7011"
+  ],
+  "stampSpecBadge": {
+    "category": "Guía Maestra de Compatibilidad Química",
+    "impressionSize": "Válida para sellos automáticos, manuales de caucho y sellos claros",
+    "replacementPad": "Base agua (7011), Pigmento (VersaFine), Solvente (StazOn / Noris 191/196)",
+    "idealSurface": "12 materiales desde papel poroso hasta vidrio, PE/PP, tela y huevos",
+    "keyAlert": "Las tintas solventes destruyen las almohadillas estándar de sellos automáticos: úsalas siempre con sello manual y tampón virgen"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "readTime": "7 min de lectura",
+  "wordCount": 1367,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La elección de la tinta depende de la porosidad del material: para papel estándar y cartón kraft sin laminar bastan tintas base agua (Trodat 7011) o pigmento (VersaFine Clair); para papel cuché brillante, metal, vidrio o madera barnizada necesitas tintas solventes como Tsukineko StazOn o Noris 191; y para bolsas de polietileno (PE/PP), tela, piel o cáscara de huevo hacen falta fórmulas específicas (Noris 196, tinta textil, tinta UV/piel o alimentaria Noris 117).",
+  "products": [
+    {
+      "name": "Tsukineko StazOn Jet Black (Tampón Solvente Multiusos)",
+      "badge": "Multisuperficie craft",
+      "bestFor": "Papel cuché brillante, acetato, vidrio, cerámica, metal y madera lacada",
+      "category": "Tampón de tinta solvente listo para usar",
+      "impressionSize": "Tampón 96 × 63 mm con tapa hermética interior",
+      "inkOrMaterial": "Tinta solvente de secado rápido (3 s a 1 min según material)",
+      "priceRange": "11 € – 15 €",
+      "keySpecs": [
+        "Adhiere en casi cualquier superficie rígida no porosa sin necesidad de tampón aparte",
+        "Secado rápido resistente al agua una vez curado",
+        "Incluye cubierta plástica interior para frenar la evaporación del disolvente"
+      ],
+      "pros": [
+        "La solución más cómoda para tiradas pequeñas y medianas sobre papel brillante o vidrio",
+        "Compatible tanto con sellos de caucho como con fotopolímero de calidad (limpiando después)"
+      ],
+      "cons": [
+        "En bolsas flexibles de polietileno (PE) puede rasparse con facilidad",
+        "Requiere limpiador StazOn Cleaner para retirar residuos del sello"
+      ],
+      "analysis": "Tsukineko StazOn es el punto de partida más práctico cuando quieres salir del papel normal y estampar etiquetas brillantes, tarros de cristal, llaveros de madera barnizada o bolsas de celofán. A diferencia de las tintas industriales líquidas, viene ya lista en un tampón compacto con doble cierre.",
+      "queryES": "Tsukineko StazOn Jet Black tampon",
+      "queryUS": "Tsukineko StazOn Jet Black ink pad"
+    },
+    {
+      "name": "Noris Color 191 Tinta Industrial Secado Rápido (50 ml)",
+      "badge": "Nivel industrial",
+      "bestFor": "Producción continua sobre metal, plásticos rígidos, cartón plastificado y vidrio",
+      "category": "Tinta solvente líquida profesional",
+      "impressionSize": "Botella de 50 ml (para tampones especiales)",
+      "inkOrMaterial": "Resinas solventes de alta adherencia y secado en 15–25 s",
+      "priceRange": "12 € – 18 €",
+      "keySpecs": [
+        "Mayor resistencia mecánica al roce que los tampones craft",
+        "Ideal para fechadores manuales de bandas en líneas de envasado",
+        "Disponible en negro, azul, rojo, verde y blanco opaco"
+      ],
+      "pros": [
+        "Coste por impresión bajísimo en tiradas de cientos de envases",
+        "Secado ultrarrápido que permite manipular las piezas casi al instante"
+      ],
+      "cons": [
+        "Exige comprar aparte un tampón hermético virgen resistente a solventes",
+        "Inutilizable en sellos autoentintables de plástico estándar"
+      ],
+      "analysis": "Cuando pasas de decorar 20 cajitas a marcar 300 envases semanales, Noris Color 191 sustituye a StazOn con un coste por estampación mucho menor y una resistencia superior al rozamiento en transporte.",
+      "queryES": "Noris Color 191 tinta secado rapido",
+      "queryUS": "Noris Color 191 fast drying ink"
+    },
+    {
+      "name": "Trodat 7011 Tinta Estándar de Oficina (28 ml)",
+      "badge": "Estándar papel poroso",
+      "bestFor": "Reentintar almohadillas Trodat/Colop y tampones de sobremesa para papel normal",
+      "category": "Tinta base agua con glicerina",
+      "impressionSize": "Frasco con boquilla cuentagotas de 28 ml",
+      "inkOrMaterial": "Tinta hidrosoluble libre de aceites para caucho",
+      "priceRange": "5 € – 8 €",
+      "keySpecs": [
+        "No se seca en la almohadilla durante meses de exposición al aire",
+        "Secado casi instantáneo por absorción en papel bond y kraft natural",
+        "Colores disponibles: negro, azul, rojo, verde y violeta"
+      ],
+      "pros": [
+        "Segura para todas las gomas y carcasas autoentintables de oficina",
+        "No obstruye los poros del fieltro ni huele a disolvente"
+      ],
+      "cons": [
+        "Resbala y no seca jamás en plásticos, metales o papel cuché brillante",
+        "Se corre si el papel se moja con agua"
+      ],
+      "analysis": "Trodat 7011 sigue siendo el estándar absoluto para el 80 % de los sellos de oficina y almacén que trabajan sobre papel folio, facturas y bolsas kraft sin barniz. Nunca la mezcles con tintas al aceite o solventes en la misma almohadilla.",
+      "queryES": "Trodat 7011 tinta sellos 28ml",
+      "queryUS": "Trodat 7011 stamp pad ink"
+    }
+  ],
+  "sections": [
+    {
+      "id": "principio-absorcion-vs-adhesion",
+      "heading": "Por qué existen tantas tintas: absorción capilar frente a adhesión química",
+      "level": 2,
+      "paragraphs": [
+        "Todo problema de estampado se reduce a si la superficie tiene poros abiertos o está sellada. En un folio de 80 g/m² o en una bolsa kraft marrón, la tinta base agua penetra entre las fibras de celulosa por capilaridad y se seca en dos segundos por simple absorción.",
+        "En cambio, sobre un tarro de vidrio, una etiqueta cuché barnizada o una bolsa de plástico, no hay poros donde entrar. La tinta debe quedar pegada en la superficie formando una película sólida mediante evaporación rápida de un disolvente y anclaje de resinas."
+      ]
+    },
+    {
+      "id": "tabla-maestra-12-superficies",
+      "heading": "Tabla maestra: 12 superficies cruzadas con su tinta, sello y tampón exactos",
+      "level": 2,
+      "paragraphs": [
+        "Consulta esta tabla de referencia rápida antes de comprar un sello o una tinta para un proyecto específico:"
+      ],
+      "table": {
+        "headers": [
+          "Superficie",
+          "Tinta exacta recomendada",
+          "Sello / Tampón necesario",
+          "Secado y curado"
+        ],
+        "rows": [
+          [
+            "1. Papel bond / oficina 80 g",
+            "Trodat 7011 / Colop 801 (Base agua)",
+            "Sello automático o madera + tampón estándar",
+            "2 – 4 segundos"
+          ],
+          [
+            "2. Papel cuché / estucado brillante",
+            "Tsukineko StazOn o Noris 191",
+            "Sello manual caucho + StazOn o tampón hermético",
+            "15 – 30 segundos"
+          ],
+          [
+            "3. Papel Kraft y cartón mate",
+            "Trodat 7011 o VersaFine Clair",
+            "Sello madera cuna o automático + Trodat 9053",
+            "3 – 8 segundos"
+          ],
+          [
+            "4. Plástico rígido (PET, PVC, ABS)",
+            "Noris Color 191 o StazOn",
+            "Sello manual caucho / fechador manual bandas",
+            "15 – 25 segundos"
+          ],
+          [
+            "5. Bolsas flexibles (PE y PP)",
+            "Noris Color 196 (especial polietileno)",
+            "Sello manual caucho + tampón fieltro hermético",
+            "10 – 20 segundos"
+          ],
+          [
+            "6. Vidrio y cristal",
+            "Noris Color 191 o StazOn",
+            "Sello manual caucho (apoyar firme sin patinar)",
+            "20 – 40 segundos"
+          ],
+          [
+            "7. Madera natural sin barnizar",
+            "VersaFine Clair, Trodat 7011 o StazOn",
+            "Sello madera o caucho (lija fina previa ayuda)",
+            "5 – 15 segundos"
+          ],
+          [
+            "8. Tela / Ropa (algodón y poliéster)",
+            "Tinta textil (Colop Marky / VersaCraft)",
+            "Sello textil 4911 / madera + fijación 24h o plancha",
+            "24 h reposo (o 20 s plancha)"
+          ],
+          [
+            "9. Cuero natural sin sellar",
+            "Ranger Archival Ink o StazOn",
+            "Sello caucho manual + tampón Archival/StazOn",
+            "1 – 2 minutos"
+          ],
+          [
+            "10. Cáscara de huevo / Alimentos",
+            "Noris Color 117 / Coloris Alimentaria",
+            "Sello manual caucho + tampón virgen exclusivo",
+            "15 – 30 segundos"
+          ],
+          [
+            "11. Piel humana (eventos/discotecas)",
+            "Noris 198 UV / Tinta dérmica certificada",
+            "Sello manual o automático con tampón exclusivo",
+            "5 – 10 segundos"
+          ],
+          [
+            "12. Cerámica sin esmaltar / esmaltada",
+            "Sin esmaltar: VersaFine | Esmaltada: StazOn",
+            "Sello manual caucho (en esmaltada no apta lavavajillas)",
+            "30 – 60 segundos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-criticos-mezclar-tintas",
+      "heading": "3 errores de taller que arruinan tampones y sellos",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es intentar 'mejorar' un tampón de oficina seco echándole alcohol o agua: el agua oxida los pigmentos y el alcohol reseca la espuma. Usa siempre la botella de recarga de la misma química que ya tenía la almohadilla.",
+        "El segundo error es verter tinta alimentaria (Noris 117) o tinta UV en un tampón usado que antes tuvo tinta negra normal. Incluso si parece seco, los restos químicos contaminan la nueva tinta. Para tintas alimentarias, dérmicas o solventes, estrena siempre un tampón virgen etiquetado en su tapa."
+      ],
+      "callout": {
+        "label": "Cómo evitar que el sello patine sobre vidrio, metal o plástico",
+        "text": "En superficies sin poros no aprietes con fuerza bruta: la tinta hace efecto lubricante y la goma resbala. Limpia primero la pieza con un paño seco, coloca el sello en vertical con presión moderada y levántalo recto sin girar la muñeca."
+      }
+    },
+    {
+      "id": "almacenamiento-tampones-solventes",
+      "heading": "Cómo conservar los tampones de secado rápido para que no se sequen",
+      "level": 2,
+      "paragraphs": [
+        "Mientras que un tampón Trodat 9052 con tinta base agua puede sobrevivir semanas mal cerrado sin secarse del todo, un tampón cargado con Noris 191 o 196 se convierte en una piedra en una sola noche si dejas la tapa entreabierta.",
+        "Acostúmbrate a guardar los tampones solventes dentro de una bolsa zip hermética adicional si pasan varios días entre usos, y aplica únicamente unas gotas de tinta fresca justo en el área de trabajo antes de cada tanda de sellado."
+      ],
+      "bullets": [
+        "Si un tampón de StazOn se nota algo seco en la superficie, reactívalo con la recarga oficial StazOn Inker (15 ml), nunca con agua.",
+        "En materiales curvos (botellas, tarros, huevos), usa siempre sellos de goma blanda con base de espuma amortiguadora para que el caucho abrace ligeramente la curvatura."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar tinta StazOn dentro de un sello automático Trodat Printy?",
+      "answer": "No se recomienda. Los disolventes de StazOn evaporan rápido dentro de la carcasa no hermética del Trodat Printy y pueden dañar tanto la almohadilla estándar como el plástico de la montura."
+    },
+    {
+      "question": "¿Qué tinta necesito para estampar etiquetas de papel brillante (cuché) en bodas o envíos?",
+      "answer": "Para papel cuché o satinado donde la tinta normal emborrona al pasar el dedo, usa Tsukineko StazOn o Ranger Archival Ink (dejando secar 1–2 minutos)."
+    },
+    {
+      "question": "¿Sirve la tinta permanente de rotulador para recargar un tampón de sello?",
+      "answer": "No es recomendable porque la viscosidad y velocidad de evaporación de la tinta de rotulador secan y endurecen la superficie del tampón muy rápido."
+    },
+    {
+      "question": "¿Se puede borrar la tinta solvente de vidrio o plástico si me equivoco?",
+      "answer": "Sí, antes de que cure por completo (y también una vez seca sobre vidrio o metal liso), puedes limpiarla con un algodón humedecido en alcohol isopropílico o StazOn Cleaner."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tintas-indelebles-y-secado-rapido-sellos",
+    "tsukineko-stazon-tinta-solvente-analisis",
+    "mejores-tampones-almohadillas-sobremesa-sellos",
+    "trodat-7011-tinta-oficina-analisis"
+  ]
+}

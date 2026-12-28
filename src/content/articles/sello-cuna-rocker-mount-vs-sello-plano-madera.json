@@ -1,0 +1,167 @@
+{
+  "id": 144,
+  "slug": "sello-cuna-rocker-mount-vs-sello-plano-madera",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "relieve-seco-y-ex-libris",
+  "title": "Sello de Madera Tipo Cuna (Rocker) vs Plano: Por Qué Importa en Grandes Medidas",
+  "metaDescription": "La física de la presión distribuida: por qué a partir de 10x10 cm un sello plano deja el centro blanco y el movimiento de balanceo lo resuelve.",
+  "primaryKeyword": "que es un sello tipo cuna rocker",
+  "secondaryKeywords": [
+    "sello curvo cajas carton",
+    "problema sello grande centro",
+    "rocker mount ventajas"
+  ],
+  "searchIntentSummary": "Explicación técnica clave para packaging.",
+  "amazonBrandsModels": [
+    "Sello Madera Cuna Packaging",
+    "Trodat 9053"
+  ],
+  "stampSpecBadge": {
+    "category": "Sellos XL para Packaging",
+    "impressionSize": "Desde 10 × 10 cm hasta 25 × 20 cm",
+    "replacementPad": "Tampón gigante Trodat 9053 (160 × 90 mm) o entintado manual",
+    "idealSurface": "Cajas de cartón canal B/E, bolsas kraft con fuelle y sacos",
+    "keyAlert": "Si tu sello mide más de 10 × 10 cm y lo encargas con base plana en vez de cuna curva, el centro del logotipo saldrá blanco o incompleto"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "5 min de lectura",
+  "wordCount": 1021,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "A partir de 10 × 10 cm, un sello de madera plano reparte la fuerza de la mano en demasiada superficie y deja el centro del diseño blanco o moteado, sobre todo en cartón corrugado. El sello tipo cuna (rocker mount) tiene una base curva que concentra toda tu presión en una línea estrecha de contacto mientras lo balanceas de un extremo a otro, logrando impresiones nítidas en formatos XL.",
+  "products": [
+    {
+      "name": "Sello de Madera Tipo Cuna (Rocker Mount) Personalizado XL",
+      "badge": "Imprescindible en +10 cm",
+      "bestFor": "Estampar logotipos grandes en cajas de envío, bolsas de papel kraft y sacos",
+      "category": "Sello manual curvo de gran formato",
+      "impressionSize": "Personalizable (ej. 12 × 12 cm, 15 × 10 cm, 20 × 15 cm)",
+      "inkOrMaterial": "Bloque de madera maciza fresada en arco con goma de 2,3–3 mm y espuma amortiguadora",
+      "priceRange": "38 € – 75 € (según medida)",
+      "keySpecs": [
+        "Base curva ergonómica con asa superior para aplicar movimiento de balanceo",
+        "Capa intermedia de espuma de goma (foam) que compensa las ondas del cartón",
+        "Permite estampar logos de 15 o 20 cm con una sola mano sin subirse encima"
+      ],
+      "pros": [
+        "Elimina el clásico fallo del centro blanco en sellos grandes",
+        "Funciona con fluidez sobre cajas montadas o bolsas con pliegues internos"
+      ],
+      "cons": [
+        "Requiere 2 minutos de práctica para hacer el balanceo sin rebotar (doble marca)",
+        "No cabe en tampones pequeños estándar si supera los 16 × 9 cm (se entinta con el tampón en la mano)"
+      ],
+      "analysis": "Cualquier marca que haya intentado estampar una caja de cartón con un sello plano de 15 × 15 cm conoce la frustración: aprietas con todo tu peso, salen perfectos los bordes pero el centro queda gris o vacío. La base tipo cuna (rocker mount) aplica un principio mecánico elemental: al tener curvatura, en cada instante solo toca el cartón una franja de unos 2 cm de ancho. Con un único movimiento de balanceo de izquierda a derecha, trasladas toda la presión a lo largo del logo entero con esfuerzo mínimo.",
+      "queryES": "sello madera cuna rocker packaging grande",
+      "queryUS": "rocker mount wooden stamp large packaging"
+    },
+    {
+      "name": "Trodat 9053 Almohadilla Gigante (160 × 90 mm)",
+      "badge": "Tampón compañero XL",
+      "bestFor": "Entintar sellos grandes de packaging de forma uniforme sin manchar la base",
+      "category": "Tampón de sobremesa gran formato",
+      "impressionSize": "160 × 90 mm",
+      "inkOrMaterial": "Fieltro firme con tinta base agua 7011 o versión virgen",
+      "priceRange": "13 € – 19 €",
+      "keySpecs": [
+        "Superficie amplia ideal para apoyar y balancear sellos hasta 15 × 8 cm",
+        "Para sellos más grandes, se sujeta invertida en la mano y se entinta dando toques",
+        "Disponible en versión virgen para tintas solventes sobre cartón satinado"
+      ],
+      "pros": [
+        "Reparte la tinta sin empastar los huecos del diseño",
+        "Tapa rígida que evita que se seque entre pedidos"
+      ],
+      "cons": [
+        "Para sellos cuadrados de 15 × 15 cm obliga a entintar en dos pasadas solapadas"
+      ],
+      "analysis": "Un sello tipo cuna rinde el doble cuando se acompaña de un tampón de gran formato como el Trodat 9053. Puedes sostener el tampón con la mano izquierda e ir dando toques suaves por toda la curva del caucho antes de balancear el sello sobre la caja.",
+      "queryES": "Trodat 9053 tampon gigante 160x90",
+      "queryUS": "Trodat 9053 giant ink pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-presion-distribuida",
+      "heading": "La física de la presión: por qué falla un sello plano a partir de 10 × 10 cm",
+      "level": 2,
+      "paragraphs": [
+        "La presión es igual a la fuerza dividida entre la superficie (P = F / S). Cuando estampas con un sello plano pequeño de 4 × 2 cm (8 cm²), la fuerza normal de tu brazo genera una presión alta que hunde el caucho uniformemente contra el papel.",
+        "En cambio, si pasas a un sello plano de 15 × 15 cm (225 cm²), la superficie se multiplica casi por treinta, mientras que la fuerza de tu brazo sigue siendo la misma. El resultado es una presión casi treinta veces menor por centímetro cuadrado. Como el mango empuja desde el centro y las cajas de cartón canal B tienen microondulaciones y ligera flexibilidad, la madera tiende a apoyar primero en los bordes exteriores y deja el centro sin contacto firme."
+      ]
+    },
+    {
+      "id": "como-elegir-entre-plano-y-cuna",
+      "heading": "¿Cuándo basta un sello plano y cuándo es obligatorio tipo cuna?",
+      "level": 2,
+      "paragraphs": [
+        "No todos los sellos de madera necesitan base curva; en medidas medianas, un sello plano es más rápido y permite alinear bordes rectos con facilidad."
+      ],
+      "table": {
+        "caption": "Guía de elección: sello plano de madera vs. sello tipo cuna (rocker)",
+        "headers": [
+          "Medida del diseño",
+          "Formato recomendado",
+          "Motivo técnico"
+        ],
+        "rows": [
+          [
+            "Hasta 8 × 8 cm",
+            "Sello plano de madera",
+            "La presión de una mano basta para cubrir toda el área de un golpe"
+          ],
+          [
+            "Entre 8 × 8 cm y 10 × 10 cm",
+            "Plano con espuma (foam) o cuna suave",
+            "Zona límite; en cartón ondulado ya agradece base con espuma amortiguadora"
+          ],
+          [
+            "Más de 10 × 10 cm (12×12, 15×10, 20×15)",
+            "Sello tipo cuna (Rocker Mount)",
+            "Concentra la fuerza en la línea de rodadura y evita centros blancos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tecnica-correcta-estampado-rocker",
+      "heading": "Cómo balancear un sello tipo cuna sin hacer doble impresión",
+      "level": 2,
+      "paragraphs": [
+        "El único truco al usar un rocker mount es evitar que el sello patine lateralmente al empezar o terminar el giro. Apoya suavemente el extremo izquierdo de la curva sobre la caja, aplica presión vertical firme y haz rodar el asa hacia el extremo derecho en un movimiento continuo de un segundo, levantando el sello limpiamente al llegar al final sin volver hacia atrás."
+      ],
+      "bullets": [
+        "Coloca siempre una plancha de cartón rígido o una tabla fina dentro de las cajas desmontadas o bolsas con fuelle para crear una base firme.",
+        "Nunca hagas un movimiento de vaivén (ida y vuelta): una sola pasada continua de izquierda a derecha es suficiente.",
+        "Si el diseño tiene letras muy grandes rellenas en negro sólido, usa tinta de calidad y haz una prueba en cartón reciclado antes de pasar a tus cajas definitivas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo convertir un sello plano grande que ya tengo en un sello tipo cuna?",
+      "answer": "Sí, si despegas con cuidado la goma del bloque plano (aplicando un poco de calor suave con secador para ablandar el adhesivo) y la vuelves a montar sobre una base curva de madera con una lámina intermedia de goma EVA de 3 mm."
+    },
+    {
+      "question": "¿Cómo se entinta un sello tipo cuna si es más grande que el tampón?",
+      "answer": "Apoya el sello curvo boca arriba sobre la mesa y utiliza un tampón grande como el Trodat 9053 en tu mano, dando toques suaves y solapados a lo largo de toda la curva de la goma."
+    },
+    {
+      "question": "¿Sirve el sello tipo cuna para bolsas de tela (tote bags)?",
+      "answer": "Sí, de hecho funciona muy bien para estampación textil artesanal con tintas Versacraft o textil específica, siempre que metas un cartón dentro de la bolsa para que no traspase la tinta al otro lado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-en-seco-relieve-embosser",
+    "trodat-ideal-seal-tenaza-relieve-analisis",
+    "mejores-sellos-ex-libris-personalizados-libros",
+    "shiny-embosser-em-ed-analisis"
+  ]
+}

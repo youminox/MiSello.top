@@ -1,0 +1,181 @@
+{
+  "id": 296,
+  "slug": "como-limpiar-pulir-cabezal-laton-sello-lacre",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sellos-de-lacre",
+  "title": "Cómo Limpiar y Pulir un Cabezal de Latón Oxidado sin Perder Relieve",
+  "metaDescription": "Limpieza suave con vinagre y bicarbonato o pasta suave de metales para devolver el brillo dorado al latón grabado y retirar cera incrustada.",
+  "primaryKeyword": "como limpiar sello de lacre de laton",
+  "secondaryKeywords": [
+    "laton oscurecido sello lacre",
+    "quitar cera pegada cabezal",
+    "pulir sello metal"
+  ],
+  "searchIntentSummary": "Guía de cuidado y restauración de cabezales de latón.",
+  "amazonBrandsModels": [
+    "CRASPIRE Cabezales Iniciales Laton",
+    "CRASPIRE Kit Lacre Completo"
+  ],
+  "stampSpecBadge": {
+    "category": "Mantenimiento de Cabezales de Latón",
+    "impressionSize": "Cabezales grabados CNC de 20 mm a 35 mm",
+    "replacementPad": "Paño de microfibra + palillo de madera + pasta pulidora suave",
+    "idealSurface": "Latón macizo sin barniz protector (rosca M8)",
+    "keyAlert": "Nunca rasques cera pegada dentro del grabado con un cúter, aguja o estropajo metálico: rayarás el latón blando y arruinarás el relieve"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-25",
+  "publishedAt": "2027-04-25",
+  "updatedAt": "2027-04-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1054,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para retirar cera incrustada en un cabezal de latón sin dañar el grabado, calienta el metal suavemente en agua caliente o con secador durante unos segundos y extrae la cera ablandada con un palillo de madera o papel absorbente. Para quitar el oscurecimiento por oxidación, aplica una pasta suave de zumo de limón (o vinagre) con bicarbonato usando un cepillo de cerdas blandas, aclara bien y seca al instante.",
+  "products": [
+    {
+      "name": "CRASPIRE Cabezales de Latón Intercambiables (Iniciales / Motivos)",
+      "badge": "Latón macizo fácil de pulir",
+      "bestFor": "Ampliar colección con grabados profundos CNC que aguantan años",
+      "category": "Cabezales de latón para lacre",
+      "impressionSize": "25 mm / 30 mm (rosca estándar M8)",
+      "inkOrMaterial": "Latón macizo grabado por fresado CNC",
+      "priceRange": "8 € – 15 €",
+      "keySpecs": [
+        "Latón macizo sin baño plástico superficial: admite pulido repetido",
+        "Grabado profundo y nítido que no se borra al limpiar con cepillo suave",
+        "Rosca universal M8 compatible con la mayoría de mangos de madera",
+        "Desenroscable para sumergir solo el cabezal sin mojar la madera del mango"
+      ],
+      "pros": [
+        "Al poder desenroscar el cabezal del mango, limpiarlo bajo el grifo es comodísimo",
+        "Recupera su brillo dorado original en menos de 3 minutos con bicarbonato"
+      ],
+      "cons": [
+        "El latón sin lacar desarrolla pátina oscura natural si se toca con las manos húmedas"
+      ],
+      "analysis": "Los cabezales de latón macizo como los de CRASPIRE tienen una gran ventaja frente a los sellos baratos de aleación pintada: al ser latón sólido, puedes limpiarlos y pulirlos decenas de veces sin miedo a levantar ningún baño dorado falso. Poder desenroscar la pieza metálica del mango de madera permite además lavar el cabezal en agua templada sin hinchar ni agrietar la madera.",
+      "queryES": "CRASPIRE cabezal sello lacre laton",
+      "queryUS": "CRASPIRE brass wax seal stamp head"
+    },
+    {
+      "name": "CRASPIRE Kit de Lacre Completo (Cabezal + Mango + Accesorios)",
+      "badge": "Set completo de inicio",
+      "bestFor": "Quienes buscan un kit completo fácil de mantener desde el primer día",
+      "category": "Kit de sello de lacre",
+      "impressionSize": "Cabezal de 25 mm con mango de palisandro/haya",
+      "inkOrMaterial": "Latón + madera + cuchara y perlas",
+      "priceRange": "18 € – 28 €",
+      "keySpecs": [
+        "Cabezal desmontable de latón liso con buena conductividad térmica",
+        "Incluye hornillo, cuchara y perlas para trabajar con temperatura controlada",
+        "Mango barnizado fácil de limpiar con un paño seco",
+        "Compatible con placas de enfriamiento para evitar que la cera se pegue"
+      ],
+      "pros": [
+        "Ahorra tener que limpiar cera pegada si enfrías bien el cabezal antes de sellar",
+        "Todo el conjunto cabe en una caja pequeña protegido de la humedad"
+      ],
+      "cons": [
+        "Si se guarda en un lugar húmedo sin secar, el latón se oscurece con los meses"
+      ],
+      "analysis": "Un kit completo bien equilibrado reduce casi a cero la necesidad de limpiezas agresivas, porque trabajar a la temperatura correcta evita que la cera se quede incrustada en los surcos del monograma. Si aun así el cabezal coge tono apagado tras varios meses guardado, basta desenroscarlo y darle un pulido ligero.",
+      "queryES": "CRASPIRE kit sello lacre completo",
+      "queryUS": "CRASPIRE wax seal stamp kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-oscurece-el-laton",
+      "heading": "Por qué se oscurece el cabezal de latón (y por qué no afecta al sello)",
+      "level": 2,
+      "paragraphs": [
+        "El latón es una aleación de cobre y zinc. Cuando entra en contacto con el oxígeno del aire, la humedad ambiental o los aceites naturales de nuestros dedos, desarrolla una fina capa superficial llamada pátina u óxido de cobre que apaga el dorado brillante hacia tonos bronce o marrón.",
+        "Aunque esa pátina oscura no impide en absoluto estampar sellos de lacre nítidos, muchos aficionados prefieren devolverle el brillo dorado original para exhibir el sello o antes de una sesión de fotos de boda."
+      ]
+    },
+    {
+      "id": "quitar-cera-pegada-sin-rayar",
+      "heading": "Cómo quitar cera pegada dentro del grabado sin rayar el metal",
+      "level": 2,
+      "paragraphs": [
+        "Si levantaste el cabezal demasiado pronto cuando la cera aún estaba caliente y quedó un pegote metido en las letras, jamás metas la punta de un cuchillo, tijeras o aguja de metal: el latón es relativamente blando y cualquier arañazo quedará visible en todas tus futuras estampaciones.",
+        "En su lugar, desenrosca el cabezal, ponlo boca arriba sobre una servilleta y aplícale calor suave con un secador de pelo durante 15 segundos (o sumérgelo 1 minuto en un vaso con agua muy caliente). En cuanto la cera se ablande, retírala con un palillo de madera o bastoncillo de algodón y pasa un papel de cocina."
+      ]
+    },
+    {
+      "id": "metodos-pulido-seguros",
+      "heading": "Métodos seguros para pulir el latón según el nivel de suciedad",
+      "level": 2,
+      "paragraphs": [
+        "Elige el método menos abrasivo que devuelva el brillo a tu sello para no desgastar las aristas finas del grabado:"
+      ],
+      "table": {
+        "caption": "Métodos de limpieza y pulido recomendados para cabezales de latón",
+        "headers": [
+          "Estado del cabezal",
+          "Método recomendado",
+          "Tiempo / Precaución"
+        ],
+        "rows": [
+          [
+            "Oscurecimiento ligero / huellas",
+            "Pasta de limón o vinagre + bicarbonato",
+            "1–2 min frotando con cepillo dental suave"
+          ],
+          [
+            "Oxidación marcada / manchas viejas",
+            "Pasta pulidora suave (Sidol / Brasso) o algodón mágico",
+            "Retirar bien restos de los surcos con agua tibia y jabón"
+          ],
+          [
+            "Cera incrustada en letras",
+            "Agua caliente o secador + palillo de madera",
+            "Nunca usar objetos metálicos punzantes"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-vinagre-bicarbonato",
+      "heading": "Limpieza casera paso a paso con vinagre y bicarbonato",
+      "level": 2,
+      "paragraphs": [
+        "Mezcla una cucharadita de bicarbonato de sodio con unas gotas de vinagre blanco o zumo de limón hasta formar una pasta cremosa. Desenrosca el cabezal del mango de madera, extiende la pasta sobre el relieve con un cepillo de dientes viejo de cerdas suaves y frota en círculos durante un minuto.",
+        "Aclara inmediatamente bajo el grifo con agua tibia y una gota de lavavajillas para neutralizar el ácido, y seca el cabezal a conciencia con una toalla de microfibra. Si dejas gotas de agua secarse al aire, aparecerán cercos oscuros en pocas horas."
+      ],
+      "callout": {
+        "label": "Cómo evitar que la cera se pegue en el futuro",
+        "text": "Antes de estampar sobre cera líquida, apoya el cabezal de latón durante 5 segundos sobre un bloque de hielo envuelto en un paño o sobre una piedra fría, o pasa un pincel apenas humedecido en aceite de oliva muy ligero. El latón frío suelta la cera limpio al instante."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un estropajo verde o lana de acero para pulir el sello?",
+      "answer": "No. Los estropajos abrasivos dejan microrayaduras mates y redondean los bordes afilados del grabado, haciendo que el sello pierda definición."
+    },
+    {
+      "question": "¿Qué hago si mi cabezal no se desenrosca del mango de madera?",
+      "answer": "No sumerjas la madera en agua o vinagre porque se hinchará y agrietará. Limpia solo la cara metálica aplicando la pasta con un bastoncillo y retirándola con un paño húmedo bien escurrido."
+    },
+    {
+      "question": "¿El ketchup sirve de verdad para limpiar latón?",
+      "answer": "Sí, por la acidez suave del tomate y el vinagre, aunque la mezcla de limón o vinagre con bicarbonato es mucho más limpia y no deja restos pegajosos en los surcos."
+    },
+    {
+      "question": "¿Cómo debo guardar el cabezal para que no vuelva a oxidarse rápido?",
+      "answer": "Guárdalo bien seco dentro de una bolsita zip o caja cerrada lejos de la humedad del baño o cocina, y evita tocar la cara grabada con los dedos desnudos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-sellos-de-lacre-bodas",
+    "j-herbin-lacre-tradicional-y-flexible-analisis",
+    "mejores-pistolas-y-barras-cera-lacre",
+    "mejores-perlas-cera-lacre-flexible-colores"
+  ]
+}

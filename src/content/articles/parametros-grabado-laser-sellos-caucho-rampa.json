@@ -1,0 +1,206 @@
+{
+  "id": 84,
+  "slug": "parametros-grabado-laser-sellos-caucho-rampa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maquinas-y-fabricacion-de-sellos",
+  "title": "Parámetros de Grabado Láser para Sellos de Caucho (Efecto Rampa y Negativo)",
+  "metaDescription": "Cómo configurar inversión en espejo, potencia/velocidad en CO2 y diodo, efecto rampa (shoulder ramp) en LightBurn y limpieza del hollín de goma.",
+  "primaryKeyword": "parametros laser para grabar sellos de caucho",
+  "secondaryKeywords": [
+    "efecto rampa lightburn sellos",
+    "potencia velocidad goma 2.3mm",
+    "grabar caucho laser co2"
+  ],
+  "searchIntentSummary": "Guía técnica avanzada para usuarios de LightBurn y láser.",
+  "amazonBrandsModels": [
+    "OMTech K40+ Laser CO2",
+    "Planchas Goma Laser A4 Sin Olor"
+  ],
+  "stampSpecBadge": {
+    "category": "Fabricación Digital de Sellos por Láser",
+    "impressionSize": "Goma estándar de 2,3 mm (profundidad de grabado: 1,0–1,2 mm)",
+    "replacementPad": "Lente focal de 1,5\" o 2\" (CO2 10.600 nm) + extracción de humos obligatoria",
+    "idealSurface": "Caucho sintético/natural sin olor formulado para láser (2,3 mm)",
+    "keyAlert": "Activa siempre imagen en espejo horizontal + modo negativo + efecto rampa (Shoulder Ramp) para que las letras finas no se doblen"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1314,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para grabar sellos de caucho de 2,3 mm con láser sin que las letras finas se doblen al estampar, debes invertir el diseño en espejo horizontal, activar el grabado en negativo (grabar el fondo para dejar el texto en relieve) y configurar un efecto rampa (Shoulder Ramp) de 0,4 a 0,6 mm en LightBurn. En un láser CO2 de 40 W trabaja en torno a 200–250 mm/s al 55–65 % de potencia con 500–600 DPI hasta lograr 1,0–1,2 mm de profundidad.",
+  "products": [
+    {
+      "name": "OMTech K40+ Grabadora Láser CO2 40W (Compatible LightBurn)",
+      "badge": "Estándar de taller",
+      "bestFor": "Emprendedores y talleres que fabrican sellos de caucho de 2,3 mm en serie",
+      "category": "Máquina láser CO2 de escritorio",
+      "impressionSize": "Área de trabajo 300 × 200 mm",
+      "inkOrMaterial": "Tubo láser CO2 40W (longitud de onda 10,6 µm)",
+      "priceRange": "480 € – 650 €",
+      "keySpecs": [
+        "Controladora compatible de serie con LightBurn (soporte nativo de Ramp Mode)",
+        "Cama de trabajo de 300 × 200 mm suficiente para planchas A4 de goma",
+        "Asistencia de aire integrada y extractor de humos básico incluidos"
+      ],
+      "pros": [
+        "Graba caucho gris o rojo con total fluidez y bordes limpios en 1 o 2 pasadas",
+        "Amortizable fabricando apenas 30 a 40 sellos personalizados"
+      ],
+      "cons": [
+        "Requiere refrigeración por agua destilada y buena extracción al exterior por el humo de goma",
+        "El extractor de serie es justo si grabas caucho varias horas al día"
+      ],
+      "analysis": "Para fabricar sellos profesionales con relieve real de 1,1 mm en goma de 2,3 mm, el láser CO2 sigue superando ampliamente a los láseres de diodo azul. La longitud de onda de 10,6 micras vaporiza el caucho de forma limpia y rápida, permitiendo activar el modo Rampa de LightBurn en una sola pasada sin carbonizar los bordes. La OMTech K40+ ya integra placa compatible con LightBurn sin necesidad de cambiar la electrónica.",
+      "queryES": "OMTech K40 laser CO2 grabadora",
+      "queryUS": "OMTech K40+ CO2 laser engraver"
+    },
+    {
+      "name": "Planchas de Goma para Grabado Láser A4 (2,3 mm Sin Olor)",
+      "badge": "Consumible optimizado",
+      "bestFor": "Obtener relieves limpios con mínimo hollín y sin olor sulfuroso en el taller",
+      "category": "Caucho formulado para láser",
+      "impressionSize": "Formato A4 (297 × 210 mm) × 2,3 mm de espesor",
+      "inkOrMaterial": "Caucho sintético/natural libre de halógenos (55–60 Shore A)",
+      "priceRange": "14 € – 24 € (pack 2–3 planchas)",
+      "keySpecs": [
+        "Espesor calibrado de 2,3 mm compatible con carcasas Trodat, Colop y Shiny",
+        "Dureza Shore A ~55–60 para equilibrio entre nitidez y transferencia de tinta",
+        "Fórmula baja en azufre para reducir olor y corrosión de espejos ópticos"
+      ],
+      "pros": [
+        "El polvo residual se lava fácilmente bajo el grifo con cepillo y jabón",
+        "No desprende gases clorados tóxicos como el PVC o ciertas gomas industriales"
+      ],
+      "cons": [
+        "Más cara por hoja que el caucho rojo tradicional de imprenta",
+        "Si te pasas de potencia puede dejar residuo pegajoso"
+      ],
+      "analysis": "Nunca grabes materiales desconocidos o vinilos en un láser porque el PVC libera gas cloro que corroe la máquina y es altamente tóxico. Las planchas A4 de goma específicas para láser de 2,3 mm están formuladas con dureza Shore A calibrada y aditivos que se pulverizan en ceniza fina seca en lugar de derretirse en goma pegajosa.",
+      "queryES": "plancha goma sello laser A4 2.3mm sin olor",
+      "queryUS": "laser rubber sheet A4 2.3mm low odor"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tres-reglas-geometria-sello",
+      "heading": "Los 3 ajustes geométricos obligatorios antes de pulsar Start",
+      "level": 2,
+      "paragraphs": [
+        "Grabar un sello de caucho es exactamente lo contrario a grabar una placa de madera. En un sello, el láser debe eliminar todo el espacio vacío alrededor de las letras para dejar el diseño elevado como una meseta.",
+        "Por eso debes cumplir tres pasos en tu software (LightBurn o CorelLaser): 1) Invertir el diseño en espejo horizontal (Mirror Horizontal), porque al estampar el sello se da la vuelta sobre el papel; 2) Rodear el diseño con un rectángulo de contorno cerrado para invertir el relleno en negativo; y 3) Añadir una línea de corte exterior (Cut) con 2 mm de margen para separar el sello terminado de la plancha A4."
+      ]
+    },
+    {
+      "id": "que-es-efecto-rampa-shoulder",
+      "heading": "Qué es el Efecto Rampa (Shoulder Ramp) y por qué evita letras dobladas",
+      "level": 2,
+      "paragraphs": [
+        "Si grabas una letra 'I' o una línea fina de 0,3 mm con paredes completamente verticales a 1,1 mm de profundidad, tendrás una pared de goma muy alta y delgada sin soporte lateral. Al presionar el sello contra el tampón o el papel, esa pared flexible se doblará hacia un lado y estampará una línea doble o gruesa.",
+        "El Efecto Rampa (en LightBurn: activar 'Ramp Mode' dentro de la capa de grabado y ajustar 'Ramp Length' entre 0,40 y 0,60 mm) modula progresivamente la potencia del láser cerca de los bordes del dibujo. En lugar de cortar un acantilado a 90°, crea una base piramidal inclinada (como un talud de 45°) que ensancha la raíz de cada letra manteniendo intacta la cresta superior de impresión."
+      ],
+      "callout": {
+        "label": "Configuración recomendada de Air Assist",
+        "text": "Mantén una asistencia de aire moderada (justo la necesaria para evitar llamas y proteger la lente del humo). Un chorro de aire excesivo puede enfriar el punto de impacto o volver a depositar ceniza caliente en las zonas ya grabadas."
+      }
+    },
+    {
+      "id": "tabla-parametros-co2-vs-diodo",
+      "heading": "Parámetros orientativos de potencia y velocidad (goma 2,3 mm)",
+      "level": 2,
+      "paragraphs": [
+        "Cada tubo láser y cada color de goma (gris, rojo, naranja o azul) responde de forma ligeramente distinta. Usa estos valores como punto de partida para hacer un test de cuadrado pequeño de 15 × 15 mm y medir la profundidad con un pie de rey:"
+      ],
+      "table": {
+        "headers": [
+          "Tipo de láser",
+          "Velocidad grabado",
+          "Potencia",
+          "Resolución (DPI / Intervalo)",
+          "Pasadas habituales"
+        ],
+        "rows": [
+          [
+            "CO2 40 W (tipo K40+)",
+            "200 – 250 mm/s",
+            "55 – 65 %",
+            "500–600 DPI (0,04–0,05 mm)",
+            "1 o 2 pasadas (hasta 1,1 mm)"
+          ],
+          [
+            "CO2 60 W – 80 W",
+            "300 – 380 mm/s",
+            "45 – 55 %",
+            "600 DPI (0,042 mm)",
+            "1 pasada limpia"
+          ],
+          [
+            "Diodo Azul 10 W",
+            "40 – 60 mm/s",
+            "85 – 95 %",
+            "300–400 DPI (0,07 mm)",
+            "2 a 3 pasadas (más lento)"
+          ],
+          [
+            "Diodo Azul 20 W",
+            "70 – 100 mm/s",
+            "80 – 90 %",
+            "400–500 DPI (0,05–0,06 mm)",
+            "1 a 2 pasadas"
+          ],
+          [
+            "Corte exterior (CO2 40 W)",
+            "10 – 12 mm/s",
+            "60 – 70 %",
+            "Corte vectorial",
+            "1 pasada"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "limpieza-hollin-y-profundidad",
+      "heading": "Profundidad ideal y limpieza del hollín post-grabado",
+      "level": 2,
+      "paragraphs": [
+        "No intentes atravesar 1,8 mm de profundidad en una goma de 2,3 mm o dejarás la base demasiado fina y endeble. La profundidad óptima de rebaje es de 1,0 a 1,2 mm: suficiente para que el fondo grabado no toque nunca el fieltro del tampón al entintar.",
+        "Al sacar la plancha del láser verás la goma cubierta de una capa espesa de hollín grisáceo o negro. Lleva el sello al fregadero, mójalo con agua tibia y unas gotas de lavavajillas neutro y cepíllalo con un cepillo de uñas o de dientes suave. Verás cómo la ceniza desaparece en 20 segundos dejando un caucho limpio y mate listo para pegar con adhesivo de doble cara a su montura."
+      ],
+      "bullets": [
+        "Limpia los espejos y la lente del láser con alcohol isopropílico cada 2 o 3 planchas A4 de goma grabadas: el humo del caucho ensucia la óptica mucho más rápido que la madera.",
+        "Para textos muy finos (6–7 pt), sube el intervalo a 500–600 DPI y comprueba en la vista previa de LightBurn que el modo Rampa no devore el grosor de las serifas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede grabar caucho de sellos con un láser de diodo de 5W o 10W?",
+      "answer": "Sí se puede con gomas grises o rojas oscuras que absorben bien la luz azul (evita gomas blancas o transparentes que reflejan el haz), aunque es mucho más lento que un CO2 y requiere 2 o 3 pasadas para alcanzar 1 mm de profundidad."
+    },
+    {
+      "question": "¿Por qué las líneas finas de mi sello salen onduladas o rotas tras grabar?",
+      "answer": "Suele ocurrir por no activar el Efecto Rampa (Shoulder Ramp) o por usar demasiada potencia y derretir el borde. Activa una rampa de 0,45 mm en LightBurn y reduce el tamaño de paso (intervalo) a 0,05 mm."
+    },
+    {
+      "question": "¿Qué espesor de goma necesito para pegarlo en un Trodat Printy o Colop?",
+      "answer": "El estándar mundial de la industria para sellos autoentintables es exactamente 2,3 mm (0,090 pulgadas) más la lámina de cinta adhesiva de doble cara fina."
+    },
+    {
+      "question": "¿Es peligroso el humo al grabar goma de sellos?",
+      "answer": "Solo si usas gomas con cloro/PVC o no tienes extracción. Usa exclusivamente planchas certificadas libres de halógenos para láser y conecta un extractor potente que evacue el aire directamente al exterior o a un filtro de carbón activo industrial."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-carvado-sellos-gubias-goma",
+    "silhouette-mint-maquina-sellos-analisis",
+    "mejores-maquinas-hacer-sellos-caucho-negocio",
+    "omtech-k40-plus-laser-co2-sellos-analisis"
+  ]
+}

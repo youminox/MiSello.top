@@ -1,0 +1,178 @@
+{
+  "id": 116,
+  "slug": "como-usar-sello-marcaje-fuego-madera-cuero-temperatura",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maquinas-y-fabricacion-de-sellos",
+  "title": "Cómo Usar un Sello Eléctrico de Fuego en Madera, Cuero y Pan sin Quemarlo",
+  "metaDescription": "Tabla de temperaturas ideales (180 °C en cuero, 320 °C en pino, 380 °C en roble), segundos exactos de presión y truco de humedecer la madera.",
+  "primaryKeyword": "como usar sello de fuego en madera y cuero",
+  "secondaryKeywords": [
+    "temperatura pirograbado cuero",
+    "sello fuego madera borroso",
+    "marcar tablas cortar logo"
+  ],
+  "searchIntentSummary": "Guía técnica de sellos térmicos a fuego.",
+  "amazonBrandsModels": [
+    "Sello Electrico Fuego 300W Regulador"
+  ],
+  "stampSpecBadge": {
+    "category": "Marcaje Térmico a Fuego",
+    "impressionSize": "Cabezales de latón de 20 mm a 80 mm",
+    "replacementPad": "Soldador eléctrico de 300W con regulador de temperatura",
+    "idealSurface": "Madera lijada sin barniz, cuero curtido vegetal y pan/hamburguesas",
+    "keyAlert": "Nunca marques madera barnizada o MDF con cola sin mascarilla ni uses la máxima temperatura en cuero"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "5 min de lectura",
+  "wordCount": 1048,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para marcar con un sello eléctrico de fuego sin quemar el borde ni dejar el logo borroso, ajusta el regulador según el material: 160–190 °C para cuero curtido vegetal (1–2 segundos), 300–330 °C para maderas blandas como pino (3–4 segundos) y 360–400 °C para maderas duras como roble o nogal (4–6 segundos). Lija siempre la madera a grano 240, humedécela ligeramente con un pulverizador y presiona en plano sin deslizar.",
+  "products": [
+    {
+      "name": "Sello Eléctrico de Fuego 300W con Regulador de Temperatura",
+      "badge": "Control térmico preciso",
+      "bestFor": "Carpinteros, marroquineros y restaurantes que marcan madera, cuero o pan",
+      "category": "Pirograbador de sello térmico",
+      "impressionSize": "Admite cabezales de latón roscados M6/M8 de hasta 7 × 7 cm",
+      "inkOrMaterial": "Resistencia eléctrica 300W + cabezal CNC de latón macizo",
+      "priceRange": "42 € – 68 €",
+      "keySpecs": [
+        "Regulador analógico o digital de temperatura (de 150 °C a 450 °C)",
+        "Potencia de 300 W para recuperar calor rápido entre marcajes",
+        "Incluye soporte metálico de apoyo seguro sobre la mesa"
+      ],
+      "pros": [
+        "Permite bajar a 180 °C para no achicharrar cuero ni papel grueso",
+        "Mantiene la temperatura estable sin necesidad de soplete de gas"
+      ],
+      "cons": [
+        "Tarda unos 8–10 minutos en estabilizarse cuando montas un cabezal de latón muy grande"
+      ],
+      "analysis": "Un sello de fuego sin regulador de temperatura funciona siempre a tope (alrededor de 420–450 °C), lo cual quema el cuero en medio segundo y carboniza los detalles finos del pino blando. Elegir un soldador de 300W con termostato regulable te da el control exacto para alternar entre tablas de cortar de olivo, cinturones de vaquetilla y pan brioche sin estropear piezas.",
+      "queryES": "sello electrico fuego madera regulador temperatura",
+      "queryUS": "electric branding iron wood leather temperature control"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-temperaturas-y-tiempos",
+      "heading": "Tabla de temperaturas y segundos exactos por material",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al estrenar un sello térmico es usar la misma temperatura para todo. Cada material tiene una densidad de fibra y un punto de carbonización distinto; consulta estos valores de partida y haz siempre una prueba en un retal:"
+      ],
+      "table": {
+        "caption": "Temperaturas y tiempos de contacto recomendados para sellos de fuego",
+        "headers": [
+          "Material",
+          "Temperatura ideal",
+          "Tiempo de presión",
+          "Preparación previa"
+        ],
+        "rows": [
+          [
+            "Cuero curtido vegetal (vaquetilla)",
+            "160 °C – 190 °C",
+            "1 – 2 segundos",
+            "Limpio y seco (o apenas húmedo para termograbado oscuro)"
+          ],
+          [
+            "Madera blanda (pino, abeto, tilo)",
+            "300 °C – 330 °C",
+            "3 – 4 segundos",
+            "Lijado fino (grano 240) + ligera bruma de agua"
+          ],
+          [
+            "Madera dura (roble, nogal, haya, olivo)",
+            "360 °C – 400 °C",
+            "4 – 6 segundos",
+            "Lijado muy plano + bruma de agua para evitar halo"
+          ],
+          [
+            "Pan brioche, bollos y repostería",
+            "380 °C – 420 °C",
+            "1,5 – 2,5 segundos",
+            "Superficie seca (sin mantequilla líquida encima)"
+          ],
+          [
+            "Corcho natural (tapones, posavasos)",
+            "260 °C – 290 °C",
+            "2 – 3 segundos",
+            "Superficie plana limpia"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-sale-borroso-en-madera",
+      "heading": "Por qué el logo sale quemado por fuera o incompleto en el centro",
+      "level": 2,
+      "paragraphs": [
+        "Si ves un halo negro difuminado alrededor de las letras (como humo carbonizado), la temperatura es demasiado alta o mantuviste el sello demasiados segundos. En maderas con veta marcada como el pino, las vetas oscuras de invierno son más duras que las claras de verano: si la madera no está perfectamente lijada a plano, el sello quema la zona blanda y deja huecos en la veta dura.",
+        "Además, el latón se expande ligeramente al calentarse. Apoya primero un lado del sello o haz un microbalanceo de medio milímetro durante el primer segundo? No, al contrario: evita cualquier deslizamiento lateral y aplica una presión firme y vertical sobre una mesa sólida."
+      ]
+    },
+    {
+      "id": "truco-humedecer-la-madera",
+      "heading": "El truco de pulverizar agua sobre la madera antes de marcar",
+      "level": 2,
+      "paragraphs": [
+        "Muchos carpinteros y artesanos de tablas de cortar aplican una ligera bruma de agua (con un pulverizador fino o un trapo húmedo bien escurrido) sobre la madera cinco segundos antes de apoyar el sello caliente.",
+        "El agua superficial se evapora al contacto con el latón y evita que la llama térmica abrase los bordes exteriores del dibujo, concentrando el tostado exactamente en el relieve del sello y logrando un contraste marrón oscuro muy nítido sin halo negro."
+      ],
+      "callout": {
+        "label": "Espera 20 segundos entre marcaje y marcaje",
+        "text": "Al marcar una tabla de roble grande, el latón cede mucho calor a la madera y baja unos 30–40 °C de golpe. Si marcas diez piezas seguidas sin pausa, la tercera saldrá pálida. Deja recuperar el soldador sobre su soporte entre 15 y 25 segundos entre piezas."
+      }
+    },
+    {
+      "id": "precauciones-cuero-y-alimentos",
+      "heading": "Precauciones específicas en cuero y en pan o alimentos",
+      "level": 2,
+      "paragraphs": [
+        "En marroquinería, trabaja exclusivamente sobre cuero curtido al vegetal (vaquetilla). El cuero curtido al cromo o el polipiel sintético se derriten, encogen y desprenden humos tóxicos al tocar el latón caliente. Si buscas un grabado limpio sin quemar en cuero, baja el regulador a 150–170 °C.",
+        "En alimentación (panes de hamburguesa, cáscaras de coco o quesos), utiliza un cabezal de latón sin plomo o acero inoxidable dedicado exclusivamente a comida, y límpialo en caliente con un cepillo de latón suave para retirar restos de masa carbonizada."
+      ]
+    },
+    {
+      "id": "limpieza-del-cabezal-de-laton",
+      "heading": "Cómo limpiar la resina y el hollín del cabezal de latón",
+      "level": 2,
+      "paragraphs": [
+        "Tras marcar maderas resinosas como el pino o el abeto, la savia se pega en los surcos del latón formando una costra negra que empeora las siguientes marcas. Cuando el sello esté tibio (desenchufado, alrededor de 60–80 °C), cepilla las ranuras con un cepillo de cerdas de latón suave siguiendo la dirección de las letras. Nunca lo sumerjas caliente en agua fría porque el choque térmico puede agrietar la rosca o deformar el metal."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo tarda en calentarse un sello eléctrico de fuego de 300W?",
+      "answer": "Entre 6 y 10 minutos dependiendo del tamaño y grosor del cabezal de latón. Los cabezales grandes de 6 × 6 cm tardan algo más en alcanzar temperatura homogénea en las esquinas."
+    },
+    {
+      "question": "¿Se puede marcar madera ya barnizada o aceitada?",
+      "answer": "Es mejor marcar siempre la madera en crudo antes de aplicar aceites, ceras o barnices. Quemar barniz poliuretano produce humo tóxico y deja burbujas pegajosas en el latón."
+    },
+    {
+      "question": "¿Qué potencia necesito si mi sello mide más de 5 × 5 cm?",
+      "answer": "Para sellos de hasta 5 cm basta con 200–300 W. Si tu logotipo mide entre 6 y 10 cm, busca un soldador de al menos 300–500 W para que las esquinas no se enfríen al tocar la madera."
+    },
+    {
+      "question": "¿Puedo usar el mismo sello de fuego en madera y en lacre?",
+      "answer": "El cabezal de latón sirve para ambos usos si tiene rosca compatible, pero si lo has usado a fuego sobre madera tendrás que limpiarlo a fondo y dejarlo enfriar del todo antes de usarlo en cera de lacre."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-carvado-sellos-gubias-goma",
+    "silhouette-mint-maquina-sellos-analisis",
+    "mejores-maquinas-hacer-sellos-caucho-negocio",
+    "omtech-k40-plus-laser-co2-sellos-analisis"
+  ]
+}

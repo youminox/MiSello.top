@@ -1,0 +1,185 @@
+{
+  "id": 282,
+  "slug": "tinta-para-papel-couche-satinado-tarjetas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tintas-y-almohadillas",
+  "title": "Por Qué la Tinta Normal Resbala en Papel Cuché Satinado y Qué Usar",
+  "metaDescription": "Solución definitiva para sellar tarjetas de visita plastificadas, sobres perlados y etiquetas brillantes usando StazOn o secado por calor.",
+  "primaryKeyword": "tinta para papel satinado couche",
+  "secondaryKeywords": [
+    "sellar tarjetas plastificadas",
+    "tinta papel brillante",
+    "tinta no seca en sobre"
+  ],
+  "searchIntentSummary": "Solución a un problema real muy buscado en papelería.",
+  "amazonBrandsModels": [
+    "Tsukineko StazOn",
+    "Noris Color 191"
+  ],
+  "stampSpecBadge": {
+    "category": "Tintas para Papeles Satinados y Estucados",
+    "impressionSize": "Válido para sellos manuales de caucho o fotopolímero",
+    "replacementPad": "Tampón Tsukineko StazOn o tampón fieltro con Noris 191",
+    "idealSurface": "Papel cuché brillo/mate, tarjetas plastificadas, sobres perlados y etiquetas glossy",
+    "keyAlert": "La tinta estándar base agua (Trodat 7011 / Colop 801) jamás seca sobre papel plastificado; se corre incluso días después"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-18",
+  "publishedAt": "2027-04-18",
+  "updatedAt": "2027-04-18",
+  "readTime": "5 min de lectura",
+  "wordCount": 1013,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La tinta normal de oficina resbala en papel cuché satinado porque el estucado mineral (caolín y ligantes sintéticos) sella los poros de la celulosa e impide la absorción por capilaridad. Para sellar tarjetas brillantes, sobres perlados o etiquetas plastificadas sin manchas, utiliza tinta solvente de secado por evaporación (Tsukineko StazOn o Noris Color 191) con un sello manual.",
+  "products": [
+    {
+      "name": "Tsukineko StazOn (Tampón Solvente)",
+      "badge": "Más rápido y limpio",
+      "bestFor": "Tarjetas de visita estucadas, sobres perlados y papel fotográfico",
+      "category": "Tampón de tinta solvente permanente",
+      "impressionSize": "Tampón de 96 × 63 mm",
+      "inkOrMaterial": "Tinta base solvente de evaporación rápida",
+      "priceRange": "10 € – 15 €",
+      "keySpecs": [
+        "Seca por evaporación en 3 a 10 segundos sobre cuché y plástico",
+        "Incluye tapa interior de plástico para frenar la evaporación al guardarlo",
+        "Compatible con sellos de caucho natural y fotopolímero de calidad",
+        "Disponible en negro Jet Black, marrón, azul, rojo y blanco opaco"
+      ],
+      "pros": [
+        "Listo para usar nada más abrir la caja sin manipular botes líquidos",
+        "Adherencia permanente resistente al roce de dedos y sobres"
+      ],
+      "cons": [
+        "Se evapora rápido si olvidas poner la tapa protectora interior tras sellar"
+      ],
+      "analysis": "Tsukineko StazOn es la solución más cómoda cuando necesitas sellar un lote de 50 o 200 tarjetas de visita en papel cuché estucado o invitaciones sobre sobres perlados. Al formularse con disolventes volátiles en lugar de agua y glicerina, no necesita que el papel absorba la tinta: el líquido se evapora al contacto con el aire dejando el pigmento fijado sobre el recubrimiento brillante en pocos segundos.",
+      "queryES": "Tsukineko StazOn Jet Black tampons",
+      "queryUS": "Tsukineko StazOn Jet Black ink pad"
+    },
+    {
+      "name": "Noris Color 191 (Tinta Solvente Líquida)",
+      "badge": "Ideal para tiradas grandes",
+      "bestFor": "Packaging comercial, etiquetas brillantes y cientos de tarjetas seguidas",
+      "category": "Tinta solvente industrial de secado rápido",
+      "impressionSize": "Bote de 50 ml (también disponible en 250 ml)",
+      "inkOrMaterial": "Tinta base alcohol/solvente de alta pigmentación",
+      "priceRange": "14 € – 22 €",
+      "keySpecs": [
+        "Secado en ~5–12 segundos según el nivel de plastificado del papel",
+        "Rendimiento muy superior por mililitro frente a tampones preentintados",
+        "Apta para tampón de fieltro industrial (ej. Noris / Coloris) o almohadilla especial",
+        "Resistencia excelente al roce y a la humedad ambiental"
+      ],
+      "pros": [
+        "Mucho más económica por estampación en negocios con volumen diario",
+        "Fórmula robusta para etiquetas adhesivas barnizadas y bolsas"
+      ],
+      "cons": [
+        "Requiere comprar aparte un tampón seco de fieltro adecuado para tinta solvente"
+      ],
+      "analysis": "Si tienes una tienda o taller donde sellas a diario etiquetas satinadas, bolsas con acabado brillante o tarjetas de fidelidad estucadas, los tampones StazOn se quedarán cortos de capacidad. La tinta Noris Color 191 viene en bote con gotero para recargar un tampón de fieltro específico justo antes de cada tanda, ofreciendo un negro muy denso y un coste por impresión mínimo.",
+      "queryES": "Noris 191 tinta secado rapido",
+      "queryUS": "Noris 191 fast dry ink"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-resbala-tinta-oficina",
+      "heading": "Por qué la tinta base agua no seca en papel cuché o satinado",
+      "level": 2,
+      "paragraphs": [
+        "La tinta convencional de los sellos Trodat, Colop o Shiny (como la Trodat 7011) está compuesta principalmente por agua, colorantes y glicerina. Esa mezcla no se seca evaporándose al aire, sino filtrándose entre las fibras abiertas del papel normal de 80 g/m².",
+        "El papel cuché (satinado, brillante o mate estucado) recibe en fábrica un recubrimiento mineral de caolín, carbonato cálcico y látex sintético para que las fotografías queden nítidas. Esa capa sella los poros del papel. Cuando estampas encima con tinta base agua, la gota queda flotando sobre una pista de patinaje microscópica: resbala al presionar el sello, deja los bordes borrosos y se corre con el dedo incluso una hora después."
+      ]
+    },
+    {
+      "id": "comparativa-soluciones-papel-brillante",
+      "heading": "Opciones reales para sellar sin manchas sobre papel estucado",
+      "level": 2,
+      "paragraphs": [
+        "Dependiendo de si el papel es simplemente cuché satinado (sin plástico) o si lleva laminado plástico completo, existen tres soluciones técnicas fiables:"
+      ],
+      "table": {
+        "caption": "Qué tinta usar según el acabado de tu tarjeta o sobre",
+        "headers": [
+          "Tipo de papel",
+          "Tinta recomendada",
+          "Tiempo de secado",
+          "Requiere calor"
+        ],
+        "rows": [
+          [
+            "Papel cuché mate sin laminar",
+            "StazOn, Noris 191 o VersaFine Clair + calor",
+            "5–15 segundos",
+            "No (con solvente)"
+          ],
+          [
+            "Papel cuché brillo / sobres perlados",
+            "Tsukineko StazOn o Noris Color 191",
+            "5–10 segundos",
+            "No"
+          ],
+          [
+            "Tarjetas plastificadas (laminado BOPP)",
+            "Solo tinta solvente (StazOn / Noris 191)",
+            "8–15 segundos",
+            "No"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "truco-pistola-calor-y-presion",
+      "heading": "Técnica correcta de estampado y truco del secado por calor",
+      "level": 2,
+      "paragraphs": [
+        "En papel satinado, la presión del sello debe ser firme y vertical, sin ningún balanceo lateral. Como la superficie es muy lisa, el más mínimo movimiento mientras la goma toca el papel desliza la tinta y emborrona las letras pequeñas.",
+        "Si ya tienes en casa una tinta pigmentada de manualidades (como Tsukineko VersaFine Clair o Memento Luxe) y el papel es cuché sin laminado plástico, puedes fijarla aplicando aire caliente con una pistola de embossing durante 10 segundos a 5 cm de distancia, o bien espolvoreando polvos de embossing transparentes encima."
+      ],
+      "callout": {
+        "label": "Cuidado con los sellos automáticos y la tinta solvente",
+        "text": "No rellenes un sello automático normal con tinta StazOn o Noris 191: la almohadilla de espuma convencional puede deformarse y la tinta se secará en la carcasa en pocos días. Para papel satinado usa siempre un sello manual de madera o caucho con tampón externo."
+      }
+    },
+    {
+      "id": "limpieza-sellos-tras-tinta-solvente",
+      "heading": "Cómo limpiar el sello después de usar tinta permanente",
+      "level": 2,
+      "paragraphs": [
+        "La tinta solvente seca igual de rápido sobre la goma del sello que sobre el papel. Nada más terminar tu tanda de tarjetas, limpia la goma con un limpiador específico para StazOn (StazOn Cleaner) o da dos pasadas sobre un paño ligeramente humedecido con alcohol isopropílico en caucho natural.",
+        "Ten precaución con los sellos transparentes de silicona baratos: el disolvente los reseca si se deja actuar mucho tiempo, por lo que para tinta permanente siempre rinde mejor un sello de caucho vulcanizado rojo o gris."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar tinta textil para sellar tarjetas de visita satinadas?",
+      "answer": "No es lo ideal. La tinta textil está formulada para fijarse por calor sobre fibras de algodón y en papel cuché plastificado suele tardar demasiado en secar o quedar pegajosa."
+    },
+    {
+      "question": "¿Sirve el secador de pelo para secar la tinta normal en papel cuché?",
+      "answer": "No funciona con tinta base agua de oficina porque contiene glicerina, un humectante que no se evapora fácilmente y sigue manchando al roce."
+    },
+    {
+      "question": "¿Qué hago si mis sobres son metalizados o perlados para invitaciones de boda?",
+      "answer": "Los sobres perlados tienen un recubrimiento acrílico muy resbaladizo. Usa Tsukineko StazOn (en negro, dorado o marrón) con un sello de madera apoyando el sobre sobre una superficie plana."
+    },
+    {
+      "question": "¿Cuánto tarda en secar StazOn sobre una etiqueta adhesiva brillante?",
+      "answer": "Entre 5 y 12 segundos dependiendo de la temperatura ambiente y de cuánta tinta tenga el sello. Haz una prueba en una etiqueta sobrante antes de apilarlas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tintas-indelebles-y-secado-rapido-sellos",
+    "tsukineko-stazon-tinta-solvente-analisis",
+    "mejores-tampones-almohadillas-sobremesa-sellos",
+    "trodat-7011-tinta-oficina-analisis"
+  ]
+}

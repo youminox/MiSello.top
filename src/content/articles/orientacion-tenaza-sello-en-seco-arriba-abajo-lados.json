@@ -1,0 +1,191 @@
+{
+  "id": 49,
+  "slug": "orientacion-tenaza-sello-en-seco-arriba-abajo-lados",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "relieve-seco-y-ex-libris",
+  "title": "Cómo Elegir la Orientación de tu Sello en Seco (Arriba, Abajo o Lateral)",
+  "metaDescription": "Esquema claro para no equivocarte al encargar tu troquel: por qué los libros exigen orientación inferior y los sobres orientación superior.",
+  "primaryKeyword": "orientacion sello en seco",
+  "secondaryKeywords": [
+    "posicion grabado embosser",
+    "sello seco al reves",
+    "orientacion ex libris relieve"
+  ],
+  "searchIntentSummary": "Guía técnica esencial antes de pedir un embosser.",
+  "amazonBrandsModels": [
+    "Trodat Ideal Seal",
+    "Shiny Embosser EM"
+  ],
+  "stampSpecBadge": {
+    "category": "Orientación de Tenazas en Seco (Embossers)",
+    "impressionSize": "Garganta estándar de 40–42 mm desde el borde del papel",
+    "replacementPad": "Cartucho de placas orientable (en el pedido o girando el inserto)",
+    "idealSurface": "Sobres de boda, papel membretado, diplomas y páginas de libros",
+    "keyAlert": "Una tenaza configurada para 'Borde Inferior' dejará el texto boca abajo si la metes por el borde superior del folio"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1111,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La orientación de un sello en seco indica por qué borde del documento vas a introducir el papel en la boca de la tenaza para que el texto se lea derecho. Para diplomas, libros y pie de folios elige siempre 'Abajo / Borde Inferior' (Bottom); para la solapa triangular de sobres de boda elige 'Arriba / Borde Superior' (Top); y solo elige 'Derecha' o 'Izquierda' si vas a marcar márgenes laterales.",
+  "products": [
+    {
+      "name": "Trodat Ideal Seal (Tenaza en Seco 41 mm)",
+      "badge": "Cartucho orientable fácil",
+      "bestFor": "Documentos oficiales, Ex Libris y sobres de boda con menor esfuerzo manual",
+      "category": "Tenaza de sello en seco",
+      "impressionSize": "41 mm redondo",
+      "inkOrMaterial": "Armazón metálico con inserto de placas intercambiable",
+      "priceRange": "34 € – 46 €",
+      "keySpecs": [
+        "Permite especificar orientación (Arriba, Abajo, Izquierda, Derecha) al personalizar",
+        "Alcance de garganta de 42 mm desde el borde del papel",
+        "Clic acústico de confirmación cuando el relieve queda marcado"
+      ],
+      "pros": [
+        "En diseños cuadrados o redondos, si cambias de proyecto puedes pedir solo un cartucho nuevo con otra orientación",
+        "Alineación muy estable sobre la mesa"
+      ],
+      "cons": [
+        "No puedes girar 180 grados un cartucho ya montado de Borde Inferior a Borde Superior",
+        "Si te equivocas al pedirla, tendrás que estampar el papel al revés o cambiar el inserto"
+      ],
+      "analysis": "Al comprar una Trodat Ideal Seal en Amazon, el vendedor siempre te preguntará la orientación deseada antes de grabar las placas. Si tienes dudas porque la vas a usar en distintos documentos, la opción 'Borde Inferior (Bottom)' es la más polivalente porque cubre pie de página, diplomas, etiquetas y páginas de libros.",
+      "queryES": "Trodat Ideal Seal sello en seco personalizado",
+      "queryUS": "Trodat Ideal Seal custom embosser"
+    },
+    {
+      "name": "Shiny Embosser EM (Tenaza de Bolsillo 41 mm)",
+      "badge": "Compacta con estuche",
+      "bestFor": "Llevar en maletín de notaría, arquitectura o eventos con orientación fija",
+      "category": "Tenaza en seco portátil",
+      "impressionSize": "41 mm redondo",
+      "inkOrMaterial": "Acero estampado con inserto Delrin",
+      "priceRange": "29 € – 39 €",
+      "keySpecs": [
+        "Inserto en U con 4 posibles orientaciones de fábrica",
+        "Cierre deslizante para transportar en su estuche rígido",
+        "Garganta de 40 mm desde el borde"
+      ],
+      "pros": [
+        "Muy ligera para usar en la mano al sellar márgenes laterales o solapas de sobres",
+        "Precio competitivo con estuche incluido"
+      ],
+      "cons": [
+        "Exige revisar dos veces la orientación antes de confirmar el grabado",
+        "Menos cómoda en cartulinas de >200 g/m² que la versión ED de sobremesa"
+      ],
+      "analysis": "La Shiny Embosser EM funciona exactamente bajo la misma regla de garganta de 40 mm. Su diseño compacto de mano resulta especialmente cómodo cuando eliges orientación 'Arriba' para sellar solapas de sobres de boda sujetando el sobre en el aire.",
+      "queryES": "Shiny Embosser EM personalizado",
+      "queryUS": "Shiny EM pocket embosser custom"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-orientacion-en-tenazas",
+      "heading": "Por qué no puedes girar una tenaza en seco como un sello de tinta",
+      "level": 2,
+      "paragraphs": [
+        "Con un sello de madera o un automático Trodat Printy puedes acercarte al papel desde cualquier ángulo y girar el sello con la muñeca. Pero una tenaza en seco tiene una estructura en forma de 'C' cerrada por detrás (la bisagra de metal): el papel solo puede entrar hasta unos 4 cm de profundidad desde el borde abierto.",
+        "Si intentas meter un folio por el borde superior cuando las placas están grabadas para el borde inferior, el logotipo y las letras quedarán completamente boca abajo."
+      ]
+    },
+    {
+      "id": "tabla-guia-cuatro-orientaciones",
+      "heading": "Guía rápida: qué orientación elegir según tu uso principal",
+      "level": 2,
+      "paragraphs": [
+        "Antes de marcar la casilla en Amazon, visualiza qué documento vas a sellar con más frecuencia y por qué borde entrará en la tenaza."
+      ],
+      "table": {
+        "caption": "Equivalencia exacta de las 4 orientaciones de un sello en seco",
+        "headers": [
+          "Orientación al pedir",
+          "Por dónde entra el papel",
+          "Usos ideales",
+          "¿Sirve para sobres de boda?"
+        ],
+        "rows": [
+          [
+            "Abajo (Bottom / Borde Inferior)",
+            "Por la parte baja de la hoja",
+            "Diplomas, certificados, pie de contratos, Ex Libris en libros",
+            "Solo si estampas en el borde inferior del sobre (no en la solapa)"
+          ],
+          [
+            "Arriba (Top / Borde Superior)",
+            "Por la parte alta de la hoja",
+            "Solapa trasera de sobres de boda, membretes superiores de cartas",
+            "SÍ, es la orientación estándar para solapas triangulares"
+          ],
+          [
+            "Derecha (Right / Margen Derecho)",
+            "Por el lateral derecho",
+            "Márgenes derechos de folios, portadillas de libros por el borde exterior",
+            "Poco habitual"
+          ],
+          [
+            "Izquierda (Left / Margen Izquierdo)",
+            "Por el lateral izquierdo",
+            "Márgenes izquierdos de documentos o tarjetas verticales",
+            "Poco habitual"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "truco-sobres-de-boda-solapa",
+      "heading": "El caso especial de los sobres de boda: ¿Arriba o Abajo?",
+      "level": 2,
+      "paragraphs": [
+        "Esta es la confusión más común al organizar invitaciones de boda. Cuando miras la parte trasera de un sobre cerrado con la solapa triangular apuntando hacia abajo, el pico de la solapa está en el centro del sobre, no en el borde. Para llegar hasta el pico de la solapa con la tenaza, tienes que meter la boca de la tenaza desde el BORDE SUPERIOR del sobre (orientación 'Arriba / Top').",
+        "Ahora bien, si la solapa es muy grande y el pico queda a más de 4 cm del borde superior, la tenaza no llegará al pico sin doblar la solapa abierta. En ese caso, abre la solapa del sobre, introduce solo el triángulo de la solapa en la tenaza y estampa con orientación 'Arriba' o sobre una pegatina dorada que luego pegas en el cierre."
+      ],
+      "callout": {
+        "label": "Regla para no equivocarte nunca",
+        "text": "Si el texto del sello dice 'Abajo (Bottom)', significa que al tener la hoja derecha frente a ti para leerla, la tenaza muerde el borde de abajo. Si vas a usar el sello tanto para cartas como para libros y diplomas, pide siempre 'Abajo (Bottom)'."
+      }
+    },
+    {
+      "id": "solucion-si-ya-lo-pediste-al-reves",
+      "heading": "Qué hacer si ya compraste la tenaza con la orientación equivocada",
+      "level": 2,
+      "paragraphs": [
+        "Si recibes tu sello y descubres que al introducir el sobre sale boca abajo, no siempre tienes que tirar la máquina. En modelos con inserto desmontable como Trodat Ideal Seal o Shiny EM/ED, puedes encargar únicamente un cartucho de placas de repuesto con la orientación correcta por menos de la mitad del precio de la tenaza completa.",
+        "Como solución de emergencia gratuita, también puedes estampar el relieve sobre etiquetas adhesivas redondas (doradas, plateadas o de papel blanco) y pegarlas después en la orientación exacta que necesites sobre tus sobres o libros."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la orientación más vendida si lo quiero para todo un poco?",
+      "answer": "La orientación 'Abajo / Borde Inferior' (Bottom) es el estándar universal (alrededor del 70 % de los pedidos), ya que sirve para diplomas, contratos, tarjetas, libros Ex Libris y la parte baja de folios."
+    },
+    {
+      "question": "¿Puedo girar el cartucho de placas dentro de la tenaza para cambiar de Abajo a Arriba?",
+      "answer": "No. Las dos placas (macho y hembra) van montadas en un soporte en U que solo encaja en una dirección dentro de los raíles de la tenaza. Si das la vuelta al soporte, no entrará."
+    },
+    {
+      "question": "¿Qué orientación necesito para marcar el borde lateral derecho de las páginas de un libro?",
+      "answer": "Necesitas orientación 'Derecha (Right)' si vas a meter la tenaza desde el margen exterior derecho de la página impar manteniendo el libro derecho."
+    },
+    {
+      "question": "¿A qué distancia máxima del borde queda el sello?",
+      "answer": "En la mayoría de tenazas estándar (Trodat Ideal Seal y Shiny EM/ED), el centro del círculo de 41 mm queda a unos 40–42 mm del borde del papel."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-en-seco-relieve-embosser",
+    "trodat-ideal-seal-tenaza-relieve-analisis",
+    "mejores-sellos-ex-libris-personalizados-libros",
+    "shiny-embosser-em-ed-analisis"
+  ]
+}

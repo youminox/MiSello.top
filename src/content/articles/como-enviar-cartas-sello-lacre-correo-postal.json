@@ -1,0 +1,196 @@
+{
+  "id": 78,
+  "slug": "como-enviar-cartas-sello-lacre-correo-postal",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sellos-de-lacre",
+  "title": "¿Se Pueden Enviar Cartas con Sello de Lacre por Correos sin Romperse?",
+  "metaDescription": "Reglas prácticas de envío postal (sobre interior lacrado + sobre exterior protector, cera flexible y franqueo manual sin máquina clasificadora).",
+  "primaryKeyword": "enviar cartas con sello de lacre por correo",
+  "secondaryKeywords": [
+    "lacre en correo postal",
+    "correos rompe sello lacre",
+    "enviar invitaciones lacradas"
+  ],
+  "searchIntentSummary": "Duda crítica muy frecuente antes de sellar sobres.",
+  "amazonBrandsModels": [
+    "J. Herbin Cera Flexible",
+    "Pegatinas Doble Cara 3M 25mm"
+  ],
+  "stampSpecBadge": {
+    "category": "Envío Postal y Protocolo de Lacre",
+    "impressionSize": "Sellos de 22 mm a 30 mm de diámetro",
+    "replacementPad": "Cera flexible (sin resina rígida) + adhesivos 3M de 25 mm",
+    "idealSurface": "Sobres de algodón 120–160 g/m² protegidos dentro de sobre exterior",
+    "keyAlert": "Los rodillos de las máquinas clasificadoras arrancan o parten el lacre rígido expuesto en el exterior"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "readTime": "7 min de lectura",
+  "wordCount": 1308,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, puedes enviar cartas e invitaciones con sello de lacre por correo postal sin que se rompan, pero nunca debes usar cera tradicional rígida en el sobre exterior ni pasar la carta por buzones automáticos. Las dos soluciones fiables son: meter el sobre lacrado dentro de un sobre exterior protector, o usar cera flexible de polímero/resina pegada con adhesivo 3M y solicitar matasellado manual en ventanilla.",
+  "products": [
+    {
+      "name": "J. Herbin Lacre Flexible para Pistola o Cuchara (Pack 6 barras)",
+      "badge": "Antifractura postal",
+      "bestFor": "Sellos de lacre que deben soportar flexión en transporte sin resquebrajarse",
+      "category": "Cera de lacre flexible de calidad francesa",
+      "impressionSize": "Cada barra rinde entre 8 y 12 sellos de 25 mm",
+      "inkOrMaterial": "Cera elástica con resinas modernas (sin fragilidad vítrea)",
+      "priceRange": "12 € – 18 €",
+      "keySpecs": [
+        "Fórmula flexible que se dobla ligeramente sin partirse en pedazos",
+        "Compatible con pistola termofusible estándar de 11 mm o cuchara de fundido",
+        "Acabado satinado con excelente retención de detalle en sellos de latón"
+      ],
+      "pros": [
+        "No se desmigaja ni salta en esquirlas al doblarse el sobre en la saca postal",
+        "Colores profundos y elegantes ideales para bodas y correspondencia formal"
+      ],
+      "cons": [
+        "Precio por sello superior al de las perlas chinas genéricas",
+        "Sigue necesitando precaución frente a rodillos mecánicos si va por fuera"
+      ],
+      "analysis": "La diferencia entre llegar intacto o hecho añicos está en la composición de la cera. El lacre tradicional de goma laca y colofonia (el de las barras con mecha clásicas pensadas para abrir rompiendo el sello) es quebradizo por diseño: si un sobre se dobla 15 grados, el sello estalla. Las barras flexibles de J. Herbin incorporan polímeros elásticos que absorben la flexión del correo sin agrietarse, manteniendo el relieve nítido del latón.",
+      "queryES": "J. Herbin cera lacre flexible barras",
+      "queryUS": "J. Herbin supple sealing wax sticks"
+    },
+    {
+      "name": "Pegatinas Adhesivas Doble Cara 3M 25 mm (Para Sellos de Lacre)",
+      "badge": "Anclaje extra fuerte",
+      "bestFor": "Fijar sellos de lacre prefabricados sin riesgo de que se despeguen del sobre",
+      "category": "Consumible de fijación postal",
+      "impressionSize": "Círculos precortados de 25 mm (compatibles con sellos de 25–30 mm)",
+      "inkOrMaterial": "Adhesivo acrílico transparente de alta adherencia 3M",
+      "priceRange": "7 € – 11 €",
+      "keySpecs": [
+        "Discos transparentes ultrafinos que no añaden grosor innecesario al sobre",
+        "Adherencia inmediata sobre papel texturizado, algodón, kraft y cera fría",
+        "Permite hacer los sellos aparte sobre tapete de silicona y elegir solo los perfectos"
+      ],
+      "pros": [
+        "Evita que el lacre se despegue de sobres satinados o con fibra de algodón",
+        "Ahorra tiempo y descartes en tiradas grandes de 80 o 150 invitaciones"
+      ],
+      "cons": [
+        "Hay que centrar bien el disco bajo el sello para que no asome por los bordes",
+        "No sustituye la protección de un sobre exterior si hay máquinas clasificadoras"
+      ],
+      "analysis": "Muchos remitentes se preocupan por si el lacre se parte, pero el segundo fallo más común en Correos es que el sello se despegue entero por la baja adherencia de la cera fría sobre papeles satinados o muy texturizados. Los discos de doble cara 3M de 25 mm crean una unión mecánica muy superior a la de la propia cera fundida, y te permiten fabricar todos los sellos en serie sobre un tapete de silicona antes de pegarlos al sobre.",
+      "queryES": "pegatinas doble cara sellos lacre 25mm",
+      "queryUS": "wax seal adhesive stickers double sided 25mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-correos-rompe-el-lacre",
+      "heading": "El enemigo real del lacre: las máquinas clasificadoras de alta velocidad",
+      "level": 2,
+      "paragraphs": [
+        "Cuando echas una carta en un buzón callejero estándar, el sobre entra en una cadena automatizada que lee el código postal, aplica el matasellos por impacto y hace pasar la carta entre rodillos de goma a gran velocidad. Esos rodillos están calibrados para sobres planos de grosor uniforme.",
+        "Un sello de lacre exterior crea un escalón rígido de 2 a 4 mm de grosor. Al pasar por las guías estrechas de la máquina clasificadora, el sello puede engancharse y arrancarse (rasgando la solapa del sobre), atascar el alimentador o dejar manchas de cera derretida por fricción. Además, el calor dentro de furgonetas de reparto en verano puede reblandecer ceras de bajo punto de fusión."
+      ]
+    },
+    {
+      "id": "metodos-envio-comparativa",
+      "heading": "Opciones reales para enviar cartas con lacre según tu presupuesto",
+      "level": 2,
+      "paragraphs": [
+        "Dependiendo de si envías una carta personal o 120 invitaciones de boda, puedes elegir entre cuatro estrategias postales con distinto nivel de seguridad:"
+      ],
+      "table": {
+        "headers": [
+          "Método de envío",
+          "Tasa de llegada intacta",
+          "Coste adicional",
+          "Cuándo elegirlo"
+        ],
+        "rows": [
+          [
+            "Doble sobre (sobre lacrado dentro de sobre protector)",
+            "99,9 %",
+            "Alto (segundo sobre + mayor peso)",
+            "Invitaciones de boda, documentos importantes, papel fino"
+          ],
+          [
+            "Cera flexible + adhesivo 3M + franqueo manual en oficina",
+            "90 – 95 %",
+            "Bajo (recargo carta no normalizada)",
+            "Envíos individuales cuando quieres que el lacre se vea fuera"
+          ],
+          [
+            "Cera flexible + cierre normal con solapa pegada",
+            "85 – 90 %",
+            "Medio (sello no normalizado)",
+            "Sobres con lacre decorativo en el frontal o solapa sellada"
+          ],
+          [
+            "Cera rígida tradicional por buzón callejero",
+            "Inferior al 40 %",
+            "Ninguno",
+            "Desaconsejado: alto riesgo de rotura o extravío del contenido"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tecnica-doble-sobre-invitaciones",
+      "heading": "La regla de oro en bodas: el sistema de doble sobre",
+      "level": 2,
+      "paragraphs": [
+        "El protocolo clásico de papelería nupcial resuelve el problema postal de raíz mediante dos sobres. El sobre interior (donde van la invitación, la tarjeta de confirmación y el detalle del lacre en la solapa) queda impecable, limpio de sellos postales, códigos de barras y rozaduras del transporte.",
+        "Ese sobre interior se introduce dentro de un sobre exterior ligeramente más grande (por ejemplo, un sobre interior C6 o B6 dentro de un sobre exterior C5), que es el que lleva la dirección del destinatario, el remitente y los sellos de franqueo. Al llegar a casa del invitado, el sobre exterior se abre y se desecha, revelando el sobre interior lacrado intacto."
+      ],
+      "callout": {
+        "label": "Truco del grosor y peso postal",
+        "text": "Un sello de lacre añade entre 2 y 4 gramos al peso total y unos 3 mm de relieve. Pesa siempre una invitación completa montada (con ambos sobres y el lacre) en la oficina de Correos antes de comprar todos los sellos: pasar de 20 g a 21 g cambia el tramo de tarifa."
+      }
+    },
+    {
+      "id": "consejos-si-el-lacre-va-por-fuera",
+      "heading": "7 reglas si decides dejar el sello de lacre visible en el exterior",
+      "level": 2,
+      "paragraphs": [
+        "Si prefieres evitar el doble sobre y lucir el lacre en el exterior de la carta, puedes minimizar enormemente las incidencias aplicando buenas prácticas de taller y ventanilla:"
+      ],
+      "bullets": [
+        "Usa exclusivamente cera flexible (pistola o perlas de polímero) y descarta por completo el lacre rígido tradicional de barra con mecha.",
+        "Pega primero la solapa del sobre con su propio engomado o cinta de doble cara; el lacre debe ser un adorno, no el único cierre que soporta la tensión.",
+        "Aplica el sello lo más plano posible (cera bien fluida y presión firme) para reducir el perfil de altura por debajo de los 2 mm.",
+        "Refuerza la unión con un círculo adhesivo 3M de 25 mm si el sobre es de papel satinado, verjurado grueso o perlado.",
+        "Lleva las cartas directamente a la ventanilla de Correos y pide envío como 'carta no normalizada' con matasellado manual para evitar los rodillos de la máquina clasificadora."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto cuesta de más enviar una carta con sello de lacre por Correos?",
+      "answer": "Al superar el grosor o rigidez de una carta normalizada, pasa a tarifa de carta no normalizada (o al siguiente tramo si excede los 20 gramos). En España la diferencia suele estar entre 0,10 € y 0,40 € por carta respecto al envío ordinario estándar, aunque conviene confirmarlo pesando un ejemplar en ventanilla."
+    },
+    {
+      "question": "¿Se derrite el sello de lacre dentro del buzón o en verano?",
+      "answer": "La cera flexible moderna funde en torno a 75–90 °C, por lo que no se licúa a temperatura ambiente normal. Sin embargo, dentro de un buzón metálico expuesto al sol directo en julio o agosto puede superar los 55 °C y ablandarse lo suficiente como para deformarse si algo presiona encima."
+    },
+    {
+      "question": "¿Es mejor poner el sello de lacre delante o detrás del sobre?",
+      "answer": "Tradicionalmente va cerrando el pico de la solapa trasera. Si lo envías sin sobre protector, algunas personas lo colocan en la esquina inferior izquierda del anverso para equilibrar el peso, aunque en el reverso sigue siendo la posición más estética y segura frente al matasellos."
+    },
+    {
+      "question": "¿Sirven las pegatinas de lacre ya hechas que venden en Amazon?",
+      "answer": "Sí, están fabricadas con cera flexible o resina termoplástica y ya traen adhesivo trasero 3M de alta resistencia. Son muy prácticas para envíos postales rápidos porque tienen un grosor uniforme y no se quiebran."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-sellos-de-lacre-bodas",
+    "j-herbin-lacre-tradicional-y-flexible-analisis",
+    "mejores-pistolas-y-barras-cera-lacre",
+    "mejores-perlas-cera-lacre-flexible-colores"
+  ]
+}

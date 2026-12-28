@@ -1,0 +1,181 @@
+{
+  "id": 248,
+  "slug": "mantenimiento-preventivo-fechadores-almacen-logistica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fechadores-y-numeradores",
+  "title": "Mantenimiento de Fechadores y Numeradores en Almacenes con Polvo",
+  "metaDescription": "Rutina semanal para evitar que el polvo de cartón bloquee las ruedas de goma y seque prematuramente las almohadillas en logística.",
+  "primaryKeyword": "mantenimiento fechador almacen",
+  "secondaryKeywords": [
+    "cuidar sello logistica",
+    "limpiar ruedas goma fechador",
+    "sello almacen polvo"
+  ],
+  "searchIntentSummary": "Guía operativa para entornos de almacén e industria.",
+  "amazonBrandsModels": [
+    "Trodat Professional 5460",
+    "Colop Expert 3660"
+  ],
+  "stampSpecBadge": {
+    "category": "Mantenimiento Industrial y Logística",
+    "impressionSize": "Fechadores de armazón metálico (56 × 33 mm / 58 × 37 mm)",
+    "replacementPad": "Trodat 6/56 o Colop E/2600 (uso intenso en almacén)",
+    "idealSurface": "Albaranes, cajas de cartón corrugado, palés y etiquetas de envío",
+    "keyAlert": "Nunca engrases las ruedas de goma de un fechador con aceite o WD-40: la goma se hincha y el aceite contamina la tinta"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-01",
+  "publishedAt": "2027-04-01",
+  "updatedAt": "2027-04-01",
+  "readTime": "5 min de lectura",
+  "wordCount": 1036,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En almacenes y centros logísticos, el polvo fino de cartón se mezcla con la humedad de la tinta formando una pasta abrasiva que bloquea las ruedas de goma y seca la almohadilla antes de tiempo. Para evitarlo, utiliza fechadores de armazón metálico con protectores de bandas (Trodat Professional 5460 o Colop Expert 3660), sopla el polvo semanalmente con aire comprimido, limpia las bandas de fecha con un cepillo seco o paño húmedo (sin disolventes) y guarda el sello sobre su base o en bandeja cubierta.",
+  "products": [
+    {
+      "name": "Trodat Professional 5460 (Fechador Metálico con Placa de Texto 56 × 33 mm)",
+      "badge": "Estándar en muelles de carga",
+      "bestFor": "Recepción de mercancías, control de calidad, 'RECIBIDO' + fecha en almacenes",
+      "category": "Fechador automático profesional de acero",
+      "impressionSize": "56 × 33 mm (fecha central de 4 mm + hasta 4 líneas de texto)",
+      "inkOrMaterial": "Núcleo de acero inoxidable + protector de bandas + almohadilla 6/56",
+      "priceRange": "42 € – 56 €",
+      "keySpecs": [
+        "Armazón de acero que resiste caídas accidentales y golpes fuertes sobre mostradores",
+        "Cubierta protectora alrededor de las ruedas de fecha para no mancharse ni acumular suciedad",
+        "Recambio rápido de cartucho 6/56 disponible en negro, azul, rojo o bicolor"
+      ],
+      "pros": [
+        "Soporta más de 150.000 ciclos en turnos continuos de logística",
+        "Las guías metálicas no cogen holgura aunque haya polvo ambiental"
+      ],
+      "cons": [
+        "Más pesado que un fechador plástico Printy para llevar en el bolsillo del chaleco",
+        "Precio superior a los modelos domésticos"
+      ],
+      "analysis": "En un muelle de carga o una mesa de embalaje donde se sellan cientos de albaranes y cajas cada día, un fechador de plástico ligero dura apenas unos meses. El Trodat Professional 5460 está construido con un esqueleto de acero inoxidable y un recubrimiento específico sobre los engranajes de las bandas que frena la entrada de polvo de cartón, alargando enormemente los intervalos entre limpiezas.",
+      "queryES": "Trodat Professional 5460 fechador",
+      "queryUS": "Trodat Professional 5460 date stamp"
+    },
+    {
+      "name": "Colop Expert 3660 (Fechador Metálico Heavy-Duty 58 × 37 mm)",
+      "badge": "Máxima robustez",
+      "bestFor": "Entornos industriales polvorientos, talleres mecánicos y logística pesada",
+      "category": "Fechador automático metálico de trabajo pesado",
+      "impressionSize": "58 × 37 mm (fecha de 4 mm + texto superior e inferior)",
+      "inkOrMaterial": "Chasis con 80 % de acero + empuñadura ergonómica + almohadilla E/2600",
+      "priceRange": "44 € – 58 €",
+      "keySpecs": [
+        "Diseño ultrarresistente con protección antibacteriana Microban en el mango",
+        "Base estable antideslizante para estampar rápido sobre cajas de cartón",
+        "Ruedas de ajuste amplias fáciles de girar incluso con guantes de trabajo finos"
+      ],
+      "pros": [
+        "Excelente suavidad mecánica incluso bajo uso rudo",
+        "Área de texto ligeramente más ancha (58 × 37 mm) para sellos de recepción completos"
+      ],
+      "cons": [
+        "El cartucho E/2600 conviene tenerlo en stock propio de almacén",
+        "Voluminoso para escritorios muy pequeños"
+      ],
+      "analysis": "El Colop Expert 3660 compite directamente con el Trodat 5460 en resistencia industrial, destacando por sus ruedas moleteadas amplias (muy cómodas si el operario lleva guantes de almacén al cambiar la fecha cada mañana) y por su chasis reforzado de acero que absorbe los impactos diarios sobre mesas metálicas y palés.",
+      "queryES": "Colop Expert 3660 fechador",
+      "queryUS": "Colop Expert 3660 heavy duty dater"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-atascan-fechadores-en-almacen",
+      "heading": "Por qué el polvo de cartón destruye los fechadores y almohadillas",
+      "level": 2,
+      "paragraphs": [
+        "Cada vez que cortas o apilas cajas de cartón corrugado, se libera en el aire una nube microscópica de celulosa y polvo mineral. Cuando apoyas un fechador automático sobre una caja polvorienta, la placa de goma recoge esas fibras y, al girar hacia arriba, las deposita directamente sobre la esponja húmeda de la almohadilla.",
+        "Con los días, ese polvo se mezcla con la tinta formando una costra pegajosa en la superficie del fieltro que bloquea el paso de tinta nueva y se mete entre las ruedas de goma de la fecha, haciendo que los números patinen o se endurezcan al intentar cambiar el día."
+      ]
+    },
+    {
+      "id": "rutina-mantenimiento-preventivo-logistica",
+      "heading": "Rutina semanal de mantenimiento en 3 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Aplicar esta sencilla rutina en el cambio de turno o cada viernes multiplica por tres la vida útil de tus fechadores de almacén:"
+      ],
+      "table": {
+        "caption": "Plan de mantenimiento preventivo para sellos en logística",
+        "headers": [
+          "Frecuencia",
+          "Acción",
+          "Herramienta recomendada"
+        ],
+        "rows": [
+          [
+            "Diaria (fin de turno)",
+            "Retirar pelusa visible y dejar el sello desbloqueado en reposo",
+            "Brocha seca suave de cerda natural"
+          ],
+          [
+            "Semanal",
+            "Soplar polvo de guías metálicas y limpiar bandas de goma de la fecha",
+            "Aire comprimido suave + paño apenas húmedo con agua"
+          ],
+          [
+            "Mensual",
+            "Inspeccionar superficie de la almohadilla (surcos o costra de polvo)",
+            "Sustituir cartucho 6/56 o E/2600 si hay costra endurecida"
+          ],
+          [
+            "Cada 6 meses",
+            "Limpiar ejes metálicos del mecanismo oscilante (sin tocar la goma)",
+            "Paño seco y 1 gota mínima de lubricante seco PTFE solo en guías"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-graves-en-mantenimiento-de-sellos",
+      "heading": "Tres errores frecuentes que arruinan un fechador profesional",
+      "level": 2,
+      "paragraphs": [
+        "En talleres y almacenes se suelen improvisar soluciones rápidas que acaban estropeando el sello de 50 euros:"
+      ],
+      "bullets": [
+        "Echar aceite multiusos (WD-40 o 3-en-1) en las ruedas de goma: los hidrocarburos hinchan el caucho de las bandas de fecha, lo ablandan y hacen que se partan en semanas.",
+        "Dejar el fechador bloqueado abajo toda la noche: si pulsas los seguros laterales y lo dejas comprimido, la goma aplasta el fieltro de la almohadilla y la marca queda hundida.",
+        "Reentintar una almohadilla llena de costra de polvo: si la esponja está sucia de cartón, añadir tinta encima solo crea barro; es obligatorio cambiar el cartucho completo."
+      ],
+      "callout": {
+        "label": "Truco para mesas con mucho polvo",
+        "text": "Coloca una pequeña caja plástica abierta boca arriba o un soporte de sobremesa junto al puesto de embalaje para apoyar el sello cuando no se usa, en lugar de dejarlo directamente sobre palés o cajas de cartón sucias."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué las letras del texto salen bien pero la fecha central sale borrosa o cortada?",
+      "answer": "Es el síntoma clásico de altura descompensada o suciedad en las bandas: o bien se ha acumulado polvo entre las ruedas de fecha impidiendo que bajen al nivel del caucho, o bien el fieltro central de la almohadilla se ha hundido más que los bordes. Limpia las bandas con un cepillo seco y cambia el cartucho."
+    },
+    {
+      "question": "¿Puedo usar tinta de secado rápido para cajas de cartón plastificadas en un Trodat 5460?",
+      "answer": "No directamente en el cartucho estándar. Las cajas de cartón normal (Kraft poroso) funcionan perfecto con la tinta estándar del 5460; si las cajas son plastificadas brillantes, necesitas un sello manual con tampón virgen y tinta Noris 191."
+    },
+    {
+      "question": "¿Cuánto dura el calendario de años en un fechador Trodat Professional o Colop Expert?",
+      "answer": "Las bandas de años suelen cubrir entre 10 y 12 años consecutivos desde el año de fabricación. Si cuidas el armazón metálico, lo normal es agotar los 12 años del calendario."
+    },
+    {
+      "question": "¿Cómo limpio la tinta seca de las ruedas numéricas sin desmontar el sello?",
+      "answer": "Bloquea el sello en posición intermedia (como cuando vas a sacar la almohadilla), saca el cartucho de tinta para no mancharte y pasa un cepillo de dientes suave ligeramente humedecido en agua tibia girando cada rueda poco a poco."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-fechadores-automaticos",
+    "mejores-numeradores-automaticos-metalicos",
+    "reiner-b6k-numerador-analisis",
+    "trodat-printy-4810-analisis"
+  ]
+}

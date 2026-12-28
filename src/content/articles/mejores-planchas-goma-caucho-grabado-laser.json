@@ -1,0 +1,238 @@
+{
+  "id": 155,
+  "slug": "mejores-planchas-goma-caucho-grabado-laser",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "maquinas-y-fabricacion-de-sellos",
+  "title": "Mejores Planchas de Goma / Caucho A4 (2,3 mm) sin Olor para Láser",
+  "metaDescription": "Comparamos goma natural gris inodora frente a goma roja y caucho ecológico para grabadoras CO2 y diodo: limpieza de polvo y absorción de tinta.",
+  "primaryKeyword": "planchas goma caucho para laser",
+  "secondaryKeywords": [
+    "caucho para hacer sellos laser",
+    "goma gris 2.3mm a4",
+    "insumos fabricar sellos"
+  ],
+  "searchIntentSummary": "Guía comercial de consumibles de caucho láser.",
+  "amazonBrandsModels": [
+    "Planchas Goma Laser A4 Sin Olor",
+    "Goma Roja Grabado Laser 2.3mm",
+    "Cinta Doble Cara Espuma Sellos"
+  ],
+  "stampSpecBadge": {
+    "category": "Insumos para Grabado Láser de Sellos",
+    "impressionSize": "Formato A4 (297 × 210 mm) · Espesor estándar 2,3 mm",
+    "replacementPad": "Cinta adhesiva doble cara con espuma de 2 mm (para madera) o fina (para automático)",
+    "idealSurface": "Grabadoras láser CO2 (K40, xTool P2) y láser diodo azul de ≥10W",
+    "keyAlert": "No grabes nunca PVC ni vinilo con láser: liberan gas cloro altamente tóxico y corrosivo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "8 min de lectura",
+  "wordCount": 1614,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores planchas de caucho para fabricar sellos con láser tienen formato A4, un espesor calibrado de 2,3 mm y formulación inodora libre de halógenos. La goma gris natural sin olor ofrece la mejor relación entre detalle fino, absorción de tinta y baja emisión de humo en talleres domésticos; la goma roja vulcanizada destaca en resistencia química frente a tintas solventes.",
+  "comparisonTable": {
+    "caption": "Comparativa de planchas de goma A4 (2,3 mm) y adhesivo para montaje de sellos",
+    "headers": [
+      "Material / Producto",
+      "Espesor",
+      "Olor al grabar",
+      "Compatibilidad láser",
+      "Resistencia a tinta solvente"
+    ],
+    "rows": [
+      [
+        "Goma Gris Natural Sin Olor A4",
+        "2,3 mm",
+        "Muy bajo (inodora)",
+        "CO2 y diodo ≥10W",
+        "Alta (base agua y aceite)"
+      ],
+      [
+        "Goma Roja Vulcanizada A4",
+        "2,3 mm",
+        "Medio (caucho clásico)",
+        "CO2 (mejor) y diodo ≥20W",
+        "Máxima (ideal para StazOn)"
+      ],
+      [
+        "Caucho Azul / Naranja Ecológico",
+        "2,3 mm",
+        "Bajo",
+        "CO2 y diodo ≥10W",
+        "Media-Alta"
+      ],
+      [
+        "Cinta Doble Cara Espuma 2 mm",
+        "2,0 mm",
+        "No se graba",
+        "Montaje manual en madera",
+        "Adhesivo acrílico estable"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Planchas de Goma Láser A4 Gris Sin Olor (2,3 mm)",
+      "badge": "Favorita para taller doméstico",
+      "bestFor": "Sellos automáticos (Trodat/Colop) y sellos de madera con detalle fino",
+      "category": "Plancha de caucho natural inodoro",
+      "impressionSize": "297 × 210 mm × 2,3 mm (rinde ~25–30 sellos estándar)",
+      "inkOrMaterial": "Caucho natural formulado sin azufre libre ni olor fuerte",
+      "priceRange": "12 € – 19 € (pack de 2 a 4 hojas)",
+      "keySpecs": [
+        "Grosor exacto de 2,3 mm compatible con carcasas Trodat Printy, Colop Printer y Shiny",
+        "Baja generación de ceniza fina que se limpia fácilmente bajo el grifo",
+        "Dureza Shore A ~55–60: equilibrio ideal entre rigidez de letras y transferencia",
+        "Grabado limpio tanto en láser CO2 de 40W como en diodo de 10W–20W"
+      ],
+      "pros": [
+        "Reduce drásticamente el olor a neumático quemado en comparación con la goma roja",
+        "Retiene muy bien tintas base agua sin formar gotas en la superficie",
+        "Permite grabar textos de hasta 5–6 puntos con paredes cónicas (ramp)"
+      ],
+      "cons": [
+        "El polvo gris tras el grabado sigue requiriendo cepillado y lavado con agua",
+        "Ligeramente menos elástica que el caucho rojo en tiradas industriales de 50.000 golpes"
+      ],
+      "analysis": "La goma gris sin olor de 2,3 mm es el estándar actual para quienes fabrican sellos en un estudio pequeño o con grabadoras de escritorio tipo OMTech K40, xTool S1 o LaserPecker. Su espesor de 2,3 mm no es casual: es la medida exacta que exigen los sellos automáticos comerciales para que la placa de texto cierre a ras de la base sin aplastar el mecanismo. Frente al caucho tradicional rico en azufre, esta variante inodora reduce la irritación nasal y deja una ceniza blanquecina fácil de retirar con un cepillo de dientes viejo y jabón neutro.",
+      "queryES": "plancha goma laser A4 2.3mm sin olor sellos",
+      "queryUS": "odorless laser engraving rubber sheet A4 2.3mm"
+    },
+    {
+      "name": "Planchas de Goma Roja Vulcanizada para Grabado Láser (2,3 mm)",
+      "badge": "Máxima durabilidad y StazOn",
+      "bestFor": "Sellos industriales, uso con tintas solventes (Noris 191 / StazOn) y CO2",
+      "category": "Plancha de caucho rojo clásico",
+      "impressionSize": "297 × 210 mm × 2,3 mm",
+      "inkOrMaterial": "Caucho vulcanizado de alta densidad",
+      "priceRange": "14 € – 22 €",
+      "keySpecs": [
+        "Excelente resistencia química frente a tintas base alcohol y disolventes",
+        "Dureza Shore A ~60 ideal para logotipos de trazo fino y fechas",
+        "Color rojo tradicional muy valorado por clientes de papelería artesanal",
+        "Corte limpio con láser CO2 (en diodo azul requiere pasadas más lentas)"
+      ],
+      "pros": [
+        "No se hincha ni se degrada con tintas rápidas de secado industrial",
+        "Vida útil altísima en sellos de oficina de uso continuo"
+      ],
+      "cons": [
+        "Genera un olor intenso y bastante humo denso al grabar (exige buen extractor)",
+        "Los láseres de diodo de baja potencia (5W) sufren para cortar el color rojo"
+      ],
+      "analysis": "La goma roja vulcanizada sigue siendo la preferida en imprentas y talleres con extracción potente al exterior. Su densidad química soporta mejor que ninguna otra el contacto diario con tintas solventes agresivas como Noris 191 o Tsukineko StazOn sin ablandarse ni perder nitidez en los bordes. Eso sí, ten en cuenta la física del láser: si trabajas con un láser de diodo azul (450 nm) de menos de 10W, el pigmento rojo refleja parte del haz y te obligará a bajar la velocidad; en cambio, con cualquier tubo CO2 de 40W–60W se graba y corta de una sola pasada.",
+      "queryES": "goma roja grabado laser sellos 2.3mm",
+      "queryUS": "red rubber laser engraving stamp sheet 2.3mm"
+    },
+    {
+      "name": "Cinta Adhesiva Doble Cara con Espuma para Montaje de Sellos",
+      "badge": "Accesorio obligatorio",
+      "bestFor": "Pegar placas de goma grabadas sobre mangos de madera o bloques",
+      "category": "Adhesivo de montaje",
+      "impressionSize": "Rollos o láminas A4 de 1,5 mm a 2 mm de espesor",
+      "inkOrMaterial": "Espuma EVA de celda cerrada con adhesivo acrílico",
+      "priceRange": "8 € – 15 €",
+      "keySpecs": [
+        "Espesor amortiguador de 2 mm para compensar la rigidez de la madera",
+        "Adhesivo acrílico de alta cohesión resistente al paso del tiempo",
+        "Fácil de cortar con tijeras, cúter o el mismo láser (en modo baja potencia)",
+        "Disponible también en versión ultrafina (0,2 mm) para carcasas automáticas"
+      ],
+      "pros": [
+        "Mejora radicalmente la calidad de estampación en sellos manuales de madera",
+        "Evita que la placa de goma se despegue por la humedad de la tinta"
+      ],
+      "cons": [
+        "No confundir con espuma gruesa para madera si vas a montarla en un sello automático (no cabría)"
+      ],
+      "analysis": "Cometer el error de pegar el caucho directamente a la madera con pegamento instantáneo arruina la estampación y dificulta futuros cambios de placa. Para sellos manuales de madera necesitas cinta doble cara con espuma de 2 mm (como la Cushion Mount), mientras que para pegar el caucho en el plato de plástico de un Trodat Printy o Colop Printer debes usar cinta doble cara fina sin espuma (de 0,15 a 0,3 mm), ya que el sello automático ya incluye su propia holgura mecánica.",
+      "queryES": "cinta doble cara espuma montaje sellos caucho",
+      "queryUS": "ezmount static cling foam stamp mounting"
+    }
+  ],
+  "sections": [
+    {
+      "id": "goma-gris-vs-goma-roja-laser",
+      "heading": "Goma gris sin olor vs. goma roja: cuál elegir según tu grabadora",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambas planchas miden 2,3 mm y sirven para hacer sellos profesionales, su comportamiento bajo el haz láser y su nivel de olor son muy distintos. La goma gris inodora está formulada específicamente para reducir los compuestos sulfurados que producen ese olor acre característico al vaporizar caucho.",
+        "Además, si trabajas con una grabadora láser de diodo azul (10W o 20W), la goma gris mate absorbe mucha más energía lumínica que la goma roja o azul brillante, permitiéndote grabar a mayor velocidad y con menos pasadas."
+      ]
+    },
+    {
+      "id": "parametros-grabado-y-efecto-ramp",
+      "heading": "Qué es el efecto rampa (Ramp) y por qué evita sellos blandos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando grabas letras finas o líneas delgadas con un corte láser totalmente vertical a 90 grados, los caracteres quedan como pilares estrechos que se doblan hacia un lado al presionar el sello contra el papel. El resultado son letras borrosas y dobles.",
+        "Los programas de grabado como LightBurn incluyen la función «Ramp» (rampa o biselado). Esta función reduce progresivamente la potencia del láser en los últimos milímetros alrededor de cada letra, creando una base ancha en forma de pirámide que sostiene la cresta de la letra firme durante miles de impresiones."
+      ],
+      "callout": {
+        "label": "Configuración clave en LightBurn",
+        "text": "Activa siempre el modo «Ramp» con una longitud de 0,4 a 0,8 mm y recuerda activar el modo «Mirror / Espejo» horizontal antes de enviar el diseño al láser, o tu sello estampará los textos al revés."
+      }
+    },
+    {
+      "id": "limpieza-ceniza-post-grabado",
+      "heading": "Cómo limpiar el polvo de goma tras el grabado láser sin dañar el relieve",
+      "level": 2,
+      "paragraphs": [
+        "Al sacar la plancha de la grabadora, verás que los huecos están llenos de hollín o polvo blanco fino. Si estampas directamente así, el polvo obstruirá el tampón de tinta desde el primer uso.",
+        "Lleva la plancha recortada al fregadero, mójala con agua templada y dos gotas de lavavajillas, y frota en círculos suaves con un cepillo de cerdas blandas (un cepillo dental suave funciona perfecto). Enjuaga bien y seca con aire o papel sin pelusa antes de adherirla al sello."
+      ],
+      "bullets": [
+        "Graba primero el diseño en modo relleno (Fill) y corta el contorno exterior en modo línea (Line) al final para que la pieza no se mueva.",
+        "Asegura una extracción de humos real hacia el exterior o mediante filtro de carbón activo.",
+        "Comprueba la profundidad de grabado: debe alcanzar entre 0,9 mm y 1,2 mm para que el fondo no manche el papel."
+      ]
+    },
+    {
+      "id": "como-saber-si-sirve-para-sello-automatico",
+      "heading": "Compatibilidad de las planchas de 2,3 mm con Trodat, Colop y Shiny",
+      "level": 2,
+      "paragraphs": [
+        "Todas las marcas líderes de sellos automáticos (Trodat Printy, Trodat Professional, Colop Printer y Shiny) calibran sus carcasas para placas de caucho de 2,3 mm montadas con cinta doble cara fina (sin espuma). Si compras planchas de 3 mm o pegas espuma de 2 mm dentro de un sello automático, la goma quedará demasiado apretada contra la almohadilla y no girará bien.",
+        "Para sellos manuales con mango de madera, en cambio, esa misma plancha de 2,3 mm combinada con espuma adhesiva de 2 mm es la fórmula ideal para obtener impresiones limpias."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Recomendación de compra según tu taller",
+    "paragraphs": [
+      "Si estás empezando o trabajas en un estudio compartido o doméstico, elige planchas de goma gris A4 de 2,3 mm sin olor: se graban rápido tanto en láser CO2 como en diodo de 10W–20W y minimizan las molestias por humo.",
+      "Reserva la goma roja vulcanizada para talleres industriales con extracción potente o para pedidos específicos de clientes que vayan a estampar sobre plástico, vidrio o metal con tintas solventes agresivas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo grabar sellos con un láser de diodo de 5W sobre goma de 2,3 mm?",
+      "answer": "Es posible sobre goma gris oscura, pero el grabado será lento y necesitarás varias pasadas para profundizar 1 mm y cortar el contorno. A partir de 10W–20W de diodo o con cualquier láser CO2 de 40W el proceso es mucho más rápido y limpio."
+    },
+    {
+      "question": "¿Cuántos sellos salen de una hoja A4 de caucho?",
+      "answer": "Depende del tamaño de cada diseño, pero en una plancha A4 (297 × 210 mm) caben aproximadamente entre 24 y 30 placas estándar de 47 × 18 mm (formato Trodat 4912 / Colop 30)."
+    },
+    {
+      "question": "¿Es seguro grabar goma EVA o silicona transparente con láser para hacer sellos?",
+      "answer": "La goma EVA se puede cortar con láser, pero es demasiado blanda y porosa para letras pequeñas y se deforma rápido. La silicona no se graba bien con láser CO2 porque se derrite o cristaliza. Usa siempre caucho natural específico para grabado láser."
+    },
+    {
+      "question": "¿Cómo evito que la tinta quede resbalando en la goma recién grabada?",
+      "answer": "Lava bien la goma con agua y jabón desengrasante tras el grabado para quitar el polvo microscópico y los residuos oleosos del láser; después sécala y pásale una lija muy fina (grano 800) si fuera necesario."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-carvado-sellos-gubias-goma",
+    "silhouette-mint-maquina-sellos-analisis",
+    "como-empezar-carvar-sellos-goma-paso-a-paso",
+    "como-transferir-dibujo-espejo-goma-carvar"
+  ]
+}

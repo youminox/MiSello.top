@@ -1,0 +1,180 @@
+{
+  "id": 148,
+  "slug": "como-afilar-mantener-gubias-carvado-sellos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maquinas-y-fabricacion-de-sellos",
+  "title": "Cómo Afilar y Cuidar tus Gubias de Carvado (Piedra y Asentador de Cuero)",
+  "metaDescription": "Cómo mantener el filo espejo en gubias en V y en U Mikisyo o Flexcut usando pasta de pulir verde y madera con ranura para evitar tirones en la goma.",
+  "primaryKeyword": "como afilar gubias para carvar sellos",
+  "secondaryKeywords": [
+    "gubia no corta bien goma",
+    "asentador cuero gubias",
+    "mantenimiento herramientas tallado"
+  ],
+  "searchIntentSummary": "Tutorial de mantenimiento de herramientas de carvado.",
+  "amazonBrandsModels": [
+    "Mikisyo Power Grip Gubias",
+    "Speedball Lino Cutter Set"
+  ],
+  "stampSpecBadge": {
+    "category": "Mantenimiento de Gubias de Carvado",
+    "impressionSize": "Gubias en V y en U de 1 mm a 6 mm (Mikisyo, Flexcut, Pfeil)",
+    "replacementPad": "Asentador de cuero con ranura + pasta de pulir verde (óxido de cromo)",
+    "idealSurface": "Acero laminado japonés y acero al carbono de alta dureza",
+    "keyAlert": "La goma de borrar y el linóleo son muy abrasivos; asienta tus gubias en cuero cada 3 o 4 sellos para NO tener que usar piedra de afilar agresiva"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "5 min de lectura",
+  "wordCount": 1012,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para mantener tus gubias de carvado con filo espejo y evitar tirones en la goma, pasa el filo por un asentador de cuero con ranura impregnado en pasta de pulir verde (óxido de cromo) cada 3 o 4 sellos, siempre arrastrando hacia atrás (nunca empujando contra el cuero). Reserva las piedras de agua finas (grano 1000–4000) únicamente para cuando una punta se melle por caída.",
+  "products": [
+    {
+      "name": "Mikisyo Power Grip Juego de 5 Gubias Japonesas",
+      "badge": "Acero fácil de asentar",
+      "bestFor": "Carvar sellos detallados con filo que recupera el corte espejo en segundos sobre cuero",
+      "category": "Set de gubias de acero laminado",
+      "impressionSize": "Perfiles V fina, U pequeña, U ancha, plana y oblicua",
+      "inkOrMaterial": "Acero japonés de dos capas con mango ergonómico",
+      "priceRange": "34 € – 46 €",
+      "keySpecs": [
+        "Acero al carbono templado que alcanza un filo quirúrgico con poco esfuerzo",
+        "Incluye gubia triangular en V de 1,5 mm clave para letras y contornos",
+        "Fácil de reavivar con asentador de cuero y pasta verde"
+      ],
+      "pros": [
+        "No se desgarran las esquinas finas de la goma al cortar",
+        "Mango ligero cómodo para sesiones largas"
+      ],
+      "cons": [
+        "El acero al carbono puede oxidarse si se guarda en ambiente muy húmedo sin aceite"
+      ],
+      "analysis": "Las Mikisyo Power Grip son un estándar entre carvadores de sellos precisamente por la calidad de su acero laminado: mantienen el filo durante muchos bloques de goma y, en cuanto notas la mínima resistencia al empujar, cuatro pasadas por un asentador de cuero con pasta verde las dejan cortando como recién salidas de caja.",
+      "queryES": "Mikisyo Power Grip gubias carvado",
+      "queryUS": "Mikisyo Power Grip carving tools"
+    },
+    {
+      "name": "Asentador de Cuero para Gubias (SlipStrop) con Pasta Verde",
+      "badge": "Mantenimiento sin desgaste",
+      "bestFor": "Pulir el interior y exterior de gubias en V y en U sin redondear el bisel",
+      "category": "Asentador perfilado para tallado",
+      "impressionSize": "Bloque de madera + cuero liso + perfiles moldeados en V y U",
+      "inkOrMaterial": "Cuero natural curtido + compuesto de óxido de cromo verde",
+      "priceRange": "16 € – 24 €",
+      "keySpecs": [
+        "Incluye canales perfilados para asentar el interior de las gubias en V y en U",
+        "Barra de pasta abrasiva fina (óxido de cromo ~0,5 micras) incluida",
+        "Elimina la rebaba microscópica sin comer metal innecesariamente"
+      ],
+      "pros": [
+        "Mucho más rápido y seguro que intentar afilar una V de 1 mm sobre piedra plana",
+        "Evita tener que comprar gubias nuevas cada pocos meses"
+      ],
+      "cons": [
+        "No repara una punta partida o mellada por caída al suelo (eso requiere piedra)"
+      ],
+      "analysis": "Intentar afilar una gubia en V de 1,5 mm sobre una piedra plana convencional suele acabar mal para un principiante: es facilísimo redondear las alas o abrir la punta. Un asentador perfilado tipo SlipStrop con canales específicos y pasta verde resuelve el 95 % del mantenimiento diario en 30 segundos.",
+      "queryES": "asentador cuero gubias pasta verde tallado",
+      "queryUS": "Flexcut SlipStrop carving tool strop"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-pierden-filo-las-gubias-con-goma",
+      "heading": "Por qué la goma blanda también desafila las gubias (y cuándo actuar)",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente cree que tallar goma de borrar o planchas Speedy-Carve no desafila el acero porque es un material blando. En realidad, las gomas sintéticas y el linóleo contienen cargas minerales finas (sílice, carbonato cálcico o aceite de linaza curado) que actúan como una lija microscópica sobre el filo de la gubia.",
+        "Sabrás que tu gubia pide mantenimiento en cuanto notes que la goma se 'desgarra' en pelotitas blancas en vez de salir en una tira continua y brillante, o cuando tengas que hacer fuerza extra con el hombro para avanzar en una curva cerrada."
+      ]
+    },
+    {
+      "id": "como-usar-asentador-cuero-y-pasta-verde",
+      "heading": "Cómo asentar gubias en V y en U paso a paso con pasta verde",
+      "level": 2,
+      "paragraphs": [
+        "El asentado (stropping) no rebaja acero: simplemente alinea y pule a espejo el filo microscópico. Sigue esta técnica segura:"
+      ],
+      "bullets": [
+        "1. Frota ligeramente la barra de pasta verde sobre la superficie del cuero (no hace falta cubrirla en exceso; una capa fina verde mate basta).",
+        "2. Apoya el bisel exterior de la gubia plano sobre el cuero y ARRASTRA la herramienta hacia atrás (en dirección contraria al filo) unas 8 a 10 veces.",
+        "3. En gubias en V, asienta primero un lado exterior, luego el otro lado exterior con el mismo ángulo, y pasa suavemente el canto afilado por la arista del cuero para quitar la rebaba interior.",
+        "4. En gubias en U, gira la muñeca suavemente mientras arrastras hacia atrás para recorrer todo el arco semicircular del bisel."
+      ],
+      "callout": {
+        "label": "Nunca empujes hacia adelante",
+        "text": "Al asentar sobre cuero, arrastra SIEMPRE la gubia hacia atrás (con el filo mirando detrás del movimiento). Si empujas hacia adelante clavarás la punta en el cuero y arruinarás tanto el asentador como el filo."
+      }
+    },
+    {
+      "id": "tabla-mantenimiento-segun-estado-filo",
+      "heading": "Asentador de cuero vs. piedra de afilar: qué necesita tu herramienta",
+      "level": 2,
+      "paragraphs": [
+        "Usar una piedra de afilar de grano grueso cuando solo hace falta asentar acorta la vida útil de la gubia sin necesidad."
+      ],
+      "table": {
+        "caption": "Guía de mantenimiento según el estado de la gubia",
+        "headers": [
+          "Estado del filo",
+          "Herramienta indicada",
+          "Frecuencia recomendada"
+        ],
+        "rows": [
+          [
+            "Corta bien pero deja pelusa o tirones leves en goma",
+            "Asentador de cuero + pasta verde",
+            "Cada 3–4 sellos carvados"
+          ],
+          [
+            "Ha perdido mordiente tras meses sin asentar",
+            "Piedra fina de agua (grano 3000–6000) + cuero",
+            "Cada 6–12 meses según uso"
+          ],
+          [
+            "Punta mellada o rota por caída al suelo",
+            "Piedra media (grano 1000) + fina + cuero",
+            "Solo reparación puntual"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "almacenamiento-y-proteccion-contra-oxido",
+      "heading": "Cómo guardar tus gubias para que no se despuntan ni oxiden",
+      "level": 2,
+      "paragraphs": [
+        "El 80 % de las mellas en gubias de precisión no ocurren tallando goma, sino dentro del estuche cuando chocan unas puntas de acero contra otras. Guarda siempre tus gubias en un rollo de lona con bolsillos individuales o pon un trozo de tubo de silicona o corcho en cada punta.",
+        "Si vives en una zona costera o muy húmeda, pasa una gota mínima de aceite de camelia o aceite mineral por la hoja metálica antes de guardarlas durante semanas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer un asentador casero en lugar de comprar uno?",
+      "answer": "Sí. Puedes pegar una tira de cuero natural curtido vegetal (con el lado liso o el lado aterciopelado hacia arriba) sobre un listón plano de madera y frotar pasta de pulir verde. Para el interior de las U pequeñas, puedes usar un palito redondo de madera envuelto en cuero fino."
+    },
+    {
+      "question": "¿Qué es la pasta verde que se usa en los asentadores?",
+      "answer": "Es óxido de cromo en cera, un abrasivo ultrafino (alrededor de 0,5 micras) diseñado para pulir acero a nivel microscópico sin desgastar el ángulo del bisel."
+    },
+    {
+      "question": "¿Con qué frecuencia debo usar piedra de afilar?",
+      "answer": "Si asientas en cuero cada pocas sesiones de carvado, pueden pasar más de un año o dos sin que necesites tocar una piedra de afilar con tus gubias de sellos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-carvado-sellos-gubias-goma",
+    "silhouette-mint-maquina-sellos-analisis",
+    "mejores-maquinas-hacer-sellos-caucho-negocio",
+    "omtech-k40-plus-laser-co2-sellos-analisis"
+  ]
+}

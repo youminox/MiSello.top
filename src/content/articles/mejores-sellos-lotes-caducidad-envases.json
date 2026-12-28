@@ -1,0 +1,278 @@
+{
+  "id": 237,
+  "slug": "mejores-sellos-lotes-caducidad-envases",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "fechadores-y-numeradores",
+  "title": "Mejores Sellos de Lote y Caducidad para Alimentos, Cosmética y Envases",
+  "metaDescription": "Combinaciones reales de sellos de bandas alfanuméricas + tinta de secado rápido Noris/StazOn para estampar LOTE y CAD en envases y bolsas.",
+  "primaryKeyword": "sellos para fechas de caducidad y lotes",
+  "secondaryKeywords": [
+    "sello lote y vencimiento",
+    "marcar fecha caducidad bolsas",
+    "sello alfanumerico"
+  ],
+  "searchIntentSummary": "Guía comercial de sellos de trazabilidad, lote y caducidad.",
+  "amazonBrandsModels": [
+    "Trodat 1020",
+    "Trodat Printy 4846",
+    "Shiny N-28",
+    "Noris Color 191",
+    "Tsukineko StazOn"
+  ],
+  "stampSpecBadge": {
+    "category": "Codificación de Lotes y Caducidad",
+    "impressionSize": "Bandas de 3 a 5 mm de altura (hasta 6–10 dígitos/letras)",
+    "replacementPad": "Tampón virgen hermético (Trodat 9051/9052) + tinta rápida Noris 191 o StazOn",
+    "idealSurface": "Bolsas Kraft, etiquetas adhesivas, envases plásticos PET/PP, tarros de vidrio y latas",
+    "keyAlert": "Los fechadores automáticos estándar no secan sobre plástico o etiquetas brillantes: necesitas sello manual + tinta solvente"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "8 min de lectura",
+  "wordCount": 1679,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para estampar números de lote y fechas de caducidad sobre envases, bolsas laminadas o frascos, no uses un fechador automático de oficina con tinta base agua porque se borrará al roce. La combinación ganadora es un sello manual de bandas giratorias (como el fechador Trodat 1020 o el numerador manual Shiny N-28 / Trodat Printy 4846 si marcas papel) emparejado con un tampón hermético cargado con tinta solvente de secado rápido Noris Color 191 o Tsukineko StazOn.",
+  "comparisonTable": {
+    "caption": "Combinaciones de sellos y tintas para marcado de lotes y caducidad",
+    "headers": [
+      "Producto",
+      "Función",
+      "Superficies válidas",
+      "Requiere tinta especial"
+    ],
+    "rows": [
+      [
+        "Trodat 1020 (Fechador Manual)",
+        "Estampar fechas DD MMM AAAA",
+        "Plástico, vidrio, metal, bolsas (según tampón)",
+        "Sí, tampón externo con Noris 191 o StazOn"
+      ],
+      [
+        "Trodat Printy 4846 (Numerador Automático 6 bandas)",
+        "Códigos numéricos de lote de 6 dígitos",
+        "Etiquetas de papel mate, cajas Kraft y albaranes",
+        "No (usa cartucho interno 6/4911 base agua)"
+      ],
+      [
+        "Shiny N-28 / Sello Manual de Bandas",
+        "Lotes alfanuméricos o numéricos de 8 dígitos",
+        "Todo tipo de envases no porosos con tampón rápido",
+        "Sí, tampón externo con Noris 191 / StazOn"
+      ],
+      [
+        "Noris Color 191 (Tinta Secado Rápido)",
+        "Secado en 10–15 s en envases no porosos",
+        "PET, PP, HDPE, vidrio, aluminio y papel barnizado",
+        "N/A (es la tinta solvente)"
+      ],
+      [
+        "Tsukineko StazOn Jet Black",
+        "Tampón hermético preentintado rápido",
+        "Plástico, celofán, etiquetas brillantes y latas",
+        "N/A (incluye tampón hermético)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Trodat 1020 (Fechador Manual de Bandas — Altura 4 mm)",
+      "badge": "Estándar para envases",
+      "bestFor": "Obradores, cosmética artesanal, miel, café y queserías que fechan envases",
+      "category": "Fechador manual con tampón externo",
+      "impressionSize": "Fecha completa ~24 × 4 mm (DD MMM AAAA)",
+      "inkOrMaterial": "Armazón metálico/plástico con bandas de goma vulcanizada",
+      "priceRange": "9 € – 14 €",
+      "keySpecs": [
+        "Resiste tintas solventes rápidas (Noris 191 / StazOn) sin derretirse",
+        "Bandas de caucho natural que cubren 12 años de calendario",
+        "Mango ergonómico compacto para apoyar sobre bolsas o etiquetas"
+      ],
+      "pros": [
+        "Al no llevar almohadilla interna, puedes usar tintas industriales de secado rápido",
+        "Muy económico y prácticamente indestructible en entornos de producción"
+      ],
+      "cons": [
+        "Necesitas comprar aparte el tampón (o StazOn) y reentintar cada pocos sellos",
+        "Solo imprime la fecha (sin la palabra 'CAD:' delante, salvo que vaya impresa en la etiqueta)"
+      ],
+      "analysis": "El Trodat 1020 es la pieza más infravalorada y práctica en pequeños obradores de alimentación y cosmética natural. Al ser un sello manual de bandas de caucho sin cartucho interno, puedes mojarlo en un tampón cargado con tinta solvente Noris 191 o StazOn y sellar directamente sobre bolsas de celofán, etiquetas barnizadas o tapas metálicas. Su altura de letra de 4 mm ofrece una lectura clara y legal en cualquier envase.",
+      "queryES": "Trodat 1020 fechador manual",
+      "queryUS": "Trodat 1020 manual date stamp"
+    },
+    {
+      "name": "Trodat Printy 4846 (Numerador Automático de 6 Bandas Manuales)",
+      "badge": "Mejor para lotes en papel",
+      "bestFor": "Etiquetas de papel mate, cajas de cartón Kraft y bolsas de papel sin barniz",
+      "category": "Numerador automático de bandas giratorias",
+      "impressionSize": "6 dígitos de 4 mm de altura (~22 × 4 mm)",
+      "inkOrMaterial": "Carcasa Printy con almohadilla interna 6/4911",
+      "priceRange": "15 € – 22 €",
+      "keySpecs": [
+        "6 ruedas giratorias independientes (0–9 y símbolos / -)",
+        "Ideal para códigos de lote tipo '260327' o referencias de producción",
+        "Almohadilla integrada 6/4911 para hasta 4.000 marcas sobre papel poroso"
+      ],
+      "pros": [
+        "Rapidísimo: no necesitas tampón externo ni mancharte al trabajar sobre papel",
+        "Permite fijar cualquier combinación de 6 cifras en segundos"
+      ],
+      "cons": [
+        "Solo sirve para superficies porosas (papel mate, cartón sin plastificar)",
+        "No admite tintas solventes rápidas en su cartucho interno"
+      ],
+      "analysis": "Si tu sistema de trazabilidad imprime la etiqueta en papel mate (o sellas directamente sobre cajas de cartón Kraft), el Trodat Printy 4846 te ahorra usar un tampón externo. Giras las seis ruedecillas para formar tu código de lote (por ejemplo, 270326) y estampas de forma automática cientos de etiquetas seguidas con una sola mano.",
+      "queryES": "Trodat Printy 4846 numerador",
+      "queryUS": "Trodat Printy 4846 numbering stamp"
+    },
+    {
+      "name": "Shiny N-28 (Numerador Manual de 8 Bandas)",
+      "badge": "Lotes largos en envases",
+      "bestFor": "Códigos de lote + fecha numérica (ej. 26032027) sobre plástico o etiquetas",
+      "category": "Numerador manual de 8 dígitos",
+      "impressionSize": "8 dígitos de 4 mm (~30 × 4 mm)",
+      "inkOrMaterial": "Cuerpo metálico resistente a disolventes con bandas de goma",
+      "priceRange": "14 € – 20 €",
+      "keySpecs": [
+        "8 bandas numéricas para codificar fecha completa sin guiones o lote largo",
+        "Compatible con tintas de secado rápido Noris 191 y StazOn",
+        "Estructura metálica sólida pensada para uso diario en taller"
+      ],
+      "pros": [
+        "Admite códigos mucho más completos que un 6 dígitos",
+        "Compatible con tampones de tinta indeleble para plásticos"
+      ],
+      "cons": [
+        "Requiere tampón externo aparte",
+        "En envases curvos pequeños (botes de 30 ml) conviene aplicar en la base plana"
+      ],
+      "analysis": "Cuando necesitas marcar una fecha numérica de 8 cifras (27032027) o un código de trazabilidad largo sobre bolsas de polipropileno, el Shiny N-28 ofrece la longitud y resistencia química necesarias. Al combinarse con un tampón externo de tinta rápida, permite codificar tarros y bolsas sin invertir en costosas impresoras inkjet industriales.",
+      "queryES": "Shiny N-28 numerador manual",
+      "queryUS": "Shiny N-28 8 digit manual number stamp"
+    },
+    {
+      "name": "Noris Color 191 (Tinta Industrial de Secado Rápido 50 ml)",
+      "badge": "Tinta técnica para envases",
+      "bestFor": "Sellar plástico PET/PP, vidrio, hojalata y bolsas de café laminadas",
+      "category": "Tinta solvente de secado rápido",
+      "impressionSize": "Botella de 50 ml (para tampón virgen Trodat 9051/9052)",
+      "inkOrMaterial": "Base alcohol/solvente de secado en 10–15 segundos",
+      "priceRange": "11 € – 16 €",
+      "keySpecs": [
+        "Secado en 10–15 segundos sobre plásticos y metales sin dejar residuo húmedo",
+        "Resistente al roce y a la humedad refrigerada tras secar",
+        "Disponible en negro, azul, rojo y blanco opaco (serie pigmentada)"
+      ],
+      "pros": [
+        "Mucho más económica por mililitro que comprar tampones pequeños cada mes",
+        "Adherencia fiable sobre etiquetas térmicas, barnizadas y tapas metálicas"
+      ],
+      "cons": [
+        "Requiere un tampón virgen con tapa hermética (se evapora si queda abierto)",
+        "No debe usarse en contacto directo con el alimento (solo exterior del envase)"
+      ],
+      "analysis": "Noris Color 191 es el estándar industrial en pequeños talleres de alimentación y cosmética. A diferencia de las tintas de oficina, su base solvente se evapora en cuestión de segundos sobre plásticos no porosos como el polipropileno de las bolsas de frutos secos o el aluminio de las latas. Recuerda verter poca cantidad cada vez en un tampón virgen de fieltro y mantenerlo cerrado entre tandas.",
+      "queryES": "Noris Color 191 tinta secado rapido",
+      "queryUS": "Noris 191 quick drying stamp ink"
+    },
+    {
+      "name": "Tsukineko StazOn Jet Black (Tampón Hermético Lista para Usar)",
+      "badge": "Solución lista sin mezclas",
+      "bestFor": "Tiradas pequeñas y medianas sobre celofán, tarros y etiquetas brillantes",
+      "category": "Tampón de tinta solvente preentintado",
+      "impressionSize": "Almohadilla de 76 × 47 mm",
+      "inkOrMaterial": "Fieltro firme con tinta solvente permanente + tapa interior protectora",
+      "priceRange": "9 € – 13 €",
+      "keySpecs": [
+        "Lista para usar sin tener que comprar tampón virgen y botella por separado",
+        "Doble cierre con tapa interior transparente para frenar la evaporación",
+        "Secado rápido en 5 a 15 segundos sobre superficies no porosas"
+      ],
+      "pros": [
+        "Comodidad inmediata: abres, sellas 50 envases y cierras",
+        "Trazos negros muy definidos en sellos pequeños de 4 mm"
+      ],
+      "cons": [
+        "Menor capacidad total que un frasco Noris de 50 ml si sellas miles de envases al mes",
+        "Conviene limpiarla del sello tras la jornada si usas goma blanda"
+      ],
+      "analysis": "Si produces lotes artesanales de 50 a 200 unidades por semana y no quieres manipular botellas de tinta solvente, el tampón Tsukineko StazOn Jet Black es la alternativa más limpia. Su almohadilla firme evita que las ruedas de goma del Trodat 1020 o del Shiny N-28 se hundan en exceso, logrando números nítidos sobre etiquetas satinadas o bolsas de celofán.",
+      "queryES": "Tsukineko StazOn Jet Black tampon",
+      "queryUS": "Tsukineko StazOn Jet Black ink pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-sirve-sello-automatico-en-plastico",
+      "heading": "Por qué un fechador automático normal falla en envases y etiquetas",
+      "level": 2,
+      "paragraphs": [
+        "Muchos emprendedores compran un fechador automático clásico (como Trodat 4810) para poner la fecha de caducidad en bolsas de plástico o tarros con etiqueta brillante. Al primer roce del dedo, la fecha se convierte en un borrón ilegible.",
+        "El motivo es doble: los sellos automáticos llevan tinta base agua (diseñada para absorberse en papel poroso) y sus almohadillas internas no son herméticas al 100 %, por lo que si intentas echarles tinta solvente rápida, el disolvente se evapora en dos días y endurece la espuma. Para plástico, vidrio o etiquetas estucadas necesitas obligatoriamente un sello manual de bandas + tampón externo de tinta rápida."
+      ]
+    },
+    {
+      "id": "como-estampar-en-bolsas-y-envases-curvos",
+      "heading": "Técnica para sellar bolsas, tapas y frascos sin que patine el sello",
+      "level": 2,
+      "paragraphs": [
+        "Estampar tinta solvente sobre plástico liso tiene un truco mecánico: el plástico no frena la goma como el papel. Si apoyas el sello con un ligero movimiento lateral, los números saldrán dobles o corridos."
+      ],
+      "bullets": [
+        "Bolsas de celofán o aluminio: séllalas siempre en plano sobre la mesa ANTES de rellenarlas con el producto.",
+        "Tarros y botellas: si la etiqueta ya está pegada en el cuerpo curvo, apoya el sello haciendo un ligero movimiento de balanceo continuo en un solo sentido, o estampa mejor en la base plana o en la tapa superior.",
+        "Carga mínima de tinta: da dos toques suaves en el tampón StazOn o Noris; si sobrecargas las ruedas, la tinta resbalará sobre el plástico.",
+        "Deja secar 15 segundos sin tocar o apilar los envases recién marcados."
+      ],
+      "callout": {
+        "label": "Seguridad alimentaria",
+        "text": "Estampa siempre el lote y la fecha de caducidad en la cara exterior del envase o en la etiqueta adhesiva, nunca en zonas que puedan entrar en contacto directo con el alimento."
+      }
+    },
+    {
+      "id": "como-incluir-lote-y-cad-delante-de-la-fecha",
+      "heading": "Cómo añadir los prefijos LOTE: y CAD: de forma económica",
+      "level": 2,
+      "paragraphs": [
+        "Los sellos manuales económicos como el Trodat 1020 imprimen solo la fecha (por ejemplo, 27 MAR 2027), y los numeradores como el Shiny N-28 imprimen solo cifras. La forma más limpia y profesional de cumplir la normativa de etiquetado es dejar impresos los textos fijos 'LOTE:' y 'CONSUMIR PREFERENTEMENTE ANTES DEL:' en el diseño de tu etiqueta o bolsa, dejando un recuadro blanco en mate para estampar únicamente el número o la fecha variable."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué kit exacto comprar según tu tipo de envase",
+    "paragraphs": [
+      "Si tus etiquetas son de papel mate sin plastificar o sellas cajas de cartón Kraft: compra un Trodat Printy 4846 (para lotes numéricos) o un fechador Trodat 4810 (para fechas) y ahorra tiempo con tinta integrada.",
+      "Si sellas directamente sobre plástico, bolsas laminadas, vidrio o etiquetas brillantes: compra un sello manual Trodat 1020 (fecha) o Shiny N-28 (8 dígitos) junto a un tampón Tsukineko StazOn Jet Black (o un tampón virgen + botella Noris Color 191 si vas a marcar miles de unidades al mes)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La tinta Noris 191 aguanta dentro de la nevera o congelador?",
+      "answer": "Sí. Una vez transcurridos los 15–30 segundos de secado a temperatura ambiente, la tinta solvente Noris 191 resiste condensación fría y almacenamiento en refrigeración sin correrse."
+    },
+    {
+      "question": "¿Puedo usar tinta blanca para marcar lotes en bolsas negras o envases oscuros?",
+      "answer": "Sí, combinando el sello manual Trodat 1020 o Shiny N-28 con un kit de tinta blanca solvente como Tsukineko StazOn Opaque Cotton White o Noris Color 191 Blanco (requiere agitar bien la botella antes de cada recarga)."
+    },
+    {
+      "question": "¿Cuánto dura un tampón virgen cargado con Noris 191 antes de secarse?",
+      "answer": "Al ser una tinta de base alcohólica de secado rápido, el tampón se irá evaporando si no está bien cerrado. Conviene cargar poca tinta en una esquina del tampón para la tanda del día y cerrar la tapa hermética inmediatamente al terminar."
+    },
+    {
+      "question": "¿Se puede borrar la fecha estampada con StazOn o Noris 191 si me equivoco?",
+      "answer": "Sí, en superficies no porosas (plástico, vidrio, metal) puedes retirarla al instante pasando un paño con alcohol de 96° o limpiador StazOn Cleaner y volver a estampar encima."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-fechadores-automaticos",
+    "mejores-numeradores-automaticos-metalicos",
+    "reiner-b6k-numerador-analisis",
+    "como-configurar-saltos-repeticion-numerador-automatico"
+  ]
+}

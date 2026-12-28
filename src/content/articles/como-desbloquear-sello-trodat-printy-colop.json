@@ -1,0 +1,192 @@
+{
+  "id": 214,
+  "slug": "como-desbloquear-sello-trodat-printy-colop",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sellos-automaticos-oficina",
+  "title": "Cómo Bloquear y Desbloquear un Sello Trodat Printy, Colop y Shiny",
+  "metaDescription": "Guía visual paso a paso para usar los botones laterales de bloqueo sin romper el resorte al transportar tu sello o cambiar la almohadilla.",
+  "primaryKeyword": "como desbloquear sello trodat printy",
+  "secondaryKeywords": [
+    "sello trodat atascado",
+    "boton bloqueo colop printer",
+    "destrabar sello automatico"
+  ],
+  "searchIntentSummary": "Tutorial de solución de atascos y uso de pestañas de bloqueo.",
+  "amazonBrandsModels": [
+    "Trodat Printy 4911",
+    "Colop Printer 20"
+  ],
+  "stampSpecBadge": {
+    "category": "Mecanismo de Bloqueo y Desatasco",
+    "impressionSize": "Válido para Trodat Printy 4.0, Colop Printer y Shiny S-840",
+    "replacementPad": "Permite extraer 6/4911, 6/4912, E/20, E/30 o S-842-7",
+    "idealSurface": "Mesa firme plana para presionar y liberar pestañas sin forzar",
+    "keyAlert": "Nunca tires a la fuerza de los botones laterales hacia afuera: siempre presiona primero la carcasa hacia abajo para liberar la tensión"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1132,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para desbloquear un sello Trodat Printy, Colop Printer o Shiny sin romper el mecanismo, apoya el sello plano sobre la mesa, presiona la carcasa superior suavemente hacia abajo (unos 3 a 5 mm) y, mientras mantienes esa presión, desliza hacia arriba o hacia el centro los dos pestillos laterales; la carcasa subirá por sí sola gracias al muelle interno.",
+  "products": [
+    {
+      "name": "Trodat Printy 4911 (38 × 14 mm, Generación 4.0)",
+      "badge": "Botón trasero único",
+      "bestFor": "Uso diario en oficina con bloqueo rápido mediante pestillo central",
+      "category": "Sello automático de oficina",
+      "impressionSize": "38 × 14 mm (3–4 líneas)",
+      "inkOrMaterial": "Carcasa reciclada CO2 neutro + almohadilla 6/4911",
+      "priceRange": "13 € – 19 €",
+      "keySpecs": [
+        "En la versión Printy 4.0 el bloqueo se realiza con el deslizador lateral/trasero según tamaño",
+        "Dos posiciones de bloqueo: intermedia (cambio de almohadilla) y cerrada (transporte)",
+        "Ventana inferior transparente para alinear en formularios",
+        "Almohadilla 6/4911 con pestañas limpias"
+      ],
+      "pros": [
+        "Sistema de bloqueo muy intuitivo una vez conoces el truco de presionar antes",
+        "Mecanismo suave resistente a miles de ciclos"
+      ],
+      "cons": [
+        "Si intentas empujar el seguro sin bajar la carcasa, la pestaña puede saltarse"
+      ],
+      "analysis": "El Trodat Printy 4911 actual incorpora un sistema de bloqueo con dos muescas pensado tanto para cambiar la almohadilla 6/4911 sin mancharte como para compactar el sello en el maletín. Si llega bloqueado de fábrica o se traba tras un cambio de tinta, basta hundir ligeramente la tapa para liberar el diente del seguro.",
+      "queryES": "Trodat Printy 4911 sello automatico",
+      "queryUS": "Trodat Printy 4911 custom stamp"
+    },
+    {
+      "name": "Colop Printer 20 (38 × 14 mm)",
+      "badge": "Doble botón lateral",
+      "bestFor": "Quienes prefieren botones simétricos a izquierda y derecha",
+      "category": "Sello automático de oficina",
+      "impressionSize": "38 × 14 mm",
+      "inkOrMaterial": "ABS resistente + almohadilla E/20",
+      "priceRange": "13 € – 19 €",
+      "keySpecs": [
+        "Dos pestañas laterales simétricas con posición de bloqueo media y baja",
+        "Base estable con topes antideslizantes",
+        "Ventana superior amplia para etiqueta identificativa"
+      ],
+      "pros": [
+        "Bloqueo muy firme que no se suelta dentro de mochilas o carpetas",
+        "Fácil acceso al cartucho E/20 desde cualquier lado"
+      ],
+      "cons": [
+        "Requiere pulsar ambos lados simultáneamente al desbloquear"
+      ],
+      "analysis": "En el Colop Printer 20 los bloqueos van integrados en las dos guías laterales. Para desbloquearlo basta presionar la cabeza del sello unos milímetros hacia la mesa: las dos pestañas saltarán automáticamente hacia su posición abierta en cuanto las liberes con los dedos.",
+      "queryES": "Colop Printer 20 sello automatico",
+      "queryUS": "Colop Printer 20 custom stamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-fisica-presionar-antes-de-deslizar",
+      "heading": "La regla mecánica que evita romper el sello: presionar antes de deslizar",
+      "level": 2,
+      "paragraphs": [
+        "Todos los sellos autoentintables llevan en su interior un muelle helicoidal comprimido que empuja la carcasa hacia arriba. Cuando activas el bloqueo, un pequeño diente de plástico se engancha en una muesca bajo la fuerza directa de ese muelle.",
+        "Por eso, si intentas deslizar o tirar del botón de bloqueo mientras el sello está en reposo, estás luchando contra la fuerza total del resorte y puedes partir la pestaña plástica. En cambio, si apoyas el sello sobre la mesa y bajas la tapa superior 3 o 4 milímetros con la palma, quitas toda la tensión del diente y el seguro se libera con un solo dedo."
+      ],
+      "table": {
+        "caption": "Ubicación del bloqueo y cómo liberarlo según la marca de tu sello",
+        "headers": [
+          "Marca y serie",
+          "Dónde está el seguro",
+          "Cómo bloquear",
+          "Cómo desbloquear"
+        ],
+        "rows": [
+          [
+            "Trodat Printy 4.0 (4911, 4912, 4913)",
+            "Botón central trasero o lateral rojo/negro",
+            "Bajar carcasa y deslizar seguro a posición candado",
+            "Presionar carcasa hacia abajo (se libera solo o deslizando)"
+          ],
+          [
+            "Trodat Printy 3.0 (modelos antiguos)",
+            "Dos botones laterales a izquierda y derecha",
+            "Bajar carcasa y presionar ambos botones hacia dentro",
+            "Presionar carcasa hacia abajo hasta oír clic"
+          ],
+          [
+            "Colop Printer (20, 30, 40)",
+            "Dos pestañas laterales simétricas",
+            "Bajar carcasa y empujar pestañas hacia el centro",
+            "Presionar carcasa hacia abajo y soltar pestañas"
+          ],
+          [
+            "Shiny S-842 / S-843 / S-844",
+            "Botones laterales en el marco",
+            "Bajar 5 mm (cambio tinta) o fondo (transporte)",
+            "Presionar carcasa ligeramente hacia abajo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "dos-posiciones-de-bloqueo-para-que-sirven",
+      "heading": "Las dos posiciones de bloqueo: cambio de almohadilla frente a transporte",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios desconocen que sus sellos tienen dos niveles de altura al bloquearse. El primer nivel (bajando solo unos 4 o 5 mm) separa la goma del cartucho de tinta lo justo para poder empujar y sacar la almohadilla vieja sin manchar la placa.",
+        "El segundo nivel (bajando la carcasa casi hasta el fondo) compacta el sello al máximo para guardarlo en un maletín o cajón estrecho. Ojo: no dejes un sello bloqueado en el nivel inferior durante meses, porque comprimes el muelle y mantienes la goma presionada contra el aire o la base; para guardarlo en escritorio déjalo siempre en reposo abierto."
+      ]
+    },
+    {
+      "id": "solucionar-atasco-cuando-no-gira-la-goma",
+      "heading": "Qué hacer si el sello está atascado a mitad de recorrido y no gira",
+      "level": 2,
+      "paragraphs": [
+        "Si al presionar el sello notas un tope duro y la placa de goma se queda cruzada a mitad de giro, detente inmediatamente y no fuerces con más peso."
+      ],
+      "bullets": [
+        "1. Mira por la ventana inferior: comprueba que el cartucho de tinta no esté medio salido de su carril (es la causa del 80 % de los atascos).",
+        "2. Verifica la goma personalizada: si una esquina de la goma se ha despegado del adhesivo, choca contra el marco interno al girar; bloquéalo a media altura y vuelve a pegarla plana.",
+        "3. Comprueba el eje metálico lateral: en sellos muy antiguos, el pasador lateral puede salirse un milímetro de la guía; empújalo suavemente hacia dentro hasta alinear.",
+        "4. Nunca eches aceite lubricante ni spray 3-en-1 dentro de la carcasa porque manchará el papel y disolverá el adhesivo de la goma."
+      ],
+      "callout": {
+        "label": "Sello nuevo recién salido de la caja",
+        "text": "Muchos sellos nuevos vienen bloqueados de fábrica en la posición más baja para ocupar menos espacio en la caja de envío. Solo tienes que apoyarlo en la mesa, apretar hacia abajo 2 milímetros y liberar el seguro."
+      }
+    },
+    {
+      "id": "bloqueo-en-sellos-metalicos-heavy-duty",
+      "heading": "Cómo funciona el bloqueo en sellos metálicos Heavy Duty (Trodat Professional)",
+      "level": 2,
+      "paragraphs": [
+        "En los sellos profesionales con chasis de acero (como Trodat Professional 5204 o 5430), el mecanismo es mucho más robusto y el muelle tiene más fuerza. Suelen llevar un botón deslizante rojo o gris en la parte frontal o lateral.",
+        "Para cambiar la almohadilla en un modelo metálico, baja el mango unos 15 mm con una mano, desliza el seguro hacia el símbolo de candado con la otra y suelta despacio. Al insertar la almohadilla nueva y volver a bajar el mango hasta el fondo, el seguro salta automáticamente a su posición de trabajo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es malo dejar el sello bloqueado toda la noche?",
+      "answer": "No pasa nada por dejarlo bloqueado durante un viaje de unos días, pero para el uso diario en oficina es mejor dejarlo desbloqueado en reposo para que la goma descanse pegada a la almohadilla y no pierda humedad."
+    },
+    {
+      "question": "¿Por qué al desbloquear mi Trodat Printy la almohadilla se cae o queda suelta?",
+      "answer": "Porque no llegaste a empujar el cartucho hasta el final del carril hasta oír el clic de sujeción. Bloquéalo de nuevo a media altura y empuja el cartucho hasta que quede enrasado con la carcasa."
+    },
+    {
+      "question": "¿Se puede reparar si se rompe la pestaña de bloqueo lateral?",
+      "answer": "Si solo se ha partido el pestillo exterior, el sello seguirá estampando con normalidad en la mesa, aunque tendrás que sujetar la carcasa hacia abajo con una mano al cambiar la almohadilla."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-automaticos-personalizados",
+    "trodat-printy-4912-analisis",
+    "trodat-professional-5204-analisis",
+    "mejores-sellos-imprentilla-diy-componibles"
+  ]
+}

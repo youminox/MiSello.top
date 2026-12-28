@@ -1,0 +1,196 @@
+{
+  "id": 232,
+  "slug": "como-numerar-boletos-rifas-entradas-talonarios",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fechadores-y-numeradores",
+  "title": "Cómo Numerar Talonarios, Boletos de Rifa y Entradas en Tiempo Récord",
+  "metaDescription": "Configura el modo repetición x2 en tu foliador automático para estampar el mismo número en la matriz y en el boleto sin equivocarte nunca.",
+  "primaryKeyword": "como numerar boletos de rifa",
+  "secondaryKeywords": [
+    "numerar talonarios duplicado",
+    "foliar entradas eventos",
+    "modo repeticion x2"
+  ],
+  "searchIntentSummary": "Caso de uso muy buscado para asociaciones y eventos.",
+  "amazonBrandsModels": [
+    "KW-Trio 20600",
+    "Deli 7506"
+  ],
+  "stampSpecBadge": {
+    "category": "Foliado Automático de Talonarios",
+    "impressionSize": "6 dígitos consecutivos (~20 × 4,5 mm)",
+    "replacementPad": "Almohadilla interna de fieltro con tinta oleosa de numerador",
+    "idealSurface": "Papel de 80–120 g/m², cartulina de entradas y papel autocopiativo",
+    "keyAlert": "Usa siempre tinta específica para numeradores metálicos (base aceite/glicerina): la tinta base agua oxida los engranajes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1274,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para numerar boletos de rifa o talonarios con matriz y resguardo sin equivocarte, utiliza un numerador automático metálico de 6 dígitos configurado en modo repetición x2 (selector en posición \"2\"). De este modo, cada número se estampa dos veces seguidas —primero en la matriz izquierda y luego en el boleto derecho— antes de saltar automáticamente al número siguiente al levantar la mano.",
+  "products": [
+    {
+      "name": "KW-Trio 20600 (Numerador Automático Metálico 6 Dígitos)",
+      "badge": "Estándar para rifas y eventos",
+      "bestFor": "Asociaciones, colegios, peñas y pequeños negocios que folian cientos de boletos",
+      "category": "Foliador automático metálico",
+      "impressionSize": "6 dígitos de 4,5 mm de altura",
+      "inkOrMaterial": "Cuerpo de acero cromado + ruedas de aleación metálica",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "Selector mecánico con modos 0 (fijo), 1 (consecutivo), 2 (duplicado), 3, 4, 6 y 12",
+        "Incluye punzón plástico para ajustar los dígitos sin mancharse",
+        "Almohadilla recambiable integrada con botella de tinta de numerador"
+      ],
+      "pros": [
+        "El modo x2 elimina por completo los errores de desfase entre matriz y boleto",
+        "Mecanismo robusto que soporta jornadas de más de 1.000 boletos seguidos"
+      ],
+      "cons": [
+        "El ajuste de la pestaña selectora requiere leer la marca con buena luz",
+        "No sirve para plásticos brillantes salvo que se cambie la tinta a secado rápido compatible"
+      ],
+      "analysis": "El KW-Trio 20600 es uno de los numeradores automáticos más fiables en relación calidad-precio de Amazon. Su chasis metálico absorbe bien el golpe repetitivo al foliar talonarios de 50 o 100 papeletas, y su selector lateral permite fijar la repetición exacta en x2 para que cada número aparezca dos veces antes de avanzar. Con algo de práctica, puedes foliar un talonario de 100 boletos (200 golpes) en menos de cuatro minutos.",
+      "queryES": "KW-Trio 20600 numerador automatico",
+      "queryUS": "KW-Trio 20600 automatic numbering machine"
+    },
+    {
+      "name": "Deli 7506 (Foliador Automático de 6 Dígitos con Mango Ergonómico)",
+      "badge": "Alternativa económica",
+      "bestFor": "Tiradas puntuales de rifas escolares, entradas de conciertos locales y recibos",
+      "category": "Numerador automático metálico",
+      "impressionSize": "6 dígitos estándar",
+      "inkOrMaterial": "Armazón metálico con empuñadura redondeada",
+      "priceRange": "14 € – 20 €",
+      "keySpecs": [
+        "Modos de avance 0, 1, 2, 3, 4, 6 y 12 repeticiones",
+        "Muelle suave que reduce la fatiga de la muñeca en sesiones largas",
+        "Incluye almohadilla de repuesto y frasco pequeño de tinta"
+      ],
+      "pros": [
+        "Muy sencillo de configurar en modo x2 para principiantes",
+        "Precio ajustado si solo vas a numerar unos cuantos talonarios al año"
+      ],
+      "cons": [
+        "La tinta incluida conviene aplicarla con moderación para no empastar los ceros",
+        "Acabado algo más ligero que modelos alemanes como Reiner B6K"
+      ],
+      "analysis": "El Deli 7506 cumple con solvencia cuando una asociación o AMPA necesita numerar 500 o 1.500 boletos sin gastar lo que cuesta un Reiner profesional. Incluye el selector clásico de repeticiones (con la posición 2 imprescindible para talonarios con matriz), viene con tintas de inicio y ofrece una impresión nítida siempre que mantengas una base firme debajo del talonario.",
+      "queryES": "Deli 7506 numerador automatico",
+      "queryUS": "Deli 7506 automatic numbering stamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-modo-repeticion-x2",
+      "heading": "Cómo configurar el modo repetición x2 paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al numerar un talonario de rifas con un sello normal es tener que girar las ruedas a mano o olvidar si ya pusiste el número en la matriz antes de pasar al boleto. Un foliador automático resuelve esto con un trinquete interno programable:",
+        "1. Presiona ligeramente el cabezal del numerador hacia abajo y desliza el seguro rojo o negro lateral para bloquearlo a media altura. 2. Con el punzón de plástico incluido, gira las ruedas de números hasta fijar el número inicial (por ejemplo, 0001). 3. Mueve la palanca selectora del frontal hasta hacer coincidir la marca con el número \"2\". 4. Libera el seguro lateral, haz dos pruebas en un papel aparte para comprobar que marca dos veces el 0001 y al tercer golpe salta al 0002."
+      ],
+      "callout": {
+        "label": "Truco para esconder los ceros a la izquierda",
+        "text": "Si quieres imprimir \"1\" en lugar de \"000001\", utiliza el punzón para empujar hacia abajo los ceros de la izquierda: en la mayoría de los foliadores metálicos de 6 dígitos (como KW-Trio o Reiner) las ruedas de los ceros se hunden en posición oculta para dejar el número limpio."
+      }
+    },
+    {
+      "id": "tabla-modos-foliador-automatico",
+      "heading": "Qué significa cada posición del selector de avance",
+      "level": 2,
+      "paragraphs": [
+        "Aunque para rifas con matriz el modo rey es el \"2\", conviene conocer el resto de posiciones para recibos con tres copias o entradas seriadas:"
+      ],
+      "table": {
+        "caption": "Modos de repetición en numeradores automáticos estándar",
+        "headers": [
+          "Posición",
+          "Comportamiento",
+          "Aplicación práctica"
+        ],
+        "rows": [
+          [
+            "0",
+            "Repite el mismo número indefinidamente",
+            "Marcar lote fijo, código de mesa o fecha numérica"
+          ],
+          [
+            "1",
+            "Avanza +1 en cada golpe",
+            "Entradas sueltas sin matriz o numeración de páginas"
+          ],
+          [
+            "2",
+            "Estampa 2 veces cada número y avanza +1",
+            "Boletos de rifa con matriz + resguardo, talonarios duplicados"
+          ],
+          [
+            "3",
+            "Estampa 3 veces cada número y avanza +1",
+            "Recibos triplicados (original, contabilidad y archivo)"
+          ],
+          [
+            "4, 6 o 12",
+            "Estampa 4, 6 o 12 veces antes de avanzar",
+            "Cajas de un mismo lote, etiquetas de turno o expedientes"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ritmo-de-trabajo-sin-errores",
+      "heading": "Método rápido para foliar talonarios ya grapados o encolados",
+      "level": 2,
+      "paragraphs": [
+        "Si los boletos ya vienen encuadernados en talonarios de 50 o 100 hojas, el truco para ir rápido sin cansarte es trabajar en orden inverso o usar una base plana. Apoya el talonario abierto sobre una mesa firme (nunca sobre una pila blanda de otros talonarios) y coloca un trozo de cartón fino debajo de la hoja que estás numerando si el papel es muy delgado.",
+        "Estampa siempre en el mismo orden mecánico: izquierda (matriz) -> derecha (boleto) -> pasar hoja. Si te interrumpen a mitad de un talonario, mira el último número impreso en la página y comprueba en un papel sucio en qué fase del ciclo x2 se quedó el trinquete antes de continuar."
+      ],
+      "bullets": [
+        "Nunca golpees el numerador con fuerza excesiva: un golpe seco y firme basta para que el mecanismo salte al siguiente dígito.",
+        "Si al bajar el sello notas que no avanza el número, verifica que has completado todo el recorrido vertical hasta el tope inferior.",
+        "Para entradas de cartulina gruesa (>220 g/m²), deja secar las hojas extendidas 30 segundos antes de apilarlas."
+      ]
+    },
+    {
+      "id": "mantenimiento-almohadilla-y-tinta-correcta",
+      "heading": "Por qué nunca debes usar tinta normal de oficina en un numerador metálico",
+      "level": 2,
+      "paragraphs": [
+        "Los sellos de plástico convencionales (Trodat Printy) usan tinta base agua porque su placa es de goma. En cambio, los numeradores automáticos como el KW-Trio 20600 o el Deli 7506 tienen ruedas grabadas en metal y ejes de acero. Si rellenas su almohadilla con tinta base agua de papelería, el agua oxida los muelles internos y hace que las cifras patinen o resbalen sobre el metal sin transferir tinta.",
+        "Usa siempre tinta específica para numeradores metálicos (base aceite/glicerina). Aplica 4 o 5 gotas repartidas sobre la almohadilla interna cuando notes la impresión tenue, limpia el exceso de tinta de las ruedas con un paño seco cada 1.000 golpes y el foliador te durará años."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué hago si me equivoco en un boleto y el numerador salta al siguiente número?",
+      "answer": "Anula ese boleto marcándolo como NULO, pon el selector temporalmente en \"0\" si necesitas repetir un número concreto, o ajusta las ruedas manualmente con el punzón hasta el número que corresponda y vuelve a situar el selector en \"2\"."
+    },
+    {
+      "question": "¿Se puede poner un prefijo como \"Nº\" o una letra delante del número?",
+      "answer": "En los numeradores de 6 dígitos estándar todas las ruedas son numéricas (0–9), aunque existen modelos de 7 u 8 ruedas o numeradores con rueda alfabética especial. La forma más rápida y económica es imprimir las letras \"Nº \" ya en el diseño del boleto y dejar el hueco en blanco para estampar solo las cifras."
+    },
+    {
+      "question": "¿Sirven estos numeradores para boletos impresos en papel satinado o couché brillante?",
+      "answer": "La tinta oleosa estándar de numerador tarda bastante en secar sobre papel muy satinado (couché brillo) y puede emborronarse al pasar la hoja. Para boletos de rifa conviene imprimirlos en papel offset mate o cartulina porosa de 120–160 g/m²."
+    },
+    {
+      "question": "¿Cuántos dígitos necesito si voy a vender 2.000 boletos?",
+      "answer": "Un numerador de 6 dígitos cubre hasta 999.999, y puedes ocultar los ceros sobrantes de la izquierda para imprimir desde el 0001 hasta el 2000 (o simplemente 1 a 2000)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-fechadores-automaticos",
+    "mejores-numeradores-automaticos-metalicos",
+    "reiner-b6k-numerador-analisis",
+    "trodat-printy-4810-analisis"
+  ]
+}

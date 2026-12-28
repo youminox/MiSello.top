@@ -1,0 +1,179 @@
+{
+  "id": 132,
+  "slug": "goma-gris-vs-goma-roja-grabado-laser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maquinas-y-fabricacion-de-sellos",
+  "title": "Goma Gris Inodora vs Goma Roja para Láser: Olor, Polvo y Tintas Solventes",
+  "metaDescription": "Qué plancha de caucho soporta tintas solventes Noris sin hincharse, cuál genera menos olor al grabar y cómo evitar humo en taller doméstico.",
+  "primaryKeyword": "diferencia goma gris y roja para sellos laser",
+  "secondaryKeywords": [
+    "mejor caucho laser sellos",
+    "goma resistente solvente",
+    "extraccion humo grabado goma"
+  ],
+  "searchIntentSummary": "Guía de materiales para operadores láser.",
+  "amazonBrandsModels": [
+    "Planchas Goma Laser A4 Sin Olor",
+    "Goma Roja Grabado Laser 2.3mm"
+  ],
+  "stampSpecBadge": {
+    "category": "Materiales de Grabado Láser CO2",
+    "impressionSize": "Planchas DIN A4 (297 × 210 mm) de 2,3 mm de espesor",
+    "replacementPad": "Compatible con sellos Trodat, Colop y montajes en madera",
+    "idealSurface": "Grabado con láser CO2 de 30W a 80W y extracción activa de humos",
+    "keyAlert": "Nunca grabes PVC ni vinilo creyendo que es caucho para sellos: libera gas cloro corrosivo y tóxico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "5 min de lectura",
+  "wordCount": 1036,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La goma gris inodora (low-odor laser rubber) reduce drásticamente el olor a azufre al grabar con láser CO2 en talleres domésticos y ofrece una definición limpia para textos pequeños. Sin embargo, la goma roja de caucho natural suele resistir mejor las tintas solventes agresivas (como Noris 191 o StazOn) sin hincharse, aunque genera más polvo fino y un olor intenso que exige buena extracción.",
+  "products": [
+    {
+      "name": "Plancha de Goma Gris Inodora para Láser A4 (2,3 mm)",
+      "badge": "Ideal taller doméstico",
+      "bestFor": "Sellos corporativos con tintas base agua (Trodat/Colop) y locales con extracción moderada",
+      "category": "Caucho técnico de bajo olor para láser",
+      "impressionSize": "Plancha DIN A4 (297 × 210 × 2,3 mm)",
+      "inkOrMaterial": "Caucho sintético libre de halógenos con aditivos de bajo olor",
+      "priceRange": "14 € – 22 € por plancha",
+      "keySpecs": [
+        "Espesor calibrado de 2,3 mm compatible con sellos automáticos estándar",
+        "Dureza aproximada de 55–60 Shore A: equilibrio entre detalle fino y elasticidad",
+        "Emisión reducida de olor sulfuroso durante el corte y grabado CO2"
+      ],
+      "pros": [
+        "Mucho más agradable para trabajar en estudios o tiendas sin nave industrial",
+        "Produce menos ceniza pegajosa en los biseles (hombros) de las letras",
+        "Limpieza rápida tras el grabado con agua templada y cepillo suave"
+      ],
+      "cons": [
+        "Precio por plancha ligeramente superior al caucho rojo tradicional",
+        "Algunos compuestos grises económicos se ablandan si se dejan inmersos en disolventes"
+      ],
+      "analysis": "Las planchas de goma gris inodora (como las gamas Aero o similares de 2,3 mm) se han convertido en las favoritas de quienes fabrican sellos personalizados con láser CO2 (como K40 o máquinas de 50W) en oficinas o talleres urbanos. Al eliminar gran parte de los compuestos sulfurados volátiles, el olor tras abrir la tapa del láser es mucho más llevadero y el polvo residual es seco y fácil de cepillar. Para el 90 % de los sellos automáticos que usan tinta base agua, su durabilidad supera sin problemas las 20.000 impresiones.",
+      "queryES": "plancha goma gris inodora grabada laser sellos A4",
+      "queryUS": "low odor grey laser rubber sheet stamp A4 2.3mm"
+    },
+    {
+      "name": "Goma Roja de Caucho Natural para Láser A4 (2,3 mm)",
+      "badge": "Máxima resistencia solvente",
+      "bestFor": "Sellos industriales para tintas Noris, StazOn y marcaje de embalajes o metales",
+      "category": "Caucho natural vulcanizado para láser",
+      "impressionSize": "Plancha DIN A4 (297 × 210 × 2,3 mm)",
+      "inkOrMaterial": "Caucho natural vulcanizado rojo de alta resistencia química",
+      "priceRange": "10 € – 17 € por plancha",
+      "keySpecs": [
+        "Excelente tolerancia frente a alcoholes, ésteres y tintas base aceite/solvente",
+        "Dureza estándar de 50–55 Shore A que copia bien superficies algo rugosas",
+        "Requiere mayor potencia de extracción por su olor intenso a goma quemada"
+      ],
+      "pros": [
+        "No se hincha ni se deforma al usar limpiadores de tinta solvente",
+        "Coste por sello fabricado más bajo en producciones altas"
+      ],
+      "cons": [
+        "Genera abundante hollín rojo y polvo fino que ensucia guías y espejos del láser",
+        "Olor penetrante que resulta molesto sin tubo de salida directa al exterior"
+      ],
+      "analysis": "La goma roja clásica sigue siendo insustituible cuando el cliente final va a estampar sobre plástico, metal, vidrio o madera con tintas solventes agresivas. Su estructura de caucho natural vulcanizado mantiene los bordes afilados sin ablandarse ni hincharse ante los disolventes. Eso sí, exige limpiar los espejos del láser con mayor frecuencia y contar con un extractor potente con salida exterior.",
+      "queryES": "goma roja caucho grabado laser sellos 2.3mm",
+      "queryUS": "red rubber sheet laser engraving stamps 2.3mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-tecnicas-gris-vs-roja",
+      "heading": "Comparativa técnica: olor, polvo, nitidez y tintas",
+      "level": 2,
+      "paragraphs": [
+        "Elegir entre goma gris inodora y goma roja no es una cuestión estética, sino química y operativa. Ambas comparten el espesor estándar de 2,3 mm necesario para encajar en los mecanismos Trodat Printy, Colop Printer y Shiny, pero reaccionan de forma muy distinta bajo el haz del láser CO2 y frente a las tintas industriales."
+      ],
+      "table": {
+        "caption": "Goma gris inodora vs. goma roja tradicional en grabado láser",
+        "headers": [
+          "Criterio técnico",
+          "Goma gris inodora",
+          "Goma roja clásica"
+        ],
+        "rows": [
+          [
+            "Olor durante el grabado",
+            "Bajo / suave (apto para taller pequeño)",
+            "Muy intenso a caucho y azufre"
+          ],
+          [
+            "Polvo y suciedad en la máquina",
+            "Moderado y fácil de aspirar",
+            "Alto (polvo fino rojizo que ensucia lentes)"
+          ],
+          [
+            "Resistencia a tintas base agua (7011)",
+            "Excelente",
+            "Excelente"
+          ],
+          [
+            "Resistencia a tintas solventes (Noris / StazOn)",
+            "Media (depende del fabricante)",
+            "Muy alta (no se hincha ni cuartea)"
+          ],
+          [
+            "Nitidez en letras de 6–7 puntos",
+            "Muy alta (bordes muy limpios)",
+            "Alta (requiere rampa/shoulder bien configurada)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "comportamiento-frente-a-tintas-solventes",
+      "heading": "Qué pasa cuando usas tintas solventes sobre goma inadecuada",
+      "level": 2,
+      "paragraphs": [
+        "Las tintas de secado rápido para plásticos, envases alimentarios o metales contienen alcoholes, éteres de glicol o acetatos. Cuando una goma sintética económica entra en contacto repetido con esos disolventes, absorbe parte del líquido como una esponja microscópica: las líneas finas se engrosan, la superficie se vuelve gomosa o pegajosa y con los meses los caracteres terminan desmigajándose.",
+        "Por eso, si vendes sellos personalizados para marcar vasos de café, bolsas laminadas o piezas industriales con tintas Noris 191 o StazOn, utiliza siempre goma roja certificada para tintas solventes (o caucho gris específico etiquetado como solvent-resistant por el fabricante, como Trodat Aero+)."
+      ]
+    },
+    {
+      "id": "extraccion-humos-y-limpieza-laser",
+      "heading": "Extracción de humos y cuidado de espejos en taller doméstico",
+      "level": 2,
+      "paragraphs": [
+        "Grabar goma con láser vaporiza material y genera partículas en suspensión mucho más densas que cortar madera o acrílico. Incluso usando goma gris inodora, nunca trabajes sin extractor directo hacia el exterior o sin un purificador con cartucho de carbón activo y prefiltro HEPA.",
+        "Para evitar que el polvo se deposite sobre el propio sello y te obligue a frotar durante minutos, activa una asistencia de aire (air assist) suave y graba de abajo hacia arriba (en dirección opuesta a la aspiración) para que el humo vaya hacia el extractor y no vuelva sobre la zona recién grabada. Al terminar, lava la plancha con agua tibia, una gota de jabón neutro y un cepillo de cerdas blandas; seca con papel sin pelusa."
+      ],
+      "callout": {
+        "label": "Alerta de seguridad láser",
+        "text": "Asegúrate siempre de que la plancha que compras es caucho natural o sintético certificado para láser (libre de PVC/cloruro). Grabar goma falsa con PVC destruye los carriles metálicos y la óptica del láser en pocas horas por ácido clorhídrico."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué dureza Shore A es mejor para sellos grabados con láser?",
+      "answer": "El estándar óptimo está entre 50 y 60 Shore A. Por debajo de 45 es demasiado blanda y se aplasta al presionar; por encima de 65 cuesta transferir tinta de forma uniforme sobre papel texturizado."
+    },
+    {
+      "question": "¿Cómo sé si una goma gris soporta tintas solventes?",
+      "answer": "Debes consultar la ficha técnica del fabricante. Las planchas de marca reconocida (como Trodat Aero o LaserRubber específicas) indican explícitamente si son aptas para tintas base agua, base aceite y base alcohol/solvente."
+    },
+    {
+      "question": "¿Por qué hay que configurar el 'shoulder' o rampa en el software del láser?",
+      "answer": "Si las paredes de una letra fina caen a 90 grados verticales, la letra se doblará al presionar el sello. La rampa (shoulder) crea una base cónica más ancha debajo de cada trazo para darle rigidez mecánica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-carvado-sellos-gubias-goma",
+    "silhouette-mint-maquina-sellos-analisis",
+    "mejores-maquinas-hacer-sellos-caucho-negocio",
+    "omtech-k40-plus-laser-co2-sellos-analisis"
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "id": 7,
+  "slug": "silhouette-mint-maquina-sellos-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "maquinas-y-fabricacion-de-sellos",
+  "title": "Silhouette Mint: Análisis de la Máquina Térmica para Hacer Sellos en Casa",
+  "metaDescription": "Probamos la Silhouette Mint (software Mint Studio, kits de 15x60 a 45x90 mm y sellos multicolor): costo por sello, durabilidad y opiniones reales.",
+  "primaryKeyword": "silhouette mint",
+  "secondaryKeywords": [
+    "silhouette mint opiniones",
+    "consumibles silhouette mint",
+    "hacer sellos caseros maquina"
+  ],
+  "searchIntentSummary": "Reseña comercial del superventas Silhouette Mint.",
+  "amazonBrandsModels": [
+    "Silhouette Mint",
+    "Silhouette Mint Kits Consumibles",
+    "Speedball Speedy-Carve"
+  ],
+  "stampSpecBadge": {
+    "category": "Máquina Térmica de Sellos",
+    "impressionSize": "Desde 15 × 15 mm hasta 45 × 90 mm (7 tamaños)",
+    "replacementPad": "Láminas térmicas + tintas pigmentadas Silhouette Mint",
+    "idealSurface": "Tarjetas, sobres, packaging kraft y álbumes de scrapbooking",
+    "keyAlert": "Solo funciona con láminas térmicas y tintas especiales Silhouette Mint; no acepta tintas estándar"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1441,
+  "requiresImage": true,
+  "image": "/images/articles/silhouette-mint-maquina-sellos-analisis.webp",
+  "imageAlt": "Máquina térmica blanca Silhouette Mint junto a láminas de sellos recién grabadas, tacos y frascos de tinta de colores",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "La Silhouette Mint es la única máquina doméstica capaz de fabricar sellos personalizados de hasta 45 × 90 mm y varios colores en menos de dos minutos mediante impresión térmica. Es ideal para creadores de scrapbooking, bodas y pequeños negocios de packaging que necesitan variedad de diseños rápidos; sin embargo, su dependencia de consumibles propietarios la hace menos rentable que un sello Trodat para uso intensivo de oficina.",
+  "comparisonTable": {
+    "caption": "Silhouette Mint frente a carvado artesanal y sellos láser tradicionales",
+    "headers": [
+      "Sistema",
+      "Tiempo por sello",
+      "Detalle máximo",
+      "Sellos multicolor",
+      "Coste por sello extra"
+    ],
+    "rows": [
+      [
+        "Silhouette Mint (térmica)",
+        "1 – 2 minutos",
+        "Muy alto (incluye fotos en semitono)",
+        "Sí (en el mismo sello)",
+        "Medio (kits 4 € – 8 € / unidad)"
+      ],
+      [
+        "Carvado manual (Speedy-Carve)",
+        "30 – 90 minutos",
+        "Medio-alto (depende de habilidad)",
+        "No nativo (requiere entintado parcial)",
+        "Bajo (2 € – 4 € por bloque)"
+      ],
+      [
+        "Sello automático láser (Trodat)",
+        "Encargo externo (24–48 h)",
+        "Muy alto (1.000 dpi en caucho)",
+        "Solo 2 colores en fechadores",
+        "15 € – 25 € por unidad completa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Máquina Silhouette Mint",
+      "badge": "Fábrica doméstica",
+      "bestFor": "Creadores DIY, tiendas Etsy, eventos y sellos personalizados al instante",
+      "category": "Impresora térmica de sellos",
+      "impressionSize": "7 formatos oficiales (máximo 45 × 90 mm)",
+      "inkOrMaterial": "Cabezal térmico + láminas de espuma microporosa",
+      "priceRange": "75 € – 105 €",
+      "keySpecs": [
+        "Software Mint Studio gratuito para Windows y macOS (importa PNG, SVG, JPG y fuentes)",
+        "Invierte automáticamente diseños y convierte fotografías en sellos de semitono",
+        "Graba por calor zonas microperforadas que dejan pasar la tinta",
+        "Incluye 2 kits iniciales (15×60 mm y 30×30 mm) y 4 botes de tinta de colores"
+      ],
+      "pros": [
+        "Crea sellos complejos con tipografías finas o logos en menos de dos minutos",
+        "Permite aplicar distintos colores de tinta en un mismo sello sin que se mezclen",
+        "Cada lámina entintada rinde unas 50 impresiones antes de necesitar unas gotas más"
+      ],
+      "cons": [
+        "Exige comprar kits de láminas y tintas oficiales Silhouette Mint",
+        "El tamaño máximo de 45 × 90 mm limita proyectos muy grandes"
+      ],
+      "analysis": "La Silhouette Mint funciona de forma radicalmente distinta a un plotter de corte o un láser: utiliza un cabezal térmico similar al de los sellos preentintados flash profesionales. Cuando envías tu diseño desde Mint Studio, el software lo voltea en espejo automáticamente y la máquina quema microscópicamente la lámina especial de espuma por las zonas blancas, dejando abiertos los poros del dibujo. Luego aplicas gotas de tinta pigmentada densa directamente sobre la superficie grabada, esperas 10 minutos a que absorba el exceso, limpias suavemente con un papel y ya puedes estampar unas 50 veces seguidas sin tampón externo.",
+      "queryES": "Silhouette Mint maquina sellos",
+      "queryUS": "Silhouette Mint custom stamp maker"
+    },
+    {
+      "name": "Kits de Sellos Consumibles Silhouette Mint (45×90 mm / 30×30 mm)",
+      "badge": "Consumible oficial",
+      "bestFor": "Ampliar diseños de dirección, logos de packaging y etiquetas",
+      "category": "Láminas térmicas y bases",
+      "impressionSize": "15×15, 15×30, 15×60, 30×30, 30×60, 45×45 y 45×90 mm",
+      "inkOrMaterial": "Lámina microporosa + base adhesiva y tapa",
+      "priceRange": "8 € – 15 € (pack de 2 láminas)",
+      "keySpecs": [
+        "Incluye 1 soporte plástico reutilizable, 2 láminas térmicas y 2 etiquetas",
+        "Los soportes son imantados o adhesivos para cambiar de lámina rápido",
+        "Disponibles en 7 formatos rectangulares y cuadrados",
+        "Permiten diseñar el sello con bordes de colores separados"
+      ],
+      "pros": [
+        "Una vez tienes el soporte rígido, puedes comprar packs de recambio solo de láminas",
+        "La tapa protectora evita que la tinta se seque entre usos",
+        "Calidad muy constante sin desperdicio de material"
+      ],
+      "cons": [
+        "Disponibilidad variable de algunos tamaños grandes en Amazon",
+        "No se pueden cortar láminas de otros materiales con la máquina"
+      ],
+      "analysis": "La clave para rentabilizar la Silhouette Mint está en comprar packs de recambios (Stamp Sheet Set) que traen únicamente las láminas y las etiquetas superiores, reutilizando el taco plástico de montaje. Para logos de bolsas kraft o cajas de envío de tiendas artesanales, la medida de 45 × 90 mm es la más aprovechable de todo el catálogo.",
+      "queryES": "Silhouette Mint recambio sellos consumibles",
+      "queryUS": "Silhouette Mint stamp kit sheets"
+    },
+    {
+      "name": "Speedball Speedy-Carve (Alternativa sin consumibles propietarios)",
+      "badge": "Alternativa manual",
+      "bestFor": "Quienes prefieren libertad total de tamaños y tintas estándar",
+      "category": "Carvado artesanal",
+      "impressionSize": "Libre (10×15 cm / 15×20 cm recortables)",
+      "inkOrMaterial": "Elastómero flexible + gubia manual",
+      "priceRange": "12 € – 20 €",
+      "keySpecs": [
+        "Sin software, cables ni dependencia de cartuchos propietarios",
+        "Compatible con cualquier tampón comercial (VersaFine, StazOn, Distress)",
+        "Permite fabricar sellos de hasta 15 × 20 cm de una sola pieza",
+        "Durabilidad indefinida si se limpia tras cada sesión"
+      ],
+      "pros": [
+        "Libertad absoluta para usar tintas solventes sobre plástico o vidrio",
+        "Coste por sello muy bajo en tamaños medianos y grandes",
+        "Aspecto artesanal cálido muy valorado en papelería creativa"
+      ],
+      "cons": [
+        "Requiere tiempo de tallado manual y práctica con gubias",
+        "No reproduce fotografías ni textos de 6 puntos con facilidad"
+      ],
+      "analysis": "Si valoras poder estampar con tinta StazOn sobre vasos o bolsas brillantes, o si quieres hacer sellos grandes de 12 × 12 cm, el carvado tradicional con planchas Speedy-Carve supera a la Silhouette Mint en versatilidad. La Mint gana por goleada en velocidad (dos minutos frente a una hora) y en textos diminutos o retratos.",
+      "queryES": "Speedball Speedy Carve bloque sellos",
+      "queryUS": "Speedball Speedy-Carve block"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-tecnologia-termica-mint",
+      "heading": "Cómo funciona la tecnología térmica de la Silhouette Mint",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un sello tradicional de caucho en relieve que recoge tinta desde fuera, los sellos de la Silhouette Mint son de tipo microporoso preentintable. La máquina contiene un cabezal térmico lineal de alta resolución: al pasar la lámina blanca de polímero, el calor sella los poros donde no debe salir tinta y deja abiertos los del diseño.",
+        "Al no haber relieve físico profundo sino microcanales internos, puedes aplicar tinta negra en un texto y tinta roja en un corazón justo al lado. Cada zona absorbe su propio color como una esponja y te permite estampar ambos colores a la vez con una nitidez sorprendente."
+      ],
+      "callout": {
+        "label": "Truco para resultados perfectos",
+        "text": "Después de aplicar las gotas de tinta sobre la lámina recién grabada, deja reposar el sello al menos 15 minutos antes de retirar el sobrante y haz 4 o 5 estampaciones de prueba en papel reciclado hasta que desaparezca el exceso."
+      }
+    },
+    {
+      "id": "tintas-silhouette-mint-y-limitaciones",
+      "heading": "Qué tintas puedes usar y en qué superficies funciona mejor",
+      "level": 2,
+      "paragraphs": [
+        "Este es el punto más importante antes de comprar: la Silhouette Mint solo admite las tintas especiales Silhouette Mint (densas, de base pigmento/aceite formuladas para sellos flash). Si intentas usar tinta líquida base agua normal o tintas solventes tipo StazOn, la tinta se filtrará sin control o disolverá la lámina microporosa.",
+        "Por esa misma razón, sus sellos funcionan de maravilla sobre papel poroso, cartulina, etiquetas kraft y sobres mate, pero no secan sobre plástico liso, cristal ni bolsas plastificadas."
+      ]
+    },
+    {
+      "id": "software-mint-studio-facilidad-de-uso",
+      "heading": "Mint Studio: crear sellos desde fotos, SVG o tipografías de tu PC",
+      "level": 2,
+      "paragraphs": [
+        "El software gratuito Mint Studio es muy sencillo incluso si nunca has usado programas de diseño vectorial. Permite escribir texto con cualquier fuente instalada en tu ordenador, importar logotipos en PNG o SVG y aplicar filtros automáticos para convertir fotografías de mascotas o retratos en sellos de puntos.",
+        "Además, no tienes que acordarte de voltear el diseño en espejo: el propio programa invierte la imagen al enviarla por USB a la máquina."
+      ]
+    },
+    {
+      "id": "rentabilidad-real-hobby-vs-negocio",
+      "heading": "¿Es rentable la Silhouette Mint para un negocio o solo para hobby?",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes una tienda online pequeña y quieres estampar tu logo de temporada, mensajes de agradecimiento o diseños cambiantes en cajas de cartón, la Mint se amortiza rápido frente a encargar cuatro o cinco sellos personalizados al año. Un sello de 45 × 90 mm te sale por unos 7–8 € frente a los 25–30 € de un sello comercial.",
+        "En cambio, si quieres montar un negocio de venta de sellos personalizados para oficinas o notarías, la Mint no es la herramienta adecuada: sus sellos tienen una vida útil inferior a la del caucho vulcanizado láser y no son compatibles con mecanismos automáticos Trodat."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo comprar la Silhouette Mint y cuándo elegir otra opción",
+    "paragraphs": [
+      "Compra la Silhouette Mint si haces scrapbooking, tarjetería, invitaciones de boda o packaging artesanal y disfrutas diseñando sellos nuevos en dos minutos con múltiples colores o fotografías.",
+      "Descarta la Mint si necesitas sellar plástico, metal o ropa a diario, o si buscas un sello de empresa que aguante diez mil impresiones en almacén; en ese caso elige un sello automático de caucho grabado por láser."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántas impresiones dura un sello hecho con Silhouette Mint?",
+      "answer": "Con una sola carga de tinta suele dar entre 40 y 60 impresiones nítidas. Cuando notes que pierde intensidad, solo tienes que añadir unas gotas de tinta Silhouette Mint encima y esperar unos minutos; la misma lámina admite varias recargas."
+    },
+    {
+      "question": "¿Se puede usar la Silhouette Mint sin ordenador, solo desde el móvil?",
+      "answer": "No. La máquina requiere conexión por cable USB a un ordenador Windows o macOS con el programa Mint Studio instalado."
+    },
+    {
+      "question": "¿Puedo usar las tintas de mi mesa de scrapbooking (Distress, Memento, VersaFine)?",
+      "answer": "No directamente sobre la lámina porque sus almohadillas no recargan el poro interno ni tienen la viscosidad adecuada. Debes entintar exclusivamente con los frascos gotero de Silhouette Mint."
+    },
+    {
+      "question": "¿Los sellos de la Silhouette Mint sirven para embossing en caliente?",
+      "answer": "Las tintas de la Silhouette Mint secan relativamente rápido en papel poroso, por lo que no retienen bien el polvo de embossing. Para embossing en caliente es mucho mejor usar sellos transparentes o de caucho con tinta VersaMark."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-carvado-sellos-gubias-goma",
+    "como-empezar-carvar-sellos-goma-paso-a-paso",
+    "como-transferir-dibujo-espejo-goma-carvar",
+    "mejores-maquinas-hacer-sellos-caucho-negocio"
+  ]
+}

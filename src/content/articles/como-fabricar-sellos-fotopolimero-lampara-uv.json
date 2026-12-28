@@ -1,0 +1,192 @@
+{
+  "id": 68,
+  "slug": "como-fabricar-sellos-fotopolimero-lampara-uv",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maquinas-y-fabricacion-de-sellos",
+  "title": "Cómo Fabricar Sellos de Fotopolímero con Lámpara UV Paso a Paso",
+  "metaDescription": "Impresión del negativo opaco, tiempos exactos de exposición de base y relieve, lavado con agua tibia y cepillo suave, y post-curado en agua con sal.",
+  "primaryKeyword": "como hacer sellos de fotopolimero caseros",
+  "secondaryKeywords": [
+    "tiempos insolacion fotopolimero",
+    "lavar sello resina uv",
+    "hacer sellos con lampara uñas"
+  ],
+  "searchIntentSummary": "Guía técnica detallada de fabricación por fotopolímero.",
+  "amazonBrandsModels": [
+    "Insoladora UV Fotopolimero",
+    "Resina Fotopolimero Sellos"
+  ],
+  "stampSpecBadge": {
+    "category": "Fabricación de Sellos por Insolación UV",
+    "impressionSize": "Planchas A5/A4 (altura estándar de goma 2,3 mm)",
+    "replacementPad": "Resina fotopolímero líquida o planchas prefabricadas al agua",
+    "idealSurface": "Negativo en acetato opaco + lámpara UV 365 nm (36 W)",
+    "keyAlert": "El negativo debe imprimir en negro opaco absoluto; si deja pasar luz UV, el fondo se endurecerá y perderás el relieve"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "7 min de lectura",
+  "wordCount": 1338,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para fabricar sellos de fotopolímero con lámpara UV, imprime tu diseño en negativo (texto blanco sobre fondo negro opaco) en modo espejo, monta un sándwich entre dos cristales con resina líquida o plancha al agua y realiza dos exposiciones: primero la cara trasera (30–60 s) para crear la base sólida, y después la cara del negativo (60–120 s) para endurecer el relieve. Lava la resina sobrante con agua tibia, cepillo suave y lavavajillas, y haz un post-curado de 5 minutos sumergido en agua.",
+  "products": [
+    {
+      "name": "Máquina Insoladora UV para Sellos de Polímero (36W Doble Cara / Temporizador)",
+      "badge": "Iniciación taller",
+      "bestFor": "Fabricar sellos personalizados de alta definición en casa o pequeña papelería",
+      "category": "Insoladora UV de sobremesa",
+      "impressionSize": "Área útil A5 / A4 según modelo",
+      "inkOrMaterial": "Tubos UV 365 nm + prensa de cristales con cierre",
+      "priceRange": "55 € – 95 €",
+      "keySpecs": [
+        "Longitud de onda 365 nm optimizada para fotopolímero líquido y sólido",
+        "Temporizador integrado para controlar con precisión segundos de base y relieve",
+        "Cristal superior prensado sin holguras para asegurar contacto perfecto con el negativo",
+        "Compatible con lámparas de repuesto estándar tipo 9W × 4"
+      ],
+      "pros": [
+        "Mucho más uniforme que improvisar con una lámpara de uñas abierta",
+        "Permite producir varios sellos a la vez en una sola hoja A5"
+      ],
+      "cons": [
+        "Requiere impresora láser o de tinta pigmentada + spray ennegrecedor para buenos negativos",
+        "El lavado de resina líquida genera residuos que conviene decantar antes de desechar"
+      ],
+      "analysis": "Aunque es posible empezar con una lámpara de uñas UV de 36 W, una insoladora específica con cristal prensado y temporizador evita el fallo más frustrante del proceso: el aire o separación entre el negativo y la resina, que difumina los bordes del texto. Con tiempos calibrados de 40 segundos en base y 90 segundos en relieve entrega sellos comparables al caucho comercial.",
+      "queryES": "insoladora UV sellos fotopolimero",
+      "queryUS": "UV exposure unit polymer stamp maker"
+    },
+    {
+      "name": "Resina Líquida Fotopolímero para Sellos (Bote 500 g / 1 kg)",
+      "badge": "Consumible principal",
+      "bestFor": "Producir sellos claros o para montar en Trodat, Colop y tacos de madera",
+      "category": "Polímero fotosensible lavable al agua",
+      "impressionSize": "Grosor regulable mediante cinta espuma de 2,3 mm",
+      "inkOrMaterial": "Resina acrílica UV Shore A 45–50",
+      "priceRange": "22 € – 38 €",
+      "keySpecs": [
+        "Dureza calibrada (~45–50 Shore A) ideal para transferir tinta sin doblarse",
+        "Lavable con agua tibia y detergente neutro (sin disolventes tóxicos)",
+        "Transparente al curar, perfecta tanto para sellos automáticos como para clear stamps",
+        "Rendimiento aproximado de 40 a 60 sellos medianos por bote de 500 g"
+      ],
+      "pros": [
+        "Coste por sello fabricado inferior a 0,60 € una vez amortizada la lámpara",
+        "Permite ajustar el espesor exacto (2,3 mm estándar para Trodat/Colop)"
+      ],
+      "cons": [
+        "Tiene fecha de caducidad (12 meses) y debe guardarse en lugar oscuro y fresco",
+        "Si queda resina líquida sin curar resulta pegajosa al tacto hasta completar el post-curado en agua"
+      ],
+      "analysis": "La resina fotopolímero lavable al agua de dureza media (45–50 Shore A) es el material más rentable para quienes hacen sus propios sellos en casa. Frente a las planchas sólidas pre-cortadas, el polímero líquido cuesta menos de la mitad por centímetro cuadrado y permite crear un bloque del tamaño exacto de cada diseño.",
+      "queryES": "resina fotopolimero para hacer sellos",
+      "queryUS": "liquid photopolymer resin stamp making"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparacion-negativo-en-espejo",
+      "heading": "Paso 1: El negativo opaco en espejo (el 70 % del éxito)",
+      "level": 2,
+      "paragraphs": [
+        "En la fabricación por fotopolímero la luz UV endurece todo lo que atraviesa. Por tanto, debes imprimir tu diseño invertido en blanco sobre un fondo completamente negro (negativo) y en modo espejo horizontal si vas a insolar desde la cara del diseño. Si el negro de tu impresora sale grisáceo o traslúcido a contraluz, la radiación UV pasará por el fondo y endurecerá la goma entre las letras, arruinando el relieve.",
+        "Para lograr densidad opaca real en casa, imprime sobre acetato transparente específico para inyección de tinta (con tinta negra al máximo de calidad) o usa papel vegetal (vellum) en impresora láser aplicando después un spray ennegrecedor de tóner (o superponiendo dos copias idénticas perfectamente alineadas)."
+      ]
+    },
+    {
+      "id": "montaje-sandwich-y-tiempos-uv",
+      "heading": "Paso 2: Montaje del sándwich y tiempos de exposición UV",
+      "level": 2,
+      "paragraphs": [
+        "Coloca el negativo sobre el cristal inferior con un film protector transparente encima, rodea la zona con un marco de cinta de espuma de doble cara de 2,3 mm de grosor (para contener la resina y fijar la altura estándar de sellos automáticos), vierte la resina despacio evitando burbujas y cubre con el film base y el segundo cristal.",
+        "Los tiempos exactos varían según la potencia real de tus tubos UV (36 W es el estándar) y el tipo de polímero. Usa esta tabla como punto de partida para calibrar tu lámpara con una tira de prueba:"
+      ],
+      "table": {
+        "caption": "Tiempos orientativos de insolación UV (lámpara 36 W a 365 nm)",
+        "headers": [
+          "Fase de exposición",
+          "Polímero líquido estándar",
+          "Plancha sólida al agua",
+          "Función técnica"
+        ],
+        "rows": [
+          [
+            "1. Exposición trasera (base)",
+            "30 – 50 segundos",
+            "20 – 35 segundos",
+            "Crea el suelo sólido continuo que une todas las letras"
+          ],
+          [
+            "2. Exposición frontal (negativo)",
+            "75 – 120 segundos",
+            "90 – 150 segundos",
+            "Endurece únicamente el relieve de letras y logotipos"
+          ],
+          [
+            "3. Post-curado sumergido en agua",
+            "4 – 6 minutos",
+            "3 – 5 minutos",
+            "Elimina la pegajosidad residual al aislar el oxígeno"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "lavado-y-postcurado-en-agua-con-sal",
+      "heading": "Paso 3: Lavado del relieve y el truco del post-curado bajo el agua",
+      "level": 2,
+      "paragraphs": [
+        "Al abrir el sándwich tras la segunda exposición, verás tu diseño endurecido rodeado de resina aún líquida. Retira con una espátula de plástico la resina sobrante (puedes filtrarla si está limpia o limpiarla con papel) y sumerge la plancha en un recipiente con agua tibia (unos 35–40 °C) y unas gotas de lavavajillas neutro.",
+        "Frota suavemente en círculos con un cepillo de dientes blando o cepillo de uñas suave durante 2 o 3 minutos hasta que todos los huecos queden limpios y profundos. Después llega el paso clave que muchos olvidan: el oxígeno del aire inhibe el curado superficial de la resina y la deja pegajosa. Para quitar esa pegajosidad para siempre, mete el sello lavado en un cuenco transparente con agua limpia (algunos talleres añaden una cucharadita de sal o sulfito sódico) e introdúcelo bajo la lámpara UV durante 5 minutos."
+      ],
+      "callout": {
+        "label": "Seguridad con la resina sin curar",
+        "text": "Usa siempre guantes de nitrilo al manipular resina líquida y lavar el sello. Nunca tires el agua con restos de resina líquida directamente por el desagüe sin antes exponer el cubo al sol o a la lámpara UV para que solidifique y puedas filtrarlo a la basura sólida."
+      }
+    },
+    {
+      "id": "errores-tipicos-al-insolar",
+      "heading": "Fallos habituales en las primeras pruebas y cómo ajustarlos",
+      "level": 2,
+      "paragraphs": [
+        "Si al lavar el sello se desprenden los puntos de las íes o líneas finas, falta tiempo en la exposición frontal (relieve) o la exposición trasera fue demasiado corta y no dio base suficiente. Si por el contrario el fondo entre letras aparece duro y casi sin profundidad, o bien el negativo no era bastante opaco o te pasaste de tiempo en la exposición frontal."
+      ],
+      "bullets": [
+        "Líneas con «hombros» muy anchos o letras gordas: reduce 15 segundos la exposición del negativo.",
+        "Burbujas atrapadas en medio de una letra: pincha la burbuja con un alfiler antes de cerrar el cristal superior.",
+        "Sello demasiado blando o pegajoso tras secar: repite 3 minutos más de post-curado sumergido completamente en agua."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve una lámpara de uñas LED/UV normal para hacer sellos de fotopolímero?",
+      "answer": "Sí, muchas lámparas de uñas de 36–48 W funcionan bien para sellos pequeños si emiten en torno a 365–405 nm, aunque al no tener cristal prensado debes sujetar el sándwich de dos cristales con pinzas de papelería y girar a mitad de tiempo si la luz no reparte uniforme."
+    },
+    {
+      "question": "¿Qué grosor debe tener el sello terminado para montarlo en un Trodat o Colop?",
+      "answer": "El estándar universal de caucho o polímero para sellos automáticos es de 2,3 mm de espesor total (aproximadamente 1,1 mm de base sólida y 1,2 mm de relieve). Si lo haces de 3 mm no cabrá bien en el giro de la carcasa."
+    },
+    {
+      "question": "¿Puedo usar sellos de fotopolímero caseros sin pegarlos a madera (como clear stamps)?",
+      "answer": "Sí. Si dejas la cara trasera completamente lisa y limpia (usando film de poliéster transparente como base), el propio fotopolímero se adherirá por estática a cualquier bloque acrílico o plataforma MISTI."
+    },
+    {
+      "question": "¿Por qué es mejor usar planchas sólidas de polímero al agua frente a resina líquida?",
+      "answer": "Las planchas sólidas pre-calibradas (como Toyobo o Jet) ya traen el grosor exacto de 2,3 mm sin tener que montar marcos de cinta ni limpiar derrames líquidos, aunque su precio por sello es aproximadamente el doble que el de la resina en bote."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-carvado-sellos-gubias-goma",
+    "silhouette-mint-maquina-sellos-analisis",
+    "mejores-maquinas-hacer-sellos-caucho-negocio",
+    "omtech-k40-plus-laser-co2-sellos-analisis"
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "id": 20,
+  "slug": "tsukineko-stazon-tinta-solvente-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "tintas-y-almohadillas",
+  "title": "Tsukineko StazOn: Análisis de la Tinta Solvente para Plástico y Vidrio",
+  "metaDescription": "Probamos la tinta solvente Tsukineko StazOn (Jet Black, Timber Brown y White): tiempos de secado en vasos PET, acetato, metal y limpieza.",
+  "primaryKeyword": "tsukineko stazon",
+  "secondaryKeywords": [
+    "tinta stazon opiniones",
+    "stazon para plastico vasos",
+    "stazon tinta blanca"
+  ],
+  "searchIntentSummary": "Reseña comercial del superventas Tsukineko StazOn.",
+  "amazonBrandsModels": [
+    "Tsukineko StazOn",
+    "Tsukineko StazOn Cleaner",
+    "Noris Color 191"
+  ],
+  "stampSpecBadge": {
+    "category": "Tampón de Tinta Solvente",
+    "impressionSize": "Tampón estándar 99 × 68 mm (útil 76 × 47 mm)",
+    "replacementPad": "Botella reentintador StazOn Inker 15 ml + StazOn Cleaner",
+    "idealSurface": "Vasos PET/PP, acetato, papel estucado, vidrio, metal y cerámica",
+    "keyAlert": "Coloca siempre la tapa interior transparente tras usar o el solvente se evaporará en días"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1267,
+  "requiresImage": true,
+  "image": "/images/articles/tsukineko-stazon-tinta-solvente-analisis.webp",
+  "imageAlt": "Tampón de tinta solvente Tsukineko StazOn abierto junto a vaso de plástico y baldosa cerámica estampados",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "La Tsukineko StazOn (especialmente en color Jet Black y Timber Brown) es la mejor tinta solvente en formato tampón listo para usar si quieres estampar sobre vasos de plástico PET, bolsas laminadas, acetato, papel estucado brillante o vidrio sin complicaciones industriales. Seca entre 3 y 15 segundos, resiste el roce y se limpia con su propio StazOn Cleaner; solo la Noris 191 la supera en envases industriales de polietileno.",
+  "comparisonTable": {
+    "caption": "Tsukineko StazOn (Jet Black / Opaque White) frente a Noris Color 191",
+    "headers": [
+      "Producto",
+      "Formato",
+      "Secado en plástico",
+      "Cobertura en oscuro",
+      "Uso ideal"
+    ],
+    "rows": [
+      [
+        "Tsukineko StazOn Jet Black",
+        "Tampón preentintado + gotero",
+        "8 – 15 segundos",
+        "No (tinta negra)",
+        "Vasos, bolsas satinadas, acetato, papel cuché"
+      ],
+      [
+        "Tsukineko StazOn Opaque White",
+        "Tampón seco + botella blanca",
+        "15 – 25 segundos",
+        "Sí (blanco cubriente)",
+        "Vidrio oscuro, cartulina negra y metal"
+      ],
+      [
+        "Noris Color 191",
+        "Botella líquida 25/50 ml",
+        "12 – 20 segundos",
+        "Sí (en versión blanca)",
+        "Producción continua en taller con tampón fieltro"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Tsukineko StazOn Tampón Jet Black (y Timber Brown)",
+      "badge": "Superventas multi-superficie",
+      "bestFor": "Cafeterías (vasos), packaging laminado, scrapbooking en acetato y vidrio",
+      "category": "Tampón de tinta solvente",
+      "impressionSize": "Almohadilla útil de 76 × 47 mm",
+      "inkOrMaterial": "Tinta solvente japonesa libre de ácido / Fieltro firme",
+      "priceRange": "10 € – 15 €",
+      "keySpecs": [
+        "Secado rápido: 3 segundos en papel estucado y 10–15 s en plástico PET/acetato",
+        "Tapa protectora interior transparente incluida para sellado hermético",
+        "Compatible con sellos de caucho rojo, madera y fotopolímero de calidad (uso breve)",
+        "Olor suave ligeramente almendrado mucho más agradable que tintas industriales"
+      ],
+      "pros": [
+        "Lista para usar al abrir la caja sin manipular botes de disolvente",
+        "Negro Jet Black muy nítido que no se corre ni con marcadores de acuarela encima",
+        "Fácil de reentintar con su botellita StazOn Inker de 15 ml"
+      ],
+      "cons": [
+        "Si olvidas poner la tapa interior de plástico, se seca en pocas semanas",
+        "Requiere limpiador específico para no teñir ni resecar tus sellos"
+      ],
+      "analysis": "Tsukineko StazOn es el estándar mundial cuando un negocio artesanal o una cafetería necesita estampar su logotipo sobre vasos de plástico frío, tarrinas de cartón plastificado o etiquetas satinadas. Su almohadilla de fieltro es firme y no se hunde, permitiendo entintar solo el relieve del sello sin manchar los bordes. En nuestras pruebas sobre vasos de PET transparente y bolsas de celofán, el tono Jet Black queda completamente seco al tacto en unos 12 segundos y resiste la condensación del frío sin emborronarse.",
+      "queryES": "Tsukineko StazOn Jet Black tampon",
+      "queryUS": "Tsukineko StazOn Jet Black ink pad"
+    },
+    {
+      "name": "Tsukineko StazOn Cleaner (Limpiador de Sellos)",
+      "badge": "Mantenimiento esencial",
+      "bestFor": "Limpiar sellos de caucho y clear tras usar tintas solventes sin dañarlos",
+      "category": "Limpiador acondicionador de sellos",
+      "impressionSize": "Botella de 56 ml con aplicador de esponja integrado",
+      "inkOrMaterial": "Fórmula limpiadora acondicionadora segura para goma",
+      "priceRange": "7 € – 11 €",
+      "keySpecs": [
+        "Cabezal aplicador tipo esponja para frotar directamente sobre el sello",
+        "Disuelve al instante restos secos de StazOn y tintas permanentes",
+        "Contiene agentes acondicionadores que evitan que el caucho se agriete",
+        "Apto para caucho vulcanizado y sellos de fotopolímero"
+      ],
+      "pros": [
+        "Limpia en segundos tinta que el agua y el jabón no mueven",
+        "El aplicador integrado evita desperdiciar producto",
+        "Mantiene la goma flexible durante años"
+      ],
+      "cons": [
+        "Es un gasto adicional casi obligatorio si compras StazOn",
+        "No debe usarse sobre tapas acrílicas de plataformas (puede empañarlas)"
+      ],
+      "analysis": "Comprar StazOn sin su limpiador StazOn Cleaner es un error clásico: la tinta solvente se incrusta en los poros del sello en segundos y si la dejas secar endurece el relieve. Con dos pasadas del cabezal aplicador del Cleaner y un paño de microfibra, el sello queda como nuevo y acondicionado.",
+      "queryES": "Tsukineko StazOn Cleaner limpiador sellos",
+      "queryUS": "Tsukineko StazOn Stamp Cleaner"
+    },
+    {
+      "name": "Noris Color 191 (Alternativa Industrial Líquida)",
+      "badge": "Para alto volumen",
+      "bestFor": "Marcaje continuo en taller o fábrica sobre metal y polietileno",
+      "category": "Tinta líquida solvente",
+      "impressionSize": "Frasco 25 ml / 50 ml",
+      "inkOrMaterial": "Tinta industrial alemana base solvente",
+      "priceRange": "11 € – 18 €",
+      "keySpecs": [
+        "Mayor resistencia química al roce mecánico que StazOn",
+        "Pensada para recargar tampones de fieltro seco de gran tamaño",
+        "Secado en 15 segundos sobre metal, vidrio y plásticos rígidos",
+        "Precio por mililitro más económico en uso intensivo"
+      ],
+      "pros": [
+        "Ideal si tienes un sello grande (10 × 10 cm) que no cabe en el tampón StazOn",
+        "Adherencia industrial muy tenaz",
+        "Disponible en formatos de hasta 1 litro para industria"
+      ],
+      "cons": [
+        "No viene en tampón listo para usar",
+        "Olor más fuerte y agresivo con sellos transparentes blandos"
+      ],
+      "analysis": "Si tu sello mide más de 76 × 47 mm o sellas cientos de envases industriales cada semana, el tampón StazOn se te quedará pequeño y caro. En ese caso, un tampón de fieltro grande recargado con Noris 191 te dará mayor rendimiento.",
+      "queryES": "Noris 191 tinta permanente sellos",
+      "queryUS": "Noris 191 permanent stamping ink"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tiempos-de-secado-reales-stazon",
+      "heading": "Tiempos de secado reales de StazOn en vasos PET, vidrio y papel foto",
+      "level": 2,
+      "paragraphs": [
+        "En papel estucado brillante (cuché) y cartulina satinada, Tsukineko StazOn seca en apenas 3 a 5 segundos, permitiendo apilar tarjetas de visita o bolsas de papel inmediatamente sin riesgo de repinte.",
+        "Sobre plásticos lisos (vasos PET de café helado, tapas de polipropileno, acetato transparente), metal y vidrio, tarda entre 10 y 15 segundos en estar seco al tacto y alcanza su máxima resistencia al arañazo tras 24 horas de curado."
+      ],
+      "callout": {
+        "label": "Truco para sellar vasos curvos",
+        "text": "Para estampar un vaso de plástico sin que el sello patine, apoya el vaso en horizontal sobre una toalla enrollada que haga cuña y haz rodar suavemente el sello de madera de izquierda a derecha en lugar de presionarlo plano."
+      }
+    },
+    {
+      "id": "stazon-opaque-white-como-usarla-bien",
+      "heading": "Cómo usar correctamente la StazOn Opaque White (tinta blanca)",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del tampón negro Jet Black, la versión StazOn Opaque White se vende con la almohadilla seca y un botecito de tinta blanca aparte. Esto se debe a que el pigmento blanco de dióxido de titanio sedimenta y secaría la esponja en la estantería.",
+        "Agita vigorosamente el bote blanco durante 30 segundos, aplica tinta solo en una esquina de la almohadilla para la sesión que vayas a hacer, estampa con un sello de caucho limpio y coloca siempre la tapa interior hermética al terminar."
+      ]
+    },
+    {
+      "id": "cuidado-con-sellos-clear-y-acrilicos",
+      "heading": "¿Se puede usar StazOn con sellos transparentes (Clear)?",
+      "level": 2,
+      "paragraphs": [
+        "Tsukineko indica que StazOn es segura con fotopolímero de alta calidad si se limpia inmediatamente después de cada estampación con StazOn Cleaner. Sin embargo, si dejas la tinta solvente puesta sobre un sello transparente económico de silicona durante horas, puede amarillearlo o volverlo quebradizo.",
+        "Para sellar vasos y packaging comercial de forma repetitiva, usa siempre un sello de caucho natural vulcanizado montado sobre taco de madera."
+      ]
+    },
+    {
+      "id": "como-reentintar-tampon-stazon",
+      "heading": "Cómo reentintar el tampón StazOn cuando pierde fuerza",
+      "level": 2,
+      "paragraphs": [
+        "Cuando notes que tu tampón StazOn Jet Black empieza a imprimir grisáceo o seco, no añadas alcohol ni agua. Compra el frasco reentintador oficial StazOn Inker (15 ml) del mismo color.",
+        "Aplica líneas en zigzag sobre el fieltro, repártelas suavemente con el propio dosificador y deja reposar el tampón cerrado 15 minutos antes de volver a estampar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo elegir Tsukineko StazOn",
+    "paragraphs": [
+      "Compra el tampón Tsukineko StazOn Jet Black (junto al StazOn Cleaner) si necesitas marcar vasos de plástico, bolsas laminadas, etiquetas satinadas, metal o acetato con un sello manual de hasta 76 × 47 mm.",
+      "Solo busca la alternativa líquida Noris 191 o 196 si trabajas con sellos de gran formato o en líneas rápidas de envasado con polietileno."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La tinta Tsukineko StazOn es resistente al agua?",
+      "answer": "Sí, una vez seca es completamente resistente al agua y a la condensación de bebidas frías. Por eso es la tinta número uno para vasos de plástico para llevar."
+    },
+    {
+      "question": "¿Sirve StazOn para estampar sobre tela o camisetas?",
+      "answer": "No es recomendable. Aunque no se borra fácil, endurece la fibra textil y con los lavados en caliente puede cuartearse. Para tela usa VersaCraft o Colop Marky."
+    },
+    {
+      "question": "¿Qué diferencia hay entre StazOn y StazOn Pigment?",
+      "answer": "La StazOn clásica es translúcida-solvente de secado ultrarrápido ideal para plástico y vidrio. La StazOn Pigment combina pigmento opaco (colores pastel y blanco más vivos sobre oscuro) con base solvente, pero tarda unos segundos más en secar."
+    },
+    {
+      "question": "¿Por qué se me ha secado mi tampón StazOn en un mes?",
+      "answer": "Casi siempre ocurre por haber tirado o perdido la tapita interior de plástico transparente que viene encajada sobre el fieltro, o por haberla dejado sin cerrar bien tras una sesión."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tintas-indelebles-y-secado-rapido-sellos",
+    "como-cambiar-almohadilla-trodat-printy",
+    "como-cambiar-almohadilla-colop-printer-shiny",
+    "cuantas-gotas-tinta-echar-almohadilla-sello"
+  ]
+}

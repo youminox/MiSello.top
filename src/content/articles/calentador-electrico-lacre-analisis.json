@@ -1,0 +1,230 @@
+{
+  "id": 101,
+  "slug": "calentador-electrico-lacre-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "sellos-de-lacre",
+  "title": "Calentador Eléctrico de Lacre (Horno sin Vela): Análisis y Modelos",
+  "metaDescription": "Por qué un fundidor eléctrico termostatizado elimina el hollín negro en la cuchara y acelera el lacrado de +100 sobres de boda.",
+  "primaryKeyword": "calentador electrico de lacre",
+  "secondaryKeywords": [
+    "horno electrico cera lacre",
+    "fundidor lacre sin humo",
+    "derretir lacre rapido"
+  ],
+  "searchIntentSummary": "Reseña comercial de calentadores eléctricos de lacre.",
+  "amazonBrandsModels": [
+    "Horno Electrico Lacre CRASPIRE",
+    "Pistola Lacre Baja Temperatura",
+    "Horno Vela Madera"
+  ],
+  "stampSpecBadge": {
+    "category": "Fundidor Eléctrico de Cera",
+    "impressionSize": "Cuchara 25–35 ml (4 a 8 perlas por carga)",
+    "replacementPad": "Cucharas de latón con mango aislante",
+    "idealSurface": "Sobres de boda, invitaciones y tarjetería en serie",
+    "keyAlert": "No dejes el calentador encendido sin cera más de 10 minutos para evitar sobrecalentar la base cerámica"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "readTime": "8 min de lectura",
+  "wordCount": 1611,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El calentador eléctrico de lacre (como el horno eléctrico CRASPIRE) sustituye la vela de té tradicional por una placa calefactora regulada entre 110 °C y 135 °C. Elimina por completo el hollín negro debajo de la cuchara, mantiene la cera fluida de forma constante sin hervirla y reduce a la mitad el tiempo necesario para lacrar más de 100 sobres de boda frente a un hornillo de vela.",
+  "comparisonTable": {
+    "caption": "Comparativa de sistemas para fundir lacre en series medianas y largas",
+    "headers": [
+      "Sistema",
+      "Control térmico",
+      "Hollín y humo",
+      "Ritmo de producción",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Horno Eléctrico Lacre CRASPIRE",
+        "Placa termostatizada (~120 °C)",
+        "Cero hollín y cero llama abierta",
+        "30–40 sellos/hora sin esperas",
+        "Bodas de 50–150 sobres con perlas de colores"
+      ],
+      [
+        "Pistola Lacre Baja Temperatura",
+        "Resistencia interna (100–115 °C)",
+        "Cero hollín",
+        "80–120 sellos/hora",
+        "Series grandes (>150 sobres) de un solo color"
+      ],
+      [
+        "Horno de Vela de Madera y Latón",
+        "Llama directa no regulada",
+        "Genera hollín negro en la cuchara",
+        "15–20 sellos/hora",
+        "Uso ocasional (10–25 cartas o regalos)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Horno Eléctrico de Lacre CRASPIRE (con Cuchara)",
+      "badge": "Sin hollín ni velas",
+      "bestFor": "Lacrar de 50 a 150 invitaciones combinando colores de perlas",
+      "category": "Calentador eléctrico de sobremesa",
+      "impressionSize": "Cuchara de 3 a 6 perlas por fusión",
+      "inkOrMaterial": "Carcasa ABS ignífuga + placa cerámica/metálica de 40–60 W",
+      "priceRange": "18 € – 27 €",
+      "keySpecs": [
+        "Precalentamiento completo en 60–90 segundos con interruptor ON/OFF",
+        "Orificio central calibrado para apoyar cucharas de lacre estándar de 25–30 mm",
+        "Temperatura estable que evita que la cera blanca o pastel amarillee",
+        "Cable de alimentación con enchufe europeo de 1,2 m"
+      ],
+      "pros": [
+        "Cero hollín negro en el fondo de la cuchara: no mancha los dedos ni la mesa",
+        "Permite mezclar 2 o 3 colores de perlas para lograr efectos marmolados",
+        "Seguro en mesas con papel de seda o flores secas al no haber llama abierta"
+      ],
+      "cons": [
+        "Más lento que una pistola de barras si vas a hacer 300 sellos del mismo color",
+        "Exige enchufe cercano y cuidado de no tocar la placa metálica caliente"
+      ],
+      "analysis": "El calentador eléctrico de lacre de CRASPIRE resuelve los dos mayores inconvenientes del hornillo de vela clásico: la suciedad del carbón negro bajo la cuchara y la inestabilidad de la llama. Al trabajar con una resistencia eléctrica de baja potencia (alrededor de 50 W), mantiene una temperatura uniforme que derrite tres o cuatro perlas en menos de un minuto sin llegar al punto de ebullición. Esto resulta crítico cuando utilizas ceras claras, marfil o rosa empolvado, porque la llama de una vela suele sobrecalentar el fondo de la cuchara y dejar vetas tostadas o burbujas en el relieve. Además, al carecer de fuego abierto, puedes trabajar tranquilo rodeado de sobres de algodón y cartulinas sin riesgo de quemaduras accidentales.",
+      "queryES": "calentador electrico lacre CRASPIRE",
+      "queryUS": "electric wax seal warmer CRASPIRE"
+    },
+    {
+      "name": "Pistola de Cera de Lacre Baja Temperatura (7 mm / 11 mm)",
+      "badge": "Máxima velocidad",
+      "bestFor": "Producciones masivas de 150 a 400 sellos de un único tono",
+      "category": "Pistola aplicadora de barras de cera",
+      "impressionSize": "Barras de 7 mm (mini) o 11 mm (estándar)",
+      "inkOrMaterial": "Boquilla metálica antigoteo con gatillo dosificador",
+      "priceRange": "14 € – 24 €",
+      "keySpecs": [
+        "Temperatura de trabajo reducida (100–115 °C) específica para lacre",
+        "Dosificación directa con gatillo sin cuchara intermedia",
+        "Admite barras de cera flexible estándar de 11 mm (1 barra = 10–12 sellos)"
+      ],
+      "pros": [
+        "Triplica la velocidad frente a cualquier sistema de cuchara y perlas",
+        "Cera siempre lista en el interior sin esperar entre cada sello"
+      ],
+      "cons": [
+        "No permite mezclar colores ni limpiar restos con facilidad al cambiar de tono",
+        "Las barras de 11 mm tienen menos variedad cromática que las perlas"
+      ],
+      "analysis": "Si tu prioridad es la velocidad pura porque tienes que preparar 250 invitaciones del mismo color dorado o burdeos, la pistola de baja temperatura supera al calentador eléctrico de cuchara. No necesitas rellenar perlas ni limpiar la cuchara: aprietas el gatillo dos veces sobre el tapete de silicona y estampas de inmediato. Eso sí, asegúrate de comprar un modelo calibrado para lacre (alrededor de 105 °C) y nunca una pistola de silicona industrial de 190 °C, ya que el exceso de calor licua demasiado la cera y hace que el sello de latón se pegue.",
+      "queryES": "pistola cera lacre baja temperatura 11mm",
+      "queryUS": "low temp wax seal glue gun"
+    },
+    {
+      "name": "Horno Tradicional de Vela (Madera y Latón)",
+      "badge": "Económico y portátil",
+      "bestFor": "Cartas puntuales, diarios personales o packs de 10–25 invitaciones",
+      "category": "Hornillo clásico con vela de té",
+      "impressionSize": "Compatible con cucharas estándar de latón",
+      "inkOrMaterial": "Base de madera de haya y cuerpo superior metálico",
+      "priceRange": "10 € – 16 €",
+      "keySpecs": [
+        "Funciona sin cables ni electricidad en cualquier lugar",
+        "Incluye hueco inferior para vela de té estándar de 38 mm",
+        "Estética clásica muy apreciada en kits de regalo"
+      ],
+      "pros": [
+        "Precio muy bajo y cero dependencia de enchufes",
+        "Ideal si solo sellas cartas o regalos de Navidad de forma esporádica"
+      ],
+      "cons": [
+        "El hollín negro ensucia la parte inferior de la cuchara tras dos usos",
+        "La cera hierve si olvidas la cuchara encima más de 90 segundos"
+      ],
+      "analysis": "El hornillo de vela tradicional sigue teniendo sentido para quien disfruta del ritual lento de sellar cinco o diez cartas al mes. Su estructura de madera y latón no requiere enchufes y suele venir incluida en la mayoría de kits de iniciación. Sin embargo, en cuanto pasas de la veintena de sellos en una misma sesión, la vela de té se queda corta de potencia cuando hay corriente de aire o sobrecalienta la cuchara generando humo y ceniza negra.",
+      "queryES": "horno vela sello lacre madera cuchara",
+      "queryUS": "wax seal warmer furnace wood spoon"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-horno-electrico-lacre",
+      "heading": "Cómo funciona un calentador eléctrico de lacre y por qué evita burbujas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando fundes cera sobre una vela de té, la punta de la llama supera los 600 °C en un punto muy localizado de la cuchara. Ese choque térmico provoca que los polímeros de la cera flexible hiervan, liberen microburbujas de aire y dejen marcas opacas o cráteres justo en el centro del relieve cuando presionas el sello.",
+        "Un calentador eléctrico de lacre distribuye el calor por toda la base de la cuchara mediante una placa plana regulada entre 110 °C y 135 °C. La cera se derrite de forma homogénea desde las paredes hacia el centro, conserva su viscosidad óptima (como miel espesa) y permite verterla sin aire atrapado. Además, elimina por completo el hollín negro que suele manchar los dedos y el papel al apoyar la cuchara."
+      ]
+    },
+    {
+      "id": "velocidad-y-flujo-de-trabajo-en-serie",
+      "heading": "Ritmo real de trabajo: cuántas invitaciones haces por hora",
+      "level": 2,
+      "paragraphs": [
+        "Con un hornillo de vela convencional, preparar 100 sellos requiere unas cuatro o cinco horas entre recambios de vela, limpieza de hollín y esperas irregulares. Con un horno eléctrico de sobremesa puedes mantener la cuchara constantemente a punto: mientras estampas el sello anterior sobre el tapete de silicona, las siguientes 4 perlas ya se están fundiendo en la cavidad.",
+        "El truco para trabajar sin pausas consiste en usar una cuchara grande de fondo ancho (30 ml) en la que quepan entre 8 y 10 perlas de golpe. Así fundes cera suficiente para dos o tres sellos seguidos sin esperar entre cada vertido."
+      ],
+      "bullets": [
+        "Cuchara estándar (3–4 perlas): 1 sello por fundido, ideal para mezclar colores.",
+        "Cuchara XL de latón (8–12 perlas): 2 a 3 sellos por carga, reduce tiempos en un 40 %.",
+        "Dos cabezales metálicos alternos: mientras uno se enfría sobre un paño con hielo, estampas con el segundo."
+      ]
+    },
+    {
+      "id": "limpieza-cuchara-y-seguridad",
+      "heading": "Cómo limpiar la cuchara en el calentador eléctrico sin quemarte",
+      "level": 2,
+      "paragraphs": [
+        "Nunca rasques la cera fría de una cuchara con cuchillos ni estropajos metálicos porque rayarás el latón y la cera futura se pegará en las microfisuras. Para cambiar de color en un calentador eléctrico, deja la cuchara vacía apoyada 15 segundos para que los restos queden líquidos y pásale un trozo de papel absorbente doblado (sujetando la cuchara por el mango aislante de madera).",
+        "Al terminar la sesión, apaga el interruptor, limpia la cuchara en caliente con una servilleta y desconecta el cable de la corriente. Aunque la carcasa exterior sea de plástico ABS ignífugo, la placa central tarda unos 15 minutos en enfriarse por completo."
+      ],
+      "callout": {
+        "label": "Seguridad eléctrica",
+        "text": "Si el calentador incluye cuchara con mango metálico sin recubrimiento de madera o silicona, usa un guante fino o envuelve el mango con cinta térmica: el metal transmite el calor tras 15 minutos de uso continuo."
+      }
+    },
+    {
+      "id": "cuando-elegir-calentador-vs-pistola",
+      "heading": "Calentador eléctrico de perlas frente a pistola de cera: cuál te conviene",
+      "level": 2,
+      "paragraphs": [
+        "El calentador eléctrico gana siempre en versatilidad estética. Te permite usar perlas de cualquier marca, mezclar tonos nacarados con colores sólidos para crear vetas marmoladas, aprovechar recortes de sellos fallidos y añadir pan de oro o brillantina dentro de la propia cuchara.",
+        "La pistola de baja temperatura solo vence cuando necesitas producir más de 150 sellos idénticos de un único color en el menor tiempo posible y no te importa limitarte al formato en barras de 11 mm."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar un calentador eléctrico de lacre en Amazon",
+    "paragraphs": [
+      "Antes de añadir un horno eléctrico de lacre al carrito, comprueba que el vendedor especifique enchufe europeo (EU plug, 220–240 V) si compras desde España, ya que muchos modelos asiáticos se venden con clavija americana plana. Verifica también que tenga interruptor físico en el cable o en la base para no tener que desenchufarlo en cada pausa.",
+      "Si vas a hacer más de 80 invitaciones con perlas bicolores o tonos claros, el horno eléctrico CRASPIRE con cuchara de mango de madera es la inversión más equilibrada por seguridad, limpieza y precio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto tarda en derretir las perlas un calentador eléctrico de lacre?",
+      "answer": "Una vez precalentada la placa (unos 60–90 segundos tras encenderlo), cada carga de 3 o 4 perlas de cera flexible se derrite por completo en 40 a 55 segundos."
+    },
+    {
+      "question": "¿Sirve cualquier cuchara de lacre en el horno eléctrico?",
+      "answer": "Sí, la mayoría de calentadores tienen un hueco superior de 30 a 35 mm de diámetro compatible con casi todas las cucharas estándar de latón o acero inoxidable, siempre que tengan mango aislante."
+    },
+    {
+      "question": "¿Puedo derretir lacre tradicional duro de J. Herbin en un calentador eléctrico?",
+      "answer": "Sí, aunque el lacre tradicional con goma laca funde a una temperatura ligeramente más alta que la cera flexible sintética y tarda unos 20 segundos extra en quedar fluido."
+    },
+    {
+      "question": "¿Qué pasa si dejo restos de cera dentro de la cuchara al apagarlo?",
+      "answer": "No ocurre nada: la cera se solidifica al enfriarse y se volverá a derretir la próxima vez que enciendas el aparato si vas a repetir el mismo color."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-sellos-de-lacre-bodas",
+    "j-herbin-lacre-tradicional-y-flexible-analisis",
+    "mejores-pistolas-y-barras-cera-lacre",
+    "como-hacer-sellos-lacre-perfectos-paso-a-paso"
+  ]
+}

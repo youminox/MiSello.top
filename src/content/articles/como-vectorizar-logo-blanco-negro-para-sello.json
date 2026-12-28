@@ -1,0 +1,204 @@
+{
+  "id": 102,
+  "slug": "como-vectorizar-logo-blanco-negro-para-sello",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sellos-automaticos-oficina",
+  "title": "Cómo Vectorizar y Preparar un Logo en Blanco y Negro para Hacer un Sello",
+  "metaDescription": "Paso a paso en Canva, Illustrator e Inkscape para convertir tu logotipo a 1 bit sin degradados, eliminar trazos finos y exportar a SVG/PDF.",
+  "primaryKeyword": "como preparar archivo logo para sello",
+  "secondaryKeywords": [
+    "preparar logo para sello",
+    "formato archivo sello caucho",
+    "convertir logo 1 bit"
+  ],
+  "searchIntentSummary": "Guía de preimpresión vectorial para encargar sellos con logotipo.",
+  "amazonBrandsModels": [
+    "Trodat Printy 4913",
+    "Trodat Printy 4642"
+  ],
+  "stampSpecBadge": {
+    "category": "Preimpresión para Grabado Láser",
+    "impressionSize": "Mínimo trazo: 0,35 mm | Texto: ≥ 7 pt",
+    "replacementPad": "Vector SVG / PDF o PNG a 600–1.200 dpi (1 bit)",
+    "idealSurface": "Caucho grabado por láser CO2 o fotopolímero",
+    "keyAlert": "Elimina siempre grises, sombras paralelas y degradados antes de enviar el archivo al fabricante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1205,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar un logotipo para sello de caucho debes convertirlo a blanco y negro puro (1 bit, negro #000000 sobre fondo #FFFFFF o transparente) sin grises, sombras ni degradados. Asegúrate de que ninguna línea mida menos de 0,35 mm (1 punto) de grosor ni ninguna tipografía baje de 7 puntos, convierte los textos a curvas/contornos y expórtalo en SVG o PDF vectorial (o PNG a 600–1.200 dpi).",
+  "products": [
+    {
+      "name": "Trodat Printy 4913 Personalizado (58 × 22 mm)",
+      "badge": "Ideal para logo + datos",
+      "bestFor": "Incluir un logotipo vectorial a la izquierda y 4–5 líneas fiscales",
+      "category": "Sello automático de empresa",
+      "impressionSize": "58 × 22 mm",
+      "inkOrMaterial": "Placa de caucho grabada por láser / Almohadilla 6/4913",
+      "priceRange": "22 € – 30 €",
+      "keySpecs": [
+        "Anchura de 58 mm que permite colocar isotipo de 18×18 mm + texto",
+        "Ventana transparente de posicionamiento preciso",
+        "Almohadilla Trodat 6/4913 con tinta documental"
+      ],
+      "pros": [
+        "Espacio suficiente para que los detalles del logotipo no se empasten",
+        "Recambios universales fáciles de encontrar"
+      ],
+      "cons": [
+        "Si tu logo es muy vertical o cuadrado grande, conviene pasar a un sello cuadrado"
+      ],
+      "analysis": "El Trodat Printy 4913 es el formato más agradecido cuando quieres combinar un logotipo empresarial con dirección fiscal y NIF. Sus 58 × 22 mm permiten reservar un bloque cuadrado de 18 a 20 mm en el lateral izquierdo para que el isotipo respire sin obligar a encoger las líneas de texto por debajo de 7 puntos.",
+      "queryES": "Trodat Printy 4913 sello personalizado",
+      "queryUS": "Trodat Printy 4913 custom stamp"
+    },
+    {
+      "name": "Trodat Printy 4642 Redondo (42 mm diámetro)",
+      "badge": "Para logos circulares",
+      "bestFor": "Emblemas redondos, cafeterías, tiendas y sellos de calidad",
+      "category": "Sello automático redondo",
+      "impressionSize": "42 mm de diámetro",
+      "inkOrMaterial": "Caucho láser / Almohadilla circular 6/4642",
+      "priceRange": "24 € – 32 €",
+      "keySpecs": [
+        "Formato circular de 42 mm ideal para logotipos con texto en arco",
+        "Tapa protectora inferior para transporte limpio",
+        "Apto para papel kraft, bolsas y facturas"
+      ],
+      "pros": [
+        "Realza cualquier logotipo circular o escudo sin desperdiciar esquinas",
+        "Impresión muy uniforme gracias al muelle central"
+      ],
+      "cons": [
+        "No es práctico para bloques largos de dirección fiscal o IBAN"
+      ],
+      "analysis": "Si tu marca tiene un emblema circular o un texto curvado alrededor de un icono, intentar meterlo en un sello rectangular desperdicia espacio y lo reduce demasiado. El Trodat Printy 4642 aprovecha los 42 mm de diámetro para reproducir con fidelidad líneas de 0,4 mm y textos perimetrales legibles.",
+      "queryES": "Trodat Printy 4642 sello redondo personalizado",
+      "queryUS": "Trodat Printy 4642 round custom stamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-blanco-negro-puro",
+      "heading": "Por qué un sello solo entiende blanco y negro puro (1 bit)",
+      "level": 2,
+      "paragraphs": [
+        "Una máquina láser CO2 que graba caucho o una insoladora de fotopolímero no imprime tonos grises como una impresora de inyección de tinta: o hay goma elevada (que recibe tinta y mancha el papel) o hay goma rebajada (que queda en blanco).",
+        "Si envías un logotipo en color, con degradados o con sombras paralelas, el software del taller aplicará un umbral automático o tramado de puntos (halftone) que suele convertir los grises suaves en manchas borrosas o bordes dentados. Preparar tú mismo el archivo a 1 bit garantiza que el resultado estampado sea idéntico a lo que ves en pantalla."
+      ]
+    },
+    {
+      "id": "reglas-tecnicas-preimpresion",
+      "heading": "Reglas técnicas mínimas: grosor de línea, tipografía y resolución",
+      "level": 2,
+      "paragraphs": [
+        "Antes de exportar el archivo final, revisa estos parámetros físicos del caucho vulcanizado. Si bajas de estas medidas, las letras finas se doblarán al presionar el sello o se llenarán de tinta al primer uso."
+      ],
+      "table": {
+        "caption": "Parámetros técnicos recomendados para preparar archivos de sellos",
+        "headers": [
+          "Elemento del diseño",
+          "Mínimo absoluto",
+          "Recomendado seguro",
+          "Riesgo si no se cumple"
+        ],
+        "rows": [
+          [
+            "Grosor de línea positiva (negra)",
+            "0,25 mm (0,7 pt)",
+            "≥ 0,35 mm (1 pt)",
+            "La goma fina se dobla o rompe en pocas semanas"
+          ],
+          [
+            "Espacio negativo (blanco entre trazos)",
+            "0,35 mm",
+            "≥ 0,50 mm",
+            "La tinta rellena el hueco por capilaridad y empasta"
+          ],
+          [
+            "Tamaño de tipografía",
+            "6 pt (Sans Serif)",
+            "7,5 – 9 pt",
+            "Letras como 'e', 'a' o '8' salen cerradas como manchas"
+          ],
+          [
+            "Resolución si envías imagen raster",
+            "600 dpi",
+            "1.200 dpi (PNG/TIFF 1 bit)",
+            "Bordes pixelados o escalonados en curvas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-hacerlo-en-illustrator-inkscape",
+      "heading": "Cómo vectorizar en Adobe Illustrator o Inkscape (gratis)",
+      "level": 2,
+      "paragraphs": [
+        "Si dispones de un PNG o JPG en alta resolución, puedes convertirlo en vector limpio en menos de dos minutos tanto en Illustrator como en Inkscape (software libre gratuito):"
+      ],
+      "bullets": [
+        "1. Abre la imagen en el programa, selecciona el objeto y ejecuta Calco de imagen (Illustrator) o Trayecto > Vectorizar mapa de bits (Inkscape) en modo 'Blanco y negro' / 'Umbral de luminosidad'.",
+        "2. Ajusta el umbral hasta que los trazos principales se vean sólidos pero sin que los huecos internos de las letras se cierren, y marca la casilla 'Omitir blanco' para eliminar el fondo.",
+        "3. Expande el calco (Objeto > Expandir), cambia todo el relleno a negro puro (#000000) y aplica un trazo exterior mínimo de 0,3 mm si alguna línea quedó demasiado delgada.",
+        "4. Si añadiste texto nuevo, conviértelo siempre a curvas (Texto > Crear contornos en Illustrator / Trayecto > Objeto a trayecto en Inkscape) para que el taller no pierda tu fuente.",
+        "5. Guarda como SVG o PDF vectorial a tamaño real (1:1 en milímetros)."
+      ]
+    },
+    {
+      "id": "como-prepararlo-en-canva",
+      "heading": "Cómo preparar el archivo si solo usas Canva",
+      "level": 2,
+      "paragraphs": [
+        "Canva no tiene una herramienta de vectorización automática de fotos, pero si creaste tu logo dentro de Canva usando iconos y texto, puedes exportarlo perfectamente válido para sello siguiendo tres pasos.",
+        "Primero, crea un lienzo con las proporciones exactas de tu sello (por ejemplo 58 × 22 mm o un lienzo cuadrado amplio de 100 × 100 mm). Segundo, cambia absolutamente todos los elementos, iconos y letras a color negro #000000 sobre fondo blanco #FFFFFF, quitando cualquier efecto de sombra, neón o transparencia. Tercero, descarga el archivo en formato 'PDF para impresión' (o 'SVG' si tienes Canva Pro) y envíalo sin comprimirlo por WhatsApp."
+      ],
+      "callout": {
+        "label": "Error típico de WhatsApp",
+        "text": "Nunca envíes el logo al fabricante a través de WhatsApp como foto normal porque comprime la imagen, añade ruido gris alrededor de los bordes negros y destruye la nitidez. Envíalo siempre por correo electrónico o como documento adjunto."
+      }
+    },
+    {
+      "id": "masas-grandes-de-tinta",
+      "heading": "Cuidado con los fondos negros grandes (sellos invertidos)",
+      "level": 2,
+      "paragraphs": [
+        "Un diseño con mucho fondo negro sólido y letras en blanco (negativo) funciona peor en sellos automáticos estándar que un diseño de trazo negro sobre fondo blanco. Las masas sólidas grandes consumen mucha tinta de la almohadilla en pocos golpes y tienden a dejar marcas irregulares o burbujas en el centro.",
+        "Si tu logotipo original es un círculo negro sólido con letras blancas dentro, prueba a invertirlo a contorno negro sobre fondo blanco o reduce el diámetro del sello para que la presión sea uniforme."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Tengo que enviar el archivo invertido en modo espejo?",
+      "answer": "No. Envía siempre el logotipo y el texto leídos del derecho tal como quieres verlos estampados en el papel; el software de grabado láser del fabricante invierte el diseño automáticamente."
+    },
+    {
+      "question": "¿Qué formato prefiere cualquier tienda de sellos en Amazon o imprenta?",
+      "answer": "El formato ideal es PDF vectorial o SVG con fuentes convertidas a curvas. Si solo tienes imagen de mapa de bits, envía un PNG en blanco y negro puro a mínimo 600–1.200 píxeles de ancho."
+    },
+    {
+      "question": "¿Puedo usar un logo con dos colores en un sello automático normal?",
+      "answer": "Un sello estándar solo tiene una almohadilla de un color. Para estampar dos colores a la vez necesitarías un sello bicolor específico (con dos zonas separadas al menos 3–4 mm entre sí) o estampar dos sellos distintos."
+    },
+    {
+      "question": "¿Por qué me dicen en el taller que mi logo tiene trazos demasiado finos?",
+      "answer": "Porque las líneas inferiores a 0,25 mm no tienen base cónica suficiente en el caucho y se doblan al tocar el papel, produciendo manchas o desapareciendo tras pocas semanas de uso."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-automaticos-personalizados",
+    "trodat-printy-4912-analisis",
+    "trodat-professional-5204-analisis",
+    "mejores-sellos-imprentilla-diy-componibles"
+  ]
+}

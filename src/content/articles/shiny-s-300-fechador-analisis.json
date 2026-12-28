@@ -1,0 +1,228 @@
+{
+  "id": 159,
+  "slug": "shiny-s-300-fechador-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "fechadores-y-numeradores",
+  "title": "Shiny S-300: Análisis del Mini Fechador Automático Económico",
+  "metaDescription": "Revisión del Shiny S-300 (altura 3-4 mm): fluidez de las ruedas de fecha, durabilidad de la carcasa y compatibilidad de almohadilla S-300-7.",
+  "primaryKeyword": "shiny s-300",
+  "secondaryKeywords": [
+    "fechador shiny s300",
+    "almohadilla shiny s300",
+    "fechador barato amazon"
+  ],
+  "searchIntentSummary": "Análisis de modelo Shiny S-300.",
+  "amazonBrandsModels": [
+    "Shiny S-300",
+    "Trodat Printy 4810",
+    "Colop S120 Mini Dater"
+  ],
+  "stampSpecBadge": {
+    "category": "Mini Fechador Automático",
+    "impressionSize": "Altura de fecha 3 mm (ancho ~20 mm, formato DD MES AAAA)",
+    "replacementPad": "Almohadilla Shiny S-300-7 (negro, azul, rojo o bicolor)",
+    "idealSurface": "Facturas, albaranes, recibos, sobres y fichas de control en papel estándar",
+    "keyAlert": "Comprueba siempre si el modelo vendido en Amazon lleva mes en español (ENE, FEB) o en inglés (JAN, FEB)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1419,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Shiny S-300 es el mini fechador automático más económico y compacto para marcar fechas rápidas (altura de 3 mm, unos 20 mm de ancho) en facturas, recibos y fichas de almacén. Aunque su carcasa plástica es algo más ligera que la del Trodat Printy 4810 o el Colop S120, sus ruedas dentadas giran con suavidad, no manchan los dedos y utilizan la almohadilla estándar Shiny S-300-7.",
+  "comparisonTable": {
+    "caption": "Comparativa de mini fechadores automáticos: Shiny S-300 vs. Trodat 4810 vs. Colop S120",
+    "headers": [
+      "Modelo",
+      "Altura de carácter",
+      "Ancho de fecha",
+      "Recambio oficial",
+      "Diferencia principal"
+    ],
+    "rows": [
+      [
+        "Shiny S-300",
+        "3 mm (o 4 mm según versión)",
+        "~20 mm",
+        "Shiny S-300-7",
+        "Precio más bajo y tamaño ultracompacto"
+      ],
+      [
+        "Trodat Printy 4810",
+        "3,8 mm",
+        "~20 mm",
+        "Trodat 6/4910",
+        "Carcasa climáticamente neutra y engranaje muy robusto"
+      ],
+      [
+        "Colop Mini Dater S 120",
+        "3,8 mm",
+        "~20 mm",
+        "Colop E/10",
+        "Ruedas muy suaves con protección antibacteriana opcional"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shiny S-300 Mini Fechador Automático",
+      "badge": "Mejor precio en Amazon",
+      "bestFor": "Control diario de documentos, citas, recepción de correo y talleres pequeños",
+      "category": "Mini fechador autoentintable",
+      "impressionSize": "Altura 3 mm × 20 mm de ancho (formato DD MES AAAA)",
+      "inkOrMaterial": "Carcasa plástica compacta con almohadilla S-300-7 base agua",
+      "priceRange": "8 € – 13 €",
+      "keySpecs": [
+        "Formato compacto de 3 mm que cabe en casi cualquier casilla de albarán o recibo",
+        "Banda de años con 12 años consecutivos de cobertura",
+        "Ruedas de ajuste con muescas protectoras para girar la fecha sin tocar la tinta",
+        "Almohadilla reemplazable Shiny S-300-7 disponible en varios colores"
+      ],
+      "pros": [
+        "Entre un 25 % y un 35 % más barato que sus equivalentes de Trodat o Colop",
+        "Cabe en cualquier estuche o bolsillo de bata de almacén y pesa muy poco",
+        "Mecanismo de giro limpio que estampa la fecha nítida sin bordes fantasma"
+      ],
+      "cons": [
+        "La carcasa no tiene topes de goma antideslizantes en la base",
+        "En algunos vendedores de Amazon llega con los meses en inglés (JAN, APR, AUG)"
+      ],
+      "analysis": "El Shiny S-300 demuestra que no hace falta gastar mucho para tener un fechador automático fiable en el escritorio. Su diseño minimalista reduce el volumen al máximo, dejando el ancho exacto para la fecha en formato «16 FEB 2027» con dígitos de 3 mm bien definidos. Las ruedas laterales giran sin atascos y mantienen las bandas de goma protegidas dentro de la estructura para que no te manches los dedos al cambiar de día. Si trabajas en oficina con un volumen de 15 a 40 sellados al día, ofrece años de servicio sin problemas.",
+      "queryES": "Shiny S-300 fechador automatico",
+      "queryUS": "Shiny S-300 mini date stamp"
+    },
+    {
+      "name": "Trodat Printy 4810 (Mini Fechador 3,8 mm)",
+      "badge": "Más robusto en uso intensivo",
+      "bestFor": "Oficinas, notarías y comercios con alto volumen diario",
+      "category": "Mini fechador autoentintable",
+      "impressionSize": "Altura 3,8 mm × 20 mm de ancho",
+      "inkOrMaterial": "Plástico reciclado + almohadilla Trodat 6/4910",
+      "priceRange": "12 € – 18 €",
+      "keySpecs": [
+        "Dígitos ligeramente más altos (3,8 mm) para mejor lectura rápida",
+        "Fabricado con plástico reciclado posconsumo y huella climática neutra",
+        "Sistema de cambio de almohadilla 6/4910 con pestañas laterales limpias",
+        "Base transparente que ayuda a encuadrar la fecha en líneas impresas"
+      ],
+      "pros": [
+        "Carcasa más rígida y estable frente a caídas accidentales del escritorio",
+        "Fácil localización de recambios 6/4910 y versiones en español garantizadas"
+      ],
+      "cons": [
+        "Cuesta unos euros más que el Shiny S-300",
+        "Si necesitas una palabra fija como «PAGADO», requiere el modelo superior 4820 o 4850"
+      ],
+      "analysis": "El Trodat Printy 4810 es la alternativa más directa y sólida al Shiny S-300. Aunque cuesta unos euros más, ofrece un tacto de pulsación más firme y un plástico con menor flexión lateral cuando sellas rápido decenas de albaranes seguidos. Sus dígitos de 3,8 mm resultan ligeramente más cómodos de leer a simple vista que los de 3 mm, manteniendo prácticamente el mismo ancho total de 20 mm.",
+      "queryES": "Trodat Printy 4810 fechador",
+      "queryUS": "Trodat Printy 4810 date stamp"
+    },
+    {
+      "name": "Colop Mini Dater S 120",
+      "badge": "Ruedas más suaves",
+      "bestFor": "Quienes cambian la fecha varias veces al día o buscan versión numérica",
+      "category": "Mini fechador autoentintable",
+      "impressionSize": "Altura 3,8 mm × 20 mm de ancho",
+      "inkOrMaterial": "Carcasa ABS + almohadilla Colop E/10",
+      "priceRange": "11 € – 17 €",
+      "keySpecs": [
+        "Engranaje de bandas muy suave con cubierta protectora para los dedos",
+        "Disponible en versión con mes en letras o formato 100 % numérico (DD-MM-AAAA)",
+        "Almohadilla E/10 de alta densidad disponible en 5 colores y virgen",
+        "Ventana superior transparente para etiquetar el puesto de trabajo"
+      ],
+      "pros": [
+        "Las ruedas de ajuste tienen una resistencia muy equilibrada y precisa",
+        "Versión numérica muy práctica para evitar barreras de idioma en envíos internacionales"
+      ],
+      "cons": [
+        "No incluye tapa inferior en el paquete estándar",
+        "Apenas tiene diferencia de tamaño frente al Trodat 4810"
+      ],
+      "analysis": "El Colop S 120 destaca por la suavidad de sus ruedas dentadas: si en tu trabajo tienes que cambiar la fecha hacia delante y hacia atrás con frecuencia (por ejemplo, para marcar fechas de vencimiento o citas futuras), el S 120 responde con menos fricción que el Shiny S-300. Además, su versión en formato totalmente numérico (sin letras del mes) evita confusiones de idioma.",
+      "queryES": "Colop S120 Mini Dater fechador",
+      "queryUS": "Colop S120 mini date stamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-y-medidas-shiny-s300",
+      "heading": "Medidas reales y ergonomía del Shiny S-300 sobre el papel",
+      "level": 2,
+      "paragraphs": [
+        "El Shiny S-300 está pensado para una tarea concreta: estampar únicamente la fecha sin textos adicionales. Su huella mide unos 20 mm de largo por 3 mm de alto (3,8 mm en ciertas variantes de serie), lo que permite encajarla en cualquier columna estrecha de un libro de registro, etiqueta de archivo o ticket.",
+        "La carcasa mide apenas 7 cm de alto y cabe en la palma de la mano. Para cambiar el día, mes o año, simplemente empujas ligeramente el cabezal para liberar la presión sobre la almohadilla y giras las ruedas dentadas laterales protegidas por un puente plástico."
+      ]
+    },
+    {
+      "id": "cuidado-con-el-idioma-del-mes",
+      "heading": "Detalle clave antes de comprar en Amazon: mes en español vs. inglés",
+      "level": 2,
+      "paragraphs": [
+        "Un fallo muy habitual al comprar el Shiny S-300 en marketplaces internacionales es fijarse solo en el precio y recibir un fechador con los meses abreviados en inglés (JAN, APR, AUG, DEC en lugar de ENE, ABR, AGO, DIC).",
+        "Antes de añadirlo al carrito, revisa la fotografía del producto o la ficha técnica para confirmar si indica «Español» o «ES». Si trabajas con documentación internacional o quieres evitar este problema por completo, busca la versión de fecha 100 % numérica (por ejemplo «16-02-2027»)."
+      ],
+      "callout": {
+        "label": "Nota sobre los años de las bandas",
+        "text": "Comprueba también el rango de años grabado en la banda derecha (habitualmente 10 o 12 años desde la fabricación del lote). Si compras un saldo muy antiguo en oferta, podrías encontrarte con un fechador al que solo le queden 4 años útiles."
+      }
+    },
+    {
+      "id": "como-cambiar-almohadilla-s300-7",
+      "heading": "Cómo sustituir la almohadilla Shiny S-300-7 o reentintarla",
+      "level": 2,
+      "paragraphs": [
+        "Cuando la fecha empiece a verse grisácea, tienes dos opciones: comprar el cartucho de recambio oficial Shiny S-300-7 (cuesta unos 3–5 €) o aplicar 4 o 5 gotas de tinta base agua estándar para sellos sobre la almohadilla existente.",
+        "Para extraer la almohadilla S-300-7, presiona el sello unos milímetros hacia abajo, bloquea la carcasa con el pestillo lateral o sujetando el cabezal, y desliza el cartucho lateralmente hacia fuera. Inserta el nuevo con la cara entintada hacia arriba (tocando las bandas de goma en reposo) y libera el mecanismo."
+      ],
+      "bullets": [
+        "No añadas demasiadas gotas si decides reentintar: un exceso encharca los números y produce manchas alrededor del 8 y del 0.",
+        "Limpia de vez en cuando el polvo de papel acumulado entre las bandas de goma con un cepillo seco.",
+        "Si necesitas estampar «RECIBIDO» o «PAGADO» junto a la fecha, este modelo se queda corto: pasa al Shiny S-400 o al Trodat 4820/4850."
+      ]
+    },
+    {
+      "id": "shiny-s300-vs-fechador-manual-1020",
+      "heading": "Shiny S-300 automático vs. fechador manual para envases",
+      "level": 2,
+      "paragraphs": [
+        "El Shiny S-300 brilla sobre papel normal, facturas y sobres porque es rápido y limpio. Sin embargo, no sirve para estampar bolsas de plástico, tarros de vidrio o etiquetas barnizadas con tinta solvente de secado rápido.",
+        "Si tu objetivo es marcar fechas de caducidad en envases alimentarios o productos con superficie impermeable, descarta cualquier mini fechador automático y compra un fechador manual de armazón metálico (como el Trodat 1020) con tampón externo y tinta Noris 191."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión: ¿merece la pena el Shiny S-300?",
+    "paragraphs": [
+      "El Shiny S-300 es la compra más inteligente si necesitas un mini fechador automático sencillo, compacto y económico para uso moderado en escritorio o recepción de documentos en papel.",
+      "Si en cambio vas a sellar cientos de documentos al día o buscas mayor rigidez en la carcasa y dígitos algo más grandes (3,8 mm), la pequeña diferencia de precio hacia el Trodat Printy 4810 o el Colop S 120 se amortiza rápido."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la referencia exacta de la almohadilla del Shiny S-300?",
+      "answer": "La referencia oficial es Shiny S-300-7. Se vende en colores negro, azul, rojo, verde, violeta y también sin tinta (virgen)."
+    },
+    {
+      "question": "¿Cabe algún texto personalizado en el Shiny S-300?",
+      "answer": "No, el Shiny S-300 es exclusivamente un fechador de bandas sin placa de texto. Si quieres incluir tu nombre, «PAGADO» o «RECIBIDO» encima de la fecha, necesitas un modelo con placa como el Trodat 4850 o el Shiny S-302/S-402."
+    },
+    {
+      "question": "¿Cuánto duran las bandas de goma de un mini fechador?",
+      "answer": "Las bandas suelen resistir sin problema los 10–12 años completos de la banda del año si se utilizan sobre papel con tintas base agua adecuadas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-fechadores-automaticos",
+    "mejores-numeradores-automaticos-metalicos",
+    "reiner-b6k-numerador-analisis",
+    "como-configurar-saltos-repeticion-numerador-automatico"
+  ]
+}

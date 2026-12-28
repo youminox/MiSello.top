@@ -1,0 +1,176 @@
+{
+  "id": 140,
+  "slug": "como-revivir-almohadilla-sello-seca",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tintas-y-almohadillas",
+  "title": "Cómo Revivir una Almohadilla de Tinta Seca (y Cuándo NO Tiene Arreglo)",
+  "metaDescription": "Diferencia entre almohadilla reseca recuperable con re-entintador o glicerina vs espuma cristalizada que conviene sustituir.",
+  "primaryKeyword": "como revivir una almohadilla de sello seca",
+  "secondaryKeywords": [
+    "almohadilla dura seca",
+    "recuperar tampon tinta",
+    "truco revivir tinta sello"
+  ],
+  "searchIntentSummary": "Guía de rescate doméstico de tampones resecos.",
+  "amazonBrandsModels": [
+    "Trodat 7011",
+    "Trodat 6/4912"
+  ],
+  "stampSpecBadge": {
+    "category": "Mantenimiento de Almohadillas",
+    "impressionSize": "Cartuchos automáticos (Trodat/Colop/Shiny) y tampones de sobremesa",
+    "replacementPad": "Tinta Trodat 7011 o cartucho nuevo (6/4912, E/20, etc.)",
+    "idealSurface": "Fieltros y esponjas microporosas base agua",
+    "keyAlert": "Si la almohadilla tiene costra dura, polvo pegado o grietas cristalizadas, NO la intentes revivir: sustitúyela para no dañar el caucho"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-06",
+  "publishedAt": "2027-02-06",
+  "updatedAt": "2027-02-06",
+  "readTime": "5 min de lectura",
+  "wordCount": 1042,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para revivir una almohadilla de sello reseca que aún está esponjosa al tacto, aplica de 8 a 15 gotas de tinta re-entintadora compatible (como Trodat 7011) repartidas en zig-zag y déjala reposar boca abajo 30 minutos; si no tienes tinta a mano, una única gota de glicerina líquida o agua destilada puede rescatarla de urgencia. En cambio, si el fieltro está duro como una piedra o cristalizado, debes cambiar el cartucho.",
+  "products": [
+    {
+      "name": "Trodat 7011 Tinta para Sellos de Oficina (28 ml)",
+      "badge": "Solución definitiva y segura",
+      "bestFor": "Re-entintar tampones de sobremesa y cartuchos automáticos estándar resecos",
+      "category": "Tinta re-entintadora base agua",
+      "impressionSize": "Bote de 28 ml con boquilla dosificadora de gota",
+      "inkOrMaterial": "Tinta pigmentada/dye base agua libre de aceites minerales",
+      "priceRange": "5 € – 8 €",
+      "keySpecs": [
+        "Fórmula estándar no tóxica compatible con goma y fotopolímero",
+        "Disponible en negro, azul, rojo, verde y violeta",
+        "Un bote de 28 ml da para más de 25–30 recargas completas de sello"
+      ],
+      "pros": [
+        "Recupera la saturación de color real sin diluir el pigmento",
+        "Boquilla fina que permite dosificar gota a gota sin encharcar"
+      ],
+      "cons": [
+        "No sirve para tintas solventes (StazOn/Noris) ni para numeradores metálicos"
+      ],
+      "analysis": "Tener un bote de Trodat 7011 en el cajón de la oficina es la forma más barata y limpia de mantener vivos todos tus tampones de papel. A diferencia de los remedios caseros con agua —que solo reactivan los restos de tinta vieja dejando impresiones cada vez más pálidas—, la tinta 7011 repone tanto el vehículo húmedo como el pigmento real, devolviendo el contraste negro o azul del primer día.",
+      "queryES": "Trodat 7011 tinta sellos 28ml",
+      "queryUS": "Trodat 7011 stamp pad ink"
+    },
+    {
+      "name": "Almohadilla de Recambio Trodat 6/4912 (Pack 2–3 uds)",
+      "badge": "Cuando el fieltro está dañado",
+      "bestFor": "Sustituir cartuchos deformados, hundidos por el uso o cristalizados",
+      "category": "Cartucho de repuesto original",
+      "impressionSize": "Compatible con Trodat Printy 4912 / 4952",
+      "inkOrMaterial": "Esponja de dos capas con carcasa de extracción limpia",
+      "priceRange": "7 € – 12 €",
+      "keySpecs": [
+        "Cambio limpio en 5 segundos sin mancharse los dedos",
+        "Superficie plana perfecta que garantiza nitidez en letras pequeñas",
+        "Conservación sellada de más de 3 años en cajón"
+      ],
+      "pros": [
+        "Elimina las zonas blancas causadas por esponjas hundidas en el centro",
+        "Evita el riesgo de sobre-entintar y manchar el mecanismo del sello"
+      ],
+      "cons": [
+        "Cada modelo de sello exige su referencia exacta (ej. 6/4912, E/20, S-842-7)"
+      ],
+      "analysis": "Cuando un sello lleva 4 o 5 años de uso diario, el problema ya no es solo falta de tinta: la goma grabada ha ido aplastando la zona central de la esponja dejando un surco hundido. En ese caso, echar más tinta solo encharca los bordes sin arreglar el centro. Cambiar el cartucho completo (como el 6/4912 para el Trodat 4912) devuelve al sello la precisión del primer día.",
+      "queryES": "almohadilla recambio Trodat 6/4912",
+      "queryUS": "Trodat 6/4912 replacement ink pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diagnostico-recuperable-vs-irreparable",
+      "heading": "Cómo saber en 5 segundos si tu almohadilla tiene arreglo o va a la basura",
+      "level": 2,
+      "paragraphs": [
+        "Antes de gastar tinta o tiempo intentando rescatar un tampón olvidado en un cajón, presiona suavemente el centro de la esponja con el capuchón de un bolígrafo limpio. La respuesta física del material te dirá al instante qué hacer."
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido del estado de una almohadilla seca",
+        "headers": [
+          "Síntoma al tacto y vista",
+          "¿Tiene arreglo?",
+          "Acción recomendada"
+        ],
+        "rows": [
+          [
+            "Esponjosa y limpia, pero imprime muy clarito",
+            "Sí (100 % recuperable)",
+            "Re-entintar con 8–15 gotas de tinta compatible (7011)"
+          ],
+          [
+            "Superficie seca con algo de tinta aún en el fondo",
+            "Sí (rescate de urgencia)",
+            "1–2 gotas de glicerina líquida o agua destilada + reposo"
+          ],
+          [
+            "Centro muy hundido con la forma del sello marcada",
+            "No recomendable",
+            "Cambiar el cartucho completo por uno nuevo"
+          ],
+          [
+            "Costra dura, grietas o pelusas pegadas (tinta solvente seca)",
+            "No (irreparable)",
+            "Sustituir la almohadilla; el fieltro cristalizado no absorbe"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-para-reentintar-sin-encharcar",
+      "heading": "Cómo re-entintar correctamente sin crear charcos ni borrones",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al revivir una almohadilla es inundarla de tinta de golpe. Si echas demasiado líquido, la goma recoge tinta hasta por los huecos de las letras y el sello imprime manchas ilegibles durante semanas.",
+        "Saca el cartucho del sello automático (o abre el tampón de sobremesa) y aplica únicamente entre 8 y 12 gotas repartidas en forma de 'S' o cuadrícula sobre la superficie. Extiende las gotas suavemente con la boquilla del bote o una tarjeta plástica vieja para ayudar a que penetren, y deja el cartucho en reposo horizontal durante 20 a 30 minutos antes de volver a montarlo."
+      ],
+      "bullets": [
+        "Truco de emergencia sin tinta a mano: si necesitas sellar hoy mismo un documento y el tampón está seco, aplica 2 gotas de glicerina vegetal líquida (de farmacia) o agua destilada —nunca agua del grifo con cal— y espera 10 minutos.",
+        "Nunca uses alcohol ni quitaesmalte en tampones base agua: disuelven el aglutinante y resecan la esponja el doble de rápido al evaporarse.",
+        "Si es una almohadilla de tinta solvente (StazOn), aplica unas gotas de su disolvente o reinker específico; el agua la estropea por completo."
+      ]
+    },
+    {
+      "id": "como-evitar-que-se-sequen-de-nuevo",
+      "heading": "Cómo conservar tus almohadillas para que duren el doble",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de tampones no se secan por el uso, sino por evaporación lenta cuando quedan mal cerrados o expuestos a fuentes de calor. Nunca dejes un sello automático junto a radiadores, ventanas con sol directo o la salida de aire caliente de un ordenador.",
+        "En sellos de oficina que usas solo dos o tres veces al mes, guárdalos en un cajón cerrado en posición horizontal y evita dejarlos bloqueados con la goma presionada contra la almohadilla. En tampones de sobremesa con tapa abatible, comprueba que las pestañas laterales hacen clic al cerrar y guarda el tampón invertido (boca abajo) si notas que la superficie superior tarda en humedecerse."
+      ],
+      "callout": {
+        "label": "Cuidado con el exceso de tinta",
+        "text": "Si te has pasado echando tinta al revivir la almohadilla, presiona suavemente una hoja de papel absorbente limpio sobre la esponja durante 3 segundos para retirar el sobrante antes de volver a estampar."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo echar agua del grifo para revivir un tampón seco?",
+      "answer": "Solo como último recurso puntual con agua destilada (1 o 2 gotas máximo), ya que el agua del grifo contiene cal y cloro que deterioran el fieltro. Además, el agua solo diluye la tinta restante; en cuanto puedas, usa tinta específica como Trodat 7011."
+    },
+    {
+      "question": "¿Por qué mi sello sigue saliendo cortado en el centro después de echar tinta nueva?",
+      "answer": "Porque la esponja ya está físicamente hundida por años de presión o tiene suciedad compactada. En ese punto la única solución limpia es comprar un cartucho de repuesto nuevo."
+    },
+    {
+      "question": "¿Puedo cambiar el color de una almohadilla vieja echando tinta de otro color encima?",
+      "answer": "No es recomendable: si echas tinta azul o roja encima de una esponja que tuvo tinta negra, los restos negros contaminarán el color nuevo y saldrá un tono marrón o sucio. Para cambiar de color, pon un cartucho nuevo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tintas-indelebles-y-secado-rapido-sellos",
+    "tsukineko-stazon-tinta-solvente-analisis",
+    "mejores-tampones-almohadillas-sobremesa-sellos",
+    "trodat-7011-tinta-oficina-analisis"
+  ]
+}

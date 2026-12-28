@@ -1,0 +1,186 @@
+{
+  "id": 278,
+  "slug": "sellos-tarjetas-fidelizacion-cafeterias-comercios",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sellos-automaticos-oficina",
+  "title": "Cómo Usar Sellos Mini en Tarjetas de Fidelización de Cafeterías y Tiendas",
+  "metaDescription": "Qué diámetro de sello (10 a 19 mm), qué gramaje de cartulina sin barniz y qué tinta rápida elegir para evitar manchas al entregar la tarjeta.",
+  "primaryKeyword": "sellos para tarjetas de fidelizacion",
+  "secondaryKeywords": [
+    "sello tarjeta puntos cafe",
+    "sello pequeño 12mm",
+    "tinta tarjeta fidelidad"
+  ],
+  "searchIntentSummary": "Guía práctica para emprendedores de hostelería y comercio local.",
+  "amazonBrandsModels": [
+    "Trodat Printy 46019",
+    "Shiny R-517"
+  ],
+  "stampSpecBadge": {
+    "category": "Sellos Mini de Fidelización",
+    "impressionSize": "Diámetro redondo de 12 mm, 17 mm o 19 mm",
+    "replacementPad": "Trodat 6/46019 | Shiny R-517-7",
+    "idealSurface": "Cartulina offset mate o kraft de 280–350 g/m² sin plastificar",
+    "keyAlert": "Si tus tarjetas tienen barniz brillo o laminado mate suave (soft-touch), la tinta normal de oficina se correrá en el bolsillo del cliente"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "6 min de lectura",
+  "wordCount": 1193,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para tarjetas de fidelización de cafeterías y tiendas, utiliza un sello redondo mini de entre 12 mm y 19 mm de diámetro (como el Shiny R-517 de 17 mm o el Trodat Printy 46019 de 19 mm) combinado con cartulina porosa sin plastificar de 300 g/m². Si imprimes tarjetas con acabado brillo o satinado, cambia la tinta estándar por tinta de secado rápido o solvente para evitar manchas inmediatas.",
+  "products": [
+    {
+      "name": "Trodat Printy 46019 (Sello Redondo 19 mm)",
+      "badge": "Más cómodo en barra",
+      "bestFor": "Tarjetas con casillas amplias (20×20 mm) y logos con detalle",
+      "category": "Sello automático redondo compacto",
+      "impressionSize": "19 mm de diámetro",
+      "inkOrMaterial": "Carcasa compacta con visor panorámico y tinta base agua",
+      "priceRange": "15 € – 22 €",
+      "keySpecs": [
+        "Diámetro de 19 mm ideal para un icono de taza de café o logo sencillo",
+        "Ventana transparente en la base para apuntar exactamente dentro del recuadro",
+        "Tapa protectora inferior para llevar en el bolsillo del delantal",
+        "Recambio de almohadilla Trodat 6/46019 disponible en 5 colores"
+      ],
+      "pros": [
+        "Muy estable sobre el mostrador y fácil de alinear gracias a su base transparente",
+        "Tamaño suficiente para incluir un icono + iniciales del negocio"
+      ],
+      "cons": [
+        "Demasiado grande si tu tarjeta de visita (85×55 mm) tiene 10 casillas apretadas"
+      ],
+      "analysis": "El Trodat Printy 46019 es el caballo de batalla para comercios que diseñan tarjetas con 6 u 8 casillas amplias. Sus 19 mm de diámetro permiten grabar un logotipo reconocible sin que la tinta se cierre en un borrón tras cientos de usos diarios. Su visor inferior ayuda al camarero o dependiente a encajar el sello dentro de la casilla en menos de un segundo, evitando estampaciones torcidas que invaden el recuadro contiguo.",
+      "queryES": "Trodat Printy 46019 sello redondo",
+      "queryUS": "Trodat Printy 46019 round stamp"
+    },
+    {
+      "name": "Shiny R-517 (Sello Redondo Mini 17 mm)",
+      "badge": "Compacto para 10 casillas",
+      "bestFor": "Tarjetas estándar de 85 × 55 mm con 8 o 10 puntos",
+      "category": "Sello mini automático de bolsillo",
+      "impressionSize": "17 mm de diámetro (también disponible en R-512 de 12 mm)",
+      "inkOrMaterial": "Plástico ligero de alta resistencia con almohadilla R-517-7",
+      "priceRange": "12 € – 18 €",
+      "keySpecs": [
+        "Diámetro de 17 mm equilibrado para cuadrículas de 10 casillas",
+        "Cuerpo ligero y estrecho que ocupa mínimo espacio junto al TPV",
+        "Compatible con almohadillas sin tinta para cargar tintas especiales",
+        "Recambios económicos Shiny R-517-7 fáciles de sustituir"
+      ],
+      "pros": [
+        "Su versión hermana Shiny R-512 (12 mm) encaja incluso en tarjetas diminutas",
+        "Mecanismo ágil para sellar decenas de tarjetas en hora punta"
+      ],
+      "cons": [
+        "En 12 o 17 mm no caben textos largos: limítate a un icono simple de trazos gruesos"
+      ],
+      "analysis": "Cuando una tarjeta de fidelidad mide 85 × 55 mm (tamaño tarjeta de crédito) y necesita 10 casillas en dos filas de cinco, cada cuadro apenas mide 14 × 15 mm. Ahí es donde los sellos mini de Shiny (R-512 de 12 mm o R-517 de 17 mm) marcan la diferencia frente a los sellos de oficina convencionales. Al ser muy estrechos, permiten ver con claridad la casilla y estampar un símbolo limpio —una hoja, un grano de café, una tijera o una estrella— sin manchar el borde.",
+      "queryES": "Shiny R-517 sello redondo 17mm",
+      "queryUS": "Shiny R-517 round self inking stamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diametro-ideal-segun-casillas",
+      "heading": "Qué diámetro de sello elegir según el número de casillas",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al encargar un sello de fidelización es diseñar primero la tarjeta con casillas pequeñas y comprar después un sello de 20 o 25 mm. El resultado es un sello que pisa las líneas de dos casillas a la vez y da aspecto descuidado.",
+        "Calcula siempre el espacio libre interior de cada casilla y resta 2 o 3 mm de margen. Para tarjetas de 85 × 55 mm con 10 casillas, necesitas un sello de 10 a 12 mm (como el Shiny R-512 o el Trodat 4921 de 12×12 mm). Si reduces a 6 o 8 casillas, o usas tarjetas plegables más grandes, puedes subir a 17 mm o 19 mm."
+      ],
+      "table": {
+        "caption": "Guía rápida de medidas para tarjetas de fidelización (85 × 55 mm)",
+        "headers": [
+          "Diseño de la tarjeta",
+          "Tamaño de casilla",
+          "Diámetro de sello recomendado",
+          "Tipo de icono ideal"
+        ],
+        "rows": [
+          [
+            "10 casillas (2 filas × 5)",
+            "13 × 13 mm aprox.",
+            "10 mm a 12 mm",
+            "Símbolo sólido simple (estrella, corazón, grano)"
+          ],
+          [
+            "8 casillas (2 filas × 4)",
+            "16 × 16 mm aprox.",
+            "12 mm a 15 mm",
+            "Icono reconocible + inicial"
+          ],
+          [
+            "6 casillas amplias",
+            "20 × 20 mm aprox.",
+            "17 mm a 19 mm",
+            "Logotipo simplificado del comercio"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "gramaje-y-papel-sin-barniz",
+      "heading": "El papel importa más que el sello: gramaje y acabado",
+      "level": 2,
+      "paragraphs": [
+        "Cuando envíes tus tarjetas a la imprenta, evita por completo el plastificado mate (soft-touch), el barniz UV o la cartulina estucada brillante. Esos acabados cierran el poro del papel para proteger la impresión, pero impiden que la tinta base agua del sello automático penetre en las fibras.",
+        "Pide siempre cartulina offset sin recubrimiento (uncoated), papel reciclado o cartulina kraft de entre 280 y 350 g/m². Si quieres un aspecto premium con un diseño brillante por fuera, encarga la cara frontal laminada y deja la cara trasera (donde van las casillas de sellado) completamente en bruto y mate."
+      ]
+    },
+    {
+      "id": "tinta-rapida-evitar-manchas",
+      "heading": "Cómo evitar manchas al entregar la tarjeta en mano",
+      "level": 2,
+      "paragraphs": [
+        "En una cafetería con cola en barra, el cliente guarda la tarjeta en la cartera dos segundos después de recibirla. Si la tinta tarda 8 segundos en secar, manchará el billete o el plástico contiguo y borrará el sello.",
+        "En papel offset o kraft poroso, la tinta estándar base agua seca en menos de 2 segundos. Además, elegir un icono de contorno (línea fina en lugar de un círculo relleno negro sólido) reduce a la mitad la cantidad de tinta depositada y acelera el secado al instante. Si por error ya imprimiste tarjetas satinadas, la única solución fiable es usar un sello manual con tampón de tinta solvente de secado rápido (como Noris 191 o StazOn)."
+      ],
+      "callout": {
+        "label": "Truco antifraude para comercios",
+        "text": "Evita los sellos genéricos de estrella o carita sonriente comprados en bazares: cualquiera puede comprar el mismo sello. Encarga tu icono personalizado con las iniciales del local o un trazo único, y elige un color de tinta menos común como verde bosque o burdeos."
+      }
+    },
+    {
+      "id": "mantenimiento-mostrador-hosteleria",
+      "heading": "Mantenimiento rápido junto a la cafetera o caja",
+      "level": 2,
+      "paragraphs": [
+        "En hostelería el sello convive con vapor, humedad y restos de café. Colócalo siempre sobre una base limpia lejos del grupo de la cafetera para que el calor no reseque la almohadilla interna.",
+        "Al cerrar el turno, ponle la tapa protectora inferior si el modelo la incluye; así evitarás que el polvo o la harina de obrador se peguen a la goma."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un sello automático normal si mis tarjetas ya están plastificadas?",
+      "answer": "No con la tinta que trae de fábrica, porque resbalará y se borrará con el dedo. Tendrías que comprar una almohadilla virgen sin tinta para tu modelo y cargarla con tinta solvente de secado rápido, aunque en automáticos la tinta solvente se evapora rápido si no se usa a diario."
+    },
+    {
+      "question": "¿Qué color de tinta se ve mejor en tarjetas de papel kraft marrón?",
+      "answer": "El negro intenso ofrece el mayor contraste y legibilidad sobre kraft oscuro, seguido del rojo oscuro o azul marino. Evita tintas amarillas, rosas claros o verde lima porque se pierden sobre el fondo marrón."
+    },
+    {
+      "question": "¿Cuántas estampaciones dura una almohadilla mini de 17 mm?",
+      "answer": "Unas 2.500 a 3.500 impresiones nítidas. En una cafetería que sella 50 cafés al día, la almohadilla te durará entre dos y tres meses antes de pedir recambio."
+    },
+    {
+      "question": "¿Es mejor un sello automático o uno de madera para fidelización?",
+      "answer": "El automático es mucho más rápido en hora punta porque se maneja con una sola mano sin abrir un tampón aparte, y mantiene el mostrador limpio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-automaticos-personalizados",
+    "trodat-printy-4912-analisis",
+    "trodat-professional-5204-analisis",
+    "mejores-sellos-imprentilla-diy-componibles"
+  ]
+}

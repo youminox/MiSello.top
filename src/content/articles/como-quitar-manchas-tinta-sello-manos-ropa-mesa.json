@@ -1,0 +1,191 @@
+{
+  "id": 236,
+  "slug": "como-quitar-manchas-tinta-sello-manos-ropa-mesa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tintas-y-almohadillas",
+  "title": "Cómo Quitar Manchas de Tinta de Sello de las Manos, Ropa y Escritorio",
+  "metaDescription": "Métodos seguros diferenciados según sea tinta base agua (jabón y alcohol) o tinta solvente/oleosa (alcohol isopropílico o aceite mineral).",
+  "primaryKeyword": "como quitar tinta de sello de la piel y ropa",
+  "secondaryKeywords": [
+    "quitar mancha tinta sello dedos",
+    "limpiar tinta sello madera mesa",
+    "sacar mancha tinta camisa"
+  ],
+  "searchIntentSummary": "Guía resolutiva de alto tráfico de búsqueda doméstica.",
+  "amazonBrandsModels": [
+    "Tsukineko StazOn Cleaner",
+    "Trodat 7011"
+  ],
+  "stampSpecBadge": {
+    "category": "Limpieza de Tintas y Disolventes",
+    "impressionSize": "Válido para manchas de tinta base agua, pigmento, oleosa y solvente",
+    "replacementPad": "Alcohol isopropílico 99 %, jabón neutro o StazOn Cleaner",
+    "idealSurface": "Piel, camisas de algodón, escritorios de melamina y madera barnizada",
+    "keyAlert": "Nunca uses acetona ni quitaesmalte sobre mesas de melamina o sellos acrílicos: derrite el plástico y levanta el barniz"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1226,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El método para quitar manchas de tinta de sello depende de su base química: si es tinta estándar de oficina base agua (como Trodat 7011), sale de las manos con agua tibia y jabón exfoliante, y de la ropa con remojo en agua fría y percarbonato o alcohol. Si es tinta solvente indeleble (StazOn o Noris 191), necesitas alcohol isopropílico o aceite mineral en la piel, y alcohol o limpiador específico en superficies no porosas sin frotar en seco.",
+  "products": [
+    {
+      "name": "Tsukineko StazOn Cleaner (Limpiador Específico de Tintas Solventes)",
+      "badge": "Para tintas indelebles",
+      "bestFor": "Retirar tinta solvente de secado rápido de sellos, bloques y mesas de trabajo",
+      "category": "Limpiador acondicionador de sellos",
+      "impressionSize": "Botella de 56 ml con aplicador de esponja",
+      "inkOrMaterial": "Fórmula limpiadora suave con acondicionador para caucho",
+      "priceRange": "7 € – 11 €",
+      "keySpecs": [
+        "Disuelve al instante tintas solventes StazOn y tintas permanentes sin dañar el caucho",
+        "Cabezal de esponja integrado para aplicar sin desperdiciar producto",
+        "Apto para limpiar superficies lisas de trabajo (tapetes de vidrio o silicona)"
+      ],
+      "pros": [
+        "Evita tener que usar disolventes agresivos como acetona que resecan los sellos",
+        "Deja el relieve limpio y sin residuos pegajosos"
+      ],
+      "cons": [
+        "No está pensado para aplicar sobre ropa delicada sin probar antes",
+        "Requiere pasar un paño húmedo con agua después en sellos transparentes"
+      ],
+      "analysis": "Cuando manchas la mesa o el bloque acrílico con tinta solvente de secado rápido, el agua y el jabón no hacen absolutamente nada. El Tsukineko StazOn Cleaner disuelve los polímeros de la tinta en segundos sin atacar el plástico de tus herramientas ni agrietar la goma del sello. Conviene tener un bote siempre a mano si trabajas con tintas para plástico o metal.",
+      "queryES": "Tsukineko StazOn Cleaner limpiador",
+      "queryUS": "Tsukineko StazOn stamp cleaner"
+    },
+    {
+      "name": "Trodat 7011 (Tinta Base Agua para Oficina — Referencia de Limpieza)",
+      "badge": "Tinta lavable estándar",
+      "bestFor": "Entornos de oficina donde se busca tinta segura y fácil de limpiar de la piel",
+      "category": "Tinta estándar para sellos automáticos",
+      "impressionSize": "Frasco de 28 ml",
+      "inkOrMaterial": "Base agua y glicerina sin disolventes agresivos",
+      "priceRange": "5 € – 8 €",
+      "keySpecs": [
+        "Fórmula libre de aceite y tóxicos, fácil de lavar de las manos con agua y jabón",
+        "Cumple norma DIN ISO 14145-2 en papel (permanente en documento, lavable en piel)",
+        "Boquilla dosificadora antigoteo para evitar accidentes al reentintar"
+      ],
+      "pros": [
+        "Si cae en los dedos al cambiar un cartucho, sale en un lavado normal",
+        "No mancha de grasa ni desprende olor químico"
+      ],
+      "cons": [
+        "Sobre camisas blancas de algodón, si se deja secar días, exige pretratamiento antes de lavar",
+        "No es adecuada para superficies no porosas"
+      ],
+      "analysis": "Conocer la composición de la tinta que usas ahorra muchos disgustos. La tinta clásica de oficina Trodat 7011 es base agua con glicerina: aunque es indeleble en fibras de papel celulósico para validez legal, en la piel y mesas de melamina se retira sin necesidad de disolventes fuertes, siempre que actúes antes de que penetre en madera porosa sin barnizar.",
+      "queryES": "Trodat 7011 tinta sellos",
+      "queryUS": "Trodat 7011 stamp ink"
+    }
+  ],
+  "sections": [
+    {
+      "id": "matriz-limpieza-por-tinta-y-superficie",
+      "heading": "Guía rápida: qué producto usar según la tinta y la superficie",
+      "level": 2,
+      "paragraphs": [
+        "Antes de frotar con el primer líquido que tengas a mano (que a menudo fija la mancha todavía más), identifica si la tinta es base agua (oficina/manualidades) o solvente/oleosa (tintas rápidas para plástico o numeradores). Esta tabla resume la solución segura para cada caso:"
+      ],
+      "table": {
+        "caption": "Protocolo de limpieza según tipo de tinta y material manchado",
+        "headers": [
+          "Superficie",
+          "Tinta base agua (Trodat 7011, Dye)",
+          "Tinta solvente / oleosa (StazOn, Noris 191, Numerador)"
+        ],
+        "rows": [
+          [
+            "Manos y dedos",
+            "Agua tibia, jabón y un poco de gel hidroalcohólico",
+            "Aceite de bebé/oliva o alcohol isopropílico + crema hidratante"
+          ],
+          [
+            "Ropa de algodón / camisa",
+            "Agua fría + jabón quitamanchas + alcohol 70° por el reverso",
+            "Alcohol isopropílico con papel absorbente debajo (sin frotar)"
+          ],
+          [
+            "Escritorio de melamina / cristal",
+            "Paño húmedo con agua jabonosa o limpiacristales",
+            "Alcohol 96° en algodón o StazOn Cleaner (nunca acetona)"
+          ],
+          [
+            "Madera natural o barnizada",
+            "Paño apenas humedecido y secar al instante",
+            "Probar aceite mineral o bicarbonato húmedo muy suave (evitar alcohol en barniz)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-quitar-tinta-de-las-manos",
+      "heading": "Cómo quitar la tinta de sello de los dedos y uñas sin irritar la piel",
+      "level": 2,
+      "paragraphs": [
+        "Cuando reentintas una almohadilla o cambias un cartucho sin guantes, los dedos suelen quedar manchados alrededor de las cutículas. Si es tinta de oficina normal, lávate con agua tibia y jabón mezclando una cucharadita de azúcar o posos de café para hacer una exfoliación suave que arrastre el tinte de la capa superficial de la piel.",
+        "Si la mancha es de tinta solvente (StazOn, Noris) o tinta de numerador metálico, el agua resbalará. Frota las manos en seco con aceite corporal, aceite de oliva o crema hidratante grasa durante 30 segundos (la grasa disuelve las tintas oleosas y resinas), retira con papel de cocina y lava después con lavavajillas de mano. Si aún queda resto en las uñas, pasa un algodón con alcohol de farmacia."
+      ]
+    },
+    {
+      "id": "como-sacar-tinta-de-ropa-y-camisas",
+      "heading": "Cómo sacar manchas de tinta de sello de camisas y pantalones",
+      "level": 2,
+      "paragraphs": [
+        "La regla de oro en ropa es: nunca metas la prenda en la lavadora con agua caliente ni uses la secadora antes de eliminar la mancha, porque el calor fija el pigmento de forma permanente."
+      ],
+      "bullets": [
+        "1. Coloca varias servilletas de papel dobladas debajo de la tela manchada para que absorban la tinta hacia abajo y no traspase a la espalda de la camisa.",
+        "2. Empapa un bastoncillo o gasa con alcohol de 70° o alcohol isopropílico y da toques suaves desde el borde exterior de la mancha hacia el centro para no agrandarla.",
+        "3. Cambia el papel absorbente de debajo en cuanto veas que se tiñe de tinta.",
+        "4. Enjuaga con agua fría, aplica jabón líquido enzimático o percarbonato (en ropa blanca) y lava en ciclo frío."
+      ],
+      "callout": {
+        "label": "Cuidado con la tinta textil",
+        "text": "Si te has manchado la camisa con tinta textil específica (como Colop Marky o Noris 110S), actúa en los primeros 10 minutos con agua fría y alcohol antes de que cure; una vez pasadas 24 horas en algodón, está formulada precisamente para resistir lavados."
+      }
+    },
+    {
+      "id": "limpiar-escritorio-madera-o-melamina",
+      "heading": "Limpiar tinta de sello en mesas de oficina y madera sin dañar el acabado",
+      "level": 2,
+      "paragraphs": [
+        "En tableros de melamina, cristal o tapetes de corte, una gota de tinta fresca se retira fácilmente con limpiacristales (el amoníaco suave o el alcohol que contienen ayudan a levantar el tinte) o con un algodón humedecido en alcohol isopropílico.",
+        "En mesas de madera barnizada o lacada, ten mucha precaución: el alcohol y la acetona disuelven muchos barnices y dejan un cerco blanco mate irreparable. Prueba primero en una esquina oculta con un paño ligeramente humedecido en agua con jabón neutro o una pasta suave de bicarbonato y agua aplicada con el dedo sin rascar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve la leche tibia para quitar tinta de sello de la ropa?",
+      "answer": "La leche tibia funciona de forma moderada con tintas escolares lavables al agua gracias a su contenido graso, pero es mucho menos eficaz que el alcohol de farmacia y papel absorbente en tintas de sello Trodat o tintas pigmentadas."
+    },
+    {
+      "question": "¿Puedo usar lejía para quitar una mancha de tinta azul o negra de una camisa blanca?",
+      "answer": "La lejía con cloro puede amarillear ciertos tejidos sintéticos y no disuelve las resinas de tintas solventes. Es mucho más seguro pretratar con alcohol isopropílico por toques y luego lavar con oxígeno activo (percarbonato sódico)."
+    },
+    {
+      "question": "¿Cómo limpio la tinta que se ha quedado seca en la carcasa plástica de mi sello?",
+      "answer": "Pasa un bastoncillo humedecido en agua jabonosa o alcohol de 70° por el plástico exterior, evitando mojar la placa de goma si el sello ya tiene almohadilla integrada."
+    },
+    {
+      "question": "¿Qué hago si cae tinta de sello en la pantalla del móvil o del ordenador?",
+      "answer": "Apaga la pantalla y limpia suavemente con un paño de microfibra apenas humedecido en agua destilada o limpiador específico de pantallas (sin alcohol fuerte ni amoníaco para no dañar el recubrimiento oleofóbico)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tintas-indelebles-y-secado-rapido-sellos",
+    "tsukineko-stazon-tinta-solvente-analisis",
+    "mejores-tampones-almohadillas-sobremesa-sellos",
+    "trodat-7011-tinta-oficina-analisis"
+  ]
+}

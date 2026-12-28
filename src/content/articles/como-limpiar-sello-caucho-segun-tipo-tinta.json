@@ -1,0 +1,202 @@
+{
+  "id": 76,
+  "slug": "como-limpiar-sello-caucho-segun-tipo-tinta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tintas-y-almohadillas",
+  "title": "Cómo Limpiar un Sello de Caucho, Fotopolímero o Silicona Según la Tinta",
+  "metaDescription": "Qué limpiador usar (toallita sin alcohol, jabón neutro o StazOn Cleaner) y por qué la acetona destruye los sellos transparentes y el caucho.",
+  "primaryKeyword": "como limpiar un sello de caucho",
+  "secondaryKeywords": [
+    "quitar tinta seca sello",
+    "limpiar sello silicona",
+    "alcohol daña sellos caucho"
+  ],
+  "searchIntentSummary": "Guía maestra de limpieza por química de tinta y material.",
+  "amazonBrandsModels": [
+    "Tsukineko StazOn Cleaner",
+    "Trodat Printy 4912"
+  ],
+  "stampSpecBadge": {
+    "category": "Mantenimiento y Limpieza Técnica",
+    "impressionSize": "Válido para sellos manuales, autoentintables y bloques acrílicos",
+    "replacementPad": "Gamuzas microfibra, toallitas sin alcohol y StazOn Cleaner",
+    "idealSurface": "Caucho vulcanizado, fotopolímero transparente y silicona acrílica",
+    "keyAlert": "Nunca sumerjas un sello con montaje de madera ni uses acetona sobre fotopolímero o silicona"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "7 min de lectura",
+  "wordCount": 1414,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para limpiar un sello sin deformar su relieve, adapta el producto a la química de la tinta y al material de la goma. Las tintas base agua (dye o pigmento) salen con una toallita de bebé sin alcohol o agua tibia y jabón neutro. Las tintas solventes o permanentes (como StazOn o Noris) requieren un limpiador específico como Tsukineko StazOn Cleaner aplicado solo sobre la goma y aclarado después con agua.",
+  "products": [
+    {
+      "name": "Tsukineko StazOn All-Purpose Stamp Cleaner (56 ml)",
+      "badge": "Disolvente seguro",
+      "bestFor": "Disolver tintas solventes, permanentes y pigmentos secos sin agrietar la goma",
+      "category": "Limpiador técnico para sellos",
+      "impressionSize": "Cabezal aplicador de esponja dauber",
+      "inkOrMaterial": "Fórmula acondicionadora baja en olor sin acetona agresiva",
+      "priceRange": "8 € – 12 €",
+      "keySpecs": [
+        "Frasco de 56 ml con aplicador de esponja integrado para no desperdiciar producto",
+        "Elimina tinta StazOn, Archival Ink, VersaFine y residuos de pigmento seco",
+        "Incluye agentes hidratantes que evitan el cuarteamiento del caucho vulcanizado",
+        "Seguro en sellos de fotopolímero si se aclara con agua tras 15 segundos"
+      ],
+      "pros": [
+        "No reseca ni cristaliza el caucho natural como sí hace el alcohol isopropílico puro",
+        "El aplicador dauber evita que el líquido penetre en el pegamento de los sellos cling"
+      ],
+      "cons": [
+        "No debe dejarse actuar durante minutos sobre sellos transparentes de silicona barata",
+        "Necesita un segundo paso con paño húmedo para retirar la película oleosa"
+      ],
+      "analysis": "Tsukineko StazOn Cleaner es la solución estándar cuando una toallita húmeda ya no arrastra la tinta. Su aplicador de esponja superior permite frotar justo las crestas del relieve sin empapar la base adhesiva ni la madera del mango. Aunque está formulado para disolver resinas solventes de secado rápido, incorpora acondicionadores que mantienen la elasticidad del caucho. En sellos transparentes de fotopolímero, basta con aplicarlo, limpiar con papel absorbente y pasar un paño con agua para neutralizar cualquier residuo.",
+      "queryES": "Tsukineko StazOn Cleaner limpiador sellos",
+      "queryUS": "Tsukineko StazOn all purpose stamp cleaner"
+    },
+    {
+      "name": "Trodat Printy 4912 (Referencia Autoentintable)",
+      "badge": "Mantenimiento mínimo",
+      "bestFor": "Sellos de oficina con placa de caucho grabada por láser y tinta base agua",
+      "category": "Sello autoentintable de goma vulcanizada",
+      "impressionSize": "47 × 18 mm (hasta 4 líneas)",
+      "inkOrMaterial": "Caucho vulcanizado resistente + tinta base agua 7011",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "Placa de texto de caucho natural compatible con limpieza en seco o agua jabonosa",
+        "Mecanismo abatible que protege la goma del polvo ambiental",
+        "Almohadilla reemplazable 6/4912 sin necesidad de tocar la tinta"
+      ],
+      "pros": [
+        "El caucho vulcanizado soporta miles de impresiones y limpiezas suaves sin perder filo",
+        "La carcasa evita que la goma se seque expuesta al aire"
+      ],
+      "cons": [
+        "Su almohadilla estándar solo admite tintas base agua o glicerina, nunca solventes",
+        "Para limpiar la goma cómodamente hay que bloquear el mecanismo con los botones laterales"
+      ],
+      "analysis": "En sellos autoentintables de oficina como el Trodat Printy 4912, la limpieza rara vez requiere disolventes porque utilizan tinta hidrosoluble. Sin embargo, tras meses de uso en almacén o escritorio, el polvo del papel (pelusa de celulosa) se mezcla con la tinta y embota las letras pequeñas como la 'e' o la 'a'. Bloquear el sello a mitad de recorrido, retirar la almohadilla 6/4912 y cepillar suavemente la goma con un cepillo de dientes suave húmedo devuelve la nitidez del primer día.",
+      "queryES": "Trodat Printy 4912 sello personalizado",
+      "queryUS": "Trodat Printy 4912 custom stamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-material-del-sello",
+      "heading": "Primero identifica el material: caucho, fotopolímero o silicona",
+      "level": 2,
+      "paragraphs": [
+        "Antes de acercar cualquier líquido a un sello, observa de qué está fabricada la matriz. Un error de compatibilidad química no se nota en el primer segundo, pero provoca grietas, pérdida de adherencia al bloque acrílico o deformación permanente del relieve en pocas semanas.",
+        "El caucho vulcanizado (generalmente gris, negro o rojo ladrillo) es el material más resistente: tolera tintas base agua, tintas de aceite y limpiadores solventes suaves. El fotopolímero transparente de alta calidad (amarillento o cristalino) aguanta bien el agua jabonosa y limpiadores sin alcohol, pero se reblandece o enturbia si se sumerge en disolventes fuertes. Por último, los sellos económicos de silicona transparente son los más frágiles: cualquier producto con alcohol, acetona o aguarrás rompe su estructura y elimina su capacidad de pegarse al metacrilato."
+      ]
+    },
+    {
+      "id": "tabla-limpieza-tinta-material",
+      "heading": "Matriz de limpieza según tipo de tinta y material del sello",
+      "level": 2,
+      "paragraphs": [
+        "No todas las tintas se disuelven con el mismo agente. Aplicar agua sobre una tinta pigmentada aceitosa o sobre tinta solvente solo extiende una película grasienta que ensucia el tampón la próxima vez que estampes. Consulta esta tabla rápida antes de limpiar:"
+      ],
+      "table": {
+        "headers": [
+          "Tipo de tinta",
+          "Ejemplos comerciales",
+          "Limpiador recomendado",
+          "Qué evitar siempre"
+        ],
+        "rows": [
+          [
+            "Base agua (Dye)",
+            "Trodat 7011, Memento, Distress Ink",
+            "Toallita sin alcohol o gamuza húmeda (Stamp Shammy)",
+            "Alcohol 96° en sellos de silicona o fotopolímero"
+          ],
+          [
+            "Pigmento / Base aceite",
+            "VersaFine Clair, VersaColor, ColorBox",
+            "Agua tibia con 1 gota de lavavajillas neutro o limpiador específico",
+            "Frotar en seco con papel áspero (raya el fotopolímero)"
+          ],
+          [
+            "Archival / Solvente suave",
+            "Ranger Archival Ink, StazOn",
+            "Tsukineko StazOn Cleaner + aclarado rápido con paño húmedo",
+            "Acetona, quitaesmaltes o disolvente universal"
+          ],
+          [
+            "Industrial secado rápido",
+            "Noris Color 191, Noris 196, Pelikan 84",
+            "Disolvente específico de la marca (solo en caucho vulcanizado)",
+            "Usar sobre sellos transparentes o monturas plásticas ABS"
+          ],
+          [
+            "Tinta pegajosa embossing",
+            "Tsukineko VersaMark",
+            "Toallita sin alcohol o paño húmedo con jabón suave",
+            "Dejar restos de polvo de embossing pegados entre las letras"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-evitar-acetona-y-alcohol",
+      "heading": "Por qué la acetona, el alcohol 96° y el quitaesmaltes arruinan tus sellos",
+      "level": 2,
+      "paragraphs": [
+        "El recurso casero más destructivo es usar quitaesmaltes (acetona) o alcohol etílico de botiquín para borrar tinta permanente. La acetona ataca directamente las cadenas poliméricas de la silicona y del fotopolímero: en cuestión de minutos la goma se hincha, pierde nitidez en los bordes y puede literalmente derretirse o volverse pegajosa de forma irreversible.",
+        "Incluso en caucho vulcanizado tradicional, el uso repetido de alcohol puro extrae los plastificantes naturales de la goma. Al cabo de diez limpiezas, la superficie se vuelve quebradiza, dura y microfisurada, incapaz de transferir una capa uniforme de tinta. Si un sello tiene mango de madera barnizada, el alcohol además levanta el barniz y debilita el adhesivo de la espuma intermedia."
+      ],
+      "callout": {
+        "label": "Regla para tintas oscuras que tiñen la goma",
+        "text": "Si usas tinta negra Archival, VersaFine o roja pigmentada sobre un sello transparente, el polímero quedará teñido aunque esté 100 % limpio. Esa tinción es solo estética: si estampas en un papel borrador y no sale rastro de color, deja de frotar o desgastarás el relieve."
+      }
+    },
+    {
+      "id": "paso-a-paso-limpieza-profunda",
+      "heading": "Protocolo seguro para rescatar tinta seca incrustada en el relieve",
+      "level": 2,
+      "paragraphs": [
+        "Cuando heredas un sello de oficina o rescatas un tampón olvidado con tinta reseca en los huecos de las letras, evita rascar con agujas o cúteres porque un corte microscópico en la goma dejará una línea blanca en cada estampación futura.",
+        "Sigue este orden: primero estampa dos o tres veces sobre papel reciclado para descargar el exceso superficial. Después, humedece una gamuza sintética tipo Stamp Shammy o un paño de microfibra sin pelusa con agua templada y una gota de jabón neutro (si la tinta es base agua o pigmento) o aplica StazOn Cleaner con toques suaves (si es solvente). Usa un cepillo de dientes de cerdas ultrasuaves haciendo movimientos circulares sin apretar, seca presionando contra papel absorbente y deja airear la goma boca arriba antes de guardarla."
+      ],
+      "bullets": [
+        "En sellos con base de madera, limpia solo la cara de la goma mirando hacia abajo para que el agua no empape la espuma ni hinche la madera.",
+        "En sellos autoentintables (Trodat, Colop, Shiny), retira siempre el cartucho de tinta antes de limpiar la placa de texto para no contaminar la almohadilla.",
+        "Si un sello clear pierde adherencia al bloque acrílico tras limpiarlo, lávalo con agua y jabón de manos sin cremas hidratantes y déjalo secar al aire sin tocarlo con toallas de papel."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar toallitas de bebé para limpiar mis sellos de caucho?",
+      "answer": "Sí, siempre que sean toallitas sin alcohol ni aceites (lociones) añadidos. Funcionan muy bien para tintas base agua tras cada sesión, aunque con tintas pigmentadas conviene pasar después un paño húmedo para retirar cualquier residuo jabonoso de la toallita."
+    },
+    {
+      "question": "¿Cómo limpio un sello transparente que ya no se pega al bloque acrílico?",
+      "answer": "La pérdida de adherencia suele deberse a polvo, grasa de los dedos o restos de pelusa de papel. Lávalo bajo el grifo con agua tibia y una gota de lavavajillas neutro, aclara bien y déjalo secar al aire sobre una superficie lisa no porosa."
+    },
+    {
+      "question": "¿Se puede limpiar un sello de caucho con aceite de oliva o aceite mineral?",
+      "answer": "Solo como último recurso en caucho vulcanizado para ablandar tinta aceitosa muy vieja, y siempre lavando inmediatamente después con jabón desengrasante. Nunca uses aceites sobre sellos de silicona o fotopolímero ni sobre almohadillas autoentintables."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que limpiar un sello automático de oficina?",
+      "answer": "Conviene limpiarlo cada 500 a 1.000 impresiones o en cuanto notes que las letras huecas como la 'e', la 'o' o la 'a' empiezan a salir rellenas de tinta por acumulación de polvo de papel."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tintas-indelebles-y-secado-rapido-sellos",
+    "tsukineko-stazon-tinta-solvente-analisis",
+    "mejores-tampones-almohadillas-sobremesa-sellos",
+    "trodat-7011-tinta-oficina-analisis"
+  ]
+}

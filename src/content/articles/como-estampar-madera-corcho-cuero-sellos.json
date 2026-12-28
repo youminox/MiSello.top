@@ -1,0 +1,193 @@
+{
+  "id": 156,
+  "slug": "como-estampar-madera-corcho-cuero-sellos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tintas-y-almohadillas",
+  "title": "Cómo Estampar sobre Madera Natural, Corcho y Cuero Artesanal",
+  "metaDescription": "Lijado previo con grano 400 para evitar capilaridad en la veta, tintas StazOn y pigmento, y sellado con barniz mate sin correr el dibujo.",
+  "primaryKeyword": "como estampar madera y cuero con sellos",
+  "secondaryKeywords": [
+    "sello madera sin correrse",
+    "estampar cuero con tinta",
+    "tinta para corcho"
+  ],
+  "searchIntentSummary": "Guía artesanal para carpintería, marroquinería y regalos.",
+  "amazonBrandsModels": [
+    "Tsukineko StazOn",
+    "Trodat 9053"
+  ],
+  "stampSpecBadge": {
+    "category": "Estampación en Materiales Naturales",
+    "impressionSize": "Sellos de caucho o madera de 30 × 30 mm hasta 120 × 80 mm",
+    "replacementPad": "Tsukineko StazOn (tinta solvente) o Tampón Trodat 9053 XL",
+    "idealSurface": "Madera de pino/abedul sin barnizar, posavasos de corcho y cuero curtido vegetal",
+    "keyAlert": "La madera sin lijar absorbe la tinta por capilaridad a lo largo de la veta y emborrona los bordes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1223,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para estampar madera, corcho o cuero sin que la tinta se corra por la veta, lija primero la madera con lija fina de grano 320–400 y retira el polvo con un trapo seco. Estampa con un sello de caucho firme (mejor con capa de espuma) y tinta solvente Tsukineko StazOn o tinta pigmentada densa, presionando de forma vertical sin balancear. Deja secar 15 minutos antes de aplicar barniz mate en spray.",
+  "products": [
+    {
+      "name": "Tampón Tsukineko StazOn Jet Black (Tinta Solvente)",
+      "badge": "Imprescindible en cuero y barniz",
+      "bestFor": "Madera sellada, cuero curtido, corcho y cajas de regalo",
+      "category": "Tampón de tinta solvente",
+      "impressionSize": "Almohadilla estándar 96 × 63 mm",
+      "inkOrMaterial": "Tinta permanente base solvente de secado rápido",
+      "priceRange": "10 € – 15 €",
+      "keySpecs": [
+        "Seca en 10–30 segundos sobre superficies porosas y semiimpermeables",
+        "No se reactiva con agua ni con ceras naturales sobre cuero",
+        "Incluye tapa interior protectora transparente para frenar la evaporación",
+        "Compatible con sellos de caucho natural (evitar uso prolongado en silicona barata)"
+      ],
+      "pros": [
+        "Se agarra incluso en madera ligeramente barnizada o cuero engrasado",
+        "Acabado nítido con mínima expansión en fibras de pino o contrachapado"
+      ],
+      "cons": [
+        "Tiene olor fuerte a disolvente y requiere limpiar el sello con StazOn Cleaner",
+        "Si aplicas barniz líquido con brocha encima puede arrastrar un poco el pigmento"
+      ],
+      "analysis": "Tsukineko StazOn es la solución más fiable cuando estampas madera tratada, corcho comprimido o piezas de marroquinería. A diferencia de las tintas de oficina base agua que resbalan sobre el cuero o se expanden como acuarela por los poros abiertos de la madera de pino, el solvente de StazOn evapora rápido y fija la resina en la superficie exacta donde apoya la goma.",
+      "queryES": "Tsukineko StazOn Jet Black tampon",
+      "queryUS": "Tsukineko StazOn Jet Black ink pad"
+    },
+    {
+      "name": "Tampón XL Trodat 9053 (160 × 90 mm)",
+      "badge": "Para cajas y tablas grandes",
+      "bestFor": "Sellos de madera grandes sobre cajas de madera cruda o corcho",
+      "category": "Tampón de gran formato",
+      "impressionSize": "Superficie útil 160 × 90 mm",
+      "inkOrMaterial": "Caja robusta con fieltro virgen o base agua",
+      "priceRange": "14 € – 22 €",
+      "keySpecs": [
+        "Formato extragrande de 16 × 9 cm para logotipos de cajas de vino o tablas",
+        "Disponible en versión virgen (sin entintar) para cargar tinta técnica",
+        "Fieltro de alta densidad que dosifica la tinta de manera uniforme",
+        "Tapa abatible firme que protege la almohadilla del serrín del taller"
+      ],
+      "pros": [
+        "Permite entintar sellos grandes de carpintería de una sola vez",
+        "Muy económico frente a tampones especiales si solo estampas madera cruda"
+      ],
+      "cons": [
+        "En su versión estándar base agua no sirve para cuero tratado ni madera barnizada",
+        "La carcasa es de plástico (si usas tinta muy agresiva como Noris 191, mejor caja metálica)"
+      ],
+      "analysis": "En talleres de carpintería y embalaje de madera, un tampón estándar de 9 × 6 cm obliga a dar muchos toques para cubrir un logotipo grande. El Trodat 9053 ofrece 160 × 90 mm útiles, facilitando el entintado homogéneo de sellos tipo balancín o bloques grandes. Si estampas madera cruda de pino o chopo bien lijada, su tinta negra estándar penetra con naturalidad; para cuero o corcho barnizado, puedes comprar el 9053 virgen y cargarlo con tinta pigmentada.",
+      "queryES": "tampon Trodat 9053 160x90",
+      "queryUS": "Trodat 9053 large stamp pad 160x90"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparacion-de-la-madera-lijado",
+      "heading": "Preparación de la madera: por qué lijar a grano 400 evita bordes borrosos",
+      "level": 2,
+      "paragraphs": [
+        "La madera natural tiene microcanales abiertos (las vetas) que actúan como pajitas absorbentes. Si estampas directamente sobre una tabla cortada o lijada con grano grueso (80 o 120), la tinta líquida viaja por esos canales laterales y las letras aparecen con «pelitos» alrededor.",
+        "Antes de sellar, pasa una lija de grano 320 o 400 en el sentido de la veta hasta dejar la superficie suave al tacto y elimina el serrín con un paño de microfibra ligeramente húmedo o aire comprimido. Si la madera es muy porosa (como el pino blando), aplicar una mano previa de tapaporos o barniz mate muy fino y lijar suave sella la veta y logra impresiones de imprenta."
+      ]
+    },
+    {
+      "id": "comparativa-superficies-naturales",
+      "heading": "Ajustes específicos para madera, corcho y cuero artesanal",
+      "level": 2,
+      "paragraphs": [
+        "Cada material natural tiene una dureza y porosidad distinta. Adaptar la presión y el tipo de tinta marca la diferencia entre un acabado profesional y una mancha:"
+      ],
+      "table": {
+        "caption": "Guía de estampación según el soporte artesanal",
+        "headers": [
+          "Material",
+          "Preparación previa",
+          "Tinta recomendada",
+          "Consejo de estampación"
+        ],
+        "rows": [
+          [
+            "Madera cruda (pino, haya, abedul)",
+            "Lijado grano 320–400 + quitar polvo",
+            "StazOn o Pigmento (VersaFine)",
+            "Presión firme vertical; evita exceso de tinta en el tampón"
+          ],
+          [
+            "Corcho (posavasos, tapones, libretas)",
+            "Limpiar con paño seco sin pelusa",
+            "StazOn o tinta solvente rápida",
+            "Usa sello con espuma amortiguadora para copiar microhuecos"
+          ],
+          [
+            "Cuero curtido vegetal (natural)",
+            "Pasar paño con alcohol suave si tiene cera",
+            "StazOn o tinta base aceite",
+            "Estampa en seco o humedece mínimamente si es grabado en relieve"
+          ],
+          [
+            "Cuero teñido o polipiel",
+            "Limpiar superficie grasa",
+            "StazOn o Noris 191",
+            "Deja curar 24 horas antes de manipular o doblar la pieza"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-estampar-sin-doble-imagen",
+      "heading": "Cómo estampar materiales rígidos sin efecto doble ni calvas",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del papel sobre una alfombrilla blanda, una tabla de madera o un posavasos de corcho no ceden nada al presionar. Si usas un sello sin espuma amortiguadora o inclinas la muñeca al apoyar, una esquina saldrá cargada y la otra en blanco.",
+        "Apoya la pieza sobre una mesa totalmente plana y coloca una hoja de goma EVA de 3 mm debajo si es corcho fino o cuero flexible. Sujeta el sello de madera con ambas manos, baja recto hasta hacer contacto y aplica presión uniforme durante 2 segundos antes de levantarlo en vertical. Si el sello es grande (más de 7 cm), presiona sucesivamente con los pulgares en el centro y las cuatro esquinas sin deslizar la goma."
+      ],
+      "callout": {
+        "label": "Regla para barnizar encima",
+        "text": "Nunca pases una brocha con barniz al agua directamente sobre tinta recién estampada porque arrastrarás el dibujo. Espera al menos 30 minutos (o 24 horas si es tinta pigmentada) y aplica primero dos capas muy ligeras de barniz mate en spray desde 25 cm de distancia."
+      }
+    },
+    {
+      "id": "sellado-y-proteccion-final",
+      "heading": "Cómo proteger el estampado en posavasos, llaveros y cajas",
+      "level": 2,
+      "paragraphs": [
+        "En objetos decorativos que no se mojan, como cajas de vino o etiquetas de madera, la tinta StazOn no requiere sellado adicional. Sin embargo, en posavasos de corcho o llaveros de cuero que sufren roce constante y humedad, conviene proteger la tinta.",
+        "En madera y corcho, utiliza un barniz acrílico mate en aerosol en capas finas. En cuero natural, una vez pasadas 24 horas de secado completo de la tinta StazOn, puedes aplicar una capa fina de bálsamo de cera de abeja frotando suavemente con un paño limpio sin insistir en exceso sobre el logotipo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un sello automático Trodat o Colop para estampar madera o cuero?",
+      "answer": "No es lo ideal. La tinta estándar base agua de los sellos automáticos se corre en la veta de la madera y no seca sobre cuero tratado. Es mucho mejor usar un sello manual de madera con caucho grabado y un tampón externo como StazOn."
+    },
+    {
+      "question": "¿Sirven los sellos transparentes de silicona (clear stamps) para madera?",
+      "answer": "Para pruebas puntuales con tinta base agua sí, pero si usas tinta solvente StazOn sobre silicona barata, el disolvente puede deformar el sello. Para madera y cuero se recomienda caucho natural vulcanizado montado en madera."
+    },
+    {
+      "question": "¿Cómo arreglo un sello que ha salido borroso sobre madera?",
+      "answer": "Si la tinta aún está húmeda no la frotes. Déjala secar por completo y pasa una lija de grano 240–320 sobre la zona manchada hasta eliminar la marca; después vuelve a lijar suave con grano 400 y repite la estampación."
+    },
+    {
+      "question": "¿Qué diferencia hay entre estampar cuero con tinta y marcarlo con sello térmico a fuego?",
+      "answer": "El sello de tinta es mucho más rápido, económico y permite detalles finísimos o logotipos grandes a color. El sello metálico caliente (pirograbado) deja un bajorrelieve permanente ideal para piezas de lujo, pero requiere equipo térmico y mayor inversión."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tintas-indelebles-y-secado-rapido-sellos",
+    "tsukineko-stazon-tinta-solvente-analisis",
+    "mejores-tampones-almohadillas-sobremesa-sellos",
+    "trodat-7011-tinta-oficina-analisis"
+  ]
+}

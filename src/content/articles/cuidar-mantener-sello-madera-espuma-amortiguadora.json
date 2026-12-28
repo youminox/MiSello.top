@@ -1,0 +1,174 @@
+{
+  "id": 272,
+  "slug": "cuidar-mantener-sello-madera-espuma-amortiguadora",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "relieve-seco-y-ex-libris",
+  "title": "Cómo Cuidar Sellos de Madera para Evitar que se Despegue la Espuma",
+  "metaDescription": "Por qué nunca debes sumergir la montura de madera en agua al limpiar la goma y cómo volver a pegar caucho levantado con cola de contacto.",
+  "primaryKeyword": "mantenimiento sellos de madera caucho",
+  "secondaryKeywords": [
+    "limpiar sello madera sin mojar",
+    "pegar goma a madera sello",
+    "cuidar sellos manuales"
+  ],
+  "searchIntentSummary": "Guía de conservación y reparación de sellos manuales.",
+  "amazonBrandsModels": [
+    "Sello Madera Haya Personalizado",
+    "Tsukineko StazOn Cleaner"
+  ],
+  "stampSpecBadge": {
+    "category": "Conservación y Reparación de Sellos de Madera",
+    "impressionSize": "Válido para sellos ex-libris, packaging y caucho montado en haya/arce",
+    "replacementPad": "Limpiador sin alcohol (o StazOn Cleaner puntual) + cola de contacto / doble cara 3M",
+    "idealSurface": "Madera de haya o arce sin barnizar y capa intermedia de espuma EVA/caucho",
+    "keyAlert": "Jamás metas un sello de madera bajo el grifo: la madera se hincha, agrieta y despega la espuma amortiguadora"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "publishedAt": "2027-04-13",
+  "updatedAt": "2027-04-13",
+  "readTime": "5 min de lectura",
+  "wordCount": 960,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evitar que se despegue la espuma amortiguadora de un sello de madera, nunca lo sumerjas bajo el grifo ni lo dejes apoyado sobre trapos empapados; la madera absorbe humedad, se dilata y rompe el adhesivo. Límpialo en seco sobre papel reciclado y pasa una bayeta ligeramente húmeda solo por el relieve de goma. Si una esquina ya se ha levantado, límpiala de polvo y pégala con cola de contacto flexible o cinta de doble cara de alto agarre.",
+  "products": [
+    {
+      "name": "Sello de Madera de Haya Personalizado (Caucho + Espuma)",
+      "badge": "Montura duradera",
+      "bestFor": "Ex-libris, bodas y packaging artesanal con agarre ergonómico en madera natural",
+      "category": "Sello manual de caucho sobre madera",
+      "impressionSize": "Personalizable (ej. 40 × 40 mm, 60 × 40 mm)",
+      "inkOrMaterial": "Bloque de madera de haya barnizada o natural + espuma amortiguadora + caucho láser",
+      "priceRange": "14 € – 26 €",
+      "keySpecs": [
+        "La madera de haya densa resiste mejor la deformación que el pino blando",
+        "La capa intermedia de espuma absorbe microdesniveles al presionar sobre libros o bolsas",
+        "Compatible con cualquier tipo de tinta (base agua, pigmento o solvente)"
+      ],
+      "pros": [
+        "Tacto cálido y control total del entintado boca arriba",
+        "Con un cuidado seco básico puede durar más de 20 años"
+      ],
+      "cons": [
+        "Sensible a la humedad prolongada y a la exposición directa al sol"
+      ],
+      "analysis": "Un buen sello ex-libris o de tienda montado en madera de haya incluye una capa intermedia de espuma EVA o gomaespuma de 2 mm que mejora muchísimo la estampación. Proteger esa unión entre madera, espuma y caucho depende únicamente de mantener el agua lejos del bloque.",
+      "queryES": "sello madera haya personalizado",
+      "queryUS": "custom beechwood rubber stamp"
+    },
+    {
+      "name": "Tsukineko StazOn Cleaner (Limpiador Aplicador)",
+      "badge": "Limpieza puntual segura",
+      "bestFor": "Disolver tinta seca o permanente del caucho sin mojar la madera ni la espuma",
+      "category": "Limpiador de sellos con esponja",
+      "impressionSize": "Botella de 56 ml con cabezal aplicador tipo esponja",
+      "inkOrMaterial": "Fórmula acondicionadora limpiadora específica para caucho",
+      "priceRange": "7 € – 11 €",
+      "keySpecs": [
+        "Cabezal aplicador directo que deposita el líquido solo sobre la superficie del caucho",
+        "Evita goteos laterales hacia la espuma amortiguadora",
+        "Elimina tinta StazOn, VersaFine y pigmentos acumulados en los huecos"
+      ],
+      "pros": [
+        "No requiere agua del grifo ni sumergir el sello",
+        "Acondiciona el caucho evitando que se reseque"
+      ],
+      "cons": [
+        "No debe usarse en exceso sobre la unión de pegamento de la espuma"
+      ],
+      "analysis": "El aplicador tipo esponja de Tsukineko StazOn Cleaner es ideal para sellos de madera porque permite frotar suavemente solo la cara superior del caucho rojo o gris, sin que el líquido escurra por los laterales hacia la madera.",
+      "queryES": "Tsukineko StazOn Cleaner limpiador sellos",
+      "queryUS": "Tsukineko StazOn stamp cleaner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-agua-arruina-sellos-madera",
+      "heading": "Por qué el agua y los limpiadores agresivos despegan la goma",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de sellos de madera actuales se ensamblan en tres capas: bloque de madera (haya, arce o pino), una lámina de espuma amortiguadora de 2–3 mm y la placa de caucho grabada. Esas tres piezas se unen mediante adhesivo acrílico de doble cara o cola.",
+        "Cuando alguien lava el sello bajo el grifo o lo deja boca abajo sobre una toallita empapada, el agua se filtra por capilaridad entre la madera y la espuma. La madera natural se hincha unos décimas de milímetro al absorber humedad, la cinta adhesiva pierde adherencia y la espuma termina soltándose por las esquinas."
+      ]
+    },
+    {
+      "id": "protocolo-limpieza-en-seco-y-humedo",
+      "heading": "Cómo limpiar un sello de madera según la tinta usada",
+      "level": 2,
+      "paragraphs": [
+        "Limpiar un sello de madera correctamente lleva menos de diez segundos y no requiere acercarse al lavabo:"
+      ],
+      "table": {
+        "headers": [
+          "Tipo de tinta usada",
+          "Método de limpieza seguro",
+          "Qué no hacer nunca"
+        ],
+        "rows": [
+          [
+            "Tinta base agua (Trodat, Memento, Distress)",
+            "Estampar 2 veces en papel sucio + toque con bayeta apenas húmeda",
+            "Meter bajo el grifo o frotar con estropajo"
+          ],
+          [
+            "Tinta pigmentada / aceite (VersaFine, VersaCraft)",
+            "Descargar en papel + toallita bebé sin alcohol ni perfume",
+            "Dejar el sello boca abajo sobre toallita mojada"
+          ],
+          [
+            "Tinta solvente (StazOn, Noris 191)",
+            "Aplicar StazOn Cleaner solo en el caucho y secar rápido con papel",
+            "Sumergir en alcohol o acetona (disuelve la espuma)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-reparar-goma-o-espuma-despegada",
+      "heading": "Cómo volver a pegar una goma o espuma levantada paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Si un sello antiguo ya tiene una esquina despegada, no uses pegamento instantáneo rígido (cianocrilato tipo Super Glue): cristaliza duro, crea bultos que impiden estampar plano y quema la espuma EVA.",
+        "La reparación correcta exige un adhesivo flexible o cinta de montaje fina:"
+      ],
+      "bullets": [
+        "1. Si solo se levantó un borde pequeño: limpia el polvo de ambas caras con un bastoncillo seco y aplica una capa finísima de cola de contacto flexible (tipo Pattex o Barge) en ambas superficies.",
+        "2. Espera 5 minutos a que la cola pierda el brillo húmedo antes de juntarlas y presiona con un libro pesado encima durante 1 hora.",
+        "3. Si se despegó la placa entera: retira los restos de adhesivo viejo con un borrador de crepé o alcohol en la madera (dejando secar 15 minutos) y pega usando cinta de doble cara de alto agarre (3M 467MP o similar de 0,1 mm sin grosor extra)."
+      ],
+      "callout": {
+        "label": "Almacenamiento correcto en taller",
+        "text": "Guarda tus sellos de madera en cajones o estanterías lejos de radiadores y de ventanas con sol directo. El calor seco extremo cuartea el caucho con los años y la humedad de un sótano ablanda los adhesivos."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es normal que la goma del sello se quede teñida de negro o rojo tras limpiarla?",
+      "answer": "Sí, totalmente normal. Los tintes fuertes (como Memento rojo o StazOn negro) tiñen el poro superficial del caucho o fotopolímero, pero si al estampar sobre un papel limpio no sale tinta, el sello está perfectamente limpio."
+    },
+    {
+      "question": "¿Puedo barnizar un sello de madera cruda para protegerlo mejor?",
+      "answer": "Sí. Aplicar una capa fina de cera para madera o barniz mate únicamente en el mango y los laterales de la madera sella el poro frente a manchas de tinta en los dedos y humedad ambiental."
+    },
+    {
+      "question": "¿Sirve la cola blanca escolar para pegar la goma a la madera?",
+      "answer": "No. La cola blanca (PVA) tiene base acuosa y no agarra sobre caucho vulcanizado ni sobre espuma EVA cerrada; se soltará al primer tirón del tampón."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que limpiar un sello de madera?",
+      "answer": "Límpialo siempre que cambies de color de tinta o al terminar una sesión de estampado con tinta solvente o pigmentada. Si solo usas tinta negra base agua en oficina, basta una limpieza ligera cada pocas semanas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-en-seco-relieve-embosser",
+    "trodat-ideal-seal-tenaza-relieve-analisis",
+    "mejores-sellos-ex-libris-personalizados-libros",
+    "shiny-embosser-em-ed-analisis"
+  ]
+}

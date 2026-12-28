@@ -1,0 +1,300 @@
+{
+  "id": 3,
+  "slug": "mejores-sellos-fechadores-automaticos",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "fechadores-y-numeradores",
+  "title": "Mejores Sellos Fechadores Automáticos en Amazon: Compactos y con Placa",
+  "metaDescription": "Comparativa de los mejores sellos fechadores Trodat, Colop y Shiny: altura de dígitos, duración de bandas de año, versiones bicolor y recambios.",
+  "primaryKeyword": "mejores sellos fechadores automaticos",
+  "secondaryKeywords": [
+    "fechador automatico oficina",
+    "sello fecha personalizado",
+    "mejor fechador trodat colop"
+  ],
+  "searchIntentSummary": "Ranking pilar comercial de sellos fechadores automáticos.",
+  "amazonBrandsModels": [
+    "Trodat Printy 4810",
+    "Trodat Printy 4750",
+    "Colop S120 Mini Dater",
+    "Trodat Professional 5430",
+    "Shiny S-300"
+  ],
+  "stampSpecBadge": {
+    "category": "Fechadores Automáticos",
+    "impressionSize": "Fecha 3,8–4 mm | Con placa hasta 41 × 24 mm",
+    "replacementPad": "6/4910 · 6/4750 (bicolor) · E/10 · 6/50 · S-300-7",
+    "idealSurface": "Albaranes, facturas y papel de oficina 80–120 g/m²",
+    "keyAlert": "Comprueba que las bandas incluyan al menos 10–12 años de vigencia antes de comprar"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "10 min de lectura",
+  "wordCount": 2029,
+  "requiresImage": true,
+  "image": "/images/articles/mejores-sellos-fechadores-automaticos.webp",
+  "imageAlt": "Dos sellos fechadores automáticos con bandas de goma giratorias y almohadilla bicolor junto a albaranes de almacén",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El mejor sello fechador automático compacto para oficina es el Trodat Printy 4810 (dígitos de 3,8 mm, banda de 12 años y recambio 6/4910). Si necesitas añadir el nombre de tu empresa o la palabra RECIBIDO alrededor de la fecha en dos colores, elige el Trodat Printy 4750 (41 × 24 mm) o su versión metálica heavy duty Trodat Professional 5430 para almacenes con más de 150 sellados diarios.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de los 5 mejores sellos fechadores automáticos en Amazon",
+    "headers": [
+      "Modelo",
+      "Tipo y tamaño",
+      "Altura fecha",
+      "Almohadilla",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Trodat Printy 4810",
+        "Solo fecha (20 × 3,8 mm)",
+        "3,8 mm",
+        "Trodat 6/4910",
+        "Oficina diaria, control de entradas y caducidad"
+      ],
+      [
+        "Trodat Printy 4750",
+        "Fecha + placa (41 × 24 mm)",
+        "4 mm",
+        "Trodat 6/4750 (mono o bicolor)",
+        "Facturas y recibís con datos de empresa"
+      ],
+      [
+        "Colop S120 Mini Dater",
+        "Solo fecha (20 × 3,8 mm)",
+        "3,8 mm",
+        "Colop E/10",
+        "Alternativa compacta con giro suave de ruedas"
+      ],
+      [
+        "Trodat Professional 5430",
+        "Fecha + placa (41 × 24 mm)",
+        "4 mm",
+        "Trodat 6/50 o 6/50/2",
+        "Chasis de acero para almacén y logística"
+      ],
+      [
+        "Shiny S-300",
+        "Solo fecha (20 × 3,8 mm)",
+        "3,8 mm",
+        "Shiny S-300-7",
+        "Opción económica para uso esporádico"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Trodat Printy 4810",
+      "badge": "El más vendido",
+      "bestFor": "Sellado rápido de solo fecha en facturas, correos y controles diarios",
+      "category": "Mini fechador automático",
+      "impressionSize": "20 × 3,8 mm (solo fecha)",
+      "inkOrMaterial": "Tinta base agua ISO 14145-2 / Carcasa ABS reciclado",
+      "priceRange": "12 € – 17 €",
+      "keySpecs": [
+        "Altura de caracteres de 3,8 mm (formato DD MES AAAA en español o numérico)",
+        "Bandas de caucho vulcanizado con 12 años consecutivos disponibles",
+        "Almohadilla Trodat 6/4910 de extracción limpia sin mancharse",
+        "Base transparente de 360° para encajar la fecha en casillas estrechas"
+      ],
+      "pros": [
+        "Compacto, ligero y con recambios 6/4910 disponibles en cualquier tienda",
+        "Ruedas dentadas protegidas que evitan manchar los dedos al cambiar el día",
+        "Impresión nítida incluso tras miles de cambios de fecha"
+      ],
+      "cons": [
+        "No admite texto personalizado alrededor de la fecha",
+        "Si se golpea con fuerza en almacén, la carcasa plástica cede antes que una metálica"
+      ],
+      "analysis": "El Trodat Printy 4810 es el rey indiscutible del sellado de fecha puro por su equilibrio entre tamaño de bolsillo y fiabilidad mecánica. Sus bandas de goma giran mediante ruedas laterales con muescas profundas y cubiertas protectoras, de modo que puedes pasar del día 31 al 01 cada mañana sin tocar ni una gota de tinta. Con una altura de 3,8 mm, la fecha cabe sin problemas en los recuadros pequeños de albaranes, cheques, libros de registro o etiquetas de cocina. Asegúrate al comprarlo en Amazon de verificar si el formato del mes viene en letras españolas (ENE, FEB, MAR) o en números según tu preferencia administrativa.",
+      "queryES": "Trodat Printy 4810 fechador",
+      "queryUS": "Trodat Printy 4810 self inking date stamp"
+    },
+    {
+      "name": "Trodat Printy 4750 Personalizado",
+      "badge": "Fecha + texto bicolor",
+      "bestFor": "Empresas que quieren razón social o RECIBIDO + fecha en azul y rojo",
+      "category": "Fechador con placa de texto",
+      "impressionSize": "41 × 24 mm",
+      "inkOrMaterial": "Tinta base agua (negro/azul o bicolor azul-rojo) / ABS reciclado",
+      "priceRange": "24 € – 34 €",
+      "keySpecs": [
+        "Placa personalizable de 41 × 24 mm (2 líneas arriba y 2 líneas abajo de la fecha)",
+        "Fecha central fija de 4 mm en tinta roja o del mismo color que el texto",
+        "Recambio de almohadilla Trodat 6/4750 o 6/4750/2 (bicolor)",
+        "Ventana inferior panorámica para cuadrar sobre recibos"
+      ],
+      "pros": [
+        "La combinación azul (texto) + rojo (fecha) destaca al instante en cualquier documento",
+        "Espacio holgado para nombre de empresa, CIF y estado (PAGADO / CONTABILIZADO)",
+        "Mecanismo estable que reparte bien la presión entre la placa y las bandas"
+      ],
+      "cons": [
+        "Si se agota antes la tinta roja de la fecha, hay que cambiar el cartucho completo",
+        "Más caro y voluminoso que un Printy 4810"
+      ],
+      "analysis": "Cuando una sola fecha no basta y necesitas identificar quién recibió la mercancía o si una factura está pagada, el Trodat Printy 4750 es la solución más equilibrada de oficina. Su diseño deja un hueco central para las bandas de fecha de 4 mm y reserva espacio superior e inferior para grabar hasta cuatro líneas de texto personalizado en caucho láser. Lo mejor de este modelo es su cartucho bicolor 6/4750/2: el texto corporativo sale en azul y la fecha en rojo intenso, facilitando las auditorías visuales en carpetas de contabilidad. Para comercios, gestorías y recepciones de hoteles con un ritmo medio de sellado, rinde años sin holguras.",
+      "queryES": "Trodat Printy 4750 sello fecha personalizado",
+      "queryUS": "Trodat Printy 4750 custom date stamp"
+    },
+    {
+      "name": "Colop S120 Mini Dater",
+      "badge": "Alternativa compacta",
+      "bestFor": "Escritorios compartidos y usuarios que prefieren tacto más suave",
+      "category": "Mini fechador automático",
+      "impressionSize": "20 × 3,8 mm",
+      "inkOrMaterial": "Tinta base agua libre de aceite / Polímero de alto impacto",
+      "priceRange": "11 € – 16 €",
+      "keySpecs": [
+        "Dígitos de 3,8 mm con banda de 12 años",
+        "Cartucho de recambio Colop E/10 con pestañas limpias",
+        "Cierre de bloqueo lateral fácil de accionar con un dedo",
+        "Disponible en versión estándar o con 12 textos predefinidos (S120/WD)"
+      ],
+      "pros": [
+        "Giro de las ruedas de fecha muy fluido y silencioso",
+        "Tacos inferiores antideslizantes que evitan borrones en papel satinado",
+        "Precio ligeramente inferior al Trodat 4810 en packs de oficina"
+      ],
+      "cons": [
+        "Menos presencia de recambios E/10 en papelerías pequeñas frente a Trodat",
+        "La carcasa es algo más ancha en la base"
+      ],
+      "analysis": "El Colop S120 Mini Dater es el rival directo del Trodat 4810 y comparte exactamente el tamaño de impresión (20 × 3,8 mm) y la duración de bandas de 12 años. Donde marca personalidad propia es en la ergonomía de apoyo: su base integra pequeños puntos de fricción que impiden que el sello resbale al estampar rápido sobre hojas apiladas. Además, el mecanismo de engranajes de Colop resulta especialmente suave al cambiar el año o el mes. Es una compra muy inteligente si ya trabajas con consumibles Colop en la oficina o buscas un mini fechador fiable por poco más de diez euros.",
+      "queryES": "Colop S120 Mini Dater fechador",
+      "queryUS": "Colop S120 Mini Dater date stamp"
+    },
+    {
+      "name": "Trodat Professional 5430",
+      "badge": "Uso intensivo",
+      "bestFor": "Almacenes, logística, aduanas y más de 150 sellos al día",
+      "category": "Fechador metálico heavy duty",
+      "impressionSize": "41 × 24 mm",
+      "inkOrMaterial": "Núcleo de acero inoxidable / Empuñadura ergonómica",
+      "priceRange": "42 € – 56 €",
+      "keySpecs": [
+        "Chasis interno de acero inoxidable cepillado para golpes continuos",
+        "Placa personalizada de 41 × 24 mm con fecha central de 4 mm",
+        "Almohadilla Trodat 6/50 (monocolor) o 6/50/2 (bicolor azul-rojo)",
+        "Cubiertas protectoras completas sobre las bandas de caucho"
+      ],
+      "pros": [
+        "Indestructible en muelles de carga, almacenes y mesas de recepción",
+        "Empuñadura grande que reduce la fatiga de muñeca en turnos largos",
+        "Ajuste fino de altura de las bandas para que fecha y texto marquen igual"
+      ],
+      "cons": [
+        "Precio que triplica al de un mini fechador plástico",
+        "Peso elevado poco práctico para llevar en el bolsillo"
+      ],
+      "analysis": "En un almacén de paquetería o una notaría donde se sellan cientos de documentos diarios, un fechador de plástico acaba cogiendo holgura en el eje en cuestión de meses. El Trodat Professional 5430 resuelve esa debilidad montando las mismas medidas útiles del 4750 (41 × 24 mm) dentro de un armazón de acero inoxidable cepillado. Sus amortiguadores internos suavizan el impacto y las bandas de goma cuentan con una carcasa envolvente que impide que se ensucien con el polvo del cartón. Si el sello va a vivir sobre un mostrador recibiendo golpes sin descanso, es la inversión más rentable a medio plazo.",
+      "queryES": "Trodat Professional 5430 fechador",
+      "queryUS": "Trodat Professional 5430 heavy duty date stamp"
+    },
+    {
+      "name": "Shiny S-300",
+      "badge": "Mejor precio",
+      "bestFor": "Uso doméstico, archivos personales y presupuestos mínimos",
+      "category": "Mini fechador económico",
+      "impressionSize": "20 × 3,8 mm",
+      "inkOrMaterial": "Tinta base agua / Plástico ABS ligero",
+      "priceRange": "8 € – 12 €",
+      "keySpecs": [
+        "Fecha de 3,8 mm con formato estándar DD MES AAAA",
+        "Almohadilla compatible Shiny S-300-7",
+        "Cuerpo ligero con ventana superior identificativa",
+        "Tapa protectora inferior opcional según lote"
+      ],
+      "pros": [
+        "El fechador automático de marca reconocida más barato de Amazon",
+        "Impresión limpia y legible en papel normal de 80 g/m²",
+        "Fácil de reentintar con tinta base agua de 28 ml"
+      ],
+      "cons": [
+        "Ruedas ligeramente más duras de girar que en Trodat o Colop",
+        "Menor rigidez estructural si se prensa torcido"
+      ],
+      "analysis": "El Shiny S-300 es la puerta de entrada lógica cuando necesitas fechar documentos dos o tres veces por semana y no quieres gastar más de diez euros. Mantiene la altura legible de 3,8 mm y una almohadilla S-300-7 fácil de localizar o reentintar. Aunque sus plásticos son más finos y las ruedas ofrecen algo más de resistencia al tacto que un Trodat Printy 4810, cumple sin fallos en despachos domésticos, asociaciones o pequeños comercios.",
+      "queryES": "Shiny S-300 fechador automatico",
+      "queryUS": "Shiny S-300 mini date stamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "solo-fecha-vs-fechador-con-placa",
+      "heading": "Fechador de solo fecha frente a fechador con placa personalizada",
+      "level": 2,
+      "paragraphs": [
+        "La primera decisión al comprar un fechador automático es si necesitas únicamente los dígitos (28 DIC 2026) o si conviene rodearlos con texto fijo. Los mini fechadores como el Trodat 4810 o el Colop S120 ocupan muy poco, caben en la palma de la mano y encajan en casillas preimpresas de formularios oficiales donde ya pone 'Fecha de entrada'.",
+        "En cambio, los fechadores con placa (Trodat 4750 o Professional 5430) sustituyen a dos sellos a la vez: estampan el nombre de tu empresa, tu NIF y el estado del documento junto con la fecha en un solo golpe, evitando errores de olvido en recepción de mercancías."
+      ],
+      "callout": {
+        "label": "Atención al formato de fecha",
+        "text": "Antes de finalizar la compra en Amazon, revisa si el modelo elegido trae el mes en letras en español (ENE, FEB, DIC), en inglés (JAN, FEB, DEC) o en formato numérico (28-12-2026). El cambio de banda a posteriori no es posible."
+      }
+    },
+    {
+      "id": "duracion-bandas-y-ajuste-de-altura",
+      "heading": "Cuántos años duran las bandas de goma y cómo nivelarlas",
+      "level": 2,
+      "paragraphs": [
+        "Los fechadores modernos de Trodat, Colop y Shiny suelen incluir una banda de años con entre 10 y 12 años consecutivos a partir de su fecha de fabricación. Conviene comprobar el año inicial en la ficha del producto para no recibir stock antiguo al que solo le queden cinco o seis años útiles.",
+        "En los modelos con placa personalizada (4750 y 5430), con el paso del tiempo la placa de caucho puede desgastarse medio milímetro respecto a las bandas centrales de fecha. La mayoría de armazones incorporan unos pequeños tornillos o diales laterales que permiten subir o bajar el bloque de fecha para que todo imprima con la misma intensidad."
+      ]
+    },
+    {
+      "id": "tintas-para-superficies-especiales",
+      "heading": "Qué hacer si necesitas fechar sobre plástico, envases o cartón brillante",
+      "level": 2,
+      "paragraphs": [
+        "Todos los fechadores de oficina vienen de serie con tinta base agua pensada para papel poroso de 80 a 120 g/m². Si estampas esa tinta sobre bolsas de polietileno, tapas de yogur, envases metálicos o etiquetas satinadas, la fecha se correrá al instante.",
+        "Para marcar envases no porosos debes comprar el fechador con almohadilla seca (sin entintar) y cargarla con tinta solvente de secado rápido como Noris 191 o Trodat 7011 especial, teniendo en cuenta que las bandas de caucho estándar requieren limpieza periódica para que el disolvente no las endurezca."
+      ]
+    },
+    {
+      "id": "reemplazo-de-almohadilla-fechador",
+      "heading": "Cuándo cambiar la almohadilla y por qué no conviene mezclar tintas",
+      "level": 2,
+      "paragraphs": [
+        "Una almohadilla estándar rinde entre 3.000 y 5.000 impresiones. Cuando notes que los números pierden intensidad en los bordes, es más limpio sustituir el cartucho completo (cuesta entre 3 y 6 €) que rellenarlo en exceso y provocar manchas alrededor de las bandas.",
+        "En los modelos bicolor (azul-rojo), el desgaste suele ser desigual porque la fecha se estampa entera en rojo y el texto en azul. Nunca apliques tinta negra o azul encima de la zona roja del tampón o arruinarás el contraste del fechador."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el fechador automático exacto para tu trabajo",
+    "paragraphs": [
+      "Si solo necesitas poner la fecha en casillas pequeñas de albaranes, libros de registro o documentos internos, quédate con el Trodat Printy 4810 o el Colop S120 Mini Dater; son rápidos, económicos y sus recambios duran años.",
+      "Si buscas proyectar imagen profesional en facturas o paquetes añadiendo 'RECIBIDO', 'PAGADO' o los datos de tu negocio junto a la fecha en dos colores, el Trodat Printy 4750 es la opción más versátil.",
+      "Si el fechador va a estar en un muelle de carga, almacén logístico o notaría con cientos de impactos diarios, invierte directamente en el Trodat Professional 5430 con chasis de acero inoxidable."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre el Trodat 4810 y el 4820?",
+      "answer": "El Trodat Printy 4810 tiene dígitos de 3,8 mm de altura (el estándar de oficina), mientras que el 4820 sube a 4 mm con un trazo algo más ancho y cuerpo ligeramente mayor. Ambos comparten formato compacto de solo fecha."
+    },
+    {
+      "question": "¿Se puede usar tinta permanente en un Trodat Printy 4810 normal?",
+      "answer": "No directamente sobre la almohadilla que viene de fábrica, ya que está cargada con tinta base agua y al mezclarla con tinta solvente se forman grumos. Necesitarías una almohadilla virgen sin entintar y tinta solvente compatible con goma natural."
+    },
+    {
+      "question": "¿Qué pasa cuando se terminan los años de la banda de goma?",
+      "answer": "Aunque técnicamente existen bandas de repuesto en servicio técnico, su precio más la mano de obra supera el coste de comprar un fechador nuevo. Lo habitual tras 10–12 años es renovar el sello completo."
+    },
+    {
+      "question": "¿Cómo se cambia la fecha sin mancharse los dedos?",
+      "answer": "Bloquea el sello presionándolo ligeramente hacia abajo y accionando el seguro lateral. Con las bandas retraídas lejos de la almohadilla, gira las ruedas dentadas por los laterales plásticos hasta alinear día, mes y año, y libera el seguro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-numeradores-automaticos-metalicos",
+    "reiner-b6k-numerador-analisis",
+    "como-configurar-saltos-repeticion-numerador-automatico",
+    "que-tinta-usar-numerador-metalico-sin-danarlo"
+  ]
+}

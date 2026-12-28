@@ -1,0 +1,215 @@
+{
+  "id": 245,
+  "slug": "speedball-speedy-carve-vs-essdee-softcut",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "maquinas-y-fabricacion-de-sellos",
+  "title": "Speedball Speedy-Carve vs Essdee SoftCut: Qué Goma Carvar Mejor",
+  "metaDescription": "Comparamos suavidad bajo la gubia, nitidez de líneas de 1 mm, retención de tinta y durabilidad tras cientos de estampaciones.",
+  "primaryKeyword": "speedball speedy-carve vs essdee softcut",
+  "secondaryKeywords": [
+    "goma rosa vs goma blanca sellos",
+    "mejor plancha carvado",
+    "speedball o essdee"
+  ],
+  "searchIntentSummary": "Duelo directo entre las dos planchas de carvado líderes.",
+  "amazonBrandsModels": [
+    "Speedball Speedy-Carve",
+    "Essdee MasterCut SoftCut"
+  ],
+  "stampSpecBadge": {
+    "category": "Planchas de Carvado para Sellos",
+    "impressionSize": "Formatos habituales: 10 × 15 cm, 15 × 20 cm y DIN A4",
+    "replacementPad": "Gubias en V y U (Speedball o Essdee) + tinta Versafine o Block Printing",
+    "idealSurface": "Papel, cartulina, tela de algodón/lino y bolsas Kraft",
+    "keyAlert": "Evita las tintas solventes agresivas (como StazOn puro sin limpiar rápido) si quieres que las planchas blandas duren años"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "7 min de lectura",
+  "wordCount": 1359,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Speedball Speedy-Carve (plancha rosa) es más firme y elástica, por lo que mantiene mejor las líneas finas de 1 mm sin doblarse y dura más tras cientos de estampaciones, siendo la ganadora para sellos detallados, texto y block printing textil. Essdee SoftCut (plancha blanca/grisácea) es notablemente más blanda y económica, ideal para principiantes, talleres escolares y diseños orgánicos de trazo medio donde la gubia se desliza casi sin esfuerzo.",
+  "comparisonTable": {
+    "caption": "Cara a cara: Speedball Speedy-Carve vs. Essdee SoftCut / MasterCut",
+    "headers": [
+      "Criterio técnico",
+      "Speedball Speedy-Carve (Rosa)",
+      "Essdee SoftCut (Blanca/Crema)"
+    ],
+    "rows": [
+      [
+        "Dureza bajo la gubia",
+        "Media-Blanda (muy controlada)",
+        "Muy blanda (corte mínimo esfuerzo)"
+      ],
+      [
+        "Nitidez en líneas finas (<1 mm)",
+        "Excelente (no cede al presionar)",
+        "Media (las líneas muy finas pueden doblarse)"
+      ],
+      [
+        "Transferencia con impresora láser + calor",
+        "Muy buena",
+        "Buena (requiere cuidado con el calor)"
+      ],
+      [
+        "Durabilidad y resistencia a tintas",
+        "Alta (soporta cientos de usos)",
+        "Media-Alta (puede mellar bordes si se golpea)"
+      ],
+      [
+        "Precio por superficie",
+        "Más cara (~20–30 % superior)",
+        "Más económica (ideal packs de aula)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Speedball Speedy-Carve (Plancha Rosa 10 × 15 cm / 15 × 30 cm)",
+      "badge": "Ganadora en precisión",
+      "bestFor": "Sellos detallados, tipografía carvada, ex-libris y patrones textiles duraderos",
+      "category": "Plancha de goma sintética de precisión",
+      "impressionSize": "Grosor ~6 mm (varios tamaños desde 10 × 15 cm hasta 23 × 30 cm)",
+      "inkOrMaterial": "Goma termoplástica rosa libre de látex",
+      "priceRange": "9 € – 19 €",
+      "keySpecs": [
+        "Densidad equilibrada que evita que la gubia resbale de golpe",
+        "Admite detalles finos y esquinas agudas sin desmoronarse",
+        "Compatible con transferencia por plancha desde impresión láser o lápiz 2B"
+      ],
+      "pros": [
+        "Líneas finas de ~1 mm mantienen su forma firme al estampar sobre papel o tela",
+        "Cero olor y altísima vida útil sin resecarse con los años"
+      ],
+      "cons": [
+        "Precio más elevado por centímetro cuadrado que las planchas Essdee",
+        "Algo más densa que la goma blanca escolar si tienes poca fuerza en la mano"
+      ],
+      "analysis": "La Speedball Speedy-Carve es la plancha de referencia entre ilustradores y carvadores avanzados. Su secreto está en el punto exacto de densidad Shore: es lo bastante blanda como para tallarla sin necesidad de calentarla (a diferencia del linóleo gris), pero suficientemente firme como para que una línea botánica de 1 mm no se aplaste ni se doble al presionar el sello contra una cartulina o una bolsa de tela.",
+      "queryES": "Speedball Speedy-Carve plancha",
+      "queryUS": "Speedball Speedy-Carve block"
+    },
+    {
+      "name": "Essdee SoftCut / MasterCut (Plancha Blanca para Carvado)",
+      "badge": "Mejor relación cantidad-precio",
+      "bestFor": "Principiantes, talleres creativos, diseños con trazos medios y presupuestos ajustados",
+      "category": "Plancha polimérica extrablanda para grabado",
+      "impressionSize": "Grosor ~3 a 4 mm (packs de 2 a 10 planchas A5/A4)",
+      "inkOrMaterial": "Polímero blanco/crema de baja densidad",
+      "priceRange": "8 € – 16 € (pack múltiple)",
+      "keySpecs": [
+        "Extremadamente suave bajo la gubia: perfecta para manos con poca fuerza o iniciación",
+        "Doble cara utilizable si no se perfora en exceso",
+        "Disponible en formatos A6, A5 y A4 muy económicos en Amazon"
+      ],
+      "pros": [
+        "Cuesta bastante menos que Speedy-Carve para practicar y hacer pruebas",
+        "Se corta con tijeras o cúter escolar en segundos para hacer varios sellos de una plancha"
+      ],
+      "cons": [
+        "Al ser más blanda y fina (~3–4 mm), conviene pegarla en madera si el sello es grande",
+        "Si dejas crestas muy delgadas solas, pueden doblarse ligeramente al entintar"
+      ],
+      "analysis": "Essdee SoftCut (y su variante MasterCut) es la puerta de entrada más amable al carvado de sellos en Europa. La sensación de la cuchilla entrando en esta goma blanca es suave y silenciosa, sin saltos. Si estás aprendiendo a controlar la gubia en V y en U o vas a impartir un taller para un grupo, los packs de planchas Essdee te permiten equivocarte y repetir sin que duela el bolsillo.",
+      "queryES": "Essdee SoftCut plancha grabado",
+      "queryUS": "Essdee SoftCut carving block"
+    },
+    {
+      "name": "Set de Gubias Speedball Linoleum Cutter (Mango + 5 Cuchillas)",
+      "badge": "Herramienta complementaria clave",
+      "bestFor": "Aprovechar al máximo tanto Speedy-Carve como Essdee SoftCut",
+      "category": "Gubias intercambiables de carvado",
+      "impressionSize": "Cuchillas #1 (V fina), #2 (V media), #3 (U pequeña), #5 (U grande) y #6 (cuchillo)",
+      "inkOrMaterial": "Mango rojo ergonómico con portabrocas metálico y depósito interno",
+      "priceRange": "12 € – 17 €",
+      "keySpecs": [
+        "Las 5 cuchillas se guardan dentro del propio mango desenroscando la tapa trasera",
+        "Acero templado afilado listo para carvar goma blanda sin atascos",
+        "Permite perfilar con la #1 en V y vaciar fondos rápido con la #5 en U"
+      ],
+      "pros": [
+        "Mucho más preciso que los sets de gubias escolares de mango de plástico",
+        "Cambio de cuchilla en 10 segundos"
+      ],
+      "cons": [
+        "Las cuchillas muy finas (#1) pueden partirse si haces palanca lateral en lugar de empujar recto",
+        "Requiere precaución manteniendo siempre la mano libre detrás de la dirección de corte"
+      ],
+      "analysis": "De nada sirve elegir la mejor goma si la gubia no corta limpio. El clásico mango rojo de Speedball con portabrocas metálico y sus 5 cuchillas intercambiables sigue siendo la mejor inversión inicial: la cuchilla #1 en V perfila el contorno de tus letras sobre Speedy-Carve sin morder la goma, y la #5 vacía el sobrante en la mitad de tiempo.",
+      "queryES": "Speedball gubias carvado sellos",
+      "queryUS": "Speedball linoleum cutter set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sensacion-bajo-la-gubia-y-detalle",
+      "heading": "Sensación al carvar y precisión en líneas de 1 mm",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia física entre ambas planchas se nota en los primeros diez segundos con la gubia. Essdee SoftCut ofrece una resistencia mínima: la cuchilla se desliza como en queso firme, lo cual es una delicia para trazos amplios, sellos botánicos sueltos o ilustraciones infantiles.",
+        "Sin embargo, esa misma suavidad juega en contra cuando intentas dejar una línea aislada de menos de 1 mm o un texto pequeño. En Essdee SoftCut, una cresta tan fina puede ceder lateralmente frente al filo o aplastarse al presionar el sello contra el papel. Speedball Speedy-Carve tiene un punto más de firmeza elástica que sostiene perfectamente esas líneas delgadas sin desmoronarse."
+      ]
+    },
+    {
+      "id": "grosor-montaje-y-retencion-de-tinta",
+      "heading": "Grosor (6 mm vs 3–4 mm) y cómo afecta al estampar sin mango",
+      "level": 2,
+      "paragraphs": [
+        "Speedball Speedy-Carve mide aproximadamente 6 mm de grosor, lo que te permite sujetar directamente un sello de 4 × 4 cm o 5 × 7 cm por los cantos con los dedos y estampar sin necesidad de pegarlo a un bloque de madera.",
+        "En cambio, Essdee SoftCut suele fabricarse en ~3 o 4 mm de grosor. Si haces un sello pequeño de 3 × 3 cm puedes usarlo suelto, pero en sellos medianos o grandes la plancha flexiona en la mano y el centro puede quedar sin estampar; por eso en Essdee conviene pegar la goma recortada sobre un taco de madera o DM con cinta de doble cara."
+      ],
+      "callout": {
+        "label": "Truco para transferir el dibujo",
+        "text": "Tanto en Speedy-Carve como en Essdee SoftCut, evita el papel carbón azul oscuro porque mancha los dedos y la tinta. Dibuja o calca con lápiz blando (2B o 4B) sobre papel vegetal, dale la vuelta sobre la goma y frota el reverso con el lomo de una cuchara para transferir el grafito en espejo."
+      }
+    },
+    {
+      "id": "retencion-de-tinta-y-durabilidad",
+      "heading": "Retención de tinta y vida útil tras cientos de usos",
+      "level": 2,
+      "paragraphs": [
+        "Ambas gomas son polímeros sintéticos no porosos que aceptan muy bien las tintas pigmentadas (VersaFine Clair, VersaCraft textil) y las tintas de block printing con rodillo brayer. No requieren imprimación previa como los sellos transparentes baratos.",
+        "Con el paso del tiempo, Speedy-Carve resiste mejor el roce continuo y los lavados frecuentes, conservando sus cantos vivos. En Essdee SoftCut debes tener algo más de cuidado al guardarla: si apoyas algo pesado o afilado encima del sello carvado, la goma blanca puede quedarse marcada de forma permanente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: cuál comprar según tu nivel y proyecto",
+    "paragraphs": [
+      "Compra Essdee SoftCut si estás empezando desde cero, quieres practicar la técnica de la gubia sin gastar mucho o vas a hacer sellos de tamaño medio con trazos orgánicos y poco texto diminuto.",
+      "Compra Speedball Speedy-Carve si ya has carvado antes, buscas la máxima nitidez en líneas de 1 mm y letras, o quieres fabricar sellos de marca y patrones textiles que duren cientos de estampaciones sin perder definición."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar la plancha azul/verde japonesa (Factis / Carving Block) en lugar de estas dos?",
+      "answer": "Sí, los bloques japoneses de doble capa (tipo Factis o Hinodewashi) son excelentes para detalle fino y permiten ver dónde has cortado gracias al contraste de color entre la capa superior y el núcleo, aunque suelen ser más caros y difíciles de encontrar en formato grande en Amazon ES."
+    },
+    {
+      "question": "¿Se puede usar la goma blanca Essdee SoftCut por las dos caras?",
+      "answer": "Sí, siempre que no hayas vaciado más de la mitad de su espesor (unos 1,5 mm) y que no la vayas a pegar de forma permanente a una madera."
+    },
+    {
+      "question": "¿Qué tinta debo evitar en estas planchas blandas?",
+      "answer": "Evita las tintas solventes muy agresivas (como algunas tintas industriales de secado rápido) si no vas a limpiarlas al instante, ya que pueden ablandar o resecar la superficie del polímero con el tiempo."
+    },
+    {
+      "question": "¿Cómo se cortan las planchas para aprovechar cada trozo?",
+      "answer": "Usa una regla metálica y un cúter afilado dando dos o tres pasadas suaves en lugar de intentar cortar todo el grosor de una sola vez; así obtendrás cantos perfectamente rectos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-carvado-sellos-gubias-goma",
+    "silhouette-mint-maquina-sellos-analisis",
+    "como-empezar-carvar-sellos-goma-paso-a-paso",
+    "como-transferir-dibujo-espejo-goma-carvar"
+  ]
+}

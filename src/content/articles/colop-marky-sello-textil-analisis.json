@@ -1,0 +1,237 @@
+{
+  "id": 17,
+  "slug": "colop-marky-sello-textil-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "sellos-textiles-y-portatiles",
+  "title": "Colop Marky: Análisis Completo del Kit Sello Textil para Ropa Escolar",
+  "metaDescription": "Probamos el Colop Marky DIY (38x14 mm, tinta dermatológica, cinta termoadhesiva ropa oscura y etiquetas lavavajillas): pros, contras y recambios.",
+  "primaryKeyword": "colop marky",
+  "secondaryKeywords": [
+    "colop marky opiniones",
+    "recambio tinta colop marky",
+    "sello textil colop"
+  ],
+  "searchIntentSummary": "Reseña comercial del superventas Colop Marky.",
+  "amazonBrandsModels": [
+    "Colop Marky",
+    "Mine Stamp",
+    "Trodat Clothing Marker 4911"
+  ],
+  "stampSpecBadge": {
+    "category": "Kit Sello Textil DIY",
+    "impressionSize": "38 × 14 mm (3 líneas · caracteres de 4 mm)",
+    "replacementPad": "Almohadilla textil Colop E/Marky (negra)",
+    "idealSurface": "Ropa algodón/poliéster, cinta termoadhesiva y etiquetas rígidas",
+    "keyAlert": "Coloca las letras de goma en espejo (de derecha a izquierda) para que impriman al derecho"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1295,
+  "requiresImage": true,
+  "image": "/images/articles/colop-marky-sello-textil-analisis.webp",
+  "imageAlt": "Kit de sello textil Colop Marky turquesa y blanco junto a plancha de letras, pinzas y ropa infantil doblada",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El Colop Marky es el kit de sello textil DIY más completo de Amazon gracias a su tinta negra dermatológicamente testada (hasta 50 lavados), su plancha de letras e iconos infantiles de 4 mm, el metro de cinta termoadhesiva para ropa oscura y las 20 etiquetas para tuppers. Frente al Trodat 4911 personalizado requiere 10 minutos de montaje inicial con pinzas, pero a cambio permite cambiar el nombre entre hermanos cada curso.",
+  "comparisonTable": {
+    "caption": "Colop Marky frente a Mine Stamp y Trodat Clothing Marker 4911",
+    "headers": [
+      "Característica",
+      "Colop Marky",
+      "Mine Stamp",
+      "Trodat 4911 Textil"
+    ],
+    "rows": [
+      [
+        "Tamaño de impresión",
+        "38 × 14 mm (3 líneas)",
+        "38 × 14 mm (3 líneas)",
+        "38 × 14 mm (personalizado)"
+      ],
+      [
+        "Reutilizable entre hermanos",
+        "Sí (letras intercambiables)",
+        "Sí (letras intercambiables)",
+        "No (placa fija grabada)"
+      ],
+      [
+        "Cinta ropa oscura incluida",
+        "Sí (1 metro)",
+        "Sí (1 metro)",
+        "No (se compra aparte)"
+      ],
+      [
+        "Etiquetas lavavajillas",
+        "Sí (20 unidades)",
+        "Sí (según pack)",
+        "No"
+      ],
+      [
+        "Recambio almohadilla",
+        "Colop E/Marky",
+        "Cartucho Mine Stamp",
+        "Trodat 6/4911 Textil"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Colop Marky Kit Sello Textil DIY",
+      "badge": "Líder vuelta al cole",
+      "bestFor": "Padres con uno o varios niños que buscan un kit integral ropa + objetos",
+      "category": "Sello textil DIY",
+      "impressionSize": "38 × 14 mm",
+      "inkOrMaterial": "Carcasa turquesa/blanca Colop / Tinta textil negra dermatológica",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "Placa ranurada de 38 × 14 mm para hasta 3 líneas de 15 caracteres cada una",
+        "Plancha con abecedario completo repetido, números y 8 pictogramas infantiles",
+        "Incluye pinzas de montaje, 1 m de cinta termoadhesiva y 20 etiquetas",
+        "Almohadilla hermética Colop E/Marky reemplazable (~1.000 impresiones)"
+      ],
+      "pros": [
+        "Resuelve en una caja ropa clara, ropa oscura y material rígido (cantimploras/tuppers)",
+        "Tinta dermatológicamente testada que aguanta lavadora hasta 90 °C en algodón",
+        "Fácil de modificar si cambia el número de teléfono o pasa de un hermano a otro"
+      ],
+      "cons": [
+        "Montar las letras al revés con las pinzas exige concentración la primera vez",
+        "No permite tipografías finas ni escudos complejos como un sello láser"
+      ],
+      "analysis": "Colop diseñó el Marky partiendo de su gama profesional Printer, pero adaptando tanto el color como los accesorios a las necesidades reales de una familia en septiembre. A diferencia de los sellos textiles genéricos que solo sirven para prendas blancas, el paquete del Marky incluye un rollo de un metro de cinta termoadhesiva blanca y veinte etiquetas impermeables de dos tamaños para mochilas y fiambreras. En nuestras pruebas de lavado a 40 °C y 60 °C tras esperar 24 horas de secado, la tinta negra mantiene su contraste sin correrse en algodón, lino y etiquetas de composición satinadas.",
+      "queryES": "Colop Marky sello textil",
+      "queryUS": "Colop Marky clothing stamp kit"
+    },
+    {
+      "name": "Trodat Clothing Marker 4911 Personalizado",
+      "badge": "Alternativa sin montaje",
+      "bestFor": "Quienes prefieren recibir el sello listo para estampar y con letra más fina",
+      "category": "Sello textil personalizado",
+      "impressionSize": "38 × 14 mm",
+      "inkOrMaterial": "Carcasa Printy 4911 / Tinta textil 6/4911",
+      "priceRange": "16 € – 24 €",
+      "keySpecs": [
+        "Placa de caucho grabada por láser de una pieza",
+        "Cero montaje con pinzas",
+        "Base transparente de 360° para encuadrar con exactitud",
+        "Recambio Trodat 6/4911 textil"
+      ],
+      "pros": [
+        "Impresión más nítida y estilizada en nombres largos",
+        "Llega listo para usar desde el segundo uno",
+        "Ideal para marcar ropa en residencias de mayores"
+      ],
+      "cons": [
+        "No puedes reutilizarlo para otro nombre distinto",
+        "Sin cinta termoadhesiva ni etiquetas rígidas incluidas"
+      ],
+      "analysis": "Si no quieres pelearte con unas pinzas ni necesitas cambiar el nombre nunca, el Trodat 4911 Textil es la alternativa más cómoda al Colop Marky. Gana en definición tipográfica pero pierde en versatilidad familiar y accesorios incluidos.",
+      "queryES": "Trodat 4911 sello textil personalizado",
+      "queryUS": "Trodat 4911 clothing stamp custom"
+    },
+    {
+      "name": "Mine Stamp Kit Textil DIY",
+      "badge": "Alternativa DIY directa",
+      "bestFor": "Comparar precio cuando el Colop Marky sube de 25 €",
+      "category": "Sello textil DIY",
+      "impressionSize": "38 × 14 mm",
+      "inkOrMaterial": "Plástico ABS / Tinta textil negra",
+      "priceRange": "16 € – 23 €",
+      "keySpecs": [
+        "3 líneas de 38 × 14 mm con tipos de 4 mm",
+        "Incluye cinta termoadhesiva y etiquetas escolares",
+        "Tinta resistente a lavadora y secadora",
+        "Pinzas de plástico incluidas"
+      ],
+      "pros": [
+        "Prestaciones casi calcadas al Colop Marky",
+        "Fácil de encontrar en packs promocionales",
+        "Buen rendimiento en uniformes escolares"
+      ],
+      "cons": [
+        "Carcasa algo menos robusta que la de Colop",
+        "Recambios ligeramente menos estandarizados en papelerías físicas"
+      ],
+      "analysis": "Mine Stamp ofrece un planteamiento prácticamente gemelo al de Colop Marky. Si ambos están al mismo precio, la calidad de construcción del mecanismo austriaco de Colop inclina la balanza hacia el Marky; si Mine Stamp está en oferta con cartucho extra, cumple igual de bien.",
+      "queryES": "Mine Stamp kit sello ropa",
+      "queryUS": "Mine Stamp DIY textile stamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-montar-letras-colop-marky-sin-errores",
+      "heading": "Cómo montar las letras del Colop Marky sin ponerlas al revés",
+      "level": 2,
+      "paragraphs": [
+        "El único momento delicado del Colop Marky es la colocación inicial de los caracteres de goma en las tres ranuras del soporte. Para no equivocarte, bloquea el sello presionándolo ligeramente hacia abajo y fijando los botones laterales, de modo que la placa quede boca arriba.",
+        "Recuerda que debes insertar las letras en espejo: empieza por el lado izquierdo de la ranura poniendo la ÚLTIMA letra del nombre (mirando las letras boca abajo o leyendo de derecha a izquierda). Antes de estampar sobre el uniforme nuevo, haz siempre una prueba en un papel reciclado para comprobar que no has puesto una 'N' o una 'S' girada."
+      ],
+      "callout": {
+        "label": "Truco de montaje rápido",
+        "text": "Si tu hijo tiene nombre y dos apellidos largos, usa solo inicial del segundo apellido o pon el nombre en la línea 1, el primer apellido en la línea 2 y el teléfono o un icono de dinosaurio/estrella en la línea 3."
+      }
+    },
+    {
+      "id": "como-usar-cinta-termoadhesiva-ropa-oscura",
+      "heading": "Uso paso a paso de la cinta termoadhesiva en ropa oscura",
+      "level": 2,
+      "paragraphs": [
+        "Estampa primero sobre el rollo de cinta blanca incluida dejando 5 mm de margen a cada lado antes de recortar el trocito. Espera unos minutos a que la tinta asiente, coloca la cinta sobre la prenda oscura (en el cuello interior o la cinturilla del pantalón) y pon encima un trozo de papel de horno o tela fina.",
+        "Presiona con la plancha caliente (posición algodón, SIN vapor) durante 10 a 15 segundos firmemente. Deja enfriar la cinta por completo antes de tirar de las esquinas: quedará soldada a la tela y resistirá lavadora y secadora."
+      ]
+    },
+    {
+      "id": "recambio-almohadilla-y-almacenamiento",
+      "heading": "Recambio Colop E/Marky y cómo evitar que se seque entre cursos",
+      "level": 2,
+      "paragraphs": [
+        "La almohadilla original Colop E/Marky rinde alrededor de 1.000 impresiones. Cuando notes que el negro se vuelve grisáceo, extrae el cartucho apretando las pestañas laterales e inserta un recambio oficial E/Marky (unos 7–9 €).",
+        "Para que la tinta textil no pierda humedad entre septiembre y el verano siguiente, guarda el Marky dentro de una bolsita hermética tipo zip en un cajón fresco lejos de radiadores."
+      ]
+    },
+    {
+      "id": "etiquetas-impermeables-tuppers-y-botellas",
+      "heading": "Qué tal aguantan el lavavajillas las 20 etiquetas incluidas",
+      "level": 2,
+      "paragraphs": [
+        "Las 20 etiquetas blancas autoadhesivas del kit están pensadas para cantimploras, fiambreras y material escolar plástico. Estampa sobre la etiqueta limpia, espera 24 horas para que la tinta cure sobre la superficie mate de la pegatina y pégala sobre el tupper seco y sin grasa.",
+        "En nuestras pruebas aguantan el lavavajillas diario en la bandeja superior sin despegarse ni emborronar el nombre."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión: ¿merece la pena el Colop Marky?",
+    "paragraphs": [
+      "Sí, es la compra más práctica de la vuelta al cole si quieres resolver ropa clara, ropa oscura y botellas con un único kit reutilizable de año en año.",
+      "Solo elige el Trodat 4911 personalizado si no quieres dedicar diez minutos a montar letras con pinzas y prefieres un sello fijo grabado por láser."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto hay que esperar para lavar la ropa después de sellar con Colop Marky?",
+      "answer": "Debes esperar al menos 24 horas antes del primer lavado para que la tinta textil se fije en las fibras. Si necesitas lavarlo antes, aplica calor seco con la plancha 10 segundos interponiendo papel de horno."
+    },
+    {
+      "question": "¿Se puede reentintar la almohadilla del Colop Marky con tinta normal de oficina?",
+      "answer": "No. Si echas tinta base agua normal de oficina, se borrará en la primera lavadora. Debes comprar el cartucho oficial Colop E/Marky o tinta textil específica compatible."
+    },
+    {
+      "question": "¿Sirve la tinta del Colop Marky para cuero o calzado?",
+      "answer": "Funciona bien en las lengüetas interiores textiles de zapatillas y forros de tela, pero en piel sintética lisa puede rozarse con el sudor; en ese caso es mejor pegar una de las etiquetas en la plantilla."
+    },
+    {
+      "question": "¿Cuántos caracteres caben por línea en el Colop Marky?",
+      "answer": "Caben hasta 15 caracteres (contando espacios) en cada una de las 3 líneas dentro de su área de 38 × 14 mm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-para-marcar-ropa-escolar",
+    "colop-e-mark-go-sello-digital-analisis",
+    "como-marcar-ropa-oscura-sello-textil",
+    "cuanto-esperar-lavar-ropa-despues-sellar"
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "id": 246,
+  "slug": "sello-redondo-vs-rectangular-empresa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sellos-automaticos-oficina",
+  "title": "Sello Redondo o Rectangular para tu Negocio: Cuál Elegir Según tu Logo",
+  "metaDescription": "Criterios de diseño y legibilidad para decidir entre formato circular institucional o rectangular clásico según cantidad de texto y proporciones.",
+  "primaryKeyword": "sello redondo o rectangular para empresa",
+  "secondaryKeywords": [
+    "forma sello empresa",
+    "ventajas sello redondo",
+    "diseno sello corporativo"
+  ],
+  "searchIntentSummary": "Guía informativa de diseño para elegir geometría del sello.",
+  "amazonBrandsModels": [
+    "Trodat Printy 4642",
+    "Trodat Printy 4912"
+  ],
+  "stampSpecBadge": {
+    "category": "Diseño y Geometría de Sellos Corporativos",
+    "impressionSize": "Rectangular estándar 47 × 18 mm vs. Redondo estándar Ø42 mm",
+    "replacementPad": "Trodat 6/4912 (rectangular) o Trodat 6/4642 (redondo)",
+    "idealSurface": "Facturas, albaranes, contratos, bolsas Kraft y tarjetas de visita",
+    "keyAlert": "Nunca fuerces un logotipo muy horizontal dentro de un sello redondo o quedará minúsculo en el centro"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 1107,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Elige un sello rectangular (como el Trodat Printy 4912 de 47 × 18 mm) si tu prioridad es la legibilidad de datos fiscales completos (razón social, NIF/CIF, dirección larga y teléfono) o si tu logotipo es alargado horizontalmente. Elige un sello redondo (como el Trodat Printy 4642 de 42 mm) si tu marca tiene un isotipo circular o cuadrado, quieres destacar en packaging y bolsas, o buscas una estética institucional de colegio profesional.",
+  "products": [
+    {
+      "name": "Trodat Printy 4912 (Sello Rectangular Estándar 47 × 18 mm)",
+      "badge": "Estándar administrativo",
+      "bestFor": "Facturas, albaranes, contratos y logotipos horizontales con datos fiscales",
+      "category": "Sello automático rectangular de 4–5 líneas",
+      "impressionSize": "47 × 18 mm",
+      "inkOrMaterial": "Carcasa Printy 4.0 con recambio 6/4912",
+      "priceRange": "15 € – 24 €",
+      "keySpecs": [
+        "Formato líder para 4 o 5 líneas rectas de texto fiscal muy legible",
+        "Encaja sin salirse en los recuadros de 'Firma / Sello' de facturas y albaranes",
+        "Visor transparente inferior para alinear en paralelo a los márgenes"
+      ],
+      "pros": [
+        "Aprovecha al 100 % la superficie para texto útil sin desperdiciar esquinas",
+        "Muy rápido de alinear recto respecto a una línea de firma"
+      ],
+      "cons": [
+        "Menos llamativo visualmente en bolsas de tienda o cajas de regalo que un formato circular",
+        "No encaja bien con logotipos altos o cuadrados sin encogerlos mucho"
+      ],
+      "analysis": "El Trodat Printy 4912 es el sello rectangular más vendido de Europa por una cuestión de eficiencia tipográfica: casi toda la documentación mercantil (albaranes, recibos, talones) reserva espacios rectangulares horizontales de unos 5 × 2 cm para el sello de la empresa. Permite incluir logotipo a la izquierda y cuatro líneas claras de datos fiscales a la derecha con total nitidez.",
+      "queryES": "Trodat Printy 4912 sello personalizado",
+      "queryUS": "Trodat Printy 4912 custom stamp"
+    },
+    {
+      "name": "Trodat Printy 4642 (Sello Redondo Corporativo Ø42 mm)",
+      "badge": "Máximo impacto visual",
+      "bestFor": "Cafeterías, tiendas handmade, packaging Kraft, médicos, arquitectos y notarías",
+      "category": "Sello automático circular",
+      "impressionSize": "42 mm de diámetro",
+      "inkOrMaterial": "Carcasa Printy 4.0 con tapa protectora y recambio 6/4642",
+      "priceRange": "22 € – 32 €",
+      "keySpecs": [
+        "42 mm de diámetro: espacio suficiente para anillo exterior de texto + icono central",
+        "Estética de emblema o sello oficial con gran presencia en sobres y bolsas",
+        "Incluye tapa inferior para transportarlo en maletín o bolsillo"
+      ],
+      "pros": [
+        "No importa si lo estampas ligeramente girado: un círculo siempre se percibe equilibrado",
+        "Eleva el valor percibido de bolsas de papel Kraft, etiquetas y tarjetas"
+      ],
+      "cons": [
+        "Requiere reducir el número de líneas rectas o curvar el texto alrededor",
+        "En recibos pequeños con poco margen vertical puede invadir otras casillas"
+      ],
+      "analysis": "El Trodat Printy 4642 aporta una presencia gráfica que ningún rectángulo iguala cuando se trata de hacer marca. Es el formato favorito de comercios, estudios de diseño y profesionales colegiados porque convierte un simple sobre marrón o una etiqueta colgante en un elemento de identidad visual, además de perdonar pequeñas desviaciones angulares al estampar rápido.",
+      "queryES": "Trodat Printy 4642 sello redondo",
+      "queryUS": "Trodat Printy 4642 round custom stamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-decision-redondo-vs-rectangular",
+      "heading": "Comparativa de criterios: forma redonda frente a rectangular",
+      "level": 2,
+      "paragraphs": [
+        "Antes de decidir por gusto estético, revisa cómo se comporta cada geometría con tu logotipo y con los documentos donde vas a estampar:"
+      ],
+      "table": {
+        "caption": "Criterios prácticos para elegir entre sello redondo o rectangular",
+        "headers": [
+          "Criterio",
+          "Sello Rectangular (ej. 47×18 o 58×22 mm)",
+          "Sello Redondo (ej. Ø30 o Ø42 mm)"
+        ],
+        "rows": [
+          [
+            "Proporción de tu logotipo",
+            "Wordmark o logo ancho horizontal (2:1 o 3:1)",
+            "Isotipo cuadrado, circular o emblema (1:1)"
+          ],
+          [
+            "Cantidad de texto fiscal",
+            "Alta (5–7 líneas cómodas con dirección completa)",
+            "Media (nombre en arco + 2 líneas centrales o CIF)"
+          ],
+          [
+            "Uso en facturas y albaranes",
+            "Óptimo (encaja en casillas estándar)",
+            "Ocupa más altura vertical (4,2 cm)"
+          ],
+          [
+            "Uso en bolsas, cajas y sobres",
+            "Funcional y sobrio",
+            "Muy decorativo y memorable (efecto sello lacre)"
+          ],
+          [
+            "Tolerancia al torcer la mano",
+            "Se nota si queda inclinado respecto al borde",
+            "Disimula mucho mejor ligeras rotaciones"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "regla-proporcion-del-logotipo",
+      "heading": "La regla de la proporción: adapta el sello al logo, nunca al revés",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más frecuente al diseñar un sello de empresa es forzar un logotipo ancho y apaisado dentro de un sello redondo de 40 mm. Si tu marca es un nombre largo en una línea horizontal, al meterlo en un círculo solo ocupa la franja central y deja enormes huecos vacíos arriba y abajo, obligándote a encoger el texto hasta hacerlo ilegible.",
+        "Al revés ocurre lo mismo: si tu logotipo es un emblema circular o un escudo cuadrado y lo pones en un sello rectangular de 47 × 18 mm, el logo quedará reducido a un cuadradito de 15 × 15 mm en una esquina mientras el texto domina todo."
+      ],
+      "callout": {
+        "label": "Prueba rápida de escritorio",
+        "text": "Imprime tu logotipo en un folio a tamaño real (42 mm de ancho en círculo y 47 × 18 mm en rectángulo), recórtalo y apóyalo sobre tus albaranes y bolsas reales. En diez segundos verás cuál encaja sin invadir márgenes."
+      }
+    },
+    {
+      "id": "combinar-dos-sellos-en-negocios",
+      "heading": "Cuándo conviene tener ambos formatos (administración + packaging)",
+      "level": 2,
+      "paragraphs": [
+        "Muchas tiendas físicas, clínicas y estudios acaban utilizando dos sellos complementarios porque cumplen funciones distintas:",
+        "1. Un sello rectangular económico en recepción (Trodat 4912 o 4913) con todos los datos fiscales obligatorios (Razón social, CIF, dirección fiscal, teléfono y web) para facturas, partes de trabajo y contratos.",
+        "2. Un sello redondo de 42 mm (Trodat 4642) o manual de madera en el mostrador de empaquetado que lleva únicamente el logotipo limpio y la cuenta de Instagram o web, pensado para marcar bolsas Kraft, cajas y tarjetas de agradecimiento con estética cuidada."
+      ]
+    },
+    {
+      "id": "legibilidad-minima-en-ambos-formatos",
+      "heading": "Límites de tamaño de letra para que el sello no salga empastado",
+      "level": 2,
+      "paragraphs": [
+        "Sea cual sea la forma que elijas, la tinta líquida siempre expande ligeramente una fracción de milímetro al tocar las fibras del papel. Mantén un tamaño de fuente mínimo de 6,5 puntos (alrededor de 1,5 mm de altura en mayúsculas) en sellos rectangulares y de 7 puntos en textos curvados de sellos redondos, evitando tipografías ultra finas (light) o con demasiados adornos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Tiene la misma validez legal un sello redondo que uno rectangular en España y Latinoamérica?",
+      "answer": "Sí. Legalmente no existe ninguna obligación sobre la forma geométrica del sello de empresa o autónomo; lo que importa en documentos mercantiles es que figuren de forma legible la razón social o nombre, el NIF/CIF o identificador fiscal y el domicilio."
+    },
+    {
+      "question": "¿Qué tamaño de sello redondo necesito si quiero incluir logo + dirección + teléfono + CIF?",
+      "answer": "Para meter toda esa información alrededor de un logotipo central necesitas al menos 42 mm (Trodat 4642) o 50 mm (Colop Printer R50). Por debajo de 35 mm es mejor limitarse solo al logotipo y una línea corta."
+    },
+    {
+      "question": "¿Y si mi logotipo es cuadrado?",
+      "answer": "Si tu logotipo es cuadrado (1:1) o incluye un código QR, la mejor opción es un sello automático cuadrado específico (como Trodat 4924 de 40 × 40 mm o Colop Q43 de 43 × 43 mm) en lugar de recortar esquinas en un círculo."
+    },
+    {
+      "question": "¿Cuál es más barato de reponer cuando se gasta la tinta?",
+      "answer": "Los recambios rectangulares estándar (como el 6/4912) suelen ser ligeramente más baratos y fáciles de encontrar en cualquier papelería de barrio que los cartuchos circulares o cuadrados, aunque en Amazon ambos tienen disponibilidad inmediata."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-automaticos-personalizados",
+    "trodat-printy-4912-analisis",
+    "trodat-professional-5204-analisis",
+    "mejores-sellos-imprentilla-diy-componibles"
+  ]
+}

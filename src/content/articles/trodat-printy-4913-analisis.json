@@ -1,0 +1,234 @@
+{
+  "id": 61,
+  "slug": "trodat-printy-4913-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "sellos-automaticos-oficina",
+  "title": "Trodat Printy 4913: Análisis 58x22 mm para 5-6 Líneas y Logotipo",
+  "metaDescription": "Evaluamos el Trodat Printy 4913 (58x22 mm): capacidad real de líneas, nitidez con logo lateral, almohadilla 6/4913 y duelo frente a Colop 40.",
+  "primaryKeyword": "trodat printy 4913",
+  "secondaryKeywords": [
+    "trodat 4913 medidas",
+    "sello grande empresa",
+    "recambio 6/4913"
+  ],
+  "searchIntentSummary": "Análisis comercial del Trodat Printy 4913.",
+  "amazonBrandsModels": [
+    "Trodat Printy 4913",
+    "Colop Printer 40",
+    "Shiny S-844"
+  ],
+  "stampSpecBadge": {
+    "category": "Sello Automático de Empresa",
+    "impressionSize": "58 × 22 mm (5 a 6 líneas o logo + 4 líneas)",
+    "replacementPad": "Trodat 6/4913 (negro, azul, rojo, verde, violeta o seco /0)",
+    "idealSurface": "Papel de oficina de 80–120 g/m², facturas, albaranes y sobres",
+    "keyAlert": "Evita logotipos con degradados o trazos menores de 0,25 mm; deja 1,5 mm de margen interior sobre los 58×22 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "9 min de lectura",
+  "wordCount": 1869,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Trodat Printy 4913 (58 × 22 mm) es el sello automático más equilibrado para empresas que necesitan incluir su logotipo junto a 4 o 5 líneas de datos fiscales sin comprimir la tipografía. Supera al popular 4912 cuando la razón social y la dirección son largas, incorpora recambio limpio Click-Out 6/4913 y ofrece una base transparente muy precisa. Si buscas algo ligeramente más compacto para el bolsillo o un precio algo inferior, sus rivales directos son el Colop Printer 40 y el Shiny S-844.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Trodat Printy 4913 vs. Colop Printer 40 vs. Shiny S-844",
+    "headers": [
+      "Modelo",
+      "Tamaño de placa",
+      "Líneas recomendadas",
+      "Código de almohadilla",
+      "Punto fuerte principal"
+    ],
+    "rows": [
+      [
+        "Trodat Printy 4913",
+        "58 × 22 mm",
+        "5 – 6 líneas",
+        "6/4913 (Click-Out)",
+        "Ventana panorámica 360° y cambio de tinta sin manchas"
+      ],
+      [
+        "Colop Printer 40",
+        "59 × 23 mm",
+        "5 – 6 líneas",
+        "E/40",
+        "1 mm extra de ancho/alto y tapa protectora inferior opcional"
+      ],
+      [
+        "Shiny S-844",
+        "58 × 22 mm",
+        "5 – 6 líneas",
+        "S-844-7",
+        "Precio económico y recambio lateral rápido"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Trodat Printy 4913 (58 × 22 mm Personalizado)",
+      "badge": "Estándar corporativo",
+      "bestFor": "Empresas, gestorías y autónomos que combinan logotipo con 4–5 líneas fiscales",
+      "category": "Sello automático rectangular grande",
+      "impressionSize": "58 × 22 mm",
+      "inkOrMaterial": "Carcasa ABS reciclado neutro en CO2 + almohadilla 6/4913",
+      "priceRange": "19 € – 28 €",
+      "keySpecs": [
+        "Área de impresión de 58 × 22 mm con capacidad cómoda para 5–6 líneas (38–42 caracteres/línea)",
+        "Ventana panorámica inferior transparente para encuadrar en casillas de facturas",
+        "Recambio limpio 6/4913 con pestañas laterales Click-Out y tinta ISO 14145-2",
+        "Botón de bloqueo trasero para transporte o sustitución del cartucho"
+      ],
+      "pros": [
+        "Equilibrio perfecto entre ancho generoso para logotipo y ergonomía en mano",
+        "Plástico de alta rigidez sin holgura lateral al presionar en las esquinas",
+        "Disponibilidad universal de cartuchos 6/4913 en cualquier papelería"
+      ],
+      "cons": [
+        "Demasiado grande para llevarlo en el bolsillo del pantalón o bata",
+        "En cartón corrugado muy irregular requiere apoyar con firmeza en el centro"
+      ],
+      "analysis": "El Trodat Printy 4913 ocupa el punto dulce de los sellos corporativos cuando el clásico 4912 (47 × 18 mm) se queda corto. Esos 11 milímetros extra de ancho y 4 milímetros adicionales de alto permiten colocar un logotipo cuadrado de 20 × 20 mm a la izquierda y mantener cuatro o cinco líneas completas a la derecha (razón social, CIF, dirección postal, teléfono y correo) con un cuerpo de letra de 8 a 9 puntos que no se empasta en papel de oficina. La generación 4.0 del Printy mejora además el apoyo en escritorio gracias a su base antideslizante y a una ventana transparente que deja ver exactamente dónde caerá la esquina inferior izquierda de la placa antes de pulsar.",
+      "queryES": "Trodat Printy 4913 personalizado",
+      "queryUS": "Trodat Printy 4913 custom stamp"
+    },
+    {
+      "name": "Colop Printer 40 (59 × 23 mm)",
+      "badge": "Alternativa 59 × 23 mm",
+      "bestFor": "Quienes necesitan un milímetro extra de aire vertical y carcasa personalizable",
+      "category": "Sello automático rectangular",
+      "impressionSize": "59 × 23 mm",
+      "inkOrMaterial": "Carcasa ABS + almohadilla documental Colop E/40",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "Placa ligeramente mayor de 59 × 23 mm para 5–6 líneas cómodas",
+        "Ventana indexadora XL en la parte superior para ver el diseño a tamaño real",
+        "Almohadilla de repuesto E/40 con tinta indeleble Colop 801",
+        "Compatible con tapa protectora inferior en versiones Compact/Travel"
+      ],
+      "pros": [
+        "Excelente suavidad del muelle de retorno tras miles de pulsaciones",
+        "Base estable con pies de goma que evitan que resbale en papel satinado",
+        "Suele incluir doble tarjeta de muestra para la ventana superior"
+      ],
+      "cons": [
+        "El cambio de almohadilla con los dos botones laterales es algo menos limpio que el Click-Out de Trodat",
+        "Los cartuchos E/40 no son compatibles con carcasas Trodat ni Shiny"
+      ],
+      "analysis": "El Colop Printer 40 es el competidor espejo del Trodat Printy 4913. En la práctica diaria ambos ofrecen una nitidez equivalente y soportan sin problema cinco o seis líneas de texto más logotipo. La ventaja sutil del Colop está en su milímetro adicional de ancho y alto (59 × 23 mm), útil si tu diseño lleva un marco rectangular alrededor, y en un retorno de muelle muy progresivo que reduce la fatiga al sellar lotes de cien albaranes. A cambio, el sistema de extracción del cartucho E/40 requiere empujar desde el borde plástico con un dedo, resultando algo menos limpio que las asas laterales del 6/4913.",
+      "queryES": "Colop Printer 40 personalizado",
+      "queryUS": "Colop Printer 40 custom stamp"
+    },
+    {
+      "name": "Shiny S-844 (58 × 22 mm)",
+      "badge": "Mejor precio",
+      "bestFor": "Presupuestos ajustados, segundos sellos de almacén o uso esporádico",
+      "category": "Sello automático económico",
+      "impressionSize": "58 × 22 mm",
+      "inkOrMaterial": "Carcasa ligera ABS + cartucho Shiny S-844-7",
+      "priceRange": "14 € – 20 €",
+      "keySpecs": [
+        "Exactamente la misma huella de 58 × 22 mm que el Trodat 4913",
+        "Botón frontal de bloqueo para sustituir el cartucho S-844-7",
+        "Peso ligero para llevar en maletín de comerciales o repartidores",
+        "Almohadilla disponible en negro, azul, rojo, verde y violeta"
+      ],
+      "pros": [
+        "Entre un 20 % y un 25 % más barato que Trodat y Colop en muchos vendedores",
+        "Cumple con solvencia para sellar facturas, recibos y albaranes diarios",
+        "Ventana superior amplia para identificar el texto rápidamente"
+      ],
+      "cons": [
+        "Plástico ligeramente más ligero y ruidoso al golpear que el Trodat 4913",
+        "Los rieles del cartucho S-844-7 requieren más delicadeza al insertarlos"
+      ],
+      "analysis": "El Shiny S-844 replica la medida exacta de 58 × 22 mm a un precio sensiblemente más bajo, convirtiéndose en la opción más racional si necesitas equipar a varios repartidores o tener un sello secundario en el almacén. Su impresión sobre papel de 80–100 g/m² es perfectamente nítida y su almohadilla S-844-7 ofrece unas 3.000 a 4.000 estampaciones antes de pedir recambio. Frente al Trodat Printy 4913 cede únicamente en robustez general del chasis y en la comodidad de las asas Click-Out al cambiar la tinta.",
+      "queryES": "Shiny S-844 sello personalizado",
+      "queryUS": "Shiny S-844 custom stamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "capacidad-real-trodat-4913",
+      "heading": "Capacidad real de los 58 × 22 mm: cuántas líneas y cómo distribuir un logotipo",
+      "level": 2,
+      "paragraphs": [
+        "Muchos compradores dudan entre el Trodat 4912 (47 × 18 mm) y el Trodat 4913 (58 × 22 mm). Aunque sobre el papel parezcan solo unos milímetros de diferencia, en área útil el 4913 ofrece un 50 % más de superficie (1.276 mm² frente a 846 mm²). Esa diferencia es decisiva cuando el sello tiene que cumplir una función corporativa completa.",
+        "Con un diseño limpio sin logotipo, el Trodat 4913 admite 5 líneas muy cómodas a 9 puntos o 6 líneas a 7,5–8 puntos, con entre 38 y 42 caracteres por renglón. Si incorporas el logotipo de tu empresa a la izquierda (ocupando un cuadrado de 20 × 20 mm más 2 mm de separación), te quedan 36 mm de ancho útil para 4 o 5 líneas de texto fiscal a la derecha: suficiente para razón social, NIF/CIF, calle con número, código postal/ciudad y teléfono o web."
+      ],
+      "callout": {
+        "label": "Margen de seguridad al diseñar la placa",
+        "text": "Aunque la placa metálica interna mide 58 × 22 mm, mantén tu arte final dentro de 56 × 20 mm. Dejar 1 mm libre por cada borde evita que la goma perimetral choque o genere sombras de tinta en papel ligeramente curvado."
+      }
+    },
+    {
+      "id": "ergonomia-ventana-y-cambio-6-4913",
+      "heading": "Ergonomía en escritorio, ventana panorámica y recambio limpio 6/4913",
+      "level": 2,
+      "paragraphs": [
+        "Al aumentar el ancho de un sello hasta casi 6 centímetros, la estabilidad de la carcasa cobra importancia: un aparato endeble tiende a marcar más el centro que las esquinas si no presionas completamente recto. El Trodat Printy 4913 resuelve esto con una guía de doble brazo equilibrada y unos topes inferiores antideslizantes que fijan la base sobre el papel antes de que la goma baje.",
+        "Otro punto fuerte frente a modelos de gama blanca es su ventana inferior transparente de 360°. Permite ver las líneas del formulario o la casilla «Recibido / Sello Empresa» justo debajo de la placa para alinear sin torcer. Cuando tras 3.500–5.000 impresiones la tinta empiece a clarear, basta bajar la carcasa 5 mm, deslizar el bloqueo trasero y extraer el cartucho 6/4913 por sus pestañas laterales secas Click-Out sin mancharse los dedos."
+      ]
+    },
+    {
+      "id": "trodat-4913-vs-colop-40-vs-5204",
+      "heading": "Trodat Printy 4913 vs. Colop Printer 40 vs. gama metálica Professional 5204",
+      "level": 2,
+      "paragraphs": [
+        "Si comparamos el Trodat 4913 con el Colop Printer 40 (59 × 23 mm), el empate técnico es casi total en calidad de impresión. La decisión se reduce a preferencia por el sistema de recambio (más limpio en Trodat gracias al Click-Out) o por el milímetro extra del Colop. Ambos están pensados para un uso de oficina normal de entre 10 y 80 sellados al día.",
+        "Ahora bien, si trabajas en una recepción de mercancías, notaría o departamento de contabilidad donde se sellan más de 150 documentos diarios de forma intensa, el chasis plástico del 4913 acabará cogiendo holgura antes que un sello con alma de acero. En ese escenario concreto conviene dar el salto al Trodat Professional 5204 (56 × 26 mm), que multiplica el peso y la resistencia del eje metálico."
+      ],
+      "bullets": [
+        "Elige Trodat Printy 4913 si sellas hasta 80 veces al día, quieres logotipo + 4–5 líneas y valoras cambiar la tinta sin mancharte.",
+        "Elige Colop Printer 40 si necesitas 59 × 23 mm exactos para un marco ancho o prefieres su tacto de muelle.",
+        "Elige Trodat Professional 5204 si el sello va a recibir uso industrial intensivo en mostrador durante años."
+      ]
+    },
+    {
+      "id": "errores-al-encargar-trodat-4913",
+      "heading": "3 errores habituales al encargar tu Trodat Printy 4913 personalizado",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es enviar un logotipo en color o con sombreados grises: las placas de caucho láser solo imprimen tinta plana (100 % negro o color sólido). Convierte siempre tu logotipo a blanco y negro puro de alto contraste antes de subirlo.",
+        "El segundo fallo es intentar meter 7 u 8 líneas de texto aprovechando los 22 mm de altura. Aunque físicamente quepan letras de 6 puntos, en papel reciclado o cartón de albarán se empastarán al cabo de un mes. Respeta el límite de 5–6 líneas para conservar una lectura nítida. Por último, si piensas sellar bolsas satinadas o plásticos brillantes, recuerda que la almohadilla 6/4913 de serie lleva tinta base agua y no seca sobre plástico: necesitarás un sello de madera con tinta solvente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: cuándo comprar el Trodat Printy 4913",
+    "paragraphs": [
+      "El Trodat Printy 4913 es la compra más acertada para pymes, clínicas, despachos profesionales y comercios que necesitan un sello corporativo completo con logotipo y datos fiscales bien legibles. Ofrece el mejor equilibrio del mercado entre tamaño de impresión (58 × 22 mm), facilidad de alineación y limpieza al sustituir el cartucho 6/4913.",
+      "Solo te recomendaríamos bajar al Printy 4912 (47 × 18 mm) si tu sello lleva únicamente 3 o 4 líneas de texto sin logotipo y quieres ahorrar espacio en el estuche, o subir al Trodat Professional 5204 si buscas un tanque metálico para sellado masivo diario."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia exacta entre el Trodat 4912 y el Trodat 4913?",
+      "answer": "El Trodat 4912 mide 47 × 18 mm (ideal para 4 líneas de texto), mientras que el Trodat 4913 mide 58 × 22 mm (ideal para 5–6 líneas o para incluir un logotipo lateral más 4 líneas de datos sin comprimir la fuente)."
+    },
+    {
+      "question": "¿Qué código de almohadilla usa el Trodat Printy 4913?",
+      "answer": "Utiliza exclusivamente el recambio Trodat 6/4913, disponible en negro, azul, rojo, verde, violeta y también en versión seca sin entintar (6/4913/0)."
+    },
+    {
+      "question": "¿Puedo cambiar solo la placa de goma si cambio de dirección fiscal?",
+      "answer": "Sí. La placa de caucho va adherida con cinta de doble cara a la base giratoria. Puedes encargar únicamente la goma nueva de 58 × 22 mm, despegar la antigua y pegar la nueva reutilizando la carcasa (conviene cambiar también la almohadilla 6/4913 si está muy hundida)."
+    },
+    {
+      "question": "¿Sirve el Trodat Printy 4913 para sellar bolsas de papel kraft?",
+      "answer": "Sí, sobre papel kraft sin plastificar (mate y poroso) la tinta base agua del 6/4913 seca muy bien en pocos segundos. Solo debes evitar bolsas laminadas o barnizadas donde la tinta resbalaría."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-automaticos-personalizados",
+    "trodat-printy-4912-analisis",
+    "trodat-professional-5204-analisis",
+    "que-datos-debe-llevar-sello-empresa-autonomo"
+  ]
+}

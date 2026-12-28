@@ -1,0 +1,221 @@
+{
+  "id": 83,
+  "slug": "noris-color-196-bolsas-plastico-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "tintas-y-almohadillas",
+  "title": "Noris Color 196: Análisis de la Tinta Especial para Bolsas de Plástico",
+  "metaDescription": "Revisión técnica de Noris 196 (adherencia sobre polietileno PE y polipropileno PP de bolsas y envases flexibles) con secado ultrarrápido.",
+  "primaryKeyword": "noris color 196",
+  "secondaryKeywords": [
+    "tinta para bolsas plastico",
+    "noris 196 polietileno",
+    "estampar bolsas envios"
+  ],
+  "searchIntentSummary": "Análisis comercial de la tinta Noris 196.",
+  "amazonBrandsModels": [
+    "Noris Color 196",
+    "Noris Color 191",
+    "Tsukineko StazOn"
+  ],
+  "stampSpecBadge": {
+    "category": "Tinta Industrial de Secado Rápido para Plásticos",
+    "impressionSize": "Botellas de 50 ml, 250 ml y 1 L para tampones especiales",
+    "replacementPad": "Tampón de fieltro/microfibra virgen resistente a solventes (nunca gomaespuma)",
+    "idealSurface": "Polietileno (PE), Polipropileno (PP), bolsas de envío, celofán y films flexibles",
+    "keyAlert": "No la uses en sellos autoentintables estándar de plástico ABS ni en tampones de espuma: los disuelve o seca en horas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "8 min de lectura",
+  "wordCount": 1478,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Noris Color 196 es la tinta alemana de referencia industrial formulada específicamente para adherirse sobre plásticos difíciles de baja energía superficial como el polietileno (PE) y el polipropileno (PP) de bolsas de envío, envases alimentarios flexibles y film transparente. Seca en aproximadamente 10 a 20 segundos sin saltar al doblar la bolsa, siempre que se aplique con sello manual de caucho y un tampón especial para tintas solventes.",
+  "comparisonTable": {
+    "caption": "Tintas no porosas comparadas: Noris 196 vs. Noris 191 vs. Tsukineko StazOn",
+    "headers": [
+      "Tinta",
+      "Superficie estrella",
+      "Tiempo de secado",
+      "Resistencia a flexión en PE/PP",
+      "Formato habitual"
+    ],
+    "rows": [
+      [
+        "Noris Color 196",
+        "Bolsas de polietileno (PE) y polipropileno (PP)",
+        "10 – 20 segundos",
+        "Muy alta (flexible, no se desconcha)",
+        "Botella líquida 50 ml / 250 ml"
+      ],
+      [
+        "Noris Color 191",
+        "Metal, vidrio, plásticos rígidos (ABS, PVC)",
+        "15 – 25 segundos",
+        "Media en film fino (mejor en rígidos)",
+        "Botella líquida 50 ml / 250 ml"
+      ],
+      [
+        "Tsukineko StazOn",
+        "Acetato, madera barnizada, plástico craft",
+        "3 – 60 segundos (según material)",
+        "Media (puede rasparse en bolsas PE)",
+        "Tampón entintado + recarga 15 ml"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Noris Color 196 Tinta Especial PE/PP (50 ml)",
+      "badge": "Especialista en bolsas PE/PP",
+      "bestFor": "Estampar logotipos, códigos de lote o fechas en bolsas de plástico flexibles",
+      "category": "Tinta solvente industrial de secado rápido",
+      "impressionSize": "Botella de 50 ml (rinde varios miles de impresiones)",
+      "inkOrMaterial": "Base alcohol/solvente con resinas flexibles para poliolefinas",
+      "priceRange": "13 € – 19 €",
+      "keySpecs": [
+        "Formulada específicamente para polietileno (PE) y polipropileno (PP) no tratados",
+        "Secado rápido al aire en 10–20 segundos sobre plástico liso",
+        "Disponible en Negro, Azul, Rojo y Blanco (la blanca requiere agitación constante)",
+        "Apta para usar con sellos manuales de caucho natural o vulcanizado"
+      ],
+      "pros": [
+        "Agarre superior en bolsas de mensajería y envases flexibles donde otras tintas resbalan",
+        "La película seca mantiene cierta elasticidad y no salta al arrugar la bolsa"
+      ],
+      "cons": [
+        "Se evapora rápido en el tampón: hay que cerrar la caja tras cada tanda de sellado",
+        "No compatible con sellos automáticos estándar ni sellos de fotopolímero transparente"
+      ],
+      "analysis": "La mayoría de quienes intentan estampar bolsas de plástico de ecommerce cometen el error de comprar una tinta permanente genérica para CD o metal y comprobar frustrados que, al pasar el dedo o doblar la bolsa, la tinta salta en escamas. Esto ocurre porque el polietileno (PE) y el polipropileno (PP) son plásticos apolares con tensión superficial muy baja. Noris Color 196 (fabricada en Alemania por Noris-Color GmbH) resuelve este problema químico con una mezcla de disolventes y resinas adhesivas que anclan el pigmento sobre la película plástica en 10–20 segundos, soportando el roce normal de manipulación y transporte.",
+      "queryES": "Noris Color 196 tinta bolsas plastico",
+      "queryUS": "Noris Color 196 ink polyethylene"
+    },
+    {
+      "name": "Noris Color 191 Tinta Universal Rígidos (50 ml)",
+      "badge": "Para metal y vidrio",
+      "bestFor": "Envases rígidos de PVC, metal, cerámica, cristal y papel estucado brillante",
+      "category": "Tinta solvente universal no porosa",
+      "impressionSize": "Botella de 50 ml",
+      "inkOrMaterial": "Base solvente de secado rápido para superficies duras",
+      "priceRange": "12 € – 18 €",
+      "keySpecs": [
+        "Secado en 15–25 segundos sobre chapa, vidrio y plásticos rígidos",
+        "Alta opacidad en colores oscuros",
+        "Ideal para fechadores manuales de bandas en producción"
+      ],
+      "pros": [
+        "Más versátil que la 196 si sellas tarros de cristal, latas o piezas metálicas",
+        "Excelente nitidez en caracteres pequeños de lote y caducidad"
+      ],
+      "cons": [
+        "En bolsas flexibles de PE sin tratamiento corona tiene menor agarre que la 196",
+        "También exige tampón especial resistente a solventes"
+      ],
+      "analysis": "Noris Color 191 es la hermana más conocida de la 196 dentro del catálogo industrial alemán. Mientras que la 191 es la todoterreno para materiales rígidos (aluminio, cristal, plástico ABS, papel cuché brillante), la 196 está afinada específicamente para polietileno y polipropileno flexible. Si tu negocio estampa exclusivamente bolsas de plástico, quédate con la 196; si estampas tarros de vidrio, cajas barnizadas y piezas industriales, la 191 es más adecuada.",
+      "queryES": "Noris Color 191 tinta secado rapido",
+      "queryUS": "Noris Color 191 fast drying ink"
+    },
+    {
+      "name": "Tsukineko StazOn Jet Black (Tampón incluido)",
+      "badge": "Opción craft lista para usar",
+      "bestFor": "Tiradas pequeñas sobre bolsas de celofán, acetato, madera lacada y plástico ocasional",
+      "category": "Tampón de tinta solvente para manualidades",
+      "impressionSize": "Tampón estándar 96 × 63 mm con tapa interior",
+      "inkOrMaterial": "Tinta solvente suave en almohadilla lista para usar",
+      "priceRange": "11 € – 15 €",
+      "keySpecs": [
+        "Viene ya entintada de fábrica con tapa protectora interior contra evaporación",
+        "Olor más suave que las tintas industriales de fábrica",
+        "Funciona muy bien sobre celofán BOPP, acetato y plástico rígido"
+      ],
+      "pros": [
+        "No necesitas comprar botella + tampón virgen por separado",
+        "Seca en pocos segundos en superficies semi-lisas"
+      ],
+      "cons": [
+        "En bolsas de polietileno (PE) muy cerosas puede desprenderse si se rasca con la uña",
+        "Menor rendimiento en litros para producción continua"
+      ],
+      "analysis": "Tsukineko StazOn es la alternativa práctica cuando solo necesitas sellar 30 o 50 bolsitas de celofán para un evento o una tienda artesanal y no quieres complicarte dosificando tinta líquida en un tampón especial. Sin embargo, para uso comercial serio sobre bolsas de polietileno de paquetería, Noris 196 ofrece una adherencia mecánica claramente superior.",
+      "queryES": "Tsukineko StazOn Jet Black tampon",
+      "queryUS": "Tsukineko StazOn Jet Black ink pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-pe-y-pp-repelen-tintas",
+      "heading": "Por qué las bolsas de plástico PE y PP rechazan las tintas normales",
+      "level": 2,
+      "paragraphs": [
+        "Cuando miras una bolsa de envío postal o una bolsa transparente de polipropileno, su superficie parece lisa, pero a nivel químico es extremadamente inerte y cerosa (baja tensión superficial, por debajo de 32 dinas/cm). Las tintas de oficina base agua se quedan formando gotitas microscópicas que jamás penetran ni se anclan, borrándose al primer roce.",
+        "Noris Color 196 contiene disolventes rápidos y resinas específicas capaces de mojar esa superficie apolar y crear un enlace superficial firme en 10 a 20 segundos. Esto la convierte en una de las pocas tintas líquidas para sello manual capaces de marcar bolsas de polietileno sin necesidad de imprimirlas en flexografía."
+      ]
+    },
+    {
+      "id": "equipamiento-obligatorio-tampon-y-sello",
+      "heading": "Qué sello y qué tampón necesitas para usar Noris 196 (sin destruirlos)",
+      "level": 2,
+      "paragraphs": [
+        "El error más costoso al comprar Noris Color 196 es verterla dentro de un tampón escolar de espuma o dentro de la almohadilla de un sello automático Trodat Printy. Los disolventes de la Noris 196 disuelven la espuma de poliuretano estándar convirtiéndola en una masa pegajosa en cuestión de horas, y pueden agrietar carcasas de plástico ABS o deformar sellos transparentes de fotopolímero.",
+        "Para trabajar correctamente con Noris 196 necesitas: 1) Un sello manual con mango de madera o metal y matriz de caucho vulcanizado natural (resistente a solventes); y 2) Un tampón especial para tintas rápidas con base de fieltro o placa sellada hermética (por ejemplo, tampones metálicos o de polipropileno con fieltro duro sin tintar, como los modelos Mark II o Trodat 9052/9053 vírgenes aptos para tintas al alcohol bajo reposición frecuente)."
+      ],
+      "callout": {
+        "label": "Regla de dosificación para que no se seque el tampón",
+        "text": "No empapes todo el tampón de golpe si solo vas a sellar 50 bolsas. Aplica tinta Noris 196 únicamente en la zona exacta del tamaño de tu sello, estampa la tanda y cierra la tapa hermética al instante. Si se reseca la superficie al día siguiente, añade unas gotas del disolvente específico o más tinta fresca."
+      }
+    },
+    {
+      "id": "paso-a-paso-estampar-bolsas",
+      "heading": "Técnica para estampar bolsas de plástico sin que patine el sello",
+      "level": 2,
+      "paragraphs": [
+        "El plástico liso ofrece mucha menos fricción que el papel kraft. Si presionas el sello de goma con demasiada fuerza o con un ligero movimiento lateral, la goma resbalará una fracción de milímetro sobre la película húmeda y las letras saldrán dobles o emborronadas.",
+        "Coloca la bolsa bien estirada sobre una base firme y plana (idealmente con una lámina fina de goma EVA de 2 mm debajo para absorber irregularidades). Entinta el sello sin exceso, bájalo completamente en vertical, apoya 1 segundo sin mover la muñeca y levanta recto hacia arriba. Separa cada bolsa estampada durante 20 segundos antes de apilarlas."
+      ],
+      "bullets": [
+        "Evita diseños con grandes masas negras sólidas en plástico: los trazos finos y logotipos lineales secan más rápido y patinan mucho menos.",
+        "Si la bolsa lleva polvo antiestático de fábrica, pasa un paño seco por la zona antes de empezar la tirada.",
+        "Limpia el sello al terminar con un limpiador solvente compatible (nunca dejes que se forme costra dura en el caucho)."
+      ]
+    },
+    {
+      "id": "color-blanco-vs-negro-noris-196",
+      "heading": "Versión Negra vs. Versión Blanca pigmentada en Noris 196",
+      "level": 2,
+      "paragraphs": [
+        "Noris 196 se comercializa principalmente en negro, azul y rojo (tintas con gran fluidez), pero también existe en blanco opaco para bolsas oscuras. Ten en cuenta que la tinta blanca contiene pigmentos pesados de dióxido de titanio que se depositan en el fondo del frasco: debes agitar la botella enérgicamente durante al menos 30 segundos antes de entintar el tampón y limpiar el sello con más frecuencia."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner Noris Color 196 en un sello automático Trodat o Colop?",
+      "answer": "No es recomendable en sellos automáticos estándar de oficina. Las almohadillas convencionales se degradan con los disolventes y la tinta se seca dentro del cartucho en menos de un día al no ser hermético. Para Noris 196 usa siempre sello manual de caucho y tampón hermético."
+    },
+    {
+      "question": "¿Cuánto tarda en secar Noris 196 sobre una bolsa de envíos?",
+      "answer": "En condiciones normales de taller (20 °C), seca al tacto en 10 a 20 segundos. La adherencia máxima por curado completo se alcanza tras unas horas, por lo que conviene no frotar agresivamente la impresión recién hecha."
+    },
+    {
+      "question": "¿Sirve Noris 196 para marcar ropa o mascarillas textiles?",
+      "answer": "No es una tinta textil certificada para lavados ni contacto con la piel. Para tejidos utiliza tintas textiles específicas como Colop Marky, Mine Stamp o Noris Color 320."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Noris 196 y Noris 191?",
+      "answer": "Noris 196 está optimizada específicamente para polietileno (PE) y polipropileno (PP) flexibles (bolsas, films), mientras que Noris 191 está formulada para materiales rígidos como metal, vidrio, PVC y cartón plastificado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tintas-indelebles-y-secado-rapido-sellos",
+    "tsukineko-stazon-tinta-solvente-analisis",
+    "como-cambiar-almohadilla-trodat-printy",
+    "como-cambiar-almohadilla-colop-printer-shiny"
+  ]
+}

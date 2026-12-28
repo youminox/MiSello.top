@@ -1,0 +1,232 @@
+{
+  "id": 28,
+  "slug": "xtool-s1-f1-grabado-sellos-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "maquinas-y-fabricacion-de-sellos",
+  "title": "xTool S1 y xTool F1: Análisis para Grabar Sellos de Goma y Madera",
+  "metaDescription": "Comparamos el rendimiento de xTool S1 (diodo cerrado 20W/40W) y xTool F1 (láser dual diodo + IR para latón) fabricando sellos de goma y lacre.",
+  "primaryKeyword": "xtool grabar sellos caucho",
+  "secondaryKeywords": [
+    "xtool f1 sellos laton",
+    "xtool s1 goma sellos",
+    "grabadora laser sellos lacre"
+  ],
+  "searchIntentSummary": "Análisis comercial high-ticket de xTool.",
+  "amazonBrandsModels": [
+    "xTool S1",
+    "xTool F1",
+    "OMTech K40+ Laser CO2"
+  ],
+  "stampSpecBadge": {
+    "category": "Grabadoras Láser de Diodo / Galvo",
+    "impressionSize": "xTool S1: 498 × 319 mm | xTool F1: 115 × 115 mm",
+    "replacementPad": "Goma láser gris oscura o roja mate de 2,3 mm",
+    "idealSurface": "Goma oscura libre de halógenos, madera de haya y mangos personalizados",
+    "keyAlert": "No intentes grabar goma blanca o silicona transparente con láser de diodo azul (455 nm): el haz rebota"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1574,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tanto la xTool S1 como la xTool F1 pueden grabar sellos de goma perfectamente si utilizas planchas de caucho gris oscuro o rojo mate (nunca blancas). La xTool S1 (20 W o 40 W) es mejor para producir lotes grandes de goma y mangos de madera gracias a su gran cama de 498 × 319 mm, mientras que la xTool F1 destaca por su velocidad galvo en sellos unitarios y eventos presenciales.",
+  "comparisonTable": {
+    "caption": "Comparativa para fabricación de sellos: xTool S1 vs. xTool F1 vs. OMTech K40+ CO2",
+    "headers": [
+      "Modelo",
+      "Tipo de láser",
+      "Área de trabajo",
+      "Velocidad en goma",
+      "Uso ideal en sellos"
+    ],
+    "rows": [
+      [
+        "xTool S1 (20 W / 40 W)",
+        "Diodo azul 455 nm cerrado",
+        "498 × 319 mm",
+        "Media (2 pasadas)",
+        "Talleres artesanales, lotes de mangos + goma"
+      ],
+      [
+        "xTool F1 (10 W + 2 W IR)",
+        "Galvo portátil (Diodo + Infrarrojo)",
+        "115 × 115 mm",
+        "Alta en área pequeña",
+        "Sellos rápidos unitarios y ferias/tiendas"
+      ],
+      [
+        "OMTech K40+ (40 W)",
+        "Láser CO2 (10,600 nm)",
+        "300 × 200 mm",
+        "Muy alta (1 pasada)",
+        "Producción comercial intensiva de caucho"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "xTool S1 Grabadora Láser de Diodo Cerrada (20 W / 40 W)",
+      "badge": "Estudio doméstico seguro",
+      "bestFor": "Emprendedores de papelería y bodas que graban goma oscura y mangos de madera",
+      "category": "Láser de pórtico cerrado Clase 1",
+      "impressionSize": "498 × 319 mm",
+      "inkOrMaterial": "Diodo azul 455 nm con asistencia de aire",
+      "priceRange": "1.390 € – 1.890 €",
+      "keySpecs": [
+        "Recinto totalmente cerrado con tapa filtrante (seguridad Clase 1)",
+        "Posicionamiento mecánico Pin-Point para centrar diseños en tacos de madera",
+        "Enfoque automático por sonda física sin mediciones manuales",
+        "Admite paneles de abeja y extractor de humos dedicado"
+      ],
+      "pros": [
+        "Cero mantenimiento de agua destilada ni alineación de espejos",
+        "Permite grabar el logotipo en la parte superior del mango de madera con exactitud",
+        "Software xTool Creative Space muy limpio y compatible también con LightBurn"
+      ],
+      "cons": [
+        "Más lenta que un CO2 al rebajar grandes áreas de goma",
+        "Incompatible con goma blanca, beige o silicona translúcida"
+      ],
+      "analysis": "La xTool S1 destaca en el taller de sellos artesanales por su comodidad operativa. En lugar de pelear con cubos de agua y espejos, enciendes la máquina, colocas una plancha de goma gris de 2,3 mm sobre la cama de panal y la sonda de enfoque mide la altura automáticamente. Con la versión de 20 W (o 40 W) logras una profundidad de relieve de 1,1 mm en dos pasadas limpias y puedes cortar el contorno exterior de la goma sin mover la plancha. Su gran área de trabajo también permite crear plantillas de cartón para grabar 20 mangos de madera de haya de una sola vez.",
+      "queryES": "xTool S1 grabadora laser 20W",
+      "queryUS": "xTool S1 20W enclosed laser"
+    },
+    {
+      "name": "xTool F1 Láser Portátil Dual (10 W Diodo + 2 W Infrarrojo)",
+      "badge": "Velocidad galvo portátil",
+      "bestFor": "Personalizar sellos unitarios en minutos o grabar cabezales metálicos de lacre",
+      "category": "Grabadora láser galvo de doble fuente",
+      "impressionSize": "115 × 115 mm",
+      "inkOrMaterial": "Diodo 10 W (goma/madera) + Infrarrojo 2 W (latón/metal)",
+      "priceRange": "1.290 € – 1.550 €",
+      "keySpecs": [
+        "Cabezal galvo ultrarrápido de hasta 4.000 mm/s",
+        "Incluye láser infrarrojo de 1064 nm capaz de marcar cabezales de latón para lacre",
+        "Campana protectora abatible de 4,6 kg fácil de transportar",
+        "Vista previa luminosa en tiempo real sobre la pieza"
+      ],
+      "pros": [
+        "Sirve tanto para sellos de goma gris como para personalizar sellos de lacre de latón",
+        "Ocupa muy poco espacio y se guarda en cualquier estantería"
+      ],
+      "cons": [
+        "El área de 115 × 115 mm limita la fabricación en serie",
+        "Al ser galvo, los cortes en los extremos del área quedan ligeramente inclinados"
+      ],
+      "analysis": "La xTool F1 aporta un argumento único frente a otras máquinas: combina un diodo de 10 W para goma y madera con un láser infrarrojo de 2 W capaz de grabar directamente sobre metal. Eso significa que con un solo equipo compacto puedes fabricar la goma de un sello de caucho estándar y también marcar el cabezal metálico de un sello de lacre o una placa identificativa de acero. Para goma de 2,3 mm, su espejo galvo traza las letras a gran velocidad, aunque al tener 10 W necesitarás entre 3 y 4 pasadas para conseguir la profundidad necesaria.",
+      "queryES": "xTool F1 grabadora laser portatil",
+      "queryUS": "xTool F1 portable laser engraver"
+    },
+    {
+      "name": "OMTech K40+ Grabadora Láser CO2 40 W",
+      "badge": "Alternativa CO2 más barata",
+      "bestFor": "Quienes solo quieren fabricar sellos de caucho al menor coste y máxima velocidad",
+      "category": "Cortadora láser CO2",
+      "impressionSize": "300 × 200 mm",
+      "inkOrMaterial": "Tubo CO2 de 40 W",
+      "priceRange": "540 € – 680 €",
+      "keySpecs": [
+        "Cuesta menos de la mitad que las xTool S1/F1",
+        "Graba cualquier color de caucho en una sola pasada",
+        "Compatible con LightBurn para biselado en rampa"
+      ],
+      "pros": [
+        "La física del haz CO2 es muy superior en caucho frente al diodo",
+        "Permite usar planchas blancas, transparentes y rojas sin restricciones"
+      ],
+      "cons": [
+        "Requiere refrigeración líquida y calibración periódica de espejos",
+        "Acabado industrial menos refinado para tener en un salón o tienda"
+      ],
+      "analysis": "Si tu único objetivo comercial es vender sellos automáticos Trodat o Colop al por mayor, la OMTech K40+ sigue siendo más rápida y económica que cualquier láser de diodo. Sin embargo, xTool gana por goleada en experiencia de usuario, seguridad cerrada y versatilidad para personalizar mangos de madera y regalos corporativos.",
+      "queryES": "OMTech K40+ laser CO2",
+      "queryUS": "OMTech K40+ CO2 laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-diodo-vs-co2-en-goma",
+      "heading": "Por qué el color de la goma lo cambia todo en una xTool",
+      "level": 2,
+      "paragraphs": [
+        "El láser azul de 455 nm que montan la xTool S1 y el módulo principal de la F1 funciona por absorción óptica del color. Si colocas una plancha de goma blanca o beige clara, gran parte de la energía lumínica rebota y apenas marca la superficie.",
+        "En cambio, si utilizas planchas de goma láser gris oscuro o rojo óxido mate, el haz se absorbe por completo y vaporiza el caucho dejando relieves limpios. Evita también las gomas con brillo superficial o mezcla de silicona translúcida."
+      ]
+    },
+    {
+      "id": "configuracion-xtool-creative-space-sellos",
+      "heading": "Cómo configurar xTool Creative Space (XCS) o LightBurn para sellos",
+      "level": 2,
+      "paragraphs": [
+        "Para lograr que los trazos pequeños no se doblen ni pierdan tinta, necesitas que la base de cada letra sea ligeramente más ancha que la superficie superior. Aunque xTool Creative Space permite grabar en modo mapa de bits, trabajar con LightBurn te da acceso directo al modo rampa.",
+        "Si grabas directamente desde XCS, sigue estas pautas en goma gris de 2,3 mm:"
+      ],
+      "bullets": [
+        "Invierte siempre la capa de diseño horizontalmente (Reflejar horizontal) antes de enviar a grabar.",
+        "Usa fondo negro para las zonas que el láser debe rebajar y deja en blanco (sin grabar) las letras y dibujos que formarán el relieve.",
+        "En xTool S1 (20 W): 100 % potencia, velocidad 120–150 mm/s, 2 pasadas, densidad 200–240 líneas/cm.",
+        "Activa la asistencia de aire (Air Assist) al máximo durante todo el grabado para evitar que la ceniza caliente deforme las letras."
+      ]
+    },
+    {
+      "id": "extraccion-humos-estudio-domestico",
+      "heading": "Extracción de humos y cuidado de la lente en xTool",
+      "level": 2,
+      "paragraphs": [
+        "Aunque las xTool S1 y F1 son equipos cerrados, grabar caucho produce un polvo fino y olor característico que no debe quedarse dentro de la cámara de trabajo. Conecta el tubo de extracción incluido directamente a una ventana abierta o utiliza el purificador de aire con filtros HEPA y carbón activo de la marca si trabajas en un local comercial.",
+        "Al terminar cada sesión de sellos, desenrosca o limpia suavemente el cristal protector inferior del módulo láser con un paño sin pelusas y alcohol isopropílico; el humo de goma forma una película opaca que reduce la potencia real si no se limpia."
+      ],
+      "callout": {
+        "label": "Consejo para sellos de madera",
+        "text": "Aprovecha el láser para grabar también el diseño (sin invertir en espejo) en la cara superior del taco de madera antes de pegar la goma. Así el cliente sabrá exactamente cómo orientar el sello al estampar."
+      }
+    },
+    {
+      "id": "corte-del-contorno-y-montaje",
+      "heading": "Cortar la goma y montar el sello sin manchas",
+      "level": 2,
+      "paragraphs": [
+        "Tanto la S1 como la F1 pueden cortar por completo la goma de 2,3 mm tras finalizar el grabado (en la S1 de 20 W suele requerir 2 pasadas lentas a 6–8 mm/s y 100 % de potencia). No separes la pieza sin comprobar con una esquina que el corte ha traspasado toda la lámina.",
+        "Lava la goma con agua tibia y jabón neutro usando un cepillo suave para retirar la ceniza gris, sécala por completo y fíjala con cinta adhesiva de doble cara sobre el taco de madera o la placa de la carcasa automática."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿xTool S1 o xTool F1 para empezar a hacer sellos?",
+    "paragraphs": [
+      "Elige la xTool S1 (preferiblemente en versión 20 W por su punto láser más fino para letras pequeñas frente al de 40 W) si trabajas desde casa o un estudio y buscas producir planchas completas de sellos junto con sus mangos de madera y cajas personalizadas.",
+      "Elige la xTool F1 solo si necesitas portabilidad extrema, tienes muy poco espacio en mesa o quieres combinar sellos de goma pequeños con el grabado de cabezales metálicos de lacre y regalos corporativos en tienda."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es mejor el módulo de 20 W o el de 40 W en la xTool S1 para hacer sellos?",
+      "answer": "Para sellos de texto pequeño es preferible el módulo de 20 W porque tiene un punto focal ligeramente más fino (0,08 × 0,06 mm frente a 0,08 × 0,10 mm del de 40 W), lo que permite definir tipografías delicadas con mayor nitidez."
+    },
+    {
+      "question": "¿Puede la xTool F1 grabar un sello de lacre de latón desde cero?",
+      "answer": "El láser infrarrojo de 2 W puede grabar texto e ilustraciones superficiales sobre latón, aunque no alcanza la profundidad de 1,5 mm de un fresado CNC industrial para hacer relieves profundos de lacre en una sola pasada rápida."
+    },
+    {
+      "question": "¿Se puede usar LightBurn con la xTool S1 y F1?",
+      "answer": "Sí, ambas permiten importar archivos de configuración oficiales (.lbdev) para trabajar desde LightBurn y aprovechar funciones avanzadas como el biselado en rampa para sellos."
+    },
+    {
+      "question": "¿Cuántos sellos de 4 × 4 cm salen de una plancha A4 en la xTool S1?",
+      "answer": "En una hoja A4 caben aproximadamente 30 sellos de 4 × 4 cm con margen de corte entre ellos. En la cama de la xTool S1 puedes colocar dos planchas A4 lado a lado simultáneamente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-carvado-sellos-gubias-goma",
+    "silhouette-mint-maquina-sellos-analisis",
+    "como-empezar-carvar-sellos-goma-paso-a-paso",
+    "como-transferir-dibujo-espejo-goma-carvar"
+  ]
+}

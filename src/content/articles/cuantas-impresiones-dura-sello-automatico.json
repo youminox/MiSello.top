@@ -1,0 +1,196 @@
+{
+  "id": 230,
+  "slug": "cuantas-impresiones-dura-sello-automatico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sellos-automaticos-oficina",
+  "title": "Cuántas Impresiones Dura un Sello Automático y Su Almohadilla",
+  "metaDescription": "Vida útil real de la carcasa (plástico vs acero), rendimiento real de cada cartucho de tinta (3.000 a 5.000 marcas) y señales de desgaste.",
+  "primaryKeyword": "cuantas impresiones dura un sello automatico",
+  "secondaryKeywords": [
+    "duracion almohadilla sello",
+    "vida util sello caucho",
+    "cuando cambiar sello"
+  ],
+  "searchIntentSummary": "Guía técnica sobre vida útil y rendimiento económico.",
+  "amazonBrandsModels": [
+    "Trodat Professional 5204",
+    "Trodat 6/4912"
+  ],
+  "stampSpecBadge": {
+    "category": "Mantenimiento y Vida Útil de Sellos",
+    "impressionSize": "Almohadillas estándar (38 × 14 mm a 60 × 40 mm)",
+    "replacementPad": "Cartuchos Trodat 6/4912, 6/5204 o Colop E/30",
+    "idealSurface": "Papel de oficina de 80 g/m², albaranes autocopiativos y cartón",
+    "keyAlert": "Nunca reentintes un cartucho automático con tinta solvente o china: obstruye los microporos del fieltro"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2027-03-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1186,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una almohadilla nueva de sello automático dura entre 3.000 y 5.000 impresiones nítidas (y hasta 10.000 en sellos preentintados flash) antes de necesitar recambio o reentintado. En cuanto al mecanismo, una carcasa de plástico ABS (Trodat Printy o Colop Printer) soporta entre 25.000 y 50.000 ciclos, mientras que un sello de armazón metálico (Trodat Professional) supera las 100.000 a 250.000 estampaciones.",
+  "products": [
+    {
+      "name": "Trodat Professional 5204 (Armazón Metálico de Alto Tránsito)",
+      "badge": "Máxima durabilidad mecánica",
+      "bestFor": "Almacenes, bancos, notarías y oficinas que sellan cientos de albaranes al día",
+      "category": "Sello automático profesional de acero",
+      "impressionSize": "56 × 26 mm (hasta 6 líneas de texto)",
+      "inkOrMaterial": "Núcleo de acero inoxidable + almohadilla 6/56",
+      "priceRange": "36 € – 48 €",
+      "keySpecs": [
+        "Estructura interna de acero cepillado diseñada para más de 150.000 golpes",
+        "Movimiento oscilante amortiguado que reduce el rebote de la placa",
+        "Recambio limpio de almohadilla 6/56 con pestañas laterales sin mancharse"
+      ],
+      "pros": [
+        "No coge holgura lateral ni parte las guías de plástico tras años de uso intenso",
+        "Mantiene la presión uniforme en diseños grandes de 56 × 26 mm"
+      ],
+      "cons": [
+        "Más pesado y voluminoso que un Printy para llevar en maletín",
+        "Precio inicial superior al doble de un modelo doméstico"
+      ],
+      "analysis": "Cuando un sello automático de plástico se rompe a los dos años en una mesa de recepción o logística, casi nunca falla la goma sino las guías laterales del chasis ABS. El Trodat Professional 5204 resuelve ese cuello de botella sustituyendo el eje de carga por un bastidor de acero inoxidable. Combinado con su almohadilla original 6/56, ofrece miles de estampaciones consistentes y una ergonomía pensada para trabajar a ritmo industrial.",
+      "queryES": "Trodat Professional 5204 sello",
+      "queryUS": "Trodat Professional 5204 stamp"
+    },
+    {
+      "name": "Almohadilla de Recambio Original Trodat 6/4912 (Pack 2 unidades)",
+      "badge": "Recambio estándar",
+      "bestFor": "Devolver la nitidez original al Trodat Printy 4912 en 10 segundos",
+      "category": "Cartucho de tinta de repuesto",
+      "impressionSize": "47 × 18 mm (compatible con Printy 4912 y 4912 Typo)",
+      "inkOrMaterial": "Fieltro microporoso de doble capa con tinta base agua 7011",
+      "priceRange": "8 € – 12 €",
+      "keySpecs": [
+        "Rendimiento certificado de 3.000 a 5.000 impresiones limpias por cartucho",
+        "Tinta indeleble según norma DIN ISO 14145-2 (negro, azul, rojo, verde)",
+        "Cierre hermético con clips laterales para no mancharse los dedos"
+      ],
+      "pros": [
+        "Restaura no solo la tinta, sino también la superficie plana de la esponja sin surcos",
+        "Evita goteos y manchas por exceso de reentintado manual"
+      ],
+      "cons": [
+        "Solo válido para papeles porosos (no sirve para plástico o metal)",
+        "Cada modelo de sello exige su código exacto (6/4912 no vale para 4911 ni 4913)"
+      ],
+      "analysis": "Aunque mucha gente intenta alargar una almohadilla seca echando gotas de tinta infinitamente, el fieltro interior termina hundiéndose con la forma del texto tras 4.000 o 5.000 golpes. En ese punto, aunque añadas tinta, las letras centrales salen borrosas o los bordes manchan. Cambiar el cartucho Trodat 6/4912 completo cuesta apenas unos euros y devuelve la nitidez de fábrica al instante.",
+      "queryES": "Trodat 6/4912 almohadilla recambio",
+      "queryUS": "Trodat 6/4912 replacement ink pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "duracion-almohadilla-vs-carcasa-vs-goma",
+      "heading": "Los tres componentes que marcan la vida útil de un sello",
+      "level": 2,
+      "paragraphs": [
+        "Cuando alguien pregunta cuánto dura un sello automático, en realidad hay tres relojes distintos funcionando a la vez: la almohadilla de tinta, la placa de caucho grabado y el mecanismo retráctil de la carcasa. Confundirlos hace que muchas empresas tiren sellos enteros cuando solo necesitaban un recambio de 5 euros.",
+        "La almohadilla es el consumible más corto (3.000 a 5.000 impresiones o 1 a 2 años si se usa poco y se evapora). La placa de caucho vulcanizado grabado con láser dura fácilmente entre 50.000 y 100.000 impresiones antes de que los cantos de las letras pierdan filo. Y la carcasa mecánica oscila entre 25.000 ciclos en gama oficina ligera y más de 200.000 en gamas metálicas."
+      ]
+    },
+    {
+      "id": "tabla-rendimiento-por-tipo-sello",
+      "heading": "Rendimiento real según el tipo de sello y almohadilla",
+      "level": 2,
+      "paragraphs": [
+        "Esta tabla compara la duración media estimada en condiciones normales de oficina (papel de 80 g/m², temperatura ambiente entre 18 y 25 °C):"
+      ],
+      "table": {
+        "caption": "Vida útil estimada por tecnología de sello y recambio",
+        "headers": [
+          "Tipo de sello",
+          "Impresiones por carga de tinta",
+          "Vida útil de la carcasa",
+          "Mantenimiento recomendado"
+        ],
+        "rows": [
+          [
+            "Automático plástico (Trodat Printy / Colop Printer)",
+            "3.000 – 5.000 marcas",
+            "25.000 – 50.000 ciclos",
+            "Cambiar cartucho completo cada 1–2 reentintados"
+          ],
+          [
+            "Automático metálico (Trodat Professional / Colop Expert)",
+            "4.000 – 6.000 marcas",
+            "150.000 – 250.000 ciclos",
+            "Limpiar polvo de papel en guías y cambiar cartucho"
+          ],
+          [
+            "Preentintado Flash (Brother / Xstamper)",
+            "10.000 – 20.000 marcas",
+            "50.000+ ciclos",
+            "Reentintar solo con tinta flash oleosa específica"
+          ],
+          [
+            "Sello manual de madera + tampón externo",
+            "2.000 – 4.000 marcas por tampón",
+            "Ilimitada (décadas)",
+            "Reentintar tampón con tinta base agua 7011"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "factores-que-acortan-vida-almohadilla",
+      "heading": "Por qué tu almohadilla se seca antes de llegar a 3.000 marcas",
+      "level": 2,
+      "paragraphs": [
+        "En muchas oficinas un sello se usa apenas 10 veces por semana y aun así deja de pintar al año y medio. La causa no es el desgaste por uso, sino la evaporación ambiental o el almacenamiento incorrecto."
+      ],
+      "bullets": [
+        "Dejar el sello bloqueado abajo: si pulsas los botones laterales de bloqueo y dejas la goma pegada contra la almohadilla, la tinta se acumula en el caucho y la esponja se deforma.",
+        "Calefacción o sol directo: apoyar el sello junto a una ventana soleada o un radiador evapora el agua y la glicerina del cartucho en pocos meses.",
+        "Sellos con mucho relleno sólido: un logotipo grande con fondos negros consume hasta cuatro veces más tinta por golpe que un sello de solo tres líneas de texto.",
+        "Uso sobre papel satinado o cartón absorbente: los papeles muy porosos succionan más tinta en cada contacto."
+      ]
+    },
+    {
+      "id": "senales-para-cambiar-cartucho-o-sello",
+      "heading": "Señales claras de que toca cambiar el cartucho (o el sello entero)",
+      "level": 2,
+      "paragraphs": [
+        "Si las letras empiezan a salir grises pero uniformes, basta con aplicar 5–8 gotas de tinta Trodat 7011 (o equivalente del mismo fabricante) repartidas por la almohadilla y dejar reposar boca abajo 30 minutos. Pero si notas que el centro de las letras sale blanco mientras los bordes manchan, o ves un surco profundo grabado en el fieltro, el cartucho está mecánicamente vencido y debes sustituirlo por uno nuevo.",
+        "Por el contrario, toca jubilar el sello completo cuando la carcasa cruje, la placa no gira limpia dentro del chasis (golpea un borde) o cuando el caucho se ha endurecido y agrietado tras años de exposición al calor."
+      ],
+      "callout": {
+        "label": "Regla del 2x1 en recambios",
+        "text": "Reentinta una almohadilla original como máximo 1 o 2 veces con botella. A partir del tercer reentintado, la espuma pierde elasticidad y las impresiones pierden nitidez."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede reentintar un sello automático en lugar de comprar almohadilla nueva?",
+      "answer": "Sí, siempre que la esponja siga plana y sin surcos profundos. Usa exclusivamente tinta base agua para sellos automáticos (como Trodat 7011 o Colop 801) del mismo color que ya tenía la almohadilla."
+    },
+    {
+      "question": "¿Cuánto dura la goma de un sello si cambio los datos de la empresa?",
+      "answer": "Si cambias de dirección o teléfono, en la mayoría de los sellos Trodat Printy y Professional puedes encargar solo la placa de goma nueva y pegarla sobre la base antigua, aprovechando la misma carcasa durante años."
+    },
+    {
+      "question": "¿Por qué se seca una almohadilla nueva si apenas he usado el sello?",
+      "answer": "Las tintas base agua contienen glicerina para retener humedad del aire, pero si el ambiente es muy seco (aire acondicionado fuerte o calefacción) o dejas el sello sin la tapa puesta en modelos de bolsillo, se evaporan en 12 a 18 meses."
+    },
+    {
+      "question": "¿Qué tinta debo usar si mi sello automático es de tinta rápida?",
+      "answer": "Los sellos automáticos estándar con almohadilla integrada NO admiten tintas solventes rápidas (tipo StazOn o Noris 191) porque endurecen la esponja y disuelven el plástico. Para tintas rápidas necesitas un sello manual con almohadilla virgen hermética."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-automaticos-personalizados",
+    "trodat-printy-4912-analisis",
+    "trodat-professional-5204-analisis",
+    "mejores-sellos-imprentilla-diy-componibles"
+  ]
+}

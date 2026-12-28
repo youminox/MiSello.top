@@ -1,0 +1,269 @@
+{
+  "id": 177,
+  "slug": "mejores-sellos-bolsillo-enfermeras-medicos",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "sellos-textiles-y-portatiles",
+  "title": "Mejores Sellos de Bolsillo con Llavero para Enfermeras y Médicos",
+  "metaDescription": "Selección de sellos portátiles ultra ligeros con clip de bata, llavero retráctil y apertura a una mano (Trodat 9411, Colop Pocket, Shiny S-722).",
+  "primaryKeyword": "sellos para enfermeras y medicos",
+  "secondaryKeywords": [
+    "sello enfermeria bolsillo",
+    "sello medico portatil",
+    "sello bata hospital"
+  ],
+  "searchIntentSummary": "Guía comercial especializada para personal sanitario.",
+  "amazonBrandsModels": [
+    "Trodat Mobile Printy 9411",
+    "Colop Pocket Stamp Plus 20",
+    "Shiny Handy Stamp S-722",
+    "Heri Stamp Pen"
+  ],
+  "stampSpecBadge": {
+    "category": "Sellos Sanitarios Portátiles de Bolsillo",
+    "impressionSize": "38 × 14 mm (estándar 3 líneas) | 33 × 8,7 mm (bolígrafo)",
+    "replacementPad": "Trodat 6/9411 · Colop E/Pocket 20 · Shiny S-722-7",
+    "idealSurface": "Recetas médicas, volantes hospitalarios, historias clínicas y etiquetas",
+    "keyAlert": "Evita limpiar la goma de caucho con gel hidroalcohólico directo; desinfecta solo la carcasa exterior"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "readTime": "9 min de lectura",
+  "wordCount": 1787,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para el ritmo diario de planta o urgencias, el Trodat Mobile Printy 9411 es la opción más rápida porque permite abrir, sellar y cerrar con una sola mano mediante su mecanismo piramidal. Si prefieres un formato plano con clip integrado para el bolsillo de la pijama sanitaria, el Colop Pocket Stamp Plus 20 ofrece mayor estabilidad lateral, mientras que el bolígrafo sello Heri Stamp Pen resuelve firma y sellado en una única pieza metálica.",
+  "comparisonTable": {
+    "caption": "Comparativa de sellos de bolsillo para médicos, enfermeras y fisioterapeutas",
+    "headers": [
+      "Modelo",
+      "Tamaño de placa",
+      "Líneas recomendadas",
+      "Apertura a 1 mano",
+      "Almohadilla de repuesto"
+    ],
+    "rows": [
+      [
+        "Trodat Mobile Printy 9411",
+        "38 × 14 mm",
+        "3 líneas (hasta 4 compactas)",
+        "Sí (botón lateral + cierre automático)",
+        "Trodat 6/9411"
+      ],
+      [
+        "Colop Pocket Stamp Plus 20",
+        "38 × 14 mm",
+        "3 líneas",
+        "Sí (mecanismo deslizante con clic)",
+        "Colop E/Pocket 20"
+      ],
+      [
+        "Shiny Handy Stamp S-722",
+        "38 × 14 mm",
+        "3 líneas",
+        "Sí (sistema retráctil por presión)",
+        "Shiny S-722-7"
+      ],
+      [
+        "Heri Stamp Pen (3300)",
+        "33 × 8,7 mm",
+        "2–3 líneas muy compactas",
+        "No (requiere retirar capuchón)",
+        "Almohadilla Heri integrada"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Trodat Mobile Printy 9411",
+      "badge": "Más rápido a una mano",
+      "bestFor": "Enfermería de planta, urgencias y médicos que sellan recetas de pie",
+      "category": "Sello portátil de bolsillo",
+      "impressionSize": "38 × 14 mm",
+      "inkOrMaterial": "Plástico ABS ligero con base piramidal estable y orificio para cordón",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "Diseño piramidal de 5 puntos de apoyo que evita que el sello baile al presionar",
+        "Mecanismo de apertura lateral por botón con retorno en una sola mano",
+        "Anilla superior integrada para colgar en llavero retráctil (yo-yo) o lanyard",
+        "Cartucho de tinta Trodat 6/9411 intercambiable sin mancharse"
+      ],
+      "pros": [
+        "Se abre, estampa y guarda en el bolsillo usando únicamente el pulgar",
+        "Peso pluma (~45 g) que no tira del cuello ni de la bata",
+        "Impresión muy uniforme incluso apoyando el papel sobre un portapapeles"
+      ],
+      "cons": [
+        "Su forma triangular abulta algo más en bolsillos ajustados que un formato plano",
+        "El cartucho 6/9411 tiene menor reserva de tinta que un Printy 4911 de escritorio"
+      ],
+      "analysis": "El Trodat Mobile Printy 9411 resuelve el mayor problema del personal sanitario: tener una mano ocupada sujetando la historia clínica o la carpeta de enfermería y necesitar sellar con la otra. Al apretar los laterales con el pulgar y el índice, la carcasa se despliega hacia abajo y posiciona la goma sobre el papel; al soltar, la base vuelve a cerrarse aislando la almohadilla para que no manche el uniforme. Su placa de 38 × 14 mm da espacio exacto para nombre completo, categoría profesional y número de colegiado en tres líneas legibles.",
+      "queryES": "Trodat Mobile Printy 9411 sello bolsillo personalizado",
+      "queryUS": "Trodat Mobile Printy 9411 pocket stamp"
+    },
+    {
+      "name": "Colop Pocket Stamp Plus 20",
+      "badge": "Mejor clip de bata",
+      "bestFor": "Quienes llevan el sello sujeto en el bolsillo superior de la pijama o bata",
+      "category": "Sello portátil plano con clip",
+      "impressionSize": "38 × 14 mm",
+      "inkOrMaterial": "Carcasa ABS compacta con clip metálico/plástico de sujeción",
+      "priceRange": "17 € – 25 €",
+      "keySpecs": [
+        "Perfil rectangular delgado de apenas 18 mm de grosor",
+        "Clip lateral integrado para enganchar al borde del bolsillo sin llavero",
+        "Mecanismo deslizante con bloqueo seguro anticierre en movimiento",
+        "Compatible con recambio oficial Colop E/Pocket 20 (negro, azul, rojo, violeta)"
+      ],
+      "pros": [
+        "No hace bulto ni golpea al caminar por pasillos",
+        "Acabados suaves fáciles de limpiar con toallita desinfectante",
+        "Permite fijar una anilla de llavero en el extremo superior si se prefiere lanyard"
+      ],
+      "cons": [
+        "Requiere un par de días de práctica para dominarlo con una sola mano",
+        "El clip puede ceder si se engancha en telas muy gruesas de abrigo"
+      ],
+      "analysis": "El Colop Pocket Stamp Plus 20 apuesta por una silueta plana que imita el tamaño de un encendedor o una memoria USB grande. Esa geometría lo convierte en el favorito de médicos de consulta y fisioterapeutas que llevan el sello sujeto al bolsillo del pecho mediante su clip integrado, evitando que oscile al agacharse. La placa de 38 × 14 mm admite perfectamente tres líneas de texto nítido, y su almohadilla E/Pocket 20 mantiene la tinta fresca durante meses gracias al cierre hermético de la carcasa.",
+      "queryES": "Colop Pocket Stamp Plus 20 personalizado",
+      "queryUS": "Colop Pocket Stamp Plus 20 custom"
+    },
+    {
+      "name": "Shiny Handy Stamp S-722",
+      "badge": "Mejor relación calidad-precio",
+      "bestFor": "Residentes, estudiantes en prácticas y reposiciones económicas de clínica",
+      "category": "Sello portátil retráctil",
+      "impressionSize": "38 × 14 mm",
+      "inkOrMaterial": "Polímero resistente con funda protectora deslizante y cordón",
+      "priceRange": "13 € – 20 €",
+      "keySpecs": [
+        "Placa estándar de 38 × 14 mm para 3 o 4 líneas cortas",
+        "Sistema mecánico de giro clásico dentro de carcasa de bolsillo",
+        "Incluye orificio para llavero o cinta identificativa",
+        "Almohadilla S-722-7 económica y fácil de encontrar en papelerías y Amazon"
+      ],
+      "pros": [
+        "Precio muy competitivo incluyendo la grabación del caucho personalizado",
+        "Mecánica sencilla con pocas piezas móviles propensas a atascarse",
+        "Disponible en gran variedad de colores de carcasa para distinguir turnos o servicios"
+      ],
+      "cons": [
+        "Tacto plástico algo menos robusto que Trodat o Colop",
+        "La tapa inferior requiere presión firme para quedar bien cerrada"
+      ],
+      "analysis": "El Shiny Handy Stamp S-722 es una alternativa muy práctica cuando buscas un sello funcional para rotaciones clínicas o como segundo sello de guardia sin gastar más de 20 euros. Mantiene exactamente la misma medida útil de 38 × 14 mm que sus rivales austriacos y ofrece un giro limpio de 180 grados al presionar el cuerpo contra la base. Su recambio S-722-7 es uno de los más baratos del mercado si sellas decenas de volantes diarios.",
+      "queryES": "Shiny Handy Stamp S-722 sello bolsillo",
+      "queryUS": "Shiny Handy Stamp S-722 pocket stamp"
+    },
+    {
+      "name": "Heri Stamp Pen (Bolígrafo Sello Metálico)",
+      "badge": "2 en 1 bolígrafo y sello",
+      "bestFor": "Médicos de consulta externa que firman y sellan recetas en el mismo gesto",
+      "category": "Bolígrafo con sello oculto",
+      "impressionSize": "33 × 8,7 mm",
+      "inkOrMaterial": "Cuerpo metálico lacado con recambio de escritura estándar",
+      "priceRange": "24 € – 38 €",
+      "keySpecs": [
+        "Sello integrado en la mitad superior bajo el clip con mecanismo desplegable",
+        "Área de impresión de 33 × 8,7 mm (máximo 2–3 líneas de texto fino)",
+        "Recambio de tinta de bolígrafo estándar reemplazable",
+        "Estética ejecutiva apta para regalo de graduación o colegiación"
+      ],
+      "pros": [
+        "Elimina la necesidad de llevar un objeto extra en el bolsillo",
+        "Construcción metálica duradera frente a golpes y caídas",
+        "Ideal para firmar y estampar el número de colegiado inmediatamente"
+      ],
+      "cons": [
+        "Impresión más pequeña (33 × 8,7 mm): no caben direcciones largas ni logos",
+        "No permite apertura a una mano; hay que usar ambas manos para extraer el sello"
+      ],
+      "analysis": "El Heri Stamp Pen fabrica en Alemania un concepto distinto al sello de bolsillo plástico: es un bolígrafo metálico de peso equilibrado cuyo cuerpo alberga una placa de goma de 33 × 8,7 mm. Resulta perfecto para médicos que pasan consulta o visitan domicilios y solo necesitan estampar su nombre y número de colegiado junto a la firma autógrafa. Eso sí, debido a lo estrecho de la placa, conviene limitar el texto a dos líneas claras o tres muy compactas para no sacrificar legibilidad.",
+      "queryES": "Heri Stamp Pen boligrafo sello personalizado",
+      "queryUS": "Heri Stamp Pen custom metal pen stamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "datos-obligatorios-sello-sanitario",
+      "heading": "Qué datos debe incluir un sello de médico o enfermera",
+      "level": 2,
+      "paragraphs": [
+        "En el ámbito sanitario español y latinoamericano, la legibilidad legal prima sobre cualquier adorno gráfico. Un sello de bolsillo con placa de 38 × 14 mm admite de forma óptima tres líneas en tipografía sans-serif limpia (como Arial o Helvética a 7–8 puntos).",
+        "Evita añadir logotipos complejos o bordes gruesos que resten espacio útil a las letras, ya que los recambios portátiles trabajan con menos presión que una prensa de sobremesa y los marcos finos tienden a quedar cortados si apoyas el papel sobre una superficie blanda."
+      ],
+      "bullets": [
+        "Línea 1: Nombre y dos apellidos (o Dra. / Enf. + nombre completo).",
+        "Línea 2: Especialidad o categoría profesional (ej. Enfermería · Urgencias o Medicina Familiar).",
+        "Línea 3: Número de colegiado / Cédula profesional y provincia."
+      ]
+    },
+    {
+      "id": "llavero-retractil-vs-clip-bata",
+      "heading": "Llavero retráctil (yo-yo), lanyard o clip de bata: qué sistema elegir",
+      "level": 2,
+      "paragraphs": [
+        "La forma en que transportas el sello determina cuánto tiempo tardas en usarlo y cuántas veces acaba en el suelo. El llavero retráctil tipo yo-yo enganchado al bolsillo superior o a la trabilla del pantalón funciona de maravilla con el Trodat Mobile Printy 9411: tiras hacia el documento, sellas con una mano y el cable vuelve solo.",
+        "Si ya llevas la tarjeta identificativa y unas tijeras en el lanyard del cuello, añadir un sello de 45 gramos puede resultar molesto al agacharte hacia la cama del paciente. En ese escenario, un modelo plano con clip como el Colop Pocket Stamp Plus 20 dentro del bolsillo lateral de la pijama es mucho más cómodo."
+      ]
+    },
+    {
+      "id": "higiene-y-desinfeccion-hospitalaria",
+      "heading": "Cómo desinfectar el sello en el hospital sin estropear la goma",
+      "level": 2,
+      "paragraphs": [
+        "En entornos clínicos el sello pasa por decenas de superficies al día y requiere limpieza frecuente. La carcasa exterior de plástico ABS de Trodat, Colop y Shiny tolera bien las toallitas desinfectantes hospitalarias de amonio cuaternario o alcohol isopropílico al 70 %.",
+        "Sin embargo, nunca rocíes gel hidroalcohólico ni alcohol directamente sobre la placa de caucho ni sobre la almohadilla de tinta: el alcohol disuelve parcialmente los colorantes base agua de la almohadilla y reseca el caucho haciéndolo quebradizo."
+      ],
+      "callout": {
+        "label": "Precaución con la tinta azul en recetas",
+        "text": "Muchos servicios de farmacia hospitalaria y mutuas exigen tinta azul o negra para que el escáner documental lea correctamente el número de colegiado. Evita tintas rosas o verdes claras en documentación oficial."
+      }
+    },
+    {
+      "id": "mantenimiento-y-recambios-portatiles",
+      "heading": "Duración de la almohadilla y cómo cambiar el cartucho sin manchar",
+      "level": 2,
+      "paragraphs": [
+        "Una almohadilla de bolsillo estándar rinde entre 1.500 y 2.500 estampaciones antes de perder contraste, lo que equivale a unos 6–12 meses de guardia habitual. Cuando notes que las letras salen grises, no presiones más fuerte: cambia el cartucho por un repuesto original.",
+        "Tanto el Trodat 6/9411 como el Colop E/Pocket 20 se extraen tirando desde el lateral con la carcasa bloqueada a medio recorrido, evitando que tus dedos toquen el fieltro entintado antes de entrar a consulta."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Recomendación final según tu servicio sanitario",
+    "paragraphs": [
+      "Si trabajas en urgencias, UCI o planta hospitalaria y necesitas sellar volantes de pie con una sola mano, el Trodat Mobile Printy 9411 es la compra más práctica por su base piramidal estable y su apertura rápida.",
+      "Si pasas consulta sentado y priorizas llevar un sello discreto que no abulte en la bata, elige el Colop Pocket Stamp Plus 20 con clip. Para residentes en prácticas con presupuesto ajustado, el Shiny S-722 cumple por menos de 20 euros, mientras que el Heri Stamp Pen es el regalo perfecto cuando buscas unir bolígrafo y sello en una sola pieza elegante."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántas líneas caben realmente en un sello de bolsillo 38 × 14 mm?",
+      "answer": "Caben 3 líneas muy cómodas y legibles. Se pueden comprimir 4 líneas reduciendo la fuente a 6 puntos, pero en recetas autocopiantes o papel rugoso de hospital las letras demasiado pequeñas tienden a empastarse."
+    },
+    {
+      "question": "¿Puedo usar un sello de bolsillo con tinta textil para marcar mi bata?",
+      "answer": "No con la tinta de oficina estándar que trae de fábrica, porque se irá en el primer lavado. Si quieres marcar pijamas sanitarias, necesitarías un cartucho sin tinta relleno de tinta textil específica o un sello textil dedicado como Colop Marky."
+    },
+    {
+      "question": "¿Los sellos personalizados en Amazon vienen ya con la goma grabada?",
+      "answer": "En los anuncios personalizados debes pulsar el botón «Personalizar ahora» para escribir tus 3 líneas y elegir el color de tinta antes de añadir al carrito. Verifica siempre que el vendedor incluya el grabado de la placa y no venda solo la carcasa vacía."
+    },
+    {
+      "question": "¿Cuál es mejor para papel autocopiativo de partes médicos?",
+      "answer": "Cualquier automático de bolsillo marca bien la primera hoja, pero si necesitas calcar varias copias autocopiantes debajo al mismo tiempo, recuerda que la goma blanda no ejerce presión rígida; tendrás que firmar o repasar con bolígrafo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-para-marcar-ropa-escolar",
+    "colop-marky-sello-textil-analisis",
+    "colop-e-mark-go-sello-digital-analisis",
+    "como-marcar-ropa-oscura-sello-textil"
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "id": 172,
+  "slug": "como-sellar-huevos-tinta-alimentaria-normativa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tintas-y-almohadillas",
+  "title": "Cómo Sellar Huevos de Granja con Tinta Alimentaria sin Romper la Cáscara",
+  "metaDescription": "Por qué se necesita caucho extra blando con espuma amortiguadora, tinta certificada Noris 117 y almacenamiento correcto del tampón alimentario.",
+  "primaryKeyword": "como sellar huevos con tinta alimentaria",
+  "secondaryKeywords": [
+    "sello huevos granja",
+    "marcar cascara huevo",
+    "normativa tinta alimentaria"
+  ],
+  "searchIntentSummary": "Guía especializada de nicho agroalimentario.",
+  "amazonBrandsModels": [
+    "Noris Color 117",
+    "Trodat 9052 Virgen"
+  ],
+  "stampSpecBadge": {
+    "category": "Marcado Agroalimentario (Huevos)",
+    "impressionSize": "Sello curvo o blando de 20 × 10 mm a 25 × 15 mm",
+    "replacementPad": "Tampón virgen Trodat 9052 + Tinta alimentaria certificada Noris Color 117",
+    "idealSurface": "Cáscara de huevo fresca, seca y limpia (sin condensación)",
+    "keyAlert": "Un sello automático duro o caucho rígido rompe la cáscara: exige goma extra blanda con espuma gruesa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "readTime": "5 min de lectura",
+  "wordCount": 967,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para sellar huevos de granja sin romper la cáscara y cumpliendo la normativa sanitaria, utiliza un sello manual de caucho extra blando montado sobre espuma gruesa (o base de goma flexible) junto a una tinta alimentaria certificada como Noris Color 117 aplicada sobre un tampón virgen. Presiona con un ligero movimiento rodante suave sobre la cáscara seca a temperatura ambiente.",
+  "products": [
+    {
+      "name": "Tinta Alimentaria Certificada Noris Color 117 (25 ml / 50 ml)",
+      "badge": "Normativa alimentaria UE",
+      "bestFor": "Marcar códigos de explotación en huevos, cortezas de queso y carnes",
+      "category": "Tinta alimentaria certificada",
+      "impressionSize": "Bote gotero de 25 ml o 50 ml (rojo, azul o negro)",
+      "inkOrMaterial": "Colorantes alimentarios aprobados según normativa europea (sin metales pesados)",
+      "priceRange": "15 € – 24 €",
+      "keySpecs": [
+        "Formulada exclusivamente con ingredientes autorizados para contacto directo con alimentos",
+        "Secado rápido en cáscara porosa (~5–10 segundos) sin correrse al envasar",
+        "Disponible en rojo intenso (color habitual en huevos), azul y verde/negro",
+        "Cumple los requisitos de trazabilidad sanitaria de explotaciones avícolas"
+      ],
+      "pros": [
+        "Total seguridad legal frente a inspecciones sanitarias y de consumo",
+        "Alta visibilidad incluso sobre cáscaras de huevo morenas u oscuras"
+      ],
+      "cons": [
+        "Se seca en el tampón más rápido que la tinta de oficina si queda abierto",
+        "Precio superior a una tinta estándar por su certificación alimentaria"
+      ],
+      "analysis": "La Noris Color 117 es el estándar profesional europeo para el marcado manual de cáscaras de huevo. Como la cáscara es porosa y permeable, usar una tinta de papelería normal supone un riesgo toxicológico grave y una infracción sanitaria. Noris 117 utiliza colorantes de grado alimentario disueltos en vehículo de evaporación segura, secando en segundos sobre el huevo limpio para que no manche el cartón de la huevera.",
+      "queryES": "Noris Color 117 tinta alimentaria huevos",
+      "queryUS": "Noris 117 food grade egg stamp ink"
+    },
+    {
+      "name": "Tampón Virgen Sin Tinta Trodat 9052 (110 × 70 mm)",
+      "badge": "Base limpia para tinta alimentaria",
+      "bestFor": "Cargar exclusivamente tinta alimentaria Noris 117 sin contaminación previa",
+      "category": "Tampón de sobremesa virgen",
+      "impressionSize": "110 × 70 mm",
+      "inkOrMaterial": "Fieltro blanco virgen libre de tintas químicas",
+      "priceRange": "7 € – 11 €",
+      "keySpecs": [
+        "Almohadilla completamente seca y libre de tintes de oficina",
+        "Caja plástica lavable con tapa de cierre hermético",
+        "Tamaño generoso para trabajar cómodo con sellos manuales de granja",
+        "Fieltro firme que dosifica la tinta justa sin encharcar la goma"
+      ],
+      "pros": [
+        "Garantiza que no haya mezcla con tintas industriales",
+        "Fácil de reentintar añadiendo gotas frescas de Noris 117 antes de cada lote"
+      ],
+      "cons": [
+        "No protege indefinidamente si dejas la tapa abierta en la nave durante horas"
+      ],
+      "analysis": "Nunca reutilices un tampón usado para cargar tinta alimentaria. El Trodat 9052 en versión virgen (sin tinta) te asegura una esponja limpia lista para recibir Noris 117. Al cerrar con firmeza su tapa frontal cuando terminas de sellar la puesta del día, conservas la humedad del fieltro y evitas desperdiciar tinta certificada.",
+      "queryES": "tampon virgen sin tinta Trodat 9052",
+      "queryUS": "Trodat 9052 dry uninked stamp pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-sirve-un-sello-automatico",
+      "heading": "Por qué un sello automático o caucho duro rompe los huevos",
+      "level": 2,
+      "paragraphs": [
+        "Un huevo tiene una superficie doblemente curva y frágil. Si intentas marcarlo con un sello automático de oficina (como un Trodat Printy) o con un sello de madera plano con goma rígida, ocurren dos cosas: o solo se estampa el centro del código porque los extremos no tocan la curva, o al apretar un poco más para que toque todo el texto, la cáscara cruje y se rompe.",
+        "Por eso los sellos específicos para huevos se fabrican con caucho extra blando (baja dureza Shore A, de unos 30–35) o fotopolímero muy elástico montado sobre una capa gruesa de espuma de célula abierta (4–6 mm) o mango curvo flexible que se adapta a la curvatura del huevo con un toque mínimo."
+      ]
+    },
+    {
+      "id": "normativa-y-codificacion-huevos",
+      "heading": "Qué exige la normativa sobre la tinta y los datos en el huevo",
+      "level": 2,
+      "paragraphs": [
+        "En la Unión Europea y en la mayoría de normativas agroalimentarias, cualquier tinta que toque la cáscara del huevo debe estar certificada para contacto alimentario directo (como Noris 117), ya que la cáscara es porosa y permite la migración hacia el interior.",
+        "En cuanto al marcado comercial, el código estándar identifica la forma de cría (0 ecológico, 1 campero, 2 suelo, 3 jaula), el código del país (ES) y el código de provincia, municipio y explotación ganadera. Muchos productores añaden también la fecha de puesta o consumo preferente si el tamaño del sello lo permite."
+      ],
+      "table": {
+        "caption": "Requisitos clave para un marcado seguro y legible en granja",
+        "headers": [
+          "Elemento",
+          "Requisito técnico",
+          "Error a evitar"
+        ],
+        "rows": [
+          [
+            "Tinta",
+            "Certificada alimentaria (ej. Noris 117)",
+            "Usar tinta de oficina o permanente industrial"
+          ],
+          [
+            "Goma y espuma",
+            "Caucho extra blando + espuma ≥4 mm",
+            "Sello automático rígido o madera sin espuma"
+          ],
+          [
+            "Estado del huevo",
+            "Cáscara seca y a temperatura ambiente",
+            "Sellar huevos recién sacados de cámara fría (condensan agua)"
+          ],
+          [
+            "Almacenamiento",
+            "Tampón cerrado en lugar fresco e higiénico",
+            "Dejar el tampón abierto acumulando polvo o humedad"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tecnica-rodante-para-no-romper-cascaras",
+      "heading": "Técnica correcta para sellar sin grietas ni manchas",
+      "level": 2,
+      "paragraphs": [
+        "Coloca los huevos en su cartón de alvéolos para que no rueden. Entinta el sello blando con un toque ligero sobre el tampón (sin presionar hasta el fondo) y apoya primero un borde del sello sobre la parte lateral o superior del huevo, haciendo un suave movimiento de balanceo o rodadura de lado a lado.",
+        "No intentes sellar huevos húmedos o con condensación fría porque la tinta alimentaria se correrá formando un borrón. Deja que se atemperen y sequen antes de marcar."
+      ],
+      "callout": {
+        "label": "Higiene del sello alimentario",
+        "text": "Limpia la goma del sello semanalmente con agua templada apta para consumo y sécala al aire sin usar productos químicos ni lejías agresivas que puedan degradar la goma o dejar residuos tóxicos."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La tinta Noris 117 se ve bien sobre huevos morenos?",
+      "answer": "Sí, tanto el color rojo como el negro o el azul de Noris 117 ofrecen un contraste muy legible sobre cáscaras morenas estándar."
+    },
+    {
+      "question": "¿Cuántos huevos puedo sellar con un bote de 25 ml de Noris 117?",
+      "answer": "Calculando un código pequeño de 20 × 10 mm, un bote de 25 ml rinde aproximadamente entre 4.000 y 6.000 estampaciones si mantienes el tampón bien cerrado entre tandas."
+    },
+    {
+      "question": "¿Puedo usar un sello de caucho normal si lo presiono muy despacio?",
+      "answer": "En huevos muy curvos un sello plano de caucho duro solo imprimirá las letras centrales y dejará los extremos del código ilegibles. La espuma amortiguadora gruesa es imprescindible para copiar la curva sin apretar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tintas-indelebles-y-secado-rapido-sellos",
+    "tsukineko-stazon-tinta-solvente-analisis",
+    "mejores-tampones-almohadillas-sobremesa-sellos",
+    "trodat-7011-tinta-oficina-analisis"
+  ]
+}

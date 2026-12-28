@@ -1,0 +1,182 @@
+{
+  "id": 136,
+  "slug": "como-foliar-libros-contables-facturas-expedientes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fechadores-y-numeradores",
+  "title": "Cómo Foliar Expedientes, Contratos y Libros Contables Correctamente",
+  "metaDescription": "Reglas prácticas de foliado consecutivo (posición en esquina superior derecha, numeración ascendente, repetición en originales y copias).",
+  "primaryKeyword": "como foliar documentos y expedientes",
+  "secondaryKeywords": [
+    "foliado expedientes normativa",
+    "numerar facturas rapido",
+    "uso foliador archivo"
+  ],
+  "searchIntentSummary": "Guía profesional sobre foliación administrativa y legal.",
+  "amazonBrandsModels": [
+    "Reiner B6K",
+    "KW-Trio 20600"
+  ],
+  "stampSpecBadge": {
+    "category": "Organización y Foliado Administrativo",
+    "impressionSize": "Dígitos de 4,5 a 5,5 mm (6 a 8 ruedas)",
+    "replacementPad": "Almohadilla específica Reiner o KW-Trio con tinta oleosa de numeración",
+    "idealSurface": "Papel de 70–90 g/m², expedientes judiciales, facturas y libros contables",
+    "keyAlert": "Usa siempre tinta de numeración base aceite en foliadores metálicos; la tinta base agua oxida los engranajes internos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "5 min de lectura",
+  "wordCount": 996,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para foliar expedientes, facturas o libros contables correctamente, numera cada hoja útil en orden ascendente (1, 2, 3...) colocando el sello siempre en la esquina superior derecha del anverso, a unos 15 mm de los bordes para evitar que la perforadora o encuadernación tapen la cifra. Con un foliador metálico automático configurado en salto 1x (o 2x para original y copia), sellas cientos de hojas sin errores de salto.",
+  "products": [
+    {
+      "name": "Reiner B6K Numerador Automático Metálico (6 dígitos)",
+      "badge": "Precisión alemana",
+      "bestFor": "Notarías, gestorías, archivos judiciales y contabilidad de alto volumen",
+      "category": "Foliador automático profesional",
+      "impressionSize": "6 dígitos de 4,5 mm o 5,5 mm de altura",
+      "inkOrMaterial": "Chasis de acero niquelado con ruedas metálicas de alta duración",
+      "priceRange": "48 € – 68 €",
+      "keySpecs": [
+        "Repeticiones programables: 0 (fijo), 1x (consecutivo), 2x, 3x, 4x, 6x y 12x",
+        "Ceros iniciales escamoteables para imprimir '15' en vez de '000015'",
+        "Almohadilla Colorbox recargable con tinta oleosa específica para metal"
+      ],
+      "pros": [
+        "Mecanismo mecánico ultra suave que no atasca las ruedas tras miles de golpes",
+        "Dura décadas incluso con uso diario intensivo en archivo"
+      ],
+      "cons": [
+        "Inversión inicial superior a los foliadores económicos de escritorio",
+        "Requiere tinta específica para numeradores metálicos (no vale tinta 7011)"
+      ],
+      "analysis": "El Reiner B6K es el estándar de referencia cuando el foliado forma parte del trabajo diario en un despacho o departamento de administración. Su selector lateral permite pasar en dos segundos de numeración consecutiva (1x) a duplicado (2x) para foliar simultáneamente una factura original y su copia de archivo. Al poder ocultar los ceros a la izquierda, las hojas quedan numeradas de forma limpia y profesional.",
+      "queryES": "Reiner B6K numerador automatico metalico",
+      "queryUS": "Reiner B6K automatic numbering machine"
+    },
+    {
+      "name": "KW-Trio 20600 Numerador Automático 6 Dígitos",
+      "badge": "Opción económica funcional",
+      "bestFor": "Oficinas pequeñas y archivo periódico de facturas o albaranes",
+      "category": "Foliador metálico económico",
+      "impressionSize": "6 dígitos de 4,5 mm",
+      "inkOrMaterial": "Estructura metálica con mango plástico ergonómico",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "Modos de repetición 0, 1, 2, 3, 4, 6 y 12 pulsaciones",
+        "Incluye punzón plástico para ajustar las ruedas sin mancharse",
+        "Incluye botellita de tinta de numeración y almohadilla de repuesto"
+      ],
+      "pros": [
+        "Relación calidad-precio excelente para folios mensuales o trimestrales",
+        "Viene listo para usar nada más sacarlo de la caja"
+      ],
+      "cons": [
+        "Tacto de retorno más ruidoso y menos preciso que un Reiner alemán"
+      ],
+      "analysis": "Si necesitas foliar dos o tres archivadores al mes sin gastar lo que cuesta un equipo alemán de gama alta, el KW-Trio 20600 resuelve el trabajo con solvencia. Incluye el punzón de plástico indispensable para mover los dígitos iniciales y su selector de repeticiones cubre tanto el foliado simple como el de documentos duplicados.",
+      "queryES": "KW-Trio 20600 numerador automatico 6 digitos",
+      "queryUS": "KW-Trio 20600 6 digit numbering machine"
+    }
+  ],
+  "sections": [
+    {
+      "id": "reglas-basicas-foliado-documentos",
+      "heading": "Reglas prácticas para foliar expedientes y libros sin errores",
+      "level": 2,
+      "paragraphs": [
+        "Foliar no consiste simplemente en poner números correlativos al azar: un expediente mal foliado puede invalidar un archivo administrativo o obligar a renumerar cientos de páginas antes de una auditoría o entrega judicial. La regla universal establece que la numeración debe ser estrictamente continua, ascendente y sin tachaduras ni enmiendas con corrector líquido.",
+        "Coloca siempre el sello en la esquina superior derecha de la cara útil (anverso) de cada documento, dejando un margen mínimo de 15 mm respecto al borde superior y lateral. Así evitas que las anillas, el lomo del archivador o un recorte accidental oculten el número de folio."
+      ],
+      "bullets": [
+        "No folies las hojas totalmente en blanco (salvo que formen parte inseparable de un libro encuadernado prenumerado).",
+        "Si un documento está impreso a doble cara, se asigna un único número de folio en el anverso (la hoja física equivale a 1 folio; si se numeran ambas caras por separado se denomina 'paginar', no foliar).",
+        "Si descubres una hoja sin foliar entre el 44 y el 45 después de haber terminado un tomo de 300 páginas, no renumeres todo: añade la letra 'bis' a mano junto al número anterior (ej. 44-bis) o consulta el protocolo de tu organismo."
+      ]
+    },
+    {
+      "id": "configuracion-saltos-original-copia",
+      "heading": "Cómo usar las repeticiones del numerador según el tipo de archivo",
+      "level": 2,
+      "paragraphs": [
+        "Los foliadores automáticos disponen de un selector de saltos que evita llevar la cuenta mentalmente cuando trabajas con juegos de documentos."
+      ],
+      "table": {
+        "caption": "Configuración recomendada del selector de repeticiones en foliado",
+        "headers": [
+          "Tipo de tarea",
+          "Posición del selector",
+          "Resultado en cada golpe",
+          "Ejemplo práctico"
+        ],
+        "rows": [
+          [
+            "Expediente único o libro de actas",
+            "1x (Consecutivo)",
+            "Avanza +1 en cada pulsación",
+            "001, 002, 003, 004..."
+          ],
+          [
+            "Facturas o albaranes con copia",
+            "2x (Duplicado)",
+            "Repite dos veces antes de subir",
+            "001, 001, 002, 002..."
+          ],
+          [
+            "Juego administrativo triplicado",
+            "3x (Triplicado)",
+            "Repite tres veces antes de subir",
+            "001, 001, 001, 002..."
+          ],
+          [
+            "Código fijo de lote o serie",
+            "0 (Bloqueado)",
+            "No avanza nunca",
+            "105, 105, 105..."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuidados-del-foliador-tinta-correcta",
+      "heading": "Por qué nunca debes usar tinta normal de oficina en un foliador metálico",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los fallos más caros en administración es reentintar un Reiner o KW-Trio con tinta estándar para sellos de goma (como Trodat 7011). La tinta de oficina contiene base acuosa y glicerina; al entrar en contacto con los engranajes y ruedas de acero o aleación metálica, genera corrosión interna y forma una pasta pegajosa que traba el mecanismo de salto automático.",
+        "Utiliza exclusivamente tinta especial para numeradores metálicos (base aceite/oleosa). Además de lubricar los ejes de las ruedas mientras imprime, garantiza un secado limpio sobre papel fino de factura sin corroer el metal."
+      ],
+      "callout": {
+        "label": "Truco antes de foliar un libro oficial",
+        "text": "Antes de estampar sobre el libro oficial o el contrato definitivo, haz siempre 2 o 3 golpes de prueba en un papel sucio para comprobar que el selector está en la posición correcta (1x o 2x) y que la cifra inicial coincide con el número esperado."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué diferencia hay entre foliar y paginar un expediente?",
+      "answer": "Foliar significa numerar cada hoja física (folio) una sola vez en su cara principal (anverso), aunque tenga texto por detrás. Paginar significa numerar cada cara escrita (anverso y reverso llevarían números distintos)."
+    },
+    {
+      "question": "¿Cómo se ocultan los ceros a la izquierda en un numerador automático?",
+      "answer": "En modelos como el Reiner B6K basta con empujar ligeramente hacia abajo la rueda de los ceros no deseados con el punzón plástico hasta que quede en posición oculta (retraída), de modo que no toque la almohadilla ni el papel."
+    },
+    {
+      "question": "¿Se puede foliar con un sello fechador o un sello de goma manual?",
+      "answer": "Para pocos folios puedes usar un sello manual de bandas giratorias, pero tendrás que girar el número a mano en cada hoja. A partir de 30–40 hojas seguidas, un numerador automático ahorra muchísimo tiempo y evita errores humanos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-fechadores-automaticos",
+    "mejores-numeradores-automaticos-metalicos",
+    "reiner-b6k-numerador-analisis",
+    "trodat-printy-4810-analisis"
+  ]
+}

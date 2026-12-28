@@ -1,0 +1,214 @@
+{
+  "id": 141,
+  "slug": "colop-printer-20-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "sellos-automaticos-oficina",
+  "title": "Colop Printer 20: Análisis, Medidas 38x14 mm y Ventana XXL",
+  "metaDescription": "Evaluamos el Colop Printer 20 (38x14 mm): suavidad de prensado, personalización de tarjeta de índice, recambio E/20 y comparación con Trodat 4911.",
+  "primaryKeyword": "colop printer 20",
+  "secondaryKeywords": [
+    "colop printer 20 medidas",
+    "almohadilla colop e/20",
+    "sello colop 38x14"
+  ],
+  "searchIntentSummary": "Reseña comercial del modelo Colop Printer 20.",
+  "amazonBrandsModels": [
+    "Colop Printer 20",
+    "Trodat Printy 4911",
+    "Shiny S-842"
+  ],
+  "stampSpecBadge": {
+    "category": "Sello Automático de Oficina",
+    "impressionSize": "38 × 14 mm (hasta 3–4 líneas de texto)",
+    "replacementPad": "Colop E/20 (negro, azul, rojo, verde, violeta y virgen)",
+    "idealSurface": "Papel estándar, recibos, recetas médicas, sobres y albaranes",
+    "keyAlert": "La medida 38 × 14 mm es justa para 3–4 líneas de datos; si necesitas incluir NIF, dirección completa y teléfono, sube al Colop Printer 30 (47 × 18 mm)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1306,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Colop Printer 20 (38 × 14 mm) es uno de los sellos automáticos compactos más cómodos del mercado gracias a su ventana panorámica XXL de 360° y a un prensado mecánico notablemente suave. Compite directamente con el Trodat Printy 4911 y destaca por su estabilidad sobre la mesa, la facilidad para cambiar la tarjeta de índice superior y la disponibilidad universal de su recambio E/20.",
+  "comparisonTable": {
+    "caption": "Comparativa de sellos automáticos 38 × 14 mm: Colop Printer 20 vs. Trodat Printy 4911 vs. Shiny S-842",
+    "headers": [
+      "Modelo",
+      "Área de impresión",
+      "Recambio de tinta",
+      "Líneas recomendadas",
+      "Punto fuerte principal"
+    ],
+    "rows": [
+      [
+        "Colop Printer 20",
+        "38 × 14 mm",
+        "Colop E/20",
+        "3 a 4 líneas",
+        "Ventana XXL personalizable y tacto muy suave"
+      ],
+      [
+        "Trodat Printy 4911",
+        "38 × 14 mm",
+        "Trodat 6/4911",
+        "3 a 4 líneas",
+        "Carcasa climáticamente neutra y diseño muy compacto"
+      ],
+      [
+        "Shiny S-842",
+        "38 × 14 mm",
+        "Shiny S-842-7",
+        "3 a 4 líneas",
+        "Precio económico para equipar múltiples puestos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Colop Printer 20 Personalizado (38 × 14 mm)",
+      "badge": "Tacto suave y ventana XXL",
+      "bestFor": "Sellos de médico/enfermero, datos básicos de autónomo, 'PAGADO' o 'RECIBIDO'",
+      "category": "Sello automático de texto compacto",
+      "impressionSize": "38 × 14 mm (1–4 líneas de texto)",
+      "inkOrMaterial": "Carcasa ABS con ventana transparente superior 360° y goma grabada láser",
+      "priceRange": "13 € – 21 €",
+      "keySpecs": [
+        "Área útil de 38 × 14 mm: tamaño estándar para firmas administrativas y recetas",
+        "Ventana superior XXL que permite insertar una tarjeta con logo o foto",
+        "Almohadilla Colop E/20 de fácil extracción lateral sin mancharse",
+        "Base inferior con guías de centrado transparentes"
+      ],
+      "pros": [
+        "Mecanismo de retorno muy fluido y silencioso sin vibraciones",
+        "Base ancha y estable que no se ladea al presionar rápido",
+        "Tapa protectora inferior incluida en muchos packs para transportarlo en bolso"
+      ],
+      "cons": [
+        "Solo caben 3–4 líneas; si metes 5 líneas la letra queda por debajo de 6 pt",
+        "Ligeramente más ancho en la base superior que el Trodat 4911"
+      ],
+      "analysis": "El Colop Printer 20 brilla en dos aspectos muy concretos cuando lo usas a diario en oficina o consulta: la suavidad de su recorrido y la estabilidad de su base. Al bajar el cabezal, el muelle ofrece una resistencia progresiva muy agradable que evita golpes secos y ruidos metálicos. Su ventana transparente XXL superior resulta muy práctica en recepciones donde hay tres o cuatro sellos distintos sobre la mesa, porque ves el texto o el color de un vistazo sin tener que girarlos. Con el cartucho E/20 consigues miles de impresiones limpias y nítidas.",
+      "queryES": "Colop Printer 20 sello personalizado 38x14",
+      "queryUS": "Colop Printer 20 self inking stamp 38x14"
+    },
+    {
+      "name": "Trodat Printy 4911 (38 × 14 mm)",
+      "badge": "Rival directo más ligero",
+      "bestFor": "Quienes priorizan el menor volumen posible en el bolsillo o estuche",
+      "category": "Sello automático compacto",
+      "impressionSize": "38 × 14 mm",
+      "inkOrMaterial": "Plástico reciclado neutro en carbono con almohadilla 6/4911",
+      "priceRange": "14 € – 22 €",
+      "keySpecs": [
+        "Mismas medidas exactas de placa (38 × 14 mm) que el Colop Printer 20",
+        "Carcasa ligeramente más estrecha para llevar en bata o maletín",
+        "Base transparente 360° para cuadrar sobre casillas pequeñas"
+      ],
+      "pros": [
+        "Excelente disponibilidad de recambios 6/4911 en cualquier ciudad",
+        "Cierre de bloqueo muy cómodo para guardar"
+      ],
+      "cons": [
+        "Ventana superior de etiqueta más pequeña que la del Colop Printer 20"
+      ],
+      "analysis": "El Trodat Printy 4911 es el equivalente exacto en tamaño al Colop Printer 20. La elección entre ambos suele reducirse a preferencia de tacto y ergonomía: el Trodat se siente un poco más compacto en la mano y apuesta por plástico reciclado, mientras que el Colop ofrece una pulsación algo más amortiguada y una ventana superior de identificación mucho más visible.",
+      "queryES": "Trodat Printy 4911 sello personalizado",
+      "queryUS": "Trodat Printy 4911 custom stamp"
+    },
+    {
+      "name": "Shiny S-842 Sello Automático (38 × 14 mm)",
+      "badge": "Alternativa económica",
+      "bestFor": "Presupuestos ajustados o sellos secundarios de archivo interno",
+      "category": "Sello automático estándar",
+      "impressionSize": "38 × 14 mm",
+      "inkOrMaterial": "Carcasa ABS con almohadilla Shiny S-842-7",
+      "priceRange": "10 € – 15 €",
+      "keySpecs": [
+        "Formato estándar 38 × 14 mm para 3–4 líneas",
+        "Sistema clásico de giro automático con bloqueo lateral",
+        "Almohadilla S-842-7 económica y fácil de reentintar"
+      ],
+      "pros": [
+        "Ahorro de entre un 20 % y 30 % frente a las marcas austriacas",
+        "Buena nitidez si se monta con caucho grabado por láser de 2,3 mm"
+      ],
+      "cons": [
+        "Mecanismo algo más ruidoso y plástico menos refinado al tacto"
+      ],
+      "analysis": "Si necesitas cinco sellos de texto corto ('CONTABILIZADO', 'URGENTE', 'PAGADO', etc.) para un departamento de administración, el Shiny S-842 cumple perfectamente la función ahorrando presupuesto, aunque para tu sello principal de firma diaria el Colop Printer 20 ofrece mejor ergonomía.",
+      "queryES": "Shiny S-842 sello automatico 38x14",
+      "queryUS": "Shiny S-842 self inking stamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-cabe-en-38x14-mm",
+      "heading": "Qué texto cabe realmente en 38 × 14 mm sin que quede ilegible",
+      "level": 2,
+      "paragraphs": [
+        "La medida 38 × 14 mm es el estándar universal para sellos personales y médicos, pero es fácil cometer el error de querer meter demasiada información. Para que las letras conserven al menos 7 u 8 puntos de altura y no se empasten al imprimir sobre papel normal, respeta el límite de 3 líneas ideales (o 4 líneas muy concisas sin iconos).",
+        "Un reparto equilibrado para autónomos o sanitarios sería: Línea 1 con Nombre y Apellidos en negrita; Línea 2 con Profesión, Especialidad o Razón Social; Línea 3 con Número de Colegiado o NIF/CIF; y Línea 4 opcional con teléfono o correo corto. Si necesitas añadir dirección postal completa, código postal, web y logotipo, pasa directamente al Colop Printer 30 (47 × 18 mm) o Printer 40 (59 × 23 mm)."
+      ]
+    },
+    {
+      "id": "ventana-xxl-y-personalizacion-carcasa",
+      "heading": "La ventaja práctica de la ventana XXL en escritorios con varios sellos",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los rasgos distintivos de la serie Colop Printer actual es su ventana panorámica superior de gran tamaño. Además de proteger la tarjeta de muestra para que no se manche de polvo o café, permite imprimir diseños personalizados a todo color (desde el logo de tu empresa hasta códigos de color por departamento).",
+        "Si en una gestoría tenéis cuatro sellos idénticos sobre la mesa (uno por socio o uno por estado de factura), cambiar el fondo de la tarjeta de índice de la ventana XXL evita coger el sello equivocado cada vez que vas a firmar."
+      ],
+      "callout": {
+        "label": "Cómo sacar la tarjeta de la ventana",
+        "text": "No intentes hacer palanca con unas tijeras por delante de la ventana o rayarás el metacrilato. Desliza suavemente la cubierta transparente hacia arriba o presiona las muescas laterales inferiores para retirar la tarjeta limpia."
+      }
+    },
+    {
+      "id": "cambio-almohadilla-colop-e20",
+      "heading": "Cómo cambiar la almohadilla Colop E/20 en 5 segundos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando la impresión pierda intensidad tras unos 4.000 sellados, no tires el aparato. Presiona ligeramente la parte superior del Colop Printer 20 unos 4 mm hacia abajo para despegar la placa de goma del cartucho, empuja la almohadilla E/20 gastada desde el lateral e introduce la nueva hasta notar el encaje.",
+        "El cartucho Colop E/20 se vende en negro, azul, rojo, verde, violeta y en versión seca sin tinta (E/20 Dry) por si necesitas cargar tinta especial."
+      ],
+      "bullets": [
+        "No intentes usar almohadillas Trodat 6/4911 dentro de un Colop Printer 20: aunque la placa de goma mide lo mismo (38 × 14 mm), las pestañas del cartucho son distintas y no encajan.",
+        "Si quieres cambiar de color (por ejemplo de negro a azul), limpia primero la goma de texto con una toallita húmeda antes de meter el cartucho azul nuevo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: ¿cuándo elegir el Colop Printer 20?",
+    "paragraphs": [
+      "El Colop Printer 20 es una apuesta segura si necesitas un sello automático compacto de 38 × 14 mm para 3 o 4 líneas de texto claro. Su suavidad mecánica, su estabilidad y su enorme ventana de identificación lo sitúan un paso por delante en comodidad frente a opciones económicas.",
+      "Solo recuerda medir antes tu texto: si tienes más de 4 líneas o un logotipo detallado con dirección completa, elige su hermano mayor, el Colop Printer 30 (47 × 18 mm)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué recambio de tinta usa el Colop Printer 20?",
+      "answer": "Utiliza exclusivamente la almohadilla Colop E/20 (también compatible con el antiguo Printer C20)."
+    },
+    {
+      "question": "¿Sirve el Colop Printer 20 para marcar bolsas de papel kraft o cartón?",
+      "answer": "Sobre papel kraft sin plastificar sí funciona bien con la tinta estándar E/20. Si la bolsa está laminada o plastificada, necesitarás una almohadilla E/20 virgen con tinta solvente o un sello de madera."
+    },
+    {
+      "question": "¿Cuál es mejor, el Colop Printer 20 o el Trodat Printy 4911?",
+      "answer": "Ambos tienen la misma calidad profesional y exactamente el mismo tamaño de impresión (38 × 14 mm). El Colop Printer 20 tiene un prensado ligeramente más suave y mejor ventana superior; el Trodat 4911 es algo más estrecho para llevar en el bolsillo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-automaticos-personalizados",
+    "trodat-printy-4912-analisis",
+    "trodat-professional-5204-analisis",
+    "que-datos-debe-llevar-sello-empresa-autonomo"
+  ]
+}

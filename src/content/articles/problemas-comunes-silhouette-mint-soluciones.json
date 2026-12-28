@@ -1,0 +1,183 @@
+{
+  "id": 212,
+  "slug": "problemas-comunes-silhouette-mint-soluciones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maquinas-y-fabricacion-de-sellos",
+  "title": "Problemas Comunes en Silhouette Mint: Líneas Blancas, Tinta y Soluciones",
+  "metaDescription": "Cómo limpiar el cabezal térmico, dosificar la tinta sin inundar los microporos y cuánto esperar antes de hacer las primeras pruebas de descarga.",
+  "primaryKeyword": "silhouette mint no imprime bien soluciones",
+  "secondaryKeywords": [
+    "fallos silhouette mint",
+    "entintar sello mint perfecto",
+    "mantenimiento silhouette mint"
+  ],
+  "searchIntentSummary": "Guía de resolución de fallos para dueños de Silhouette Mint.",
+  "amazonBrandsModels": [
+    "Silhouette Mint",
+    "Silhouette Mint Tintas Pack"
+  ],
+  "stampSpecBadge": {
+    "category": "Mantenimiento Silhouette Mint",
+    "impressionSize": "Láminas térmicas de 15×15 mm hasta 45×90 mm",
+    "replacementPad": "Tintas oficiales Silhouette Mint (base aceite pigmentada)",
+    "idealSurface": "Papel mate, cartulina porosa y etiquetas sin recubrimiento plástico",
+    "keyAlert": "Espera siempre 10 minutos tras aplicar la tinta antes de hacer las pruebas de descarga en papel"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1104,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mayoría de fallos en Silhouette Mint (líneas blancas en el dibujo, manchas borrosas o tinta que no traspasa) se resuelven limpiando suavemente el cabezal térmico con un bastoncillo y alcohol isopropílico, aplicando poca tinta directamente sobre las zonas grabadas, esperando 10 minutos completos a que penetre en los microporos y realizando 5 a 10 estampaciones de descarga en papel borrador antes de pasar al proyecto final.",
+  "products": [
+    {
+      "name": "Silhouette Mint (Máquina Térmica de Sellos Personalizados)",
+      "badge": "Fabricación térmica rápida",
+      "bestFor": "Crear sellos fotográficos, textos y diseños multicolor en 2 minutos",
+      "category": "Máquina térmica de sellos",
+      "impressionSize": "Hasta 45 × 90 mm según kit de lámina",
+      "inkOrMaterial": "Impresión térmica por microporos + tintas Mint base aceite",
+      "priceRange": "95 € – 130 €",
+      "keySpecs": [
+        "Sistema flash térmico sin láser ni químicos ni carvado manual",
+        "Permite entintar varias zonas de un mismo sello con colores diferentes",
+        "Hasta ~50 estampaciones por cada carga de tinta antes de reentintar",
+        "Software Mint Studio incluido para convertir fotos y tipografías"
+      ],
+      "pros": [
+        "Limpia, silenciosa y apta para cualquier escritorio doméstico",
+        "Capaz de reproducir degradados y retratos con gran detalle"
+      ],
+      "cons": [
+        "Dependiente de láminas y tintas específicas Silhouette Mint",
+        "Sensible a pelusas en el cabezal térmico y al exceso de tinta"
+      ],
+      "analysis": "La Silhouette Mint funciona perforando microporos microscópicos mediante calor en una lámina especial: las zonas negras de tu diseño quedan abiertas para dejar pasar la tinta y las zonas blancas permanecen selladas. Entender ese principio térmico explica por qué la limpieza del cabezal y el tiempo de absorción de la tinta son críticos para obtener bordes nítidos.",
+      "queryES": "Silhouette Mint maquina sellos",
+      "queryUS": "Silhouette Mint custom stamp maker"
+    },
+    {
+      "name": "Pack de Tintas Oficiales Silhouette Mint (Colores Surtidos)",
+      "badge": "Viscosidad calibrada",
+      "bestFor": "Evitar obstrucciones en los microporos de las láminas Mint",
+      "category": "Tinta específica microporosa",
+      "impressionSize": "Frascos de 5 ml con boquilla de precisión",
+      "inkOrMaterial": "Tinta pigmentada densa formulada para espuma flash",
+      "priceRange": "14 € – 22 € (pack 4 colores)",
+      "keySpecs": [
+        "Viscosidad exacta para no inundar ni secar los microporos térmicos",
+        "Boquilla fina para dibujar zonas de distintos colores en un mismo sello",
+        "Colores muy cubrientes (negro, azul, rojo, verde, amarillo, etc.)"
+      ],
+      "pros": [
+        "No estropea las láminas ni requiere almohadilla externa",
+        "Permite sellos multicolor imposibles en un sello automático normal"
+      ],
+      "cons": [
+        "Botes pequeños de 5 ml; conviene tener negro de reserva si sellas mucho"
+      ],
+      "analysis": "Usar tintas escolares o tintas líquidas Trodat 7011 en una lámina Mint es la causa número uno de manchas imposibles de corregir. Las tintas oficiales Silhouette Mint tienen una densidad aceitosa estudiada para avanzar despacio por los microcanales de la lámina.",
+      "queryES": "Silhouette Mint tintas recambio",
+      "queryUS": "Silhouette Mint ink bottles"
+    }
+  ],
+  "sections": [
+    {
+      "id": "lineas-blancas-o-bandas-sin-tinta",
+      "heading": "Problema 1: Aparecen líneas blancas rectas atravesando el sello",
+      "level": 2,
+      "paragraphs": [
+        "Si al estampar notas una o varias rayas blancas perfectamente rectas que cortan el dibujo o las letras, el fallo ocurrió durante la grabación térmica, no al entintar. Significa que una mota de polvo, pelusa o resto de pegamento se interpuso sobre la resistencia del cabezal térmico impidiendo que perforara esa línea de microporos.",
+        "Lamentablemente, esa lámina concreta ya no se puede regrabar porque los poros no abiertos quedan sellados. Antes de grabar la siguiente lámina, abre la tapa superior de la Silhouette Mint, localiza la barra térmica interior y límpiala suavemente de lado a lado con un bastoncillo ligeramente humedecido en alcohol isopropílico. Espera 2 minutos a que seque por completo antes de insertar un nuevo cartucho."
+      ],
+      "table": {
+        "caption": "Guía rápida de diagnóstico y solución en Silhouette Mint",
+        "headers": [
+          "Síntoma en el sello",
+          "Causa más probable",
+          "Solución paso a paso"
+        ],
+        "rows": [
+          [
+            "Líneas blancas rectas",
+            "Suciedad en el cabezal térmico al grabar",
+            "Limpiar cabezal con alcohol isopropílico y grabar lámina nueva"
+          ],
+          [
+            "Dibujo emborronado y charcos",
+            "Exceso de tinta o tinta incorrecta (base agua)",
+            "Descargar 15 veces en papel absorbente y usar solo tinta Mint"
+          ],
+          [
+            "Partes del diseño no salen",
+            "Falta de tinta o poco tiempo de espera",
+            "Añadir 2 gotas en la zona y esperar 10–15 minutos antes de sellar"
+          ],
+          [
+            "La máquina no traga la lámina",
+            "Lámina mal alineada o rodillo sucio",
+            "Insertar recta hasta el tope sin forzar y limpiar rodillo de goma"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tinta-emborronada-y-exceso-de-carga",
+      "heading": "Problema 2: El sello mancha o sale borroso (inundación de microporos)",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al estrenar la máquina es aplicar un chorro generoso de tinta y empezar a estampar a los 30 segundos. Como la tinta aún no ha bajado al depósito interno de la lámina, se queda encharcada en la superficie y al presionar sobre el papel se aplasta hacia los lados borrando los detalles.",
+        "La regla técnica es aplicar únicamente una línea fina de tinta siguiendo las zonas oscuras del diseño (sin cubrir las zonas blancas selladas), dejar el sello boca arriba reposando entre 10 y 15 minutos hasta que la superficie absorba el brillo húmedo, y luego estampar de 5 a 10 veces seguidas en un papel borrador hasta que el contorno salga nítido."
+      ],
+      "callout": {
+        "label": "No uses tintas de oficina ni de scrapbooking",
+        "text": "Nunca apliques tinta Trodat 7011, Versafine o Distress sobre una lámina Silhouette Mint. Al ser demasiado fluidas o tener otra base química, atraviesan el borde sellado o taponan los poros de forma irreversible."
+      }
+    },
+    {
+      "id": "sello-imprime-flojo-o-con-calvas",
+      "heading": "Problema 3: Zonas pálidas o letras incompletas en el primer uso",
+      "level": 2,
+      "paragraphs": [
+        "Si tras esperar 10 minutos y hacer las descargas ves una esquina clara mientras el centro sale perfecto, no presiones más fuerte contra la mesa: simplemente faltó tinta en esa zona concreta de la lámina.",
+        "Aplica una o dos gotas pequeñas justo sobre el área pálida, espera otros 5 minutos y vuelve a descargar dos veces en papel sucio. Asimismo, asegúrate de que la lámina esté pegada completamente plana sobre la base negra de montaje; una esquina mal pegada o una burbuja de aire debajo impide el contacto uniforme con el papel."
+      ]
+    },
+    {
+      "id": "mantenimiento-rodillos-y-conservacion",
+      "heading": "Mantenimiento de rodillos y conservación de sellos ya grabados",
+      "level": 2,
+      "paragraphs": [
+        "Si la máquina patina o arruga el cartucho al imprimir, limpia los rodillos de goma internos con un paño sin pelusa apenas humedecido en agua o alcohol suave mientras giras manualmente o envías una hoja limpia de limpieza.",
+        "Por último, guarda siempre tus sellos Mint con su tapa plástica puesta en horizontal. A diferencia de las tintas base agua, la tinta Mint base aceite tarda meses en secarse dentro de la lámina, por lo que un sello guardado correctamente volverá a estampar al instante meses después."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede lavar un sello de Silhouette Mint bajo el grifo para cambiar de color?",
+      "answer": "No. Los microporos absorben la tinta en profundidad y no se pueden lavar con agua. Si quieres otro color de tinta, lo correcto es grabar una lámina nueva."
+    },
+    {
+      "question": "¿Por qué la tinta tarda tanto en secar sobre papel satinado o fotos?",
+      "answer": "La tinta Silhouette Mint es base aceite y seca por absorción en el papel. Funciona genial en cartulina mate, papel kraft y papel de oficina, pero en papel couché brillante o plástico tardará minutos en secar y puede correrse."
+    },
+    {
+      "question": "¿Cuánto dura una carga de tinta en un sello Mint antes de reentintar?",
+      "answer": "Normalmente rinde entre 40 y 60 impresiones nítidas según lo relleno que sea el diseño, y cada lámina admite numerosas recargas a lo largo de su vida útil."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-carvado-sellos-gubias-goma",
+    "silhouette-mint-maquina-sellos-analisis",
+    "mejores-maquinas-hacer-sellos-caucho-negocio",
+    "omtech-k40-plus-laser-co2-sellos-analisis"
+  ]
+}

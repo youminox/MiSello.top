@@ -1,0 +1,254 @@
+{
+  "id": 183,
+  "slug": "trodat-ideal-gama-sellos-seco-guia",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "relieve-seco-y-ex-libris",
+  "title": "Gama Trodat Ideal en Amazon: Pocket, Desk, Long Reach e Insertos",
+  "metaDescription": "Guía completa de la familia Trodat Ideal: diferencias entre tenaza de bolsillo, prensa de sobremesa, alcance largo (Long Reach) y pinzas extra.",
+  "primaryKeyword": "trodat ideal sellos en seco",
+  "secondaryKeywords": [
+    "trodat ideal desk vs pocket",
+    "repuesto placa trodat ideal",
+    "sello seco largo alcance"
+  ],
+  "searchIntentSummary": "Página comercial de marca para la línea Trodat Ideal.",
+  "amazonBrandsModels": [
+    "Trodat Ideal Seal",
+    "Trodat Ideal Desk",
+    "Trodat Ideal Long Reach",
+    "Inserto Adicional Trodat Ideal"
+  ],
+  "stampSpecBadge": {
+    "category": "Gama Oficial Trodat Ideal (Relieve en Seco)",
+    "impressionSize": "Circular 41 mm / 51 mm | Rectangular 51 × 25 mm",
+    "replacementPad": "Insertos intercambiables Trodat Ideal (sin tinta)",
+    "idealSurface": "Papel de 80 a 160 g/m² (Pocket) y hasta 200 g/m² (Desk/Long Reach)",
+    "keyAlert": "Debes indicar la orientación del troquel (abajo, arriba, izquierda o derecha) antes de fabricar la placa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-28",
+  "publishedAt": "2027-02-28",
+  "updatedAt": "2027-02-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1539,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La gama Trodat Ideal domina los sellos en seco gracias a su sistema de pinzas intercambiables que permite usar varios diseños con una sola estructura metálica. Elige el Trodat Ideal Seal (Pocket) de 41 mm para Ex Libris y sobres de boda ligeros; pasa al Trodat Ideal Desk si sellas decenas de certificados sobre la mesa; y opta por el Long Reach si necesitas llegar a 65 mm desde el borde en diplomas.",
+  "comparisonTable": {
+    "caption": "Comparativa de la familia Trodat Ideal en Amazon",
+    "headers": [
+      "Modelo Trodat",
+      "Formato",
+      "Alcance desde el borde",
+      "Gramaje óptimo",
+      "Uso principal"
+    ],
+    "rows": [
+      [
+        "Trodat Ideal Seal (Pocket)",
+        "Tenaza portátil con funda",
+        "~42 mm",
+        "80 – 160 g/m²",
+        "Ex Libris, sobres C5/C6, papelería personal"
+      ],
+      [
+        "Trodat Ideal Desk",
+        "Prensa de sobremesa con base",
+        "~42 mm",
+        "80 – 200 g/m²",
+        "Notarías, colegios profesionales, certificados en serie"
+      ],
+      [
+        "Trodat Ideal Long Reach",
+        "Prensa de garganta profunda",
+        "~65 – 70 mm",
+        "90 – 200 g/m²",
+        "Diplomas, títulos académicos y hojas A4 interiores"
+      ],
+      [
+        "Inserto Adicional Trodat Ideal",
+        "Pinza porta-troqueles extra",
+        "Según prensa usada",
+        "Según prensa usada",
+        "Alternar entre diseño de boda, empresa y Ex Libris"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Trodat Ideal Seal (Tenaza de Bolsillo 41 mm)",
+      "badge": "El más vendido",
+      "bestFor": "Ex Libris personales, invitaciones de boda y papelería creativa",
+      "category": "Tenaza portátil de relieve en seco",
+      "impressionSize": "Circular 41 mm (también 51 × 25 mm rectangular)",
+      "inkOrMaterial": "Cuerpo de acero inoxidable/negro con troqueles de polímero Delrin",
+      "priceRange": "34 € – 48 €",
+      "keySpecs": [
+        "Sistema mecánico desmultiplicado que reduce la fuerza necesaria al apretar",
+        "Tope de bloqueo trasero para guardarla plana en su estuche rígido",
+        "Admite cambio rápido de inserto en menos de 10 segundos sin herramientas",
+        "Marca de posicionamiento táctil para saber cuándo está bien alineada"
+      ],
+      "pros": [
+        "Ligera y manejable para estampar sosteniendo un libro o un sobre en la mano",
+        "Acabado muy limpio en papeles de 80 a 160 g/m² con mínimo esfuerzo",
+        "Excelente durabilidad mecánica frente a tenazas chinas sin marca"
+      ],
+      "cons": [
+        "En cartulinas gruesas de 250–300 g/m² requiere apretar con ambas manos",
+        "La garganta de ~42 mm no llega al centro de una hoja A4"
+      ],
+      "analysis": "El Trodat Ideal Seal de bolsillo es la puerta de entrada más fiable al mundo del relieve en seco. A diferencia de las pinzas genéricas que crujen o descentran el macho respecto a la hembra, Trodat fabrica el bloque porta-troqueles como una unidad solidaria. Eso garantiza que las dos mitades encajen a la perfección en cada presión, produciendo un relieve definido sin rasgar los bordes en papel de 100 a 160 g/m².",
+      "queryES": "Trodat Ideal Seal sello en seco personalizado",
+      "queryUS": "Trodat Ideal Seal custom embosser"
+    },
+    {
+      "name": "Trodat Ideal Desk (Prensa de Sobremesa)",
+      "badge": "Para uso intensivo",
+      "bestFor": "Despachos, notarías, arquitectos y sellado de lotes grandes de documentos",
+      "category": "Prensa de relieve en seco de escritorio",
+      "impressionSize": "Circular 41 mm / 51 mm o rectangular 51 × 25 mm",
+      "inkOrMaterial": "Base pesada antideslizante de sobremesa con palanca superior",
+      "priceRange": "49 € – 68 €",
+      "keySpecs": [
+        "Base estable con pies de goma para accionar apoyada sobre la mesa con la palma",
+        "Palanca larga que multiplica la fuerza en papeles gruesos de hasta 200 g/m²",
+        "Compatible con los mismos insertos intercambiables que la tenaza Pocket",
+        "Diseño ergonómico que evita fatiga en la muñeca tras 100 estampaciones"
+      ],
+      "pros": [
+        "Permite estampar rápido apoyando el peso de la mano en lugar de hacer pinza con los dedos",
+        "Mucho más estable para alinear márgenes en lotes de diplomas o invitaciones",
+        "Supera sin problemas papeles de algodón densos de 180–200 g/m²"
+      ],
+      "cons": [
+        "Menos cómoda para marcar libros gruesos ya encuadernados",
+        "Ocupa más espacio y pesa más que el modelo portátil"
+      ],
+      "analysis": "Si tienes que validar 150 sobres de boda o certificar decenas de planos y títulos cada semana, la mano acaba doliendo con una tenaza portátil. El Trodat Ideal Desk traslada exactamente el mismo cabezal intercambiable a un chasis fijo de escritorio con base de apoyo. Solo deslizas la esquina del documento en la ranura y presionas la palanca superior hacia abajo con la palma de la mano, logrando un relieve profundo y uniforme en papel grueso.",
+      "queryES": "Trodat Ideal Desk sello seco sobremesa",
+      "queryUS": "Trodat Ideal Desk embosser custom"
+    },
+    {
+      "name": "Trodat Ideal Long Reach (Alcance Largo 65 mm)",
+      "badge": "Para diplomas y folios",
+      "bestFor": "Diplomas académicos, certificados oficiales y marcas interiores en papel A4",
+      "category": "Prensa de relieve de garganta profunda",
+      "impressionSize": "Circular 41 mm / 51 mm",
+      "inkOrMaterial": "Chasis reforzado de cuello largo con palanca de sobremesa",
+      "priceRange": "65 € – 89 €",
+      "keySpecs": [
+        "Profundidad de garganta extendida hasta ~65–70 mm desde el borde del papel",
+        "Permite colocar el sello seco más adentro de la página sin doblar el documento",
+        "Construcción robusta de escritorio para papel grueso de certificados",
+        "Admite placas personalizadas de 41 mm y 51 mm"
+      ],
+      "pros": [
+        "Imprescindible cuando la normativa o el diseño exige sellar lejos del margen",
+        "Evita arrugar los bordes de cartulinas de diploma al introducirlas",
+        "Gran brazo de palanca para marcar papel verjurado de alto gramaje"
+      ],
+      "cons": [
+        "Precio notablemente superior al modelo estándar",
+        "Solo disponible en formato de sobremesa, no es de bolsillo"
+      ],
+      "analysis": "Las prensas estándar chocan contra el borde del papel a los 4 cm, lo que a veces invade el marco impreso de un diploma o queda demasiado pegado a la orilla en un certificado A4. El Trodat Ideal Long Reach amplía esa garganta hasta unos 65–70 mm reales, permitiendo estampar sobre la zona de firmas o el pie central inferior sin doblar la cartulina.",
+      "queryES": "Trodat Ideal Long Reach sello en seco",
+      "queryUS": "Trodat Ideal Long Reach embosser"
+    },
+    {
+      "name": "Inserto Adicional Trodat Ideal (Placa Macho-Hembra Extra)",
+      "badge": "Ahorro inteligente",
+      "bestFor": "Quienes ya tienen una tenaza o prensa Trodat Ideal y necesitan un segundo diseño",
+      "category": "Recambio de placa personalizada",
+      "impressionSize": "41 mm / 51 mm / 51 × 25 mm",
+      "inkOrMaterial": "Pinza porta-troqueles completa con placas grabadas listas para encajar",
+      "priceRange": "20 € – 29 €",
+      "keySpecs": [
+        "Incluye el clip soporte negro completo con los dos troqueles ya alineados de fábrica",
+        "Se instala deslizando en la carcasa Trodat Ideal sin tornillos ni pegamento",
+        "Permite tener un diseño de Ex Libris, otro de empresa y otro navideño en una sola máquina",
+        "Se puede encargar en cualquiera de las 4 orientaciones posibles"
+      ],
+      "pros": [
+        "Ahorras entre un 40 % y un 50 % frente a comprar un segundo sello completo",
+        "Al venir montado en su propio clip, nunca pierdes la alineación entre macho y hembra"
+      ],
+      "cons": [
+        "Verifica antes que tu carcasa actual sea Trodat Ideal (no encaja en Shiny EM/ED)",
+        "Los insertos de 51 mm solo valen para cuerpos preparados para tamaño grande"
+      ],
+      "analysis": "Una de las grandes ventajas de apostar por la arquitectura Trodat Ideal frente a tenazas genéricas selladas es su modularidad. Si ya compraste el cuerpo para tu boda o tu biblioteca, puedes pedir únicamente un Inserto Adicional Trodat Ideal personalizado con otro texto o logotipo. Llega prealineado en su pinza plástica y se intercambia en segundos.",
+      "queryES": "Inserto adicional Trodat Ideal placa repuesto",
+      "queryUS": "Trodat Ideal replacement insert plate"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-elegir-orientacion-troquel",
+      "heading": "Orientación del troquel: el detalle que debes confirmar antes de pedir",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un sello de tinta que puedes girar libremente en la mano, una tenaza de relieve en seco solo entra por un borde del papel. Por eso, al personalizar un Trodat Ideal en Amazon debes elegir la orientación correcta según dónde vayas a estampar:",
+        "Si vas a sellar la solapa superior de un sobre o el pie inferior de una carta, la orientación estándar es «Parte inferior» (Bottom) o «Parte superior» (Top). Si vas a estampar el margen derecho o izquierdo de la guarda de un libro o un folio vertical, asegúrate de pedir la orientación lateral correspondiente para que el texto no quede de lado."
+      ]
+    },
+    {
+      "id": "gramaje-papel-y-etiquetas-doradas",
+      "heading": "Qué gramaje de papel soporta cada modelo y truco para cartulinas gruesas",
+      "level": 2,
+      "paragraphs": [
+        "Los sellos Trodat Ideal están calibrados para ofrecer su máxima definición entre 80 g/m² y 160 g/m². Si intentas usar una tenaza de bolsillo sobre una invitación de boda de 300 g/m² de algodón prensado, la pinza no tendrá recorrido suficiente y apenas marcará un relieve tenue.",
+        "Cuando necesites trabajar con cartulina muy gruesa o sobres oscuros donde el relieve seco apenas se ve, estampa el Trodat Ideal sobre etiquetas adhesivas metalizadas (doradas, plateadas o nacaradas de ~90 g/m²) y pégalas después sobre la invitación."
+      ],
+      "callout": {
+        "label": "Regla para etiquetas adhesivas",
+        "text": "Estampa siempre la etiqueta adhesiva antes de despegarla del papel soporte o justo después de pegarla en el borde del sobre si la cartulina es fina. Si el diseño tiene texto muy pequeño, el dorado mate ofrece más contraste que el dorado espejo."
+      }
+    },
+    {
+      "id": "diferencia-trodat-ideal-vs-shiny",
+      "heading": "Trodat Ideal frente a Shiny Embosser: compatibilidad de repuestos",
+      "level": 2,
+      "paragraphs": [
+        "Aunque externamente las tenazas de Trodat y Shiny parecen similares, sus clips porta-troqueles no son intercambiables entre marcas. La ventaja de Trodat Ideal en España y Latinoamérica es la amplia disponibilidad de vendedores en Amazon que fabrican insertos sueltos compatibles con su sistema de clic.",
+        "Antes de pedir un inserto adicional, comprueba en la carcasa de tu sello actual que pone «Trodat Ideal» y mide si tu boca admite placas de 41 mm o de 51 mm."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen de compra: qué Trodat Ideal elegir",
+    "paragraphs": [
+      "Para uso personal, Ex Libris de biblioteca o 40–80 invitaciones de boda, el Trodat Ideal Seal (Pocket) de 41 mm es ligero, preciso y fácil de guardar en su estuche.",
+      "Si vas a estampar más de 100 documentos seguidos o trabajas con papel verjurado de 180–200 g/m², da el salto al Trodat Ideal Desk de sobremesa. Y si tu prioridad es sellar diplomas o certificados lejos del borde del papel, el único modelo capaz de llegar a 65 mm de profundidad es el Trodat Ideal Long Reach."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar el Trodat Ideal con papel de 300 gramos?",
+      "answer": "No directamente con buen resultado: a partir de 200–220 g/m² las fibras son demasiado rígidas para el troquel de polímero y el relieve sale muy plano. En esos papeles conviene estampar sobre pegatinas metálicas de sellado."
+    },
+    {
+      "question": "¿Cuánto dura un troquel de polímero Delrin?",
+      "answer": "Soporta miles de estampaciones sin perder detalle siempre que no introduzcas cartón duro, plásticos rígidos ni grapas metálicas entre las mordazas."
+    },
+    {
+      "question": "¿El Trodat Ideal incluye tinta?",
+      "answer": "No, los sellos en seco crean el dibujo únicamente por deformación en relieve del papel, sin tinta ni cartuchos que reponer."
+    },
+    {
+      "question": "¿Es difícil cambiar el inserto adicional en la tenaza?",
+      "answer": "Tardas menos de 10 segundos: aprietas ligeramente la pinza, tiras del clip antiguo hacia fuera y deslizas el inserto nuevo hasta que hace tope."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-en-seco-relieve-embosser",
+    "trodat-ideal-seal-tenaza-relieve-analisis",
+    "que-es-sello-ex-libris-donde-estampar-libro",
+    "orientacion-tenaza-sello-en-seco-arriba-abajo-lados"
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "id": 198,
+  "slug": "tabla-equivalencias-trodat-colop-shiny",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sellos-automaticos-oficina",
+  "title": "Tabla de Equivalencias entre Sellos Trodat, Colop y Shiny por Medida",
+  "metaDescription": "Encuentra al instante a qué Colop Printer o Shiny corresponde cada Trodat Printy y evita errores al comprar carcasas o recambios.",
+  "primaryKeyword": "equivalencias sellos trodat colop shiny",
+  "secondaryKeywords": [
+    "equivalencia trodat 4912 en colop",
+    "equivalencia shiny trodat",
+    "medidas trodat vs colop"
+  ],
+  "searchIntentSummary": "Tabla de referencia técnica de equivalencias entre fabricantes.",
+  "amazonBrandsModels": [
+    "Trodat Printy 4912",
+    "Colop Printer 30",
+    "Shiny S-843"
+  ],
+  "stampSpecBadge": {
+    "category": "Equivalencias Oficiales entre Fabricantes",
+    "impressionSize": "38×14 mm · 47×18 mm · 58×22 mm · 70×25 mm · Ø 40 mm",
+    "replacementPad": "Trodat 6/4912 · Colop E/30 · Shiny S-843-7 (NO intercambiables entre marcas)",
+    "idealSurface": "Papel de oficina y formularios estándar",
+    "keyAlert": "Aunque las medidas de impresión coinciden, los cartuchos de tinta NO son compatibles entre Trodat, Colop y Shiny"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "5 min de lectura",
+  "wordCount": 997,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El tamaño más popular de oficina (47 × 18 mm, para 4–5 líneas) equivale exactamente al Trodat Printy 4912, al Colop Printer 30 y al Shiny S-843. Aunque la placa de goma mide prácticamente lo mismo y puede aprovecharse entre marcas, los cartuchos de tinta de repuesto (6/4912, E/30 y S-843-7) tienen guías plásticas distintas y nunca son intercambiables entre fabricantes.",
+  "products": [
+    {
+      "name": "Trodat Printy 4912 (47 × 18 mm)",
+      "badge": "Referencia austriaca",
+      "bestFor": "Datos fiscales de empresa o autónomo (4–5 líneas) con recambios fáciles",
+      "category": "Sello automático estándar",
+      "impressionSize": "47 × 18 mm",
+      "inkOrMaterial": "Carcasa Printy 4.0 climáticamente neutra con cartucho 6/4912",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "La medida más universal para sellos comerciales en España y Latinoamérica",
+        "Ventanilla inferior transparente para encuadrar líneas en formularios",
+        "Recambio 6/4912 disponible en prácticamente cualquier papelería"
+      ],
+      "pros": [
+        "Máxima disponibilidad de repuestos originales y compatibles en todo el mundo",
+        "Base estable con pies antideslizantes"
+      ],
+      "cons": [
+        "No admite cartuchos Colop ni Shiny aunque midan 47 × 18 mm"
+      ],
+      "analysis": "El Trodat Printy 4912 es el punto de partida de casi todas las búsquedas de equivalencias. Su formato de 47 × 18 mm es el estándar de facto para razón social, NIF, dirección y teléfono, y su recambio 6/4912 es el más fácil de reponer.",
+      "queryES": "Trodat Printy 4912 sello personalizado",
+      "queryUS": "Trodat Printy 4912 custom stamp"
+    },
+    {
+      "name": "Colop Printer 30 / C30 (47 × 18 mm)",
+      "badge": "Equivalente exacto Colop",
+      "bestFor": "Quienes prefieren el diseño compacto de Colop o ya usan recambios E/30",
+      "category": "Sello automático equivalente",
+      "impressionSize": "47 × 18 mm",
+      "inkOrMaterial": "Carcasa Printer C30 con ventana panorámica XXL y cartucho E/30",
+      "priceRange": "17 € – 25 €",
+      "keySpecs": [
+        "Exactamente la misma superficie de 47 × 18 mm que el Trodat 4912",
+        "Ventana superior amplia para personalizar con tarjeta de imagen",
+        "Cartucho Colop E/30 de cambio rápido lateral"
+      ],
+      "pros": [
+        "Mecanismo muy suave y silencioso",
+        "Excelente gama de colores de carcasa y versiones antibacterianas Microban"
+      ],
+      "cons": [
+        "Sus almohadillas E/30 no encajan en carcasas Trodat"
+      ],
+      "analysis": "El Colop Printer 30 (y su versión actual C30) es el equivalente milimétrico exacto del Trodat 4912. Si necesitas reemplazar un sello viejo de 47 × 18 mm y encuentras una oferta en Colop, tu diseño actual cabe sin recortar ni una décima de milímetro.",
+      "queryES": "Colop Printer 30 sello personalizado",
+      "queryUS": "Colop Printer 30 custom stamp"
+    },
+    {
+      "name": "Shiny S-843 (47 × 18 mm)",
+      "badge": "Equivalente económico Shiny",
+      "bestFor": "Pedidos múltiples de oficina o reposición económica en 47 × 18 mm",
+      "category": "Sello automático equivalente",
+      "impressionSize": "47 × 18 mm",
+      "inkOrMaterial": "Carcasa plástica Shiny con almohadilla S-843-7",
+      "priceRange": "13 € – 19 €",
+      "keySpecs": [
+        "Placa útil de 47 × 18 mm idéntica a Trodat 4912 y Colop 30",
+        "Base transparente amplia para alinear documentos",
+        "Recambio específico Shiny S-843-7"
+      ],
+      "pros": [
+        "Suele costar entre un 20 % y un 30 % menos que Trodat o Colop",
+        "Buena nitidez de impresión en uso moderado"
+      ],
+      "cons": [
+        "Plástico ligeramente más ligero y recambio S-843-7 menos común en tiendas físicas"
+      ],
+      "analysis": "El Shiny S-843 completa la tríada de equivalencias en 47 × 18 mm. Es una opción muy popular entre imprentas y vendedores online por su precio competitivo manteniendo exactamente las mismas dimensiones de goma.",
+      "queryES": "Shiny S-843 sello personalizado",
+      "queryUS": "Shiny S-843 custom stamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-maestra-equivalencias",
+      "heading": "Tabla maestra de equivalencias: Trodat vs. Colop vs. Shiny",
+      "level": 2,
+      "paragraphs": [
+        "Los tres grandes fabricantes mundiales de sellos automáticos estandarizaron sus tamaños de impresión para facilitar la venta de placas de caucho en imprentas. Consulta esta tabla para encontrar el modelo equivalente exacto en cada marca junto con el código de su almohadilla."
+      ],
+      "table": {
+        "caption": "Equivalencias oficiales por medida entre Trodat Printy, Colop Printer y Shiny",
+        "headers": [
+          "Medida aprox. (mm)",
+          "Trodat (y recambio)",
+          "Colop (y recambio)",
+          "Shiny (y recambio)",
+          "Capacidad típica"
+        ],
+        "rows": [
+          [
+            "26 × 10 mm",
+            "Printy 4910 (6/4910)",
+            "Printer 10 (E/10)",
+            "S-841 / S-821 (S-841-7)",
+            "1–2 líneas (nombre corto)"
+          ],
+          [
+            "38 × 14 mm",
+            "Printy 4911 (6/4911)",
+            "Printer 20 / C20 (E/20)",
+            "S-842 / S-822 (S-842-7)",
+            "3 líneas (sanitarios, NIF)"
+          ],
+          [
+            "47 × 18 mm",
+            "Printy 4912 (6/4912)",
+            "Printer 30 / C30 (E/30)",
+            "S-843 / S-823 (S-843-7)",
+            "4–5 líneas (empresa estándar)"
+          ],
+          [
+            "58 × 22 mm",
+            "Printy 4913 (6/4913)",
+            "Printer 40 / C40 59×23 (E/40)",
+            "S-844 / S-824 (S-844-7)",
+            "5–6 líneas + logo"
+          ],
+          [
+            "70 × 25 mm",
+            "Printy 4915 (6/4915)",
+            "Printer 50 69×30 (E/50)",
+            "S-845 / S-825 (S-845-7)",
+            "6–7 líneas grandes"
+          ],
+          [
+            "Ø 40–42 mm redondo",
+            "Printy 4642 (6/4642)",
+            "Printer R40 (E/R40)",
+            "R-542 (R-542-7)",
+            "Escudos y logos circulares"
+          ],
+          [
+            "40 × 40 mm cuadrado",
+            "Printy 4924 (6/4924)",
+            "Printer Q43 43×43 (E/Q43)",
+            "S-542 42×42 (S-542-7)",
+            "Códigos QR y logos cuadrados"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-goma-vs-cartucho",
+      "heading": "Qué SÍ es compatible entre marcas y qué NO lo es",
+      "level": 2,
+      "paragraphs": [
+        "Conocer esta diferencia te ahorrará devoluciones en Amazon. Lo único que puedes intercambiar entre modelos equivalentes (por ejemplo, de un Trodat 4912 a un Colop Printer 30) es la placa de caucho grabada: si tu carcasa antigua se ha roto pero tu goma está perfecta, puedes despegarla, limpiarla y pegarla en una carcasa nueva equivalente de otra marca.",
+        "En cambio, los cartuchos de tinta (almohadillas) NUNCA son compatibles entre Trodat, Colop y Shiny. Cada fabricante patenta unas guías, pestañas y grosores distintos en el soporte plástico del tampón."
+      ],
+      "callout": {
+        "label": "Cuidado con los modelos Shiny antiguos (S-822 vs S-842)",
+        "text": "Shiny renovó su serie S-822/S-823/S-824 por la serie actual S-842/S-843/S-844. En muchos modelos la almohadilla cambió ligeramente de encaje; mira siempre el código impreso en el reverso de tu cartucho viejo antes de pedir."
+      }
+    },
+    {
+      "id": "equivalencias-lineas-metalicas-y-fechadores",
+      "heading": "Equivalencias en gamas metálicas Heavy Duty y fechadores",
+      "level": 2,
+      "paragraphs": [
+        "En las gamas metálicas de uso intensivo también existen paralelismos claros entre fabricantes. Por ejemplo, el formato de oficina grande de 56 × 33 mm a 58 × 37 mm enfrenta directamente al Trodat Professional 5206 (almohadilla 6/56) con el Colop Expert 3600 (almohadilla E/3600) y el Shiny H-6008.",
+        "En fechadores con texto personalizado ocurre algo similar: el Trodat Printy 4850 (25 × 5 mm con texto breve) compite con el Colop Printer S260, mientras que en uso intensivo destacan el Trodat Professional 5430 (41 × 24 mm) y el Colop Classic 2100. Aun así, respeta siempre el código de recambio grabado en tu carcasa actual."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la equivalencia del Trodat 4912 en Colop?",
+      "answer": "El equivalente exacto del Trodat Printy 4912 (47 × 18 mm) es el Colop Printer 30 (o C30), que utiliza el recambio E/30."
+    },
+    {
+      "question": "¿Puedo poner una almohadilla Colop E/30 en un sello Trodat 4912?",
+      "answer": "No, aunque miden 47 × 18 mm de área útil, la bandeja plástica del Colop E/30 no encaja en las ranuras del Trodat 4912."
+    },
+    {
+      "question": "¿Qué marca conviene elegir si las tres miden lo mismo?",
+      "answer": "Trodat y Colop ofrecen plásticos más sólidos y mayor facilidad para encontrar recambios en tiendas físicas. Shiny es una gran alternativa si buscas ahorrar en pedidos múltiples online."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-automaticos-personalizados",
+    "trodat-printy-4912-analisis",
+    "trodat-professional-5204-analisis",
+    "mejores-sellos-imprentilla-diy-componibles"
+  ]
+}

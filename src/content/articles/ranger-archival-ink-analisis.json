@@ -1,0 +1,222 @@
+{
+  "id": 137,
+  "slug": "ranger-archival-ink-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "estampado-creativo-y-scrapbooking",
+  "title": "Ranger Archival Ink: Análisis de la Tinta Permanente para Acuarela",
+  "metaDescription": "Evaluamos Ranger Archival Ink (Jet Black y sets mini): resistente al agua, libre de ácido y perfecta para pintar encima con acuarelas sin emborronar.",
+  "primaryKeyword": "ranger archival ink",
+  "secondaryKeywords": [
+    "archival ink acuarela",
+    "tinta resistente agua sellos",
+    "tinta libre acido scrap"
+  ],
+  "searchIntentSummary": "Reseña comercial de Ranger Archival Ink.",
+  "amazonBrandsModels": [
+    "Ranger Archival Ink",
+    "Tsukineko VersaFine Clair",
+    "Tsukineko StazOn"
+  ],
+  "stampSpecBadge": {
+    "category": "Tinta Permanente de Archivo (Base Aceite)",
+    "impressionSize": "Tampón estándar 96 × 67 mm o sets Mini de 4 almohadillas",
+    "replacementPad": "Re-entintador Ranger Archival Ink Reinker (15 ml)",
+    "idealSurface": "Papel acuarela, cartulina mix media, etiquetas mate, madera y tela",
+    "keyAlert": "Aunque es resistente al agua, sobre superficies totalmente no porosas (acetato/vidrio) necesita fijado térmico o usar StazOn"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "readTime": "7 min de lectura",
+  "wordCount": 1326,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Ranger Archival Ink (especialmente el negro Jet Black) es la tinta de referencia cuando quieres estampar un contorno detallado y pintar encima con acuarelas, rotuladores al agua o tintas Distress sin que el dibujo se corra ni emborrone. Al ser una tinta dye base aceite libre de ácido, seca rápido en papel poroso, ofrece calidad de archivo y no daña los sellos transparentes de fotopolímero.",
+  "comparisonTable": {
+    "caption": "Comparativa de tintas permanentes para scrapbooking y acuarela",
+    "headers": [
+      "Tinta",
+      "Base química",
+      "Compatible con acuarela",
+      "Compatible con rotuladores alcohol (Copic)",
+      "Limpieza del sello"
+    ],
+    "rows": [
+      [
+        "Ranger Archival Ink (Jet Black)",
+        "Dye base aceite",
+        "Excelente (100 % impermeable)",
+        "Limitado (puede sangrar en exceso de alcohol)",
+        "Limpiador específico o agua jabonosa rápida"
+      ],
+      [
+        "Tsukineko VersaFine Clair",
+        "Pigmento base aceite ultrafino",
+        "Muy buena (tras secar 15–20 s)",
+        "No (se disuelve con alcohol)",
+        "Limpiador suave base agua o toallita"
+      ],
+      [
+        "Tsukineko StazOn",
+        "Solvente (base alcohol/éster)",
+        "Excelente",
+        "No (el alcohol la reactiva)",
+        "Requiere StazOn Cleaner obligatorio"
+      ],
+      [
+        "Tsukineko Memento Tuxedo Black",
+        "Dye base agua",
+        "No (se corre con el agua)",
+        "Excelente (la mejor para Copic/Ohuhu)",
+        "Agua limpia o gamuza húmeda"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ranger Archival Ink Pad Jet Black (Estándar)",
+      "badge": "Reina de la acuarela",
+      "bestFor": "Estampar sellos de contorno antes de pintar con acuarelas, lápices acuarelables o Distress",
+      "category": "Tampón de tinta permanente base aceite",
+      "impressionSize": "Almohadilla de fieltro firme de 96 × 67 mm",
+      "inkOrMaterial": "Tinta dye libre de ácido, no tóxica y resistente al agua",
+      "priceRange": "9 € – 13 €",
+      "keySpecs": [
+        "Impresión negra intensa y nítida incluso en sellos con trazos muy finos",
+        "Resiste lavados abundantes de agua sin sangrar ni volverse gris",
+        "Fieltro firme que permite entintar sellos grandes sin hundir la goma",
+        "Calidad Archival (libre de ácido) para álbumes de fotos y diarios de viaje"
+      ],
+      "pros": [
+        "No necesitas pistola de calor para fijarla en papel de acuarela de 300 g/m²",
+        "Mucho más suave con los sellos transparentes clear que las tintas solventes StazOn",
+        "Disponible también en versión Jumbo para sellos de fondo gigantes"
+      ],
+      "cons": [
+        "Tiende a teñir ligeramente el fotopolímero transparente (no afecta al uso futuro)",
+        "No es la mejor opción si coloreas con rotuladores de alcohol tipo Copic"
+      ],
+      "analysis": "Ranger Archival Ink Jet Black ocupa un lugar fijo en el escritorio de cualquier ilustrador o aficionado al mixed media por una razón sencilla: puedes estampar un motivo botánico complejo sobre papel de acuarela de grano fino, esperar 10 segundos y pasar encima un pincel cargado de agua y pigmento sin que la línea negra suelte ni un halo gris. Frente a tintas pigmentadas muy espesas, su fórmula dye base aceite penetra ligeramente en las fibras del papel y se ancla de forma permanente. Además, su almohadilla de fieltro firme mantiene intactos los detalles de sellos de texto pequeño.",
+      "queryES": "Ranger Archival Ink Jet Black almohadilla",
+      "queryUS": "Ranger Archival Ink pad Jet Black"
+    },
+    {
+      "name": "Tsukineko VersaFine Clair Nocturne",
+      "badge": "Máxima nitidez en texto fino",
+      "bestFor": "Sentimientos diminutos, siluetas negras sólidas y embossing con polvo transparente",
+      "category": "Tampón de tinta pigmento base aceite",
+      "impressionSize": "Almohadilla de tela firme de 97 × 57 mm",
+      "inkOrMaterial": "Tinta pigmento ultrafino resistente al agua al secar",
+      "priceRange": "9 € – 13 €",
+      "keySpecs": [
+        "Negro mate ultra profundo con definición fotográfica en letras de 5 puntos",
+        "Resiste acuarela suave una vez completamente seca",
+        "Permite embossing en caliente si espolvoreas rápido antes de que seque"
+      ],
+      "pros": [
+        "Cobertura negra más densa y uniforme en sellos sólidos grandes",
+        "Menor tendencia a manchar de forma permanente el acrílico que otras tintas"
+      ],
+      "cons": [
+        "Tarda algo más en secar sobre cartulina satinada muy lisa",
+        "Si aplicas mucha agua antes de que cure por completo puede soltar algo de pigmento"
+      ],
+      "analysis": "Si dudas entre Ranger Archival Jet Black y VersaFine Clair Nocturne, la diferencia está en tu técnica principal. VersaFine Clair es imbatible cuando estampas textos diminutos o siluetas sólidas que quieres que luzcan en negro terciopelo puro, pero al ser pigmento queda ligeramente más en superficie. Para acuarela intensa con mucha agua, Ranger Archival Ink ofrece un secado más rápido y mayor tranquilidad.",
+      "queryES": "Tsukineko VersaFine Clair Nocturne almohadilla",
+      "queryUS": "Tsukineko VersaFine Clair Nocturne ink pad"
+    },
+    {
+      "name": "Ranger Archival Ink Mini Kits (4 Colores)",
+      "badge": "Formato compacto versátil",
+      "bestFor": "Probar tonos sepia, gris o azul marino para acuarela sin gastar en tampones grandes",
+      "category": "Set de 4 mini tampones de archivo",
+      "impressionSize": "4 almohadillas de ~45 × 32 mm",
+      "inkOrMaterial": "Misma fórmula Archival libre de ácido en formato mini",
+      "priceRange": "13 € – 18 €",
+      "keySpecs": [
+        "Incluye combinaciones temáticas (como tonos tierra, vintage o básicos)",
+        "Fáciles de transportar en estuches de viaje para urban sketching",
+        "Se pueden reentintar con los botes estándar Ranger Archival Reinker"
+      ],
+      "pros": [
+        "Ideales para entintar bordes de etiquetas o sellos pequeños con precisión",
+        "Permiten tener sepia, gris y azul archivo por el precio de un tampón grande"
+      ],
+      "cons": [
+        "Para sellos grandes hay que entintar dando toques con la almohadilla boca abajo"
+      ],
+      "analysis": "Los sets Mini de Ranger Archival son una joya para cuadernos de viaje (art journaling y urban sketching). Te permiten llevar cuatro colores permanentes impermeables —como Sepia, Potting Soil o Cobalt— en el espacio de un móvil y combinarlos con tu caja de acuarelas de bolsillo sin miedo a que el dibujo se deshaga bajo el pincel.",
+      "queryES": "Ranger Archival Ink Mini Kit 4 colores",
+      "queryUS": "Ranger Archival Ink Mini pad kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-es-imprescindible-para-acuarela",
+      "heading": "Por qué Ranger Archival Ink no se corre con la acuarela",
+      "level": 2,
+      "paragraphs": [
+        "Las tintas escolares o las tintas dye estándar (como Memento o Distress Ink) son solubles en agua: en cuanto pasas un pincel húmedo por encima, el contorno negro se disuelve y ensucia los colores claros de tu pintura. Por el contrario, Ranger Archival Ink utiliza una base oleosa que repele el agua una vez absorbida por el papel.",
+        "En papel de acuarela de 300 g/m² prensado en frío o prensado en caliente, la tinta se fija en apenas 5 a 10 segundos. Puedes trabajar directamente con técnica húmedo sobre húmedo encima del sello sin que las líneas pierdan definición."
+      ]
+    },
+    {
+      "id": "archival-ink-vs-rotuladores-alcohol",
+      "heading": "Cuidado si coloreas con rotuladores de alcohol (Copic, Ohuhu, Promarker)",
+      "level": 2,
+      "paragraphs": [
+        "Es fundamental no confundir 'resistente al agua' con 'resistente al alcohol'. Aunque Ranger Archival Ink aguanta el agua a la perfección, su fórmula base aceite sí puede reaccionar si saturas el papel con rotuladores de base alcohol como Copic o Ohuhu, produciendo un ligero sangrado negro alrededor del trazo.",
+        "La regla de oro en tarjetería es sencilla: usa Ranger Archival Ink para acuarelas, lápices acuarelables, gouache y tintas Distress base agua; reserva una tinta dye base agua (como Memento Tuxedo Black) exclusivamente para rotuladores de alcohol."
+      ],
+      "callout": {
+        "label": "Sobre las manchas en sellos transparentes",
+        "text": "El color negro Jet Black y los rojos intensos de Ranger Archival Ink suelen teñir ligeramente el fotopolímero de los sellos claros. Es un efecto puramente estético: una vez limpio con limpiador de sellos o toallita sin alcohol, el sello no transfiere ningún color antiguo al siguiente estampado."
+      }
+    },
+    {
+      "id": "superficies-no-porosas-y-limpieza",
+      "heading": "¿Sirve para plástico, metal o etiquetas brillantes?",
+      "level": 2,
+      "paragraphs": [
+        "Ranger Archival Ink está formulada principalmente para papel, cartón, madera sin barnizar y tela mate (fijada con calor). Si intentas estampar sobre plástico liso, cristal o acetato, la tinta permanecerá húmeda durante mucho tiempo y se correrá al roce a menos que la fijes con pistola de calor sobre superficies resistentes. Para plásticos y envases brillantes, sigue siendo mejor recurrir a una tinta solvente como StazOn."
+      ],
+      "bullets": [
+        "Limpia el sello justo después de estampar con un limpiador específico para tintas permanentes o un paño húmedo con una gota de jabón neutro.",
+        "Nunca sumerjas los sellos de madera en agua para limpiar Archival Ink.",
+        "Guarda la almohadilla en horizontal con la tapa bien encajada; al tener base aceite tarda muchísimo más en secarse que un tampón base agua."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: ¿cuándo comprar Ranger Archival Ink?",
+    "paragraphs": [
+      "Si pintas tus sellos con acuarelas, lápices acuarelables o técnicas mix media con agua, Ranger Archival Ink Jet Black es la compra más fiable del mercado. Te ofrece tranquilidad absoluta frente a borrones y una duración enorme en el tampón sin evaporarse.",
+      "Solo deberías elegir otra tinta si tu técnica principal son los rotuladores de alcohol (elige Memento Tuxedo Black) o si estampas envases de plástico y cristal en frío (elige Tsukineko StazOn)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto hay que esperar para pintar con acuarela encima de Ranger Archival Ink?",
+      "answer": "En papel de acuarela poroso basta con esperar 10–15 segundos. Si trabajas sobre cartulina muy lisa o satinada, espera 1 minuto o da un golpe breve de 3 segundos con pistola de calor para asegurar el sellado."
+    },
+    {
+      "question": "¿Daña los sellos transparentes (clear stamps)?",
+      "answer": "No. A diferencia de las tintas con disolventes fuertes, la fórmula Archival de Ranger es segura para fotopolímero y caucho. Solo teñirá visualmente el polímero transparente sin ablandarlo ni agrietarlo."
+    },
+    {
+      "question": "¿Se puede reentintar la almohadilla cuando pierde intensidad?",
+      "answer": "Sí, Ranger vende botes reinker de 15 ml de cada color exacto para recargar la almohadilla varias veces y alargar su vida útil durante años."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plataformas-estampacion-scrapbooking",
+    "vaessen-creative-stamp-easy-analisis",
+    "guia-embossing-en-caliente-paso-a-paso-errores",
+    "por-que-sellos-transparentes-repelen-tinta-priming"
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "id": 47,
+  "slug": "como-transferir-dibujo-espejo-goma-carvar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maquinas-y-fabricacion-de-sellos",
+  "title": "3 Formas de Transferir tu Dibujo en Espejo a la Goma de Carvar Sellos",
+  "metaDescription": "Comparamos papel vegetal con lápiz grafito blando, transferencia por calor con impresora láser y papel carbón para clavar textos en espejo.",
+  "primaryKeyword": "como transferir dibujo a goma para sellos",
+  "secondaryKeywords": [
+    "calcar diseño espejo sello",
+    "transferir texto a goma",
+    "truco espejo carvado"
+  ],
+  "searchIntentSummary": "Tutorial técnico básico de carvado.",
+  "amazonBrandsModels": [
+    "Speedball Speedy-Carve",
+    "Essdee MasterCut SoftCut"
+  ],
+  "stampSpecBadge": {
+    "category": "Transferencia de Diseños para Carvado",
+    "impressionSize": "Válido para goma rosa, azul, verde y linóleo blando",
+    "replacementPad": "Lápiz 2B/4B + papel vegetal o impresión láser invertida",
+    "idealSurface": "Speedball Speedy-Carve, Essdee SoftCut y gomas de borrar blancas",
+    "keyAlert": "Si usas impresora de inyección de tinta (inkjet), el método de plancha o acetona NO funciona: necesitas impresora láser o lápiz"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1118,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Existen tres métodos fiables para transferir un diseño en espejo a la goma de carvar: el método manual con lápiz grafito blando (2B–4B) sobre papel vegetal frotado con una plegadera; la transferencia térmica con plancha doméstica seca sobre una fotocopia o impresión láser; y la transferencia química con un algodón humedecido en acetona sobre impresión láser. Al colocar el papel boca abajo, el diseño queda automáticamente invertido en espejo listo para tallar.",
+  "products": [
+    {
+      "name": "Speedball Speedy-Carve Plancha de Goma (15 × 20 cm)",
+      "badge": "Compatible con los 3 métodos",
+      "bestFor": "Transferir fácilmente tanto con lápiz grafito como con plancha térmica sobre tóner",
+      "category": "Plancha de carvado flexible",
+      "impressionSize": "15 × 20 cm (fácil de cortar en múltiples sellos)",
+      "inkOrMaterial": "Goma elastómera libre de látex",
+      "priceRange": "10 € – 15 €",
+      "keySpecs": [
+        "Soporta calor moderado de plancha doméstica sin derretirse",
+        "Superficie mate que agarra el grafito 2B sin resbalar",
+        "Color rosa suave que ofrece buen contraste frente al negro del tóner o lápiz"
+      ],
+      "pros": [
+        "El método de plancha con fotocopia láser deja una nitidez casi fotográfica sobre esta goma",
+        "Permite borrar errores de lápiz suavemente antes de carvar"
+      ],
+      "cons": [
+        "Si pasas la plancha demasiado caliente o mucho tiempo, puede marcar la textura del papel",
+        "No usar disolventes agresivos en exceso para no resecar la goma"
+      ],
+      "analysis": "La Speedball Speedy-Carve destaca especialmente cuando transfieres tipografías pequeñas mediante impresión láser y plancha doméstica: el tóner se funde superficialmente sobre el elastómero rosa y no se borra mientras manejas el bloque con los dedos al carvar.",
+      "queryES": "Speedball Speedy-Carve plancha",
+      "queryUS": "Speedball Speedy-Carve block"
+    },
+    {
+      "name": "Essdee MasterCut / SoftCut Planchas de Carvado",
+      "badge": "Alternativa económica en packs",
+      "bestFor": "Practicar transferencias de lápiz y hacer lotes de sellos a menor coste",
+      "category": "Plancha blanda europea",
+      "impressionSize": "Formatos A5 / A4",
+      "inkOrMaterial": "Polímero sintético blanco/gris de carvado suave",
+      "priceRange": "9 € – 16 €",
+      "keySpecs": [
+        "Superficie clara que resalta muchísimo el trazo negro de lápiz o tóner",
+        "Doble cara utilizable si cometes un error en un lado",
+        "Muy económica por hoja en packs escolares o de taller"
+      ],
+      "pros": [
+        "El contraste blanco/gris facilita ver líneas muy finas de grafito",
+        "Fácil de cortar con cúter en bloques pequeños"
+      ],
+      "cons": [
+        "Algo menos flexible que Speedy-Carve al estampar sobre superficies irregulares",
+        "Con plancha demasiado caliente se ablanda más rápido: usa temperatura media"
+      ],
+      "analysis": "Las planchas Essdee SoftCut son la alternativa europea más popular en Amazon frente a Speedball. Su tono claro resulta ideal para transferir ilustraciones a lápiz con papel vegetal, y su precio por centímetro cuadrado permite practicar sin miedo.",
+      "queryES": "Essdee SoftCut plancha carvar sellos",
+      "queryUS": "Essdee SoftCut carving block"
+    }
+  ],
+  "sections": [
+    {
+      "id": "comparativa-tres-metodos-transferencia",
+      "heading": "Comparativa de los 3 métodos de transferencia en espejo",
+      "level": 2,
+      "paragraphs": [
+        "Elegir un método u otro depende de si tu dibujo es a mano alzada o digital, y de si tienes acceso a una impresora láser o fotocopiadora."
+      ],
+      "table": {
+        "caption": "Qué método elegir según tu tipo de diseño y materiales en casa",
+        "headers": [
+          "Método",
+          "Qué necesitas",
+          "Nitidez de detalle",
+          "Ventaja principal"
+        ],
+        "rows": [
+          [
+            "1. Lápiz grafito + papel vegetal",
+            "Lápiz 2B/4B, papel cebolla/vegetal, plegadera o cuchara",
+            "Media-alta (trazos dibujados)",
+            "Cero impresoras ni químicos; 100 % casero"
+          ],
+          [
+            "2. Plancha doméstica + Tóner láser",
+            "Impresión láser / fotocopia (NO inkjet) + plancha seca",
+            "Máxima (letras y vectores finos)",
+            "Transfiere tipografías diminutas sin deformarlas"
+          ],
+          [
+            "3. Disolvente (Acetona) + Tóner láser",
+            "Impresión láser + acetona pura + algodón",
+            "Alta",
+            "No requiere calor; rápido en planchas grandes"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "metodo-1-lapiz-grafito-papel-vegetal",
+      "heading": "Método 1: Transferencia con lápiz grafito y papel vegetal (sin impresora)",
+      "level": 2,
+      "paragraphs": [
+        "Es el método clásico más rápido si dibujas tus propios sellos. Dibuja o calca tu diseño en sentido normal (legible) sobre un trozo de papel vegetal usando un lápiz blando (2B, 4B o 6B; los lápices HB duros apenas sueltan grafito).",
+        "Coloca el papel vegetal boca abajo sobre la plancha de goma (así se invierte automáticamente en espejo), sujeta una esquina con cinta washi para que no se mueva y frota firmemente por todo el reverso con el lomo de una cuchara o una plegadera de hueso. Al levantar el papel, el grafito habrá quedado estampado en la goma."
+      ]
+    },
+    {
+      "id": "metodo-2-plancha-caliente-impresion-laser",
+      "heading": "Método 2: Transferencia térmica con plancha y copia láser",
+      "level": 2,
+      "paragraphs": [
+        "Si necesitas carvar un logotipo con tipografía exacta o un dibujo complejo, imprímelo en una impresora láser o fotocopiadora (las de copistería sirven perfectamente). Recuerda que el papel debe ir boca abajo sobre la goma; si ya lo imprimes invertido en espejo no pasa nada si lo pones... espera: al poner el papel impreso boca abajo contra la goma, la imagen se invierte sola, así que debes imprimirlo en sentido NORMAL (legible) para que quede en espejo sobre la goma.",
+        "Ajusta la plancha doméstica a temperatura media-alta SIN VAPOR. Apoya la hoja impresa boca abajo sobre la goma, coloca un folio limpio encima para proteger la suela de la plancha y presiona de forma firme y estática durante 15–20 segundos. Deja templar 10 segundos y retira el papel despacio."
+      ],
+      "callout": {
+        "label": "¡Atención! Nunca uses impresora de tinta (Inkjet)",
+        "text": "La tinta líquida de las impresoras domésticas de cartuchos no contiene plástico tóner termofusible. Si intentas planchar una impresión de inyección de tinta, no se transferirá absolutamente nada a la goma."
+      }
+    },
+    {
+      "id": "metodo-3-acetona-sin-calor",
+      "heading": "Método 3: Transferencia en frío con acetona (o quitaesmalte puro)",
+      "level": 2,
+      "paragraphs": [
+        "Si prefieres no usar la plancha o estás trabajando con una goma muy sensible al calor, puedes disolver el tóner láser en frío. Coloca la impresión láser (impresa normal, boca abajo contra la goma) y fíjala con cinta de carrocero por un borde.",
+        "Humedece ligeramente un disco de algodón con acetona pura (sin empaparlo en exceso para que no emborrone el tóner) y pásalo presionando por la parte trasera del papel. Levanta una esquina para comprobar que el negro se ha pasado a la goma y retira el papel."
+      ],
+      "bullets": [
+        "Trabaja siempre en una habitación ventilada si utilizas acetona.",
+        "Si el grafito del Método 1 se borra con el roce de tus dedos mientras tallas, repasa las líneas transferidas con un rotulador permanente fino antes de coger la gubia.",
+        "Haz siempre una pequeña marca de flecha en la parte superior del bloque para no perder la orientación."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo imprimir el texto ya en espejo antes de transferir boca abajo?",
+      "answer": "No. Si imprimes el texto normal (legible) y luego pones la hoja boca abajo pegada a la goma, al transferirse quedará automáticamente en espejo sobre la goma. Y al estampar el sello terminado sobre papel, volverá a leerse normal."
+    },
+    {
+      "question": "¿Se puede usar papel carbón azul de papelería?",
+      "answer": "Sí, pero tiene una trampa: si pones el papel carbón debajo del dibujo mirando hacia arriba, te calca el dibujo en sentido normal (no en espejo) y las letras saldrán al revés al estampar. Para usarlo bien, debes calcar con el papel vegetal ya dado la vuelta."
+    },
+    {
+      "question": "¿Qué hago si el tóner no se ha transferido completo en algunas esquinas?",
+      "answer": "Vuelve a apoyar el papel sin moverlo si sigue sujeto con cinta washi y aplica 5 segundos más de plancha en esa esquina, o completa las líneas que falten directamente con un rotulador permanente fino."
+    },
+    {
+      "question": "¿Sirve el secador de pelo en lugar de la plancha?",
+      "answer": "No, el secador de pelo no alcanza la temperatura de fusión del tóner láser (unos 150–180 °C) ni aporta la presión plana necesaria para transferirlo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-carvado-sellos-gubias-goma",
+    "silhouette-mint-maquina-sellos-analisis",
+    "mejores-maquinas-hacer-sellos-caucho-negocio",
+    "omtech-k40-plus-laser-co2-sellos-analisis"
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "id": 33,
+  "slug": "trodat-printy-4911-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "sellos-automaticos-oficina",
+  "title": "Trodat Printy 4911: Análisis, Medidas 38x14 mm y Uso Profesional",
+  "metaDescription": "Análisis técnico del Trodat Printy 4911 (38x14 mm): el formato estrella para médicos, firmas y 3-4 líneas de texto. Recambio 6/4911 y rivales.",
+  "primaryKeyword": "trodat printy 4911",
+  "secondaryKeywords": [
+    "trodat 4911 medidas",
+    "sello medico 38x14",
+    "recambio trodat 6/4911"
+  ],
+  "searchIntentSummary": "Reseña comercial de modelo exacto Trodat Printy 4911.",
+  "amazonBrandsModels": [
+    "Trodat Printy 4911",
+    "Colop Printer 20",
+    "Shiny S-842"
+  ],
+  "stampSpecBadge": {
+    "category": "Sello Automático Compacto 3–4 Líneas",
+    "impressionSize": "38 × 14 mm (óptimo 3 líneas; máximo 4 líneas)",
+    "replacementPad": "Trodat 6/4911 (negro, azul, rojo, verde, violeta)",
+    "idealSurface": "Facturas, albaranes, recetas, contratos y papelería comercial",
+    "keyAlert": "Si quieres incluir un logotipo ancho junto a 4 líneas de texto, el 38 × 14 mm queda justo; sube al 4912 (47 × 18 mm)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1323,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Trodat Printy 4911 es el sello automático compacto más equilibrado para autónomos, profesionales sanitarios y pequeñas oficinas que necesitan entre 3 y 4 líneas de texto en un formato manejable de 38 × 14 mm. Ofrece espacio suficiente para nombre completo, NIF/CIF, teléfono o número de colegiado sin resultar aparatoso en la mesa, y utiliza el recambio universal Trodat 6/4911.",
+  "comparisonTable": {
+    "caption": "Trodat Printy 4911 frente a Colop Printer 20 y Shiny S-842 (formato 38 × 14 mm)",
+    "headers": [
+      "Modelo",
+      "Medida impresión",
+      "Líneas recomendadas",
+      "Almohadilla repuesto",
+      "Punto fuerte"
+    ],
+    "rows": [
+      [
+        "Trodat Printy 4911",
+        "38 × 14 mm",
+        "3 líneas (máx. 4)",
+        "Trodat 6/4911",
+        "Ventana inferior transparente y carcasa neutra en CO2"
+      ],
+      [
+        "Colop Printer 20",
+        "38 × 14 mm",
+        "3 líneas (máx. 4)",
+        "Colop E/20",
+        "Gran variedad de colores de carcasa y visor amplio"
+      ],
+      [
+        "Shiny S-842",
+        "38 × 14 mm",
+        "3 líneas (máx. 4)",
+        "Shiny S-842-7",
+        "Precio más bajo en lotes de oficina"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Trodat Printy 4911 Personalizado (38 × 14 mm)",
+      "badge": "Más vendido en autónomos",
+      "bestFor": "Autónomos, médicos, abogados, arquitectos y recepción de albaranes",
+      "category": "Sello automático de oficina",
+      "impressionSize": "38 × 14 mm (3–4 líneas)",
+      "inkOrMaterial": "Carcasa Printy 4.0 con goma láser y almohadilla 6/4911",
+      "priceRange": "14 € – 20 €",
+      "keySpecs": [
+        "Tamaño de huella de 38 × 14 mm: admite 3 líneas holgadas o 4 líneas compactas",
+        "Almohadilla 6/4911 con tinta documental (negra/azul ISO 14145-2)",
+        "Base transparente de 360° para cuadrar el sello exactamente en casillas de facturas",
+        "Disponible en versión estándar personalizada y versión Typo (imprentilla)"
+      ],
+      "pros": [
+        "Tamaño perfecto para llevar en maletín o tener en el escritorio sin estorbar",
+        "Mecanismo suave de presión vertical que evita impresiones torcidas",
+        "Recambios 6/4911 muy fáciles de conseguir en Amazon y papelerías"
+      ],
+      "cons": [
+        "Si tu dirección fiscal es muy larga y además quieres logo, resulta estrecho",
+        "No incluye tapa inferior de serie para llevar suelto en bolsillo con polvo"
+      ],
+      "analysis": "El Trodat Printy 4911 ocupa el punto dulce entre los sellos mini de firma (4910) y los sellos corporativos medianos (4912). Con 38 × 14 mm puedes estructurar sin apreturas un sello profesional completo: primera línea en negrita con tu nombre o razón social, segunda línea con NIF/CIF o número de colegiado, y tercera línea con teléfono o localidad. La generación Printy 4.0 incorpora una base totalmente transparente que elimina el clásico problema de sellar torcido sobre la línea de firma de un contrato o albarán.",
+      "queryES": "Trodat Printy 4911 personalizado",
+      "queryUS": "Trodat Printy 4911 custom stamp"
+    },
+    {
+      "name": "Colop Printer 20 Personalizado (38 × 14 mm)",
+      "badge": "Alternativa directa",
+      "bestFor": "Despachos que prefieren la estética Colop o código de colores en carcasa",
+      "category": "Sello automático de oficina",
+      "impressionSize": "38 × 14 mm",
+      "inkOrMaterial": "Carcasa Colop ABS con almohadilla E/20",
+      "priceRange": "13 € – 19 €",
+      "keySpecs": [
+        "Mismas medidas exactas de impresión (38 × 14 mm) que el Trodat 4911",
+        "Visor superior extra grande para personalizar la etiqueta de vista previa",
+        "Sistema de almohadilla Colop E/20 con agarre limpio",
+        "Opciones de carcasa en negro, azul, rojo, blanco o verde"
+      ],
+      "pros": [
+        "Muy cómodo para diferenciar varios sellos en mesa por el color de su carcasa",
+        "Tacto de muelle firme y buena durabilidad en uso diario"
+      ],
+      "cons": [
+        "Su base no ofrece tanta visibilidad periférica como la ventana del Printy 4.0",
+        "Los recambios E/20 no valen para Trodat"
+      ],
+      "analysis": "El Colop Printer 20 es el equivalente exacto del Trodat 4911 en dimensiones (38 × 14 mm) y calidad de fabricación austriaca. Su principal ventaja frente a Trodat es la amplia gama de colores de carcasa y su ventana superior panorámica, muy útil cuando tienes cuatro o cinco sellos sobre la mesa y quieres distinguir de un vistazo el de 'PAGADO' del de tus datos fiscales.",
+      "queryES": "Colop Printer 20 personalizado",
+      "queryUS": "Colop Printer 20 custom stamp"
+    },
+    {
+      "name": "Shiny S-842 (38 × 14 mm)",
+      "badge": "Opción económica",
+      "bestFor": "Presupuestos ajustados o sellos secundarios de almacén",
+      "category": "Sello automático económico",
+      "impressionSize": "38 × 14 mm",
+      "inkOrMaterial": "Carcasa Shiny con almohadilla S-842-7",
+      "priceRange": "10 € – 15 €",
+      "keySpecs": [
+        "Área útil de 38 × 14 mm para 3–4 líneas de texto",
+        "Almohadilla de repuesto Shiny S-842-7",
+        "Bloqueo lateral de fácil acceso"
+      ],
+      "pros": [
+        "Ahorro de 3–5 € respecto a Trodat y Colop",
+        "Cumple bien en usos moderados semanales"
+      ],
+      "cons": [
+        "Carcasa algo más ruidosa y ligera",
+        "Menor disponibilidad de repuestos en tiendas físicas locales"
+      ],
+      "analysis": "El Shiny S-842 reproduce exactamente las medidas del Printy 4911 a un precio más contenido. Es una opción razonable para sellos de uso ocasional o para equipar varios puestos de trabajo con un presupuesto limitado, aunque si vas a estampar cientos de documentos al mes, el Trodat 4911 ofrece una mecánica más refinada.",
+      "queryES": "Shiny S-842 personalizado",
+      "queryUS": "Shiny S-842 custom stamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuantas-lineas-caben-trodat-4911",
+      "heading": "Cuántas líneas y caracteres caben en el Trodat Printy 4911",
+      "level": 2,
+      "paragraphs": [
+        "Aunque muchos vendedores de Amazon anuncian el Trodat 4911 como apto para 3 o 4 líneas, la experiencia real demuestra que 3 líneas es la configuración óptima para mantener una tipografía cómoda de 8–9 puntos. Si metes 4 líneas completas, tendrás que bajar a 6,5–7 puntos, lo que funciona bien con tipografías limpias sin serifa (como Arial o Helvetica) pero puede perder detalle en fuentes caligráficas.",
+        "Calcula entre 24 y 28 caracteres por línea como límite razonable en los 38 mm de ancho. Si además quieres incluir un logotipo cuadrado a la izquierda, el texto disponible se reducirá a unos 24 mm de ancho."
+      ]
+    },
+    {
+      "id": "trodat-4911-vs-4912-cual-elegir",
+      "heading": "Trodat 4911 (38 × 14 mm) vs. Trodat 4912 (47 × 18 mm)",
+      "level": 2,
+      "paragraphs": [
+        "Es la duda más habitual al comprar un sello de empresa. El Trodat 4911 mide 38 × 14 mm y es ideal para un sello limpio sin logotipo con 3 líneas (Nombre + NIF + Teléfono/Email). El Trodat 4912 mide 47 × 18 mm, admite 4 o 5 líneas cómodas y sí deja espacio para colocar un logotipo corporativo a la izquierda junto a la dirección fiscal completa.",
+        "Si trabajas en el sector sanitario (recetas y partes) o solo necesitas tus datos personales básicos, el 4911 es más ágil y ocupa menos en el documento. Si representas a una sociedad mercantil con dirección larga, código postal, CIF, teléfono y web, elige directamente el 4912."
+      ],
+      "bullets": [
+        "Trodat 4911 (38 × 14 mm): 3 líneas óptimas, 24–28 caracteres/línea, ideal sin logo.",
+        "Trodat 4912 (47 × 18 mm): 4–5 líneas óptimas, 30–35 caracteres/línea, ideal con logo + dirección.",
+        "Trodat 4913 (58 × 22 mm): 5–6 líneas óptimas para sellos grandes de logística o contabilidad."
+      ]
+    },
+    {
+      "id": "mantenimiento-y-recambio-6-4911",
+      "heading": "Mantenimiento y cambio de almohadilla Trodat 6/4911",
+      "level": 2,
+      "paragraphs": [
+        "Para que la goma láser de tu Trodat 4911 dure años sin deteriorarse, guarda el sello siempre en su posición de reposo (sin bloquearlo abajo) lejos de radiadores o luz solar directa. Cuando la impresión empiece a verse grisácea, cambia la almohadilla por una Trodat 6/4911 original.",
+        "El cambio tarda cinco segundos: presiona ligeramente el sello, bloquea los botones laterales, extrae el cartucho viejo tirando de sus orejetas laterales e inserta el nuevo hasta oír un clic."
+      ],
+      "callout": {
+        "label": "Nota sobre tintas de colores",
+        "text": "Puedes cambiar de color de tinta (por ejemplo, de negro a azul o rojo) simplemente comprando una almohadilla 6/4911 del nuevo color, pero antes limpia suavemente los restos de tinta antigua de la goma con un paño húmedo."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final sobre el Trodat Printy 4911",
+    "paragraphs": [
+      "El Trodat Printy 4911 es la compra maestra si buscas un sello automático compacto, duradero y con recambios universales para 3 líneas de datos profesionales.",
+      "Solo da el salto al 4912 si tu sello lleva logotipo o dirección fiscal de más de 4 líneas; para el resto de autónomos, médicos y despachos, el 4911 ofrece el equilibrio perfecto entre tamaño y legibilidad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el Trodat Printy 4911 para un sello de empresa con logotipo?",
+      "answer": "Solo si el logotipo es muy sencillo y el texto ocupa 2 o 3 líneas cortas. Si el diseño tiene bastante detalle gráfico y dirección fiscal completa, quedará mucho más legible en un Trodat 4912 (47 × 18 mm)."
+    },
+    {
+      "question": "¿Cuántas estampaciones dura una almohadilla Trodat 6/4911?",
+      "answer": "Entre 2.500 y 3.500 impresiones nítidas en papel normal de oficina, dependiendo de la densidad del texto y de la temperatura ambiente."
+    },
+    {
+      "question": "¿Se puede cambiar solo la goma si cambio de dirección fiscal?",
+      "answer": "Sí. Puedes encargar una goma nueva cortada a 38 × 14 mm con cinta de doble cara, despegar la goma antigua de la placa del 4911, limpiar el adhesivo y pegar la nueva junto con una almohadilla 6/4911 nueva."
+    },
+    {
+      "question": "¿La tinta del Trodat 4911 sirve para cartón satinado o papel fotográfico?",
+      "answer": "No, la tinta estándar base agua necesita papel poroso para secarse por absorción. En superficies plastificadas o brillantes se correrá al tocarla."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-automaticos-personalizados",
+    "trodat-printy-4912-analisis",
+    "trodat-professional-5204-analisis",
+    "que-datos-debe-llevar-sello-empresa-autonomo"
+  ]
+}

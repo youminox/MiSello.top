@@ -1,0 +1,210 @@
+{
+  "id": 199,
+  "slug": "sello-en-seco-vs-sello-de-lacre-bodas",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "relieve-seco-y-ex-libris",
+  "title": "Sello en Seco (Relieve) vs Sello de Lacre para Invitaciones de Boda",
+  "metaDescription": "Comparamos elegancia, tiempo de preparación para 150 sobres, seguridad en correo postal y coste total de ambos acabados nupciales.",
+  "primaryKeyword": "sello en seco vs sello de lacre",
+  "secondaryKeywords": [
+    "relieve seco o lacre boda",
+    "mejor acabado sobres boda",
+    "comparativa invitaciones"
+  ],
+  "searchIntentSummary": "Comparativa directa para novios y organizadores de bodas.",
+  "amazonBrandsModels": [
+    "Trodat Ideal Seal",
+    "CRASPIRE Kit Lacre Completo",
+    "Pistola Lacre Baja Temperatura"
+  ],
+  "stampSpecBadge": {
+    "category": "Comparativa Nupcial: Relieve en Seco vs. Lacre",
+    "impressionSize": "Trodat Ideal 41 mm (seco) vs. Cabezal 25–30 mm (lacre)",
+    "replacementPad": "Sin tinta (en seco) vs. 3–4 perlas de cera flexible por sobre (lacre)",
+    "idealSurface": "Sobres C5/C6 de 100–160 g/m² (seco) o cualquier papel/cinta (lacre)",
+    "keyAlert": "Si envías las invitaciones por correo postal ordinario, el lacre tradicional rígido se rompe; usa siempre cera flexible o sello en seco"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1312,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El sello en seco gana en rapidez, limpieza y seguridad postal: marcas 150 sobres en menos de 30 minutos sin esperas ni riesgo de rotura en Correos. El sello de lacre exige entre 2 y 4 horas de trabajo para 150 invitaciones (o 1 hora con pistola) y requiere cera flexible para no quebrarse, pero aporta un impacto visual tridimensional y cromático insuperable sobre sobres oscuros o con cintas.",
+  "comparisonTable": {
+    "caption": "Cara a cara para 150 invitaciones de boda: Sello en Seco vs. Sello de Lacre",
+    "headers": [
+      "Factor clave",
+      "Sello en Seco (Trodat Ideal)",
+      "Sello de Lacre (Cera Flexible)"
+    ],
+    "rows": [
+      [
+        "Tiempo para 150 sobres",
+        "20 – 30 minutos (instantáneo)",
+        "2,5 – 4 horas con cuchara (1 h con pistola)"
+      ],
+      [
+        "Coste total aprox. (150 uds)",
+        "35 € – 48 € (inversión única)",
+        "40 € – 55 € (kit + 500 perlas extra)"
+      ],
+      [
+        "Seguridad en correo postal",
+        "100 % seguro (plano, sin grosor extra)",
+        "Requiere cera flexible y a veces sobre exterior"
+      ],
+      [
+        "Visibilidad en sobres oscuros",
+        "Discreto (solo relieve tono sobre tono)",
+        "Altísimo contraste (dorado, burdeos, blanco)"
+      ],
+      [
+        "Límite de grosor de papel",
+        "Óptimo 80–160 g/m² (cuesta en >250 g/m²)",
+        "Funciona en cualquier papel, vellum o cinta"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Trodat Ideal Seal (Tenaza de Relieve en Seco 41 mm)",
+      "badge": "Más rápido y reutilizable",
+      "bestFor": "Bodas minimalistas, sobres de 100–160 g/m² y envío masivo por correo postal",
+      "category": "Tenaza de relieve en seco",
+      "impressionSize": "Circular 41 mm",
+      "inkOrMaterial": "Armazón metálico con troquel personalizado de polímero Delrin",
+      "priceRange": "34 € – 48 €",
+      "keySpecs": [
+        "Crea un relieve elegante sin tinta, sin calor y sin tiempo de secado",
+        "Garganta de ~42 mm perfecta para centrar en la solapa triangular de sobres C5/C6",
+        "Placas intercambiables: tras la boda puedes cambiar el inserto por un Ex Libris",
+        "Estuche rígido incluido para guardarlo como recuerdo"
+      ],
+      "pros": [
+        "Estampas 150 sobres y 150 tarjetas de menú en una sola tarde sin ensuciar la mesa",
+        "Cero peso o relieve rígido añadido que pueda atascar máquinas clasificadoras postales",
+        "No requiere comprar consumibles adicionales por cada invitado"
+      ],
+      "cons": [
+        "En sobres artesanales de algodón muy grueso (>220 g/m²) el relieve pierde fuerza",
+        "El acabado tono sobre tono es muy sutil (no añade color)"
+      ],
+      "analysis": "La tenaza Trodat Ideal Seal es la opción más inteligente cuando buscas elegancia discreta sin convertir los preparativos de la boda en un trabajo manual interminable. En apenas 25 minutos puedes repujar tanto las solapas de los sobres como las tarjetas de minuta, los agradecimientos o las servilletas de papel grueso. Además, al no alterar el grosor del sobre, tus invitaciones viajan por correo ordinario sin sobrecostes ni desperfectos.",
+      "queryES": "Trodat Ideal Seal sello en seco personalizado",
+      "queryUS": "Trodat Ideal Seal custom embosser"
+    },
+    {
+      "name": "CRASPIRE Kit Completo de Lacre (Cabezal Latón + Perlas Flexibles)",
+      "badge": "Máximo impacto visual",
+      "bestFor": "Bodas románticas o rústicas, sobres en papel artesanal, vellum y cintas de gasa",
+      "category": "Kit de sello de lacre",
+      "impressionSize": "25 mm o 30 mm (cabezal de latón)",
+      "inkOrMaterial": "Cabezal CNC de latón + mango de madera + cuchara + perlas flexibles",
+      "priceRange": "20 € – 32 € (+ perlas extra)",
+      "keySpecs": [
+        "Permite elegir colores exactos a juego con las flores o la papelería de la boda",
+        "Aporta peso, textura tridimensional y un cierre físico real en la solapa",
+        "Compatible con papel vegetal (vellum), cordel de yute y cintas de terciopelo",
+        "Se puede resaltar el relieve con rotulador dorado o plateado"
+      ],
+      "pros": [
+        "Efecto «wow» inmediato al recibir el sobre en mano",
+        "Funciona igual de bien sobre sobres negros, verde botella o cartulinas de 300 g/m²"
+      ],
+      "cons": [
+        "Preparar 150 sellos con vela y cuchara lleva varias horas de trabajo paciente",
+        "Si el cabezal se calienta tras 5 sellos seguidos hay que enfriarlo sobre hielo"
+      ],
+      "analysis": "Ningún acabado iguala la presencia física de un buen sello de lacre en una invitación de boda. Si tus sobres son de color oscuro (verde bosque, azul marino, negro) o envuelves las tarjetas en papel vegetal translúcido, el sello en seco apenas destacará o no tendrá cuerpo, mientras que un medallón de lacre dorado, champagne o terracota de CRASPIRE se convierte en el protagonista absoluto de la invitación.",
+      "queryES": "CRASPIRE kit sello lacre boda personalizado",
+      "queryUS": "CRASPIRE wedding wax seal stamp kit"
+    },
+    {
+      "name": "Pistola de Lacre Baja Temperatura + Barras de Cera Flexible",
+      "badge": "Atajo para 150 sobres",
+      "bestFor": "Novios que quieren lacre real pero sin pasar 4 horas fundiendo perlas en cuchara",
+      "category": "Sistema rápido de lacrado",
+      "impressionSize": "Para usar con cabezales de 25–30 mm",
+      "inkOrMaterial": "Pistola de fusión baja temperatura (11 mm) + barras flexibles",
+      "priceRange": "18 € – 28 €",
+      "keySpecs": [
+        "Dosifica la cantidad exacta de cera fundida apretando el gatillo en 2 segundos",
+        "Triplica la velocidad frente al método tradicional de vela y cuchara",
+        "Barras flexibles formuladas para resistir envíos postales sin romperse"
+      ],
+      "pros": [
+        "Reduces el tiempo de 150 sobres a aproximadamente 1 hora",
+        "Cero hollín negro ni riesgo de quemaduras por llama abierta"
+      ],
+      "cons": [
+        "No permite mezclar dos colores en efecto mármol con la misma facilidad que las perlas",
+        "Hay que limpiar la boquilla si cambias de color de barra"
+      ],
+      "analysis": "Si has decidido que quieres lacre pero te asusta el tiempo que exige fundir 450 perlas de tres en tres con una cucharita, la pistola de baja temperatura con barras flexibles es el atajo profesional que usan las wedding planners. Aplicas la dosis directa sobre la solapa, esperas 3 segundos y estampas el cabezal frío de latón.",
+      "queryES": "Pistola cera lacre baja temperatura barras",
+      "queryUS": "Low temp wax seal glue gun sticks"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tiempo-y-logistica-150-sobres",
+      "heading": "La prueba real de tiempo y fatiga para 150 invitaciones",
+      "level": 2,
+      "paragraphs": [
+        "Muchos novios subestiman lo que cuesta preparar 150 invitaciones a mano. Con un sello en seco Trodat Ideal, puedes marcar 150 sobres en unos 25 minutos sentado en el sofá: introduces la solapa, aprietas y pasas al siguiente.",
+        "Con lacre tradicional de cuchara y vela, cada sello tarda entre 60 y 90 segundos (fundir, verter, esperar 4 segundos, estampar, esperar 10 segundos a que enfríe y limpiar el cabezal sobre hielo cada 5 usos). Multiplicado por 150 sobres, hablamos de 3 a 4 horas reales de trabajo. Con pistola de lacre o prefabricando los sellos sobre papel de horno con adhesivo trasero, reduces ese tiempo a la mitad."
+      ]
+    },
+    {
+      "id": "envio-postal-correos-lacre-vs-seco",
+      "heading": "Qué pasa cuando metes ambos sobres en un buzón de Correos",
+      "level": 2,
+      "paragraphs": [
+        "Las cartas ordinarias pasan por rodillos clasificadores de alta velocidad que doblan ligeramente el sobre a su paso. Un sobre sellado con relieve en seco pasa por esas máquinas exactamente igual que una carta normal.",
+        "En cambio, un sobre con un botón de lacre rígido en el exterior puede engancharse o partirse. Para enviar invitaciones lacradas por correo sin sustos, cumple dos reglas: usa obligatoriamente cera flexible (perlas o barras poliméricas) y, si el sello es muy grueso o 3D, introduce la invitación ya lacrada dentro de un segundo sobre protector o solicita matasellado manual en ventanilla."
+      ],
+      "callout": {
+        "label": "La opción combinada que mejor funciona",
+        "text": "Muchos diseñadores nupciales combinan ambos: usan el sello de lacre para cerrar la faja de papel vegetal interior (que queda protegida dentro del sobre) y estamparon el sobre exterior con el sello en seco en la solapa."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: cuál elegir para tu boda",
+    "paragraphs": [
+      "Elige el Sello en Seco (Trodat Ideal Seal) si buscas un estilo limpio y atemporal, envías casi todas las invitaciones por correo postal y valoras terminar en media hora sin manchar la mesa (además de poder reutilizar la tenaza con otro inserto después de la boda).",
+      "Elige el Sello de Lacre (CRASPIRE + cera flexible, idealmente con pistola si son más de 80 sobres) si entregas la mayoría en mano, usas sobres oscuros o cintas de tela y quieres ese toque artesanal romántico con color."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo estampar un sello en seco encima de un sobre de 300 gramos?",
+      "answer": "Con dificultad: los sobres de algodón muy gruesos de 250–300 g/m² ofrecen mucha resistencia y el relieve sale muy suave. En esos casos funciona mejor el lacre o estampar el sello seco sobre pegatinas doradas."
+    },
+    {
+      "question": "¿El sello de lacre cierra el sobre por sí solo o hay que pegar la solapa antes?",
+      "answer": "Pega siempre la solapa del sobre con su adhesivo normal antes de aplicar el lacre. Si confías el cierre únicamente a la gota de cera, las esquinas de la solapa podrían abrirse durante el transporte."
+    },
+    {
+      "question": "¿Cuánto cuesta en total cada opción para 150 invitados?",
+      "answer": "El sello en seco cuesta unos 38–45 € en total (no gasta consumibles). El lacre ronda los 45–55 € sumando el kit inicial más dos bolsas extra de 200 perlas flexibles."
+    },
+    {
+      "question": "¿Puedo hacer los sellos de lacre días antes y pegarlos después?",
+      "answer": "Sí: viértelos sobre una lámina de silicona o mármol frío, déjalos endurecer y pégales detrás un círculo de adhesivo doble cara fuerte (3M) para colocarlos en los sobres en 10 minutos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-en-seco-relieve-embosser",
+    "trodat-ideal-seal-tenaza-relieve-analisis",
+    "que-es-sello-ex-libris-donde-estampar-libro",
+    "orientacion-tenaza-sello-en-seco-arriba-abajo-lados"
+  ]
+}

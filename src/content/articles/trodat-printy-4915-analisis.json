@@ -1,0 +1,230 @@
+{
+  "id": 77,
+  "slug": "trodat-printy-4915-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "sellos-automaticos-oficina",
+  "title": "Trodat Printy 4915: Análisis del Sello Alargado 70x25 mm",
+  "metaDescription": "Revisión del Trodat Printy 4915 (70x25 mm): ideal para cuentas bancarias IBAN, razones sociales extensas y direcciones en formato panorámico.",
+  "primaryKeyword": "trodat printy 4915",
+  "secondaryKeywords": [
+    "sello panoramico 70x25",
+    "trodat 4915 recambio",
+    "sello cuenta bancaria"
+  ],
+  "searchIntentSummary": "Reseña comercial del formato panorámico Trodat Printy 4915.",
+  "amazonBrandsModels": [
+    "Trodat Printy 4915",
+    "Colop Printer 50",
+    "Trodat Printy 4913"
+  ],
+  "stampSpecBadge": {
+    "category": "Sello Automático Panorámico de Oficina",
+    "impressionSize": "70 × 25 mm (hasta 6 líneas panorámicas)",
+    "replacementPad": "Trodat 6/4915 (Negro, Azul, Rojo, Verde, Violeta)",
+    "idealSurface": "Papel estándar, facturas, albaranes, sobres largos y formularios bancarios",
+    "keyAlert": "No caben logotipos altos o cuadrados sin reducir mucho su tamaño; para logos altos elige el Printy 4913 (58×22 mm) o 4915 si es horizontal"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "readTime": "9 min de lectura",
+  "wordCount": 1796,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Trodat Printy 4915 es el sello automático panorámico de referencia con una placa de 70 × 25 mm pensada para líneas largas sin partir palabras: números IBAN de 24 dígitos, razones sociales extensas, URLs o direcciones completas en 4 a 6 líneas. Utiliza el cartucho de recambio Trodat 6/4915 con doble pestaña limpia y ofrece una ventana panorámica superior para alinear con exactitud en casillas estrechas.",
+  "comparisonTable": {
+    "caption": "Comparativa de formatos largos: Trodat Printy 4915 vs. Colop Printer 50 vs. Trodat Printy 4913",
+    "headers": [
+      "Modelo",
+      "Tamaño de impresión",
+      "Líneas recomendadas",
+      "Almohadilla de recambio",
+      "Mejor uso"
+    ],
+    "rows": [
+      [
+        "Trodat Printy 4915",
+        "70 × 25 mm",
+        "4 a 6 líneas largas",
+        "Trodat 6/4915",
+        "Cuentas IBAN, direcciones largas, pies de factura"
+      ],
+      [
+        "Colop Printer 50",
+        "69 × 30 mm",
+        "6 a 7 líneas",
+        "Colop E/50",
+        "Bloques con logo a la izquierda + 5-6 líneas de texto"
+      ],
+      [
+        "Trodat Printy 4913",
+        "58 × 22 mm",
+        "4 a 5 líneas estándar",
+        "Trodat 6/4913",
+        "Datos fiscales estándar (CIF, dirección y teléfono)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Trodat Printy 4915 (70 × 25 mm)",
+      "badge": "Rey del formato panorámico",
+      "bestFor": "Cuentas bancarias IBAN, razones sociales largas, encabezados y pies de albarán",
+      "category": "Sello automático de oficina P4",
+      "impressionSize": "70 × 25 mm",
+      "inkOrMaterial": "Carcasa climáticamente neutra + tinta base agua Trodat 7011",
+      "priceRange": "24 € – 34 €",
+      "keySpecs": [
+        "Área de impresión extra ancha de 70 × 25 mm para texto continuo sin saltos de línea",
+        "Admite hasta 6 líneas legibles (óptimo en 4 o 5 líneas a 9–10 pt)",
+        "Recambio de almohadilla 6/4915 con agarre lateral limpio",
+        "Ventana inferior transparente y bisel guía para encuadrar en casillas de formularios"
+      ],
+      "pros": [
+        "Los 70 mm de ancho permiten colocar un IBAN completo de 24 caracteres en una sola línea holgada",
+        "Mecanismo suave y silencioso con base antideslizante que no patina al presionar",
+        "Recambios 6/4915 fáciles de encontrar en Amazon en pack individual o de varias unidades"
+      ],
+      "cons": [
+        "Con 25 mm de alto, si pones 6 líneas la letra queda muy apretada",
+        "No resulta cómodo para llevar en bolsillo por su anchura de carcasa"
+      ],
+      "analysis": "El Trodat Printy 4915 resuelve un problema muy concreto que frustra a quienes compran un sello estándar como el 4912 (47 × 18 mm): quedarse sin ancho horizontal. Cuando necesitas estampar un número de cuenta IBAN con su código BIC/SWIFT, una denominación social con S.L.U. o una dirección fiscal completa con polígono industrial y código postal, los 70 mm de anchura del 4915 evitan tener que partir palabras o reducir la tipografía por debajo de 7 puntos. La cuarta generación (P4) mejora la estabilidad lateral: al ser una carcasa alargada, si no tuviera un buen guiado bascularía al presionar por un extremo, pero Trodat ha reforzado las guías internas y las gomas inferiores para que toda la placa de 70 mm apoye plana sobre el papel.",
+      "queryES": "Trodat Printy 4915 sello personalizado",
+      "queryUS": "Trodat Printy 4915 custom stamp"
+    },
+    {
+      "name": "Colop Printer 50 (69 × 30 mm)",
+      "badge": "Más altura útil",
+      "bestFor": "Quienes necesitan 70 mm de ancho pero con 5 mm extra de altura para un logotipo",
+      "category": "Sello automático rectangular grande",
+      "impressionSize": "69 × 30 mm",
+      "inkOrMaterial": "Plástico ABS con ventana de personalización XL + tinta base agua",
+      "priceRange": "25 € – 35 €",
+      "keySpecs": [
+        "Placa de 69 × 30 mm (5 mm más alta que el Printy 4915)",
+        "Almohadilla de repuesto Colop E/50 disponible en 5 colores estándar y versión bicolor",
+        "Topes antideslizantes en la base y tapa protectora inferior opcional"
+      ],
+      "pros": [
+        "Permite incluir cómodamente un logotipo mediano junto a 5 líneas de datos",
+        "La tarjeta índice superior cubre casi todo el lomo para identificar el sello de un vistazo"
+      ],
+      "cons": [
+        "Carcasa ligeramente más voluminosa sobre el escritorio",
+        "La acción del muelle es un punto más firme que en el Trodat P4"
+      ],
+      "analysis": "El Colop Printer 50 compite milímetro a milímetro en anchura con el Trodat Printy 4915 (69 mm frente a 70 mm), pero gana 5 mm de altura adicional (30 mm frente a 25 mm). Esa diferencia parece menor sobre el papel, pero en diseño gráfico permite pasar de 5 líneas cómodas a 6 o 7 líneas, o bien reservar una columna izquierda de 25 × 25 mm para un logotipo corporativo sin aplastar el texto de la derecha. Su recambio E/50 se desliza lateralmente con facilidad y la calidad de su caucho grabado ofrece la misma nitidez en líneas finas que su rival austriaco.",
+      "queryES": "Colop Printer 50 sello personalizado",
+      "queryUS": "Colop Printer 50 custom stamp"
+    },
+    {
+      "name": "Trodat Printy 4913 (58 × 22 mm)",
+      "badge": "Equilibrio compacto",
+      "bestFor": "Datos fiscales de autónomos y pymes que no necesitan 70 mm de largo",
+      "category": "Sello automático estándar grande",
+      "impressionSize": "58 × 22 mm",
+      "inkOrMaterial": "Carcasa compacta P4 con recambio 6/4913",
+      "priceRange": "20 € – 28 €",
+      "keySpecs": [
+        "Dimensiones de 58 × 22 mm (hasta 5 líneas estándar)",
+        "Almohadilla Trodat 6/4913 de larga duración (miles de impresiones)",
+        "Ocupa un 18 % menos de ancho en la bandeja de escritorio que el 4915"
+      ],
+      "pros": [
+        "Más manejable para sellar albaranes con recuadros de firma estrechos",
+        "Precio habitualmente entre 4 € y 6 € inferior al Printy 4915"
+      ],
+      "cons": [
+        "Un IBAN largo con texto previo ('IBAN:') obliga a reducir la fuente a 7–8 pt",
+        "Menos espacio horizontal para nombres de empresa compuestos"
+      ],
+      "analysis": "Si dudas entre el Printy 4915 y el Printy 4913, mide primero los recuadros de los documentos que sellas a diario. El 4913 de 58 × 22 mm es el estándar más equilibrado para un autónomo o despacho con nombre, NIF, dirección y teléfono en 4 o 5 líneas. Sin embargo, si tu casilla de 'Sello y Firma' en partes de entrega mide 75 mm o necesitas poner dos columnas de información, el 4915 aprovecha mucho mejor el formato horizontal sin amontonar caracteres.",
+      "queryES": "Trodat Printy 4913 sello personalizado",
+      "queryUS": "Trodat Printy 4913 custom stamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-elegir-70x25-mm",
+      "heading": "Para qué sirve exactamente un sello de 70 × 25 mm (y cuándo es demasiado ancho)",
+      "level": 2,
+      "paragraphs": [
+        "La proporción casi 3:1 del Trodat Printy 4915 (70 mm de ancho por 25 mm de alto) responde a usos administrativos donde la información no se puede apilar en bloque cuadrado. El caso estrella es el sello bancario o de transferencia: un IBAN español tiene 24 caracteres alfanuméricos que, escritos con el prefijo de entidad y titular, superan fácilmente los 55 mm si quieres mantener un tamaño de letra de 9 o 10 puntos fácil de leer en copias escaneadas.",
+        "También brilla como sello de pie de documento, sello de conformidad en albaranes, advertencias legales de una o dos líneas en facturas ('MERCANCÍA REVISADA - SIN DERECHO A RECLAMACIÓN TRAS 48H') o direcciones postales largas para sobres americanos DL (220 × 110 mm). Por el contrario, si tu diseño es un escudo redondo o un logotipo vertical, este formato te obligará a encoger el icono hasta dejarlo irreconocible."
+      ]
+    },
+    {
+      "id": "cuantas-lineas-caben-4915",
+      "heading": "Cuántas líneas caben realmente y tamaños de letra óptimos",
+      "level": 2,
+      "paragraphs": [
+        "Aunque muchos vendedores anuncian hasta 6 o 7 líneas para el 4915, la legibilidad real sobre papel de oficina de 80 g/m² y papel autocopiativo exige respetar un margen interior de 1,5 mm por lado para evitar que el borde de la goma manche si presionas fuerte.",
+        "En 25 mm de altura, la configuración más limpia es de 4 líneas a 10 pt o 5 líneas a 8,5–9 pt con tipografías sans-serif limpias como Arial, Helvetica, Roboto o Montserrat. Si necesitas una sexta línea (por ejemplo, una web o correo electrónico en el pie), mantén la línea principal de razón social a 10 pt en negrita y las secundarias a 7,5–8 pt."
+      ],
+      "callout": {
+        "label": "Consejo para formularios autocopiativos",
+        "text": "Si vas a usar el Trodat Printy 4915 sobre albaranes de papel químico autocopiativo, recuerda que los sellos automáticos no calcan en las hojas inferiores. El 4915 estampará perfecto en la primera hoja, pero para calcar copias necesitarías un sello manual con base rígida o un numerador metálico."
+      }
+    },
+    {
+      "id": "ergonomia-y-recambio-6-4915",
+      "heading": "Estabilidad mecánica y cambio de la almohadilla 6/4915",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los puntos débiles históricos de los sellos muy anchos era la torsión: al presionar ligeramente inclinado hacia la izquierda o la derecha, un extremo de la goma quedaba más claro. En la serie Printy 4.0, el 4915 utiliza un puente interno ancho y dos zapatas antideslizantes en toda la base que reparten la fuerza de forma homogénea.",
+        "La sustitución de la almohadilla 6/4915 tarda menos de diez segundos: bajas ligeramente el cabezal unos 3 mm, bloqueas los dos botones laterales, presionas el botón frontal de expulsión para que salga el cartucho usado e introduces el nuevo hasta oír el clic. Las pestañas laterales plásticas permiten agarrar la almohadilla sin mancharte las yemas de los dedos."
+      ],
+      "bullets": [
+        "Compatibilidad exacta de recambio: exige siempre la referencia Trodat 6/4915 (no sirve la 6/4913 ni la 6/4912).",
+        "Colores disponibles en Amazon: negro, azul, rojo, verde, violeta y versión seca (sin tinta) para rellenar con tintas especiales base agua o aceite ligero.",
+        "Duración media: entre 3.000 y 5.000 estampaciones antes de requerir recambio o reentintado con Trodat 7011."
+      ]
+    },
+    {
+      "id": "personalizacion-amazon-vs-imprenta",
+      "heading": "Qué revisar al pedir tu Trodat Printy 4915 personalizado en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "Al comprar el Printy 4915 en Amazon, asegúrate de distinguir entre el producto 'carcasa + placa personalizada' y las ofertas que venden solo el recambio de almohadilla o la carcasa vacía para talleres. En la ficha de personalización, comprueba que el vendedor admite subida de archivo vectorial (PDF o SVG en negro puro a 600 ppp) si vas a incluir un logotipo, o que su configurador de texto respeta las tildes, la 'ñ' y el símbolo '€'.",
+        "Evita los marcos rectangulares pegados al borde de los 70 × 25 mm si estampas rápido: un recuadro exterior delata cualquier mínima inclinación de la mano, mientras que el texto limpio sin marco disimula mucho mejor el uso intensivo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: ¿cuándo comprar el Trodat Printy 4915?",
+    "paragraphs": [
+      "El Trodat Printy 4915 es la compra más inteligente si tu información clave es larga en horizontal: cuentas bancarias con IBAN completo, nombres de empresa extensos, sellos de conformidad de almacén o direcciones con polígono industrial para sobres largos. Su ventana panorámica facilita encuadrar la estampación dentro de casillas estrechas y el recambio 6/4915 está garantizado durante años.",
+      "Solo te recomendamos dar el salto al Colop Printer 50 (69 × 30 mm) si necesitas esos 5 mm extra de altura para meter un logotipo grande junto al texto, o bajar al Trodat Printy 4913 (58 × 22 mm) si buscas ahorrar unos euros y tus líneas no superan los 35–40 caracteres."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué almohadilla de repuesto usa el Trodat Printy 4915?",
+      "answer": "Utiliza exclusivamente el cartucho Trodat 6/4915, disponible en negro, azul, rojo, verde y violeta, además de almohadilla sin entintar (blanca) para tintas especiales compatibles."
+    },
+    {
+      "question": "¿Puedo cambiar solo la placa de goma si cambio de dirección o cuenta bancaria?",
+      "answer": "Sí. La placa de caucho va pegada a la base oscilante con cinta adhesiva de doble cara. Puedes encargar únicamente la goma grabada de 70 × 25 mm, despegar la antigua, limpiar los restos de adhesivo y pegar la nueva junto con una almohadilla 6/4915 nueva."
+    },
+    {
+      "question": "¿Sirve el Trodat Printy 4915 para estampar bolsas de plástico o cartón satinado?",
+      "answer": "Con su tinta de serie (base agua Trodat 7011) solo sirve para papel poroso y cartón kraft sin plastificar. En plástico o papel cuché brillante la tinta resbalará y tardará minutos en secar."
+    },
+    {
+      "question": "¿Cuántos caracteres caben por línea en 70 mm de ancho?",
+      "answer": "Con una tipografía estándar como Arial o Roboto a 9 puntos, caben cómodamente entre 42 y 48 caracteres por línea (incluyendo espacios), suficiente para un IBAN completo o una dirección fiscal sin abreviaturas forzadas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-automaticos-personalizados",
+    "trodat-printy-4912-analisis",
+    "trodat-professional-5204-analisis",
+    "que-datos-debe-llevar-sello-empresa-autonomo"
+  ]
+}

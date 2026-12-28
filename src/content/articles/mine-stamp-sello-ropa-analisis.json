@@ -1,0 +1,228 @@
+{
+  "id": 81,
+  "slug": "mine-stamp-sello-ropa-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "sellos-textiles-y-portatiles",
+  "title": "Mine Stamp: Análisis del Sello Marcador de Ropa Infantil en Amazon",
+  "metaDescription": "Revisamos el kit español Mine Stamp con imprentilla, cinta termoadhesiva blanca para prendas oscuras y resistencia real a 50 lavados.",
+  "primaryKeyword": "mine stamp sello ropa",
+  "secondaryKeywords": [
+    "mine stamp opiniones",
+    "sello textil mine",
+    "marcar ropa guarderia"
+  ],
+  "searchIntentSummary": "Reseña comercial del sello textil Mine Stamp.",
+  "amazonBrandsModels": [
+    "Mine Stamp",
+    "Colop Marky",
+    "Trodat Clothing Marker 4911"
+  ],
+  "stampSpecBadge": {
+    "category": "Sello Textil Componible (Imprentilla)",
+    "impressionSize": "38 × 14 mm (hasta 3 líneas de 15 caracteres)",
+    "replacementPad": "Almohadilla Mine Stamp / Trodat 6/4911 Textil Negra",
+    "idealSurface": "Algodón, poliéster, etiquetas de ropa, mochilas y cinta termoadhesiva blanca",
+    "keyAlert": "Espera 24 horas completas tras sellar antes del primer lavado para que la tinta fije en la fibra"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "readTime": "8 min de lectura",
+  "wordCount": 1647,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Mine Stamp es el kit marcador de ropa más popular en España para guarderías y colegios gracias a su sistema componible (tipo imprentilla) que permite cambiar el nombre entre hermanos sin comprar otro sello. Incluye un sello automático de 38 × 14 mm con tinta textil negra testada para unos 50 lavados, pinzas, juego completo de letras/iconos y 1 metro de cinta termoadhesiva blanca para marcar prendas oscuras.",
+  "comparisonTable": {
+    "caption": "Comparativa de sellos textiles: Mine Stamp vs. Colop Marky vs. Trodat Clothing Marker",
+    "headers": [
+      "Modelo",
+      "Formato de texto",
+      "Área de impresión",
+      "Cinta ropa oscura incluida",
+      "Resistencia lavados"
+    ],
+    "rows": [
+      [
+        "Mine Stamp",
+        "Imprentilla DIY (letras móviles)",
+        "38 × 14 mm (3 líneas)",
+        "Sí (1 metro termoadhesivo)",
+        "~50 lavados a 30–60 °C"
+      ],
+      [
+        "Colop Marky",
+        "Imprentilla DIY (letras móviles)",
+        "38 × 14 mm (3 líneas)",
+        "Sí (1 metro + 20 etiquetas)",
+        "~50 lavados a 60–90 °C"
+      ],
+      [
+        "Trodat Clothing Marker 4911",
+        "Placa fija personalizada de fábrica",
+        "38 × 14 mm (3 líneas)",
+        "Opcional según vendedor",
+        "~50 lavados (hasta 90 °C)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Mine Stamp Kit Sello Marcador de Ropa",
+      "badge": "Favorito en España",
+      "bestFor": "Familias con varios hijos que buscan un sello reutilizable desde casa el mismo día",
+      "category": "Kit de sello textil componible",
+      "impressionSize": "38 × 14 mm (hasta 3 líneas)",
+      "inkOrMaterial": "Carcasa automática + tinta textil negra no tóxica",
+      "priceRange": "15 € – 22 €",
+      "keySpecs": [
+        "Juego de caracteres de 4 mm (letras, números, tildes, 'ñ' e iconos infantiles)",
+        "Incluye pinzas de montaje y 1 metro de cinta blanca termoadhesiva",
+        "Almohadilla entintada para unas 1.000 impresiones (equivalente a Trodat 6/4911 textil)",
+        "Tinta resistente a lavadora hasta 60 °C (90 °C en algodón puro) tras 24 h de curado"
+      ],
+      "pros": [
+        "No tienes que esperar envío de placa personalizada: lo montas en 5 minutos al recibirlo",
+        "Reutilizable entre hermanos o para añadir un número de teléfono si cambias de móvil",
+        "Incluye la letra 'Ñ' y vocales acentuadas en la plancha de tipos"
+      ],
+      "cons": [
+        "Colocar las letras en espejo con pinzas requiere 5–10 minutos de paciencia la primera vez",
+        "En tejidos muy gruesos de rizo (toallas) o elásticos la tinta puede abrirse si no usas cinta"
+      ],
+      "analysis": "Mine Stamp (fabricado con mecánica de calidad europea y distribuido masivamente en España) acertó de lleno al ofrecer un kit completo listo para usar sin esperas de imprenta. Su formato de 38 × 14 mm es idéntico al del Trodat Printy 4911, lo que garantiza suavidad de golpe y compatibilidad futura con almohadillas textiles de repuesto. A diferencia de las etiquetas adhesivas que acaban despegándose en la secadora si no se planchan bien, el sello marca directamente las etiquetas interiores de composición o el algodón claro en dos segundos. Para ropa azul marino o negra, el metro de cinta blanca termoadhesiva incluido resuelve el contraste sin gastar aparte.",
+      "queryES": "Mine Stamp sello ropa infantil",
+      "queryUS": "Mine Stamp clothing stamp kit"
+    },
+    {
+      "name": "Colop Marky Sello Textil DIY",
+      "badge": "Alternativa con etiquetas",
+      "bestFor": "Quienes además de ropa quieren marcar tuppers, botellas y material escolar",
+      "category": "Kit textil con etiquetas para objetos",
+      "impressionSize": "38 × 14 mm (3 líneas)",
+      "inkOrMaterial": "Carcasa con tapa protectora + tinta dermatológicamente testada",
+      "priceRange": "17 € – 24 €",
+      "keySpecs": [
+        "Incluye 20 etiquetas impermeables para fiambreras y material escolar además de cinta textil",
+        "Tapa inferior rígida que protege la almohadilla cuando se guarda en el cajón",
+        "Tinta certificada por Dermatest como segura en contacto con la piel"
+      ],
+      "pros": [
+        "Las 20 etiquetas lavavajillas incluidas amplían su uso a termos y lápices",
+        "Carcasa con tapa protectora muy limpia para guardar"
+      ],
+      "cons": [
+        "Suele costar unos 2–3 € más que el Mine Stamp básico",
+        "Las letras de goma de 4 mm son igual de pequeñas al manipularlas"
+      ],
+      "analysis": "El Colop Marky es el rival directo más cercano al Mine Stamp en Amazon. Mecánicamente comparten el mismo tamaño de impresión (38 × 14 mm) y la filosofía de imprentilla componible con pinzas. La principal ventaja de Colop Marky es que añade en la caja una hoja de etiquetas adhesivas impermeables pensadas para estampar y pegar en botellas, estuches y tuppers del comedor, además de destacar su certificación dermatológica Dermatest en el empaque.",
+      "queryES": "Colop Marky sello ropa",
+      "queryUS": "Colop Marky DIY clothing stamp"
+    },
+    {
+      "name": "Trodat Clothing Marker 4911 (Personalizado de Fábrica)",
+      "badge": "Cero montaje manual",
+      "bestFor": "Padres que no quieren montar letras con pinzas y prefieren mayor nitidez",
+      "category": "Sello textil de placa fija",
+      "impressionSize": "38 × 14 mm",
+      "inkOrMaterial": "Placa de caucho grabada por láser + tinta textil Trodat 7011/textil",
+      "priceRange": "18 € – 25 €",
+      "keySpecs": [
+        "Placa continua de caucho vulcanizado sin ranuras entre letras",
+        "Permite tipografías más estilizadas, escudos del colegio o mayor tamaño de nombre",
+        "Recambio estándar Trodat 6/4911 Textil"
+      ],
+      "pros": [
+        "Listo para estampar nada más abrir la caja, sin montar tipos en espejo",
+        "Impresión ligeramente más nítida porque el caucho láser no tiene holgura entre caracteres"
+      ],
+      "cons": [
+        "No puedes cambiar el nombre si pasa a otro hermano (solo comprando nueva placa)",
+        "Tarda unos días en llegar por requerir fabricación personalizada"
+      ],
+      "analysis": "Si la idea de encajar letras diminutas de goma en espejo te da pereza, el Trodat Clothing Marker 4911 con placa grabada a medida es la alternativa más cómoda. Al ser una pieza única de caucho vulcanizado, puedes incluir un icono personalizado más grande y un nombre compuesto sin preocuparte de que una letra se tuerza o se hunda. A cambio, pierdes la flexibilidad de modificar el texto en el futuro.",
+      "queryES": "Trodat Clothing Marker 4911 sello ropa personalizado",
+      "queryUS": "Trodat 4911 clothing stamp custom"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-montar-imprentilla-sin-errores",
+      "heading": "Cómo montar las letras en el Mine Stamp sin ponerlas al revés",
+      "level": 2,
+      "paragraphs": [
+        "El único momento delicado del Mine Stamp ocurre durante los primeros cinco minutos: colocar las letras de goma sobre la base ranurada. Como todo sello, el texto debe montarse en imagen espejo (de derecha a izquierda) para que al estampar se lea correctamente de izquierda a derecha.",
+        "El truco para no equivocarse a la primera es empezar por la derecha del carril en lugar de por la izquierda, o bien girar la base mirando de frente la ranura y leer las letras por la parte superior. Antes de marcar el primer uniforme o babero, estampa siempre dos veces sobre un papel de cocina para comprobar que no has invertido la 'N', la 'S' o el orden de las sílabas."
+      ],
+      "callout": {
+        "label": "Las 24 horas de espera son obligatorias",
+        "text": "La tinta textil de Mine Stamp no es mágica al instante: necesita entre 12 y 24 horas de reposo a temperatura ambiente para penetrar y polimerizar dentro de la fibra. Si estampas un body por la mañana y lo metes en la lavadora esa misma tarde, la tinta perderá la mitad de su intensidad en el primer lavado."
+      }
+    },
+    {
+      "id": "ropa-oscura-cinta-termoadhesiva",
+      "heading": "Cómo marcar ropa oscura o tejido polar con la cinta incluida",
+      "level": 2,
+      "paragraphs": [
+        "La tinta textil de Mine Stamp es negra (salvo ediciones especiales en tinta blanca mucho menos opacas), por lo que sobre prendas negras, azul marino o granate oscuro el nombre será invisible. Además, tejidos abiertos como jerséis de punto, lana o forros polares absorben la tinta de forma irregular y dejan letras borrosas.",
+        "Para esos casos viene incluido el rollo de cinta termoadhesiva blanca: corta un trozo de unos 4,5 cm de largo, estampa el nombre sobre la cinta (dejándola secar 5 minutos), colócala sobre el interior del cuello o la etiqueta de la prenda, pon encima papel de horno o un paño fino de algodón y presiona con la plancha caliente sin vapor durante 15–20 segundos. La cinta queda soldada al tejido y soporta decenas de lavados sin despegarse."
+      ],
+      "bullets": [
+        "No apoyes nunca la plancha directamente sobre la cinta sin papel protector o se pegará a la suela.",
+        "En prendas claras de algodón (camisetas blancas, sábanas de cuna, baberos), estampa directamente sobre la etiqueta blanca de composición o en el dobladillo interior."
+      ]
+    },
+    {
+      "id": "duracion-real-lavados-y-tinta",
+      "heading": "Cuántos lavados aguanta realmente y cuándo reentintar",
+      "level": 2,
+      "paragraphs": [
+        "En nuestras pruebas sobre algodón peinado y poliéster de etiquetas, una estampación bien curada durante 24 horas se mantiene perfectamente legible durante 40 a 50 ciclos de lavado a 30–40 °C. A partir del lavado 30 el negro pasa a gris oscuro carbón, pero sigue siendo fácil de leer para los profesores de la guardería.",
+        "El tampón interno rinde alrededor de 1.000 impresiones. Si dejas el sello guardado durante el verano y en septiembre notas que marca flojo, basta con comprar la almohadilla de recambio oficial Mine Stamp (compatible con el tamaño 6/4911 textil) o aplicar unas gotas de tinta textil específica en la almohadilla existente."
+      ]
+    },
+    {
+      "id": "seguridad-piel-y-bebe",
+      "heading": "Seguridad dermatológica en ropa de bebés y niños",
+      "level": 2,
+      "paragraphs": [
+        "La tinta textil utilizada en Mine Stamp está formulada con base acuosa y pigmentos no tóxicos libres de disolventes agresivos, cumpliendo las normativas europeas de seguridad para contacto cutáneo indirecto. Aun así, por higiene textil, la mejor práctica en bebés recién nacidos con piel atópica es estampar en la cara externa de la etiqueta de cuidado o en el dobladillo exterior del calcetín, evitando el contacto directo prolongado con zonas de roce como el cuello."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: ¿merece la pena Mine Stamp frente a etiquetas adhesivas?",
+    "paragraphs": [
+      "Si tienes niños en edad de guardería, colegio o campamentos de verano, Mine Stamp amortiza sus 15–20 € en la primera semana frente a las pegatinas personalizadas por internet. En dos minutos marcas 20 prendas, mochilas, zapatillas de tela y sábanas sin tener que encargar un paquete nuevo cada curso.",
+      "Elige Mine Stamp si buscas el kit español con la mejor relación calidad-precio y presencia de 'ñ' y tildes; elige Colop Marky si quieres además las 20 etiquetas rígidas para botellas y tuppers; y pasa al Trodat 4911 personalizado de fábrica si prefieres no montar letras manualmente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se borra la tinta del Mine Stamp en la secadora?",
+      "answer": "No, siempre que hayas esperado 24 horas antes del primer lavado. El calor moderado de la secadora incluso ayuda a fijar el pigmento en las fibras naturales, aunque en tejidos sintéticos muy lisos conviene evitar temperaturas extremas."
+    },
+    {
+      "question": "¿Qué almohadilla de recambio es compatible con Mine Stamp?",
+      "answer": "Usa el recambio original Mine Stamp textil, que comparte dimensiones exactas con el cartucho Trodat 6/4911 (versión tinta textil). Nunca uses una almohadilla de oficina estándar Trodat 6/4911 porque esa tinta se irá en el primer lavado."
+    },
+    {
+      "question": "¿Sirve para marcar mascarillas, mochilas o zapatillas?",
+      "answer": "Sí, funciona muy bien sobre forros interiores de mochilas de tela, lengüetas textiles de zapatillas y estuches de lona. En superficies plásticas lisas como tuppers o botellas resbalará, por lo que ahí necesitarías etiquetas adhesivas."
+    },
+    {
+      "question": "¿Puedo quitar la tinta si me equivoco al estampar una prenda?",
+      "answer": "Si actúas en los primeros 30 segundos antes de que seque, puedes frotar bajo el grifo con agua fría y jabón quitamanchas para atenuarlo mucho. Una vez pasadas 24 horas, la tinta es permanente y no sale."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-para-marcar-ropa-escolar",
+    "colop-marky-sello-textil-analisis",
+    "colop-e-mark-go-sello-digital-analisis",
+    "como-marcar-ropa-oscura-sello-textil"
+  ]
+}

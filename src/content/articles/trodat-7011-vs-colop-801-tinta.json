@@ -1,0 +1,197 @@
+{
+  "id": 275,
+  "slug": "trodat-7011-vs-colop-801-tinta",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "tintas-y-almohadillas",
+  "title": "Trodat 7011 vs Colop 801: Comparativa de Tintas de Oficina Base Agua",
+  "metaDescription": "¿Se pueden mezclar entre marcas? Comparamos intensidad de negro, certificación documental DIN ISO, secado y precio por mililitro.",
+  "primaryKeyword": "trodat 7011 vs colop 801",
+  "secondaryKeywords": [
+    "tinta trodat en sello colop",
+    "mejor tinta base agua",
+    "comparativa tintas oficina"
+  ],
+  "searchIntentSummary": "Comparativa de las dos tintas de oficina más vendidas.",
+  "amazonBrandsModels": [
+    "Trodat 7011",
+    "Colop 801"
+  ],
+  "stampSpecBadge": {
+    "category": "Comparativa de Tintas Documentales Base Agua",
+    "impressionSize": "Botellas estándar de 25 ml (Colop 801) y 28 ml (Trodat 7011)",
+    "replacementPad": "Compatibles con todas las almohadillas de espuma y fieltro base agua",
+    "idealSurface": "Papel de oficina 80 g/m², cartón poroso, sobres kraft y papel reciclado",
+    "keyAlert": "NO sirven para plástico brillante, vidrio ni papel couché satinado; solo para soportes absorbentes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "readTime": "7 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, puedes usar tinta Trodat 7011 en un sello Colop (y tinta Colop 801 en un sello Trodat o Shiny) sin ningún riesgo químico, porque ambas son tintas documentales base agua certificadas bajo la norma DIN ISO 14145-2. La Trodat 7011 suele ofrecer algo más de volumen en el envase estándar (28 ml frente a 25 ml) y una boquilla con indicador de nivel lateral; la Colop 801 destaca por su negro ligeramente más denso y un precio muy competitivo en botes de 25 ml.",
+  "comparisonTable": {
+    "caption": "Trodat 7011 frente a Colop 801: comparativa técnica de tintas base agua",
+    "headers": [
+      "Característica",
+      "Trodat 7011",
+      "Colop 801"
+    ],
+    "rows": [
+      [
+        "Formato estándar",
+        "28 ml (también 250 ml y 1 L)",
+        "25 ml (también 250 ml y 1 L)"
+      ],
+      [
+        "Base química",
+        "Base agua con glicerina (sin aceite)",
+        "Base agua con humectantes (sin aceite)"
+      ],
+      [
+        "Certificación documental",
+        "DIN ISO 14145-2 (negro/azul/verde)",
+        "DIN ISO 14145-2 (negro/azul)"
+      ],
+      [
+        "Tiempo de secado en 80 g/m²",
+        "2 – 4 segundos",
+        "2 – 4 segundos"
+      ],
+      [
+        "Compatibilidad cruzada",
+        "Apta para Trodat, Colop y Shiny",
+        "Apta para Colop, Trodat y Shiny"
+      ],
+      [
+        "Ventana nivel en botella",
+        "Sí (franja transparente lateral)",
+        "Botella opaca / cuello dosificador"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Trodat 7011 Tinta para Sellos Base Agua (28 ml)",
+      "badge": "Más volumen por bote",
+      "bestFor": "Oficinas, despachos y usuarios de Trodat Printy o tampones 9051/9052",
+      "category": "Tinta documental base agua",
+      "impressionSize": "Botella dosificadora de 28 ml",
+      "inkOrMaterial": "Vehículo acuoso documental libre de sustancias tóxicas",
+      "priceRange": "5 € – 8 €",
+      "keySpecs": [
+        "Certificación documental DIN ISO 14145-2 (resistente al paso del tiempo y al borrado químico)",
+        "Franja transparente lateral en la botella para ver cuánta tinta queda",
+        "Disponible en negro, azul, rojo, verde y violeta",
+        "Segura para gomas naturales, caucho láser y fotopolímero"
+      ],
+      "pros": [
+        "Trae 3 ml extra respecto al formato estándar de 25 ml de la competencia",
+        "La boquilla estrecha permite dosificar gota a gota sin encharcar la almohadilla",
+        "Higroscópica: mantiene húmeda la almohadilla sin secarse dentro del sello"
+      ],
+      "cons": [
+        "No adhiere sobre papel satinado brillante, bolsas de plástico ni metal"
+      ],
+      "analysis": "La Trodat 7011 es la tinta de oficina por antonomasia. Su equilibrio entre agua purificada, colorantes documentales y agentes humectantes hace que una almohadilla recargada siga imprimiendo húmeda incluso tras semanas de poco uso en un cajón. El detalle de incluir una tira translúcida en el lateral del frasco resulta muy práctico para saber cuándo toca pedir repuesto en la oficina.",
+      "queryES": "Trodat 7011 tinta sellos 28 ml",
+      "queryUS": "Trodat 7011 stamp ink 28ml"
+    },
+    {
+      "name": "Colop 801 Tinta para Sellos Base Agua (25 ml)",
+      "badge": "Negro muy intenso",
+      "bestFor": "Recargar sellos Colop Printer, almohadillas Micro y sellos automáticos en general",
+      "category": "Tinta documental base agua",
+      "impressionSize": "Botella dosificadora de 25 ml",
+      "inkOrMaterial": "Base agua no tóxica con certificación documental",
+      "priceRange": "4,50 € – 7,50 €",
+      "keySpecs": [
+        "Cumple con la norma DIN ISO 14145-2 de permanencia documental en archivo",
+        "Pigmentación/tinte de alta densidad que ofrece un negro sólido y azul vibrante",
+        "Tapón de rosca con gotero de precisión antigoteo",
+        "Libre de aceites, ácidos y metales pesados"
+      ],
+      "pros": [
+        "Secado limpio y nítido en papel estándar sin halo alrededor de letras pequeñas",
+        "Suele encontrarse ligeramente más barata en packs múltiples en Amazon",
+        "Totalmente compatible con almohadillas Trodat y Shiny"
+      ],
+      "cons": [
+        "Envase de 25 ml (un 10 % menos de cantidad que el bote estándar de Trodat)"
+      ],
+      "analysis": "La Colop 801 compite de tú a tú con la Trodat 7011 con una fórmula igualmente segura y duradera. En pruebas sobre folio estándar de 80 g/m², la intensidad del negro y la rapidez de absorción son prácticamente indistinguibles, destacando Colop por una fluidez muy equilibrada que se reparte rápido por la esponja microcelular de cualquier sello automático.",
+      "queryES": "Colop 801 tinta sellos 25 ml",
+      "queryUS": "Colop 801 stamp ink 25ml"
+    }
+  ],
+  "sections": [
+    {
+      "id": "se-pueden-mezclar-trodat-y-colop",
+      "heading": "¿Se pueden mezclar Trodat 7011 y Colop 801 en la misma almohadilla?",
+      "level": 2,
+      "paragraphs": [
+        "Sí, siempre que coincida el color (por ejemplo, negro sobre negro o azul sobre azul). A diferencia de lo que ocurre cuando mezclas una tinta base agua con una tinta solvente o base aceite —que coagulan y destrozan la esponja—, tanto la Trodat 7011 como la Colop 801 comparten la misma base química acuosa con humectantes.",
+        "Puedes usar perfectamente un bote de Trodat 7011 para recargar un Colop Printer 20 o un Shiny S-842, y viceversa. Solo evita mezclar colores distintos (por ejemplo, echar tinta azul sobre una almohadilla roja) porque obtendrás un tono morado sucio y turbio."
+      ]
+    },
+    {
+      "id": "que-significa-certificacion-din-iso-14145-2",
+      "heading": "Qué significa la certificación documental DIN ISO 14145-2",
+      "level": 2,
+      "paragraphs": [
+        "Si trabajas en una gestoría, notaría, despacho médico o administración pública, verás que ambas marcas presumen de cumplir la norma DIN ISO 14145-2 en sus tintas negras y azules (y verde en Trodat). Esta norma certifica que la tinta es resistente a la luz (no se decolora en archivos tras años), resistente al agua moderada, resistente a la abrasión y al borrado con disolventes químicos.",
+        "Dicho en otras palabras: garantiza que los sellos en contratos, libros contables o certificados médicos seguirán siendo legibles décadas después. Ten en cuenta que la tinta roja, por su composición de colorante, suele tener menor resistencia a la luz solar directa que la negra."
+      ]
+    },
+    {
+      "id": "como-recargar-sin-pasarse-y-precio-ml",
+      "heading": "Cómo recargar almohadillas automáticas sin encharcar el sello",
+      "level": 2,
+      "paragraphs": [
+        "Un bote de 25 o 28 ml cunde para entre 10 y 15 recargas completas de un sello automático tamaño Trodat 4912 o Colop Printer 30 (lo que equivale a decenas de miles de sellados por menos de 0,30 € cada recarga). El error más habitual es echar demasiada tinta de una vez.",
+        "Extrae siempre la cubeta de la almohadilla fuera de la carcasa, aplica entre 5 y 8 gotas repartidas en zigzag, espera 10 minutos a que la esponja la absorba por completo y vuelve a colocarla. Si la almohadilla tiene ya más de 2 o 3 años y está hundida o endurecida por el centro, es mejor comprar un cartucho nuevo de recambio."
+      ],
+      "callout": {
+        "label": "No sirven para bolsas de plástico ni envases",
+        "text": "Ni la Trodat 7011 ni la Colop 801 secan sobre plástico, vidrio, metal o papel couché plastificado. Si estampas envases no porosos, necesitas tinta solvente como Noris 191, Noris 196 o Tsukineko StazOn."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: Trodat 7011 o Colop 801",
+    "paragraphs": [
+      "A nivel técnico y de calidad de impresión sobre papel y cartón, Trodat 7011 y Colop 801 están empatadas: ambas secan en 2–4 segundos, cumplen la normativa documental DIN ISO y no dañan ningún sello de goma o fotopolímero.",
+      "Compra la que esté a mejor precio por mililitro en el momento de tu pedido (la Trodat 7011 suele ganar por traer 28 ml frente a 25 ml y contar con ventana de nivel en la botella)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar tinta Trodat 7011 para rellenar un sello Colop Printer?",
+      "answer": "Sí, sin ningún problema. Ambas usan química base agua compatible con las almohadillas de espuma de Trodat, Colop y Shiny."
+    },
+    {
+      "question": "¿Por qué no seca la tinta Trodat 7011 o Colop 801 en mis tarjetas de visita satinadas?",
+      "answer": "Porque las tarjetas plastificadas o con barniz mate/brillo no tienen poro absorbente. Las tintas base agua necesitan celulosa abierta para secar; para tarjetas satinadas debes usar StazOn o Noris 191."
+    },
+    {
+      "question": "¿Sirven estas tintas para sellar ropa escolar?",
+      "answer": "No. Al ser tintas base agua se disolverán y desaparecerán en el primer lavado. Para ropa necesitas tinta textil específica como Noris 110S o un sello textil Colop Marky."
+    },
+    {
+      "question": "¿Caducan las botellas de tinta base agua?",
+      "answer": "Bien cerradas con su tapón en un cajón fresco duran fácilmente más de 4 o 5 años sin perder propiedades."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tintas-indelebles-y-secado-rapido-sellos",
+    "tsukineko-stazon-tinta-solvente-analisis",
+    "como-cambiar-almohadilla-trodat-printy",
+    "como-cambiar-almohadilla-colop-printer-shiny"
+  ]
+}

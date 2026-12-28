@@ -1,0 +1,232 @@
+{
+  "id": 63,
+  "slug": "trodat-printy-4750-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "fechadores-y-numeradores",
+  "title": "Trodat Printy 4750: Análisis del Fechador Personalizado con Placa",
+  "metaDescription": "Todo sobre el Trodat Printy 4750 (placa 41x24 mm con texto arriba/abajo y fecha central bicolor azul-rojo): recambio 6/4750/2 y rivales.",
+  "primaryKeyword": "trodat printy 4750",
+  "secondaryKeywords": [
+    "fechador con texto trodat 4750",
+    "almohadilla bicolor 6/4750/2",
+    "sello fecha empresa"
+  ],
+  "searchIntentSummary": "Análisis comercial del Trodat Printy 4750.",
+  "amazonBrandsModels": [
+    "Trodat Printy 4750",
+    "Colop S260 Printer Dater",
+    "Trodat Professional 5430"
+  ],
+  "stampSpecBadge": {
+    "category": "Fechador Automático con Texto Personalizado",
+    "impressionSize": "41 × 24 mm (fecha central de 4 mm + 1–2 líneas arriba y abajo)",
+    "replacementPad": "Trodat 6/4750 (monocolor) o 6/4750/2 (bicolor azul texto / rojo fecha)",
+    "idealSurface": "Albaranes, facturas recibidas, controles de calidad y registro de entrada",
+    "keyAlert": "La zona central de la fecha ocupa unos 26 × 6 mm y no se puede grabar con texto: diseña solo las franjas superior e inferior"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "9 min de lectura",
+  "wordCount": 1813,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Trodat Printy 4750 es el fechador automático con placa personalizada más vendido para oficinas porque combina una huella compacta de 41 × 24 mm con la posibilidad de estampar texto en azul y la fecha central en rojo gracias al cartucho bicolor 6/4750/2. Admite hasta 2 líneas arriba y 2 abajo de la fecha (de 4 mm de alto y 12 años de banda). Su alternativa directa es el Colop S260/P20, mientras que para uso intensivo de almacén conviene el metálico Trodat Professional 5430.",
+  "comparisonTable": {
+    "caption": "Comparativa de fechadores con placa personalizada: Printy 4750 vs. Colop S260 vs. Professional 5430",
+    "headers": [
+      "Modelo",
+      "Medida placa",
+      "Altura de fecha",
+      "Almohadilla bicolor",
+      "Chasis y uso ideal"
+    ],
+    "rows": [
+      [
+        "Trodat Printy 4750",
+        "41 × 24 mm",
+        "4 mm (12 años)",
+        "Sí: 6/4750/2 (azul/rojo)",
+        "Plástico ligero; oficina estándar (10–60 usos/día)"
+      ],
+      [
+        "Colop Printer S260 / Dater",
+        "45 × 24 mm",
+        "4 mm (12 años)",
+        "Sí: E/2600/2 (azul/rojo)",
+        "Plástico compacto; 4 mm extra de ancho para texto"
+      ],
+      [
+        "Trodat Professional 5430",
+        "41 × 24 mm",
+        "4 mm (12 años)",
+        "Sí: 6/50/2 (azul/rojo)",
+        "Alma de acero cepillado; recepción y almacén intensivo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Trodat Printy 4750 Fechador Personalizado (41 × 24 mm)",
+      "badge": "Líder en oficinas",
+      "bestFor": "Control de recepción, contabilización de facturas y registros de entrada",
+      "category": "Fechador automático con placa de texto",
+      "impressionSize": "41 × 24 mm (fecha central 4 mm)",
+      "inkOrMaterial": "Carcasa ABS reciclado + 4 bandas de goma + cartucho 6/4750 o 6/4750/2",
+      "priceRange": "22 € – 32 €",
+      "keySpecs": [
+        "Espacio para 1–2 líneas de texto encima de la fecha y 1–2 líneas debajo",
+        "Banda rotativa de 12 años consecutivos en español (DD MES AAAA) con ruedas protegidas",
+        "Compatible con almohadilla monocolor 6/4750 y bicolor 6/4750/2 (texto azul, fecha roja)",
+        "Ventana inferior transparente para alinear en casillas de facturas"
+      ],
+      "pros": [
+        "El contraste bicolor azul/rojo permite localizar la fecha de un vistazo entre papeles",
+        "Ruedas de goma con protector plástico para cambiar el día sin mancharse los dedos",
+        "Recambios 6/4750 y 6/4750/2 muy fáciles de encontrar en cualquier papelería"
+      ],
+      "cons": [
+        "Los 41 mm de ancho quedan justos si el nombre de la empresa es muy largo",
+        "La carcasa plástica no está pensada para golpes fuertes continuos en mostradores de almacén"
+      ],
+      "analysis": "El Trodat Printy 4750 resuelve la necesidad más común en administración: validar un documento con una acción («RECIBIDO», «CONTABILIZADO», «PAGADO»), el nombre de la empresa y la fecha exacta del día en una sola pulsación. Su medida de 41 × 24 mm aprovecha muy bien el espacio vertical dejando aproximadamente 7 mm útiles arriba y 7 mm abajo de las bandas de la fecha, lo suficiente para poner dos líneas limpias arriba y dos abajo (o una línea grande y un recuadro). El gran valor añadido del 4750 es su cartucho bicolor 6/4750/2, que entinta el texto en azul y la fecha central en rojo automáticamente sin que los colores se mezclen.",
+      "queryES": "Trodat Printy 4750 fechador personalizado",
+      "queryUS": "Trodat Printy 4750 custom date stamp"
+    },
+    {
+      "name": "Colop S260 Printer Dater (45 × 24 mm)",
+      "badge": "4 mm más ancho",
+      "bestFor": "Textos algo más largos alrededor de la fecha (hasta 25 caracteres)",
+      "category": "Fechador automático con placa",
+      "impressionSize": "45 × 24 mm (fecha central 4 mm)",
+      "inkOrMaterial": "Carcasa ABS + almohadilla E/2600 o E/2600/2",
+      "priceRange": "20 € – 30 €",
+      "keySpecs": [
+        "Placa de 45 × 24 mm: gana 4 mm de ancho respecto al Trodat 4750",
+        "Admite cartucho bicolor E/2600/2 (azul exterior y rojo en fecha)",
+        "Banda de fecha de 12 años con ajuste por ruedas estriadas",
+        "Ventana superior amplia para identificar el sello en el escritorio"
+      ],
+      "pros": [
+        "Esos 4 mm extra de ancho ayudan a que el nombre de la empresa no quede apretado",
+        "Muy estable al apoyar sobre la mesa y algo más económico en algunos distribuidores"
+      ],
+      "cons": [
+        "Las ruedas de fecha quedan algo más expuestas que en la gama Printy moderna de Trodat",
+        "Los recambios E/2600/2 son algo menos comunes en tiendas de barrio que los 6/4750/2"
+      ],
+      "analysis": "El Colop S260 es la alternativa más directa al Trodat 4750 dentro de la misma categoría de fechadores ligeros. Mantiene la misma altura útil de 24 mm y la altura de fecha de 4 mm, pero estira el ancho hasta los 45 mm. Si la palabra clave de tu sello («ADMINISTRACIÓN», «COMERCIAL», o una razón social larga) supera los 20 caracteres en mayúsculas, el Colop S260 te permite mantener un tamaño de letra más legible sin tener que partir el texto en dos líneas.",
+      "queryES": "Colop S260 fechador personalizado",
+      "queryUS": "Colop S260 custom date stamp"
+    },
+    {
+      "name": "Trodat Professional 5430 (41 × 24 mm Acero)",
+      "badge": "Gama pesada acero",
+      "bestFor": "Almacenes, logística, notarías y recepción intensiva (+100 usos diarios)",
+      "category": "Fechador profesional con alma metálica",
+      "impressionSize": "41 × 24 mm (fecha central 4 mm)",
+      "inkOrMaterial": "Chasis de acero cepillado + mango ergonómico + cartucho 6/50/2",
+      "priceRange": "38 € – 52 €",
+      "keySpecs": [
+        "Exactamente la misma placa de 41 × 24 mm que el Printy 4750 pero en chasis metálico",
+        "Empuñadura ergonómica para sellar con rapidez sin fatigar la muñeca",
+        "Almohadilla de larga duración 6/50 (monocolor) o 6/50/2 (bicolor azul/rojo)",
+        "Cubierta protectora en las bandas de fecha para limpieza total al cambiar el día"
+      ],
+      "pros": [
+        "Aguanta golpes y uso continuo durante los 12 años de la banda sin coger holguras",
+        "Reparto de presión superior: la fecha y el texto quedan igual de nítidos en cada golpe"
+      ],
+      "cons": [
+        "Cuesta casi el doble que el Printy 4750 de plástico",
+        "Más pesado y voluminoso para transportar en maletín"
+      ],
+      "analysis": "El Trodat Professional 5430 es literalmente el hermano mayor acorazado del Printy 4750: comparte la huella exacta de 41 × 24 mm y la fecha de 4 mm, pero sustituye la carcasa de plástico por un esqueleto de acero inoxidable cepillado con empuñadura de escritorio. En un almacén donde cada repartidor sella decenas de albaranes al día con prisa, el 5430 absorbe los impactos sin desajustarse ni marcar sombras de los bordes de la fecha.",
+      "queryES": "Trodat Professional 5430 fechador",
+      "queryUS": "Trodat Professional 5430 custom dater"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-placa-y-fecha-4750",
+      "heading": "Cómo se distribuye la placa de 41 × 24 mm en el Trodat Printy 4750",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un sello de texto normal donde dispones de todo el rectángulo libre, en un fechador con placa el centro de la impresión está reservado físicamente para las cuatro bandas rotativas de goma (dos dígitos del día, tres letras del mes y cuatro dígitos del año). Esa franja central mide aproximadamente 26 mm de ancho por 6 mm de alto contando el margen de seguridad mecánico.",
+        "Esto deja al Trodat Printy 4750 dos zonas útiles para tu diseño personalizado: una franja superior de unos 41 × 7,5 mm y una franja inferior de 41 × 7,5 mm (además de dos pequeños huecos laterales si solo pones un marco). En cada franja puedes colocar cómodamente una línea grande y llamativa (como «RECIBIDO» arriba y «DEPARTAMENTO COMPRAS» abajo) o dos líneas más finas en cuerpo de 7,5–8 puntos."
+      ],
+      "callout": {
+        "label": "No fuerces la altura de las letras junto a la fecha",
+        "text": "Si pones texto demasiado pegado a las bandas centrales, al presionar fuerte el papel puede mancharse con el borde de goma del mes o del año. Deja al menos 2 mm libres por encima y por debajo de la fecha."
+      }
+    },
+    {
+      "id": "cartucho-bicolor-6-4750-2",
+      "heading": "El secreto de la almohadilla bicolor 6/4750/2: texto azul y fecha roja",
+      "level": 2,
+      "paragraphs": [
+        "Una de las razones por las que el Trodat 4750 domina las oficinas es su cartucho bicolor 6/4750/2. Internamente, la almohadilla lleva un tabique físico que separa una ventana central rectangular empapada en tinta roja (justo debajo de las bandas de la fecha) del resto del perímetro de la esponja, empapado en tinta azul.",
+        "Gracias a esa separación estanca, con una sola pulsación obtienes el encabezado y el pie en azul corporativo y el día/mes/año en rojo intenso. Si prefieres un sello sobrio de un solo color (todo negro o todo azul), puedes pedirlo con el cartucho monocolor 6/4750, que además resulta un par de euros más económico al reponerlo."
+      ]
+    },
+    {
+      "id": "comodidad-ruedas-y-cambio-de-fecha",
+      "heading": "Ergonomía, cambio de fecha limpio y durabilidad de la banda (12 años)",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los puntos débiles de los fechadores baratos es que girar la rueda del día cada mañana termina manchando de tinta los dedos pulgar e índice. El Trodat Printy 4750 protege las bandas con una camisa plástica y ofrece ruedas dentadas anchas que sobresalen ligeramente por el frontal para avanzar el calendario sin tocar la goma entintada.",
+        "La banda de años cubre 12 años consecutivos desde el año de fabricación. Para evitar desgaste desigual, presiona el sello de forma vertical en el centro de la carcasa; si presionas inclinado hacia delante, las bandas de fecha se marcan más que la línea inferior de texto."
+      ],
+      "bullets": [
+        "Usa formato «DD MES AAAA» en español (ej. 15 ENE 2027) para evitar confusiones entre mes y día en facturas internacionales.",
+        "Si necesitas poner «RECIBIDO» + firma + fecha + empresa en un bloque grande, considera saltar al Trodat 4724 (40 × 40 mm) o al Trodat 5460 (56 × 33 mm).",
+        "Al recargar tinta manualmente en un cartucho bicolor 6/4750/2, usa botes Trodat 7011 azul solo en el perímetro y rojo solo en el rectángulo central."
+      ]
+    },
+    {
+      "id": "printy-4750-vs-professional-5430",
+      "heading": "Printy 4750 vs. Professional 5430: cuándo merece la pena pagar el doble",
+      "level": 2,
+      "paragraphs": [
+        "Ambos modelos estampan exactamente el mismo tamaño (41 × 24 mm) y permiten exactamente las mismas líneas de texto. La diferencia está en la estructura interna: el Printy 4750 pesa apenas 100 gramos y usa guías plásticas diseñadas para un uso administrativo normal en despacho (facturación, correos recibidos, archivo de expedientes).",
+        "En cambio, si el sello va a estar en un muelle de carga, una ventanilla de atención al público o una línea de envasado sellando cientos de albaranes cada jornada, el Trodat Professional 5430 con chasis de acero evita que las ruedas se desalineen y ofrece un tacto mucho más sólido y preciso durante toda la década."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: ¿es el Trodat Printy 4750 el fechador adecuado para tu oficina?",
+    "paragraphs": [
+      "Si buscas un fechador automático personalizado fiable, compacto y con la opción bicolor azul/rojo que hace destacar la fecha de inmediato, el Trodat Printy 4750 es la compra más equilibrada del mercado. Su medida de 41 × 24 mm cubre perfectamente el 90 % de los sellos de «Recibido», «Pagado» o «Contabilizado» con nombre de empresa.",
+      "Elige el Colop S260 únicamente si esos 4 mm extra de ancho (45 × 24 mm) son imprescindibles para encajar una palabra larga en una sola línea, y reserva el Trodat Professional 5430 para puestos de trabajo con sellado masivo continuo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántas líneas de texto caben en el Trodat Printy 4750 además de la fecha?",
+      "answer": "Caben hasta 2 líneas encima de la fecha y 2 líneas debajo (máximo 4 líneas de texto personalizado en total), aunque para máxima legibilidad lo ideal es 1 línea grande arriba y 1 o 2 líneas abajo."
+    },
+    {
+      "question": "¿Qué recambio de almohadilla usa el Trodat Printy 4750?",
+      "answer": "Usa el código 6/4750 para versión monocolor (negro, azul, rojo, verde, violeta) o el código 6/4750/2 para la versión bicolor clásica (texto exterior en azul y fecha central en rojo)."
+    },
+    {
+      "question": "¿La versión estándar viene con los meses en español?",
+      "answer": "Al comprarlo en tiendas españolas o Amazon ES suele venir con abreviaturas en español (ENE, FEB, MAR, ABR...), pero verifica siempre en el título o descripción que no sea formato numérico ni inglés (JAN, APR, AUG) si lo necesitas en castellano."
+    },
+    {
+      "question": "¿Se puede poner un logotipo pequeño en el Trodat 4750?",
+      "answer": "Solo un icono muy simple y apaisado en la franja superior (de máximo 7 mm de alto), ya que la altura libre por encima y por debajo de la fecha es reducida. Para logotipos cuadrados junto a la fecha es mejor el Trodat 4724 (40 × 40 mm) o el 5460 (56 × 33 mm)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-fechadores-automaticos",
+    "mejores-numeradores-automaticos-metalicos",
+    "reiner-b6k-numerador-analisis",
+    "como-configurar-saltos-repeticion-numerador-automatico"
+  ]
+}

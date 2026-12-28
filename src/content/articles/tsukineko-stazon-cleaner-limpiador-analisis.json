@@ -1,0 +1,223 @@
+{
+  "id": 147,
+  "slug": "tsukineko-stazon-cleaner-limpiador-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "tintas-y-almohadillas",
+  "title": "Tsukineko StazOn Cleaner: Análisis del Limpiador de Tintas Solventes",
+  "metaDescription": "Por qué el agua no quita StazOn ni Noris y cómo el aplicador con esponja StazOn Cleaner limpia y acondiciona el caucho sin cuartearlo.",
+  "primaryKeyword": "stazon cleaner limpiador sellos",
+  "secondaryKeywords": [
+    "limpiador tintas permanentes",
+    "quitar tinta stazon sello",
+    "limpiar caucho solvente"
+  ],
+  "searchIntentSummary": "Análisis comercial del limpiador técnico StazOn Cleaner.",
+  "amazonBrandsModels": [
+    "Tsukineko StazOn Cleaner",
+    "Tsukineko StazOn",
+    "Noris Diluyente 410"
+  ],
+  "stampSpecBadge": {
+    "category": "Limpiador Técnico para Tintas Solventes",
+    "impressionSize": "Bote aplicador con esponja de 56 ml (2 oz)",
+    "replacementPad": "Compatible con sellos de caucho rojo, goma láser y fotopolímero (aclarado rápido)",
+    "idealSurface": "Goma de sellos manchada con StazOn, Noris, Versafine Clair o Archival Ink",
+    "keyAlert": "No dejes el limpiador StazOn Cleaner reposando sobre sellos de fotopolímero transparente ni bloques acrílicos: úsalo y aclara con agua en menos de 10 segundos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1248,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Tsukineko StazOn Cleaner es el único limpiador específico seguro que disuelve tintas solventes permanentes (StazOn, Noris 191/199) sin resecar ni agrietar el caucho del sello. Su cabezal con esponja integrada permite aplicar el líquido con precisión y acondiciona la goma al instante, algo imposible de lograr con agua corriente (que no disuelve el disolvente) o con acetona pura (que destruye el caucho).",
+  "comparisonTable": {
+    "caption": "Comparativa de limpieza para tintas permanentes: StazOn Cleaner vs. Agua jabonosa vs. Diluyente Noris 410",
+    "headers": [
+      "Producto",
+      "¿Quita StazOn / Noris?",
+      "Seguridad en caucho",
+      "Seguridad en Clear Stamps",
+      "Formato"
+    ],
+    "rows": [
+      [
+        "Tsukineko StazOn Cleaner",
+        "Sí (al instante)",
+        "Excelente (acondiciona)",
+        "Apto si se aclara rápido con agua",
+        "Bote 56 ml con aplicador de esponja"
+      ],
+      [
+        "Agua + jabón neutro",
+        "No (escurre sin disolver)",
+        "Excelente",
+        "Excelente",
+        "Grifo doméstico"
+      ],
+      [
+        "Noris Diluyente / Limpiador 410",
+        "Sí (muy potente en Noris)",
+        "Buena en caucho rojo resistente",
+        "No recomendado (agresivo)",
+        "Botella técnica de taller"
+      ],
+      [
+        "Acetona / Alcohol puro",
+        "Parcialmente",
+        "Mala (cuartea y reseca)",
+        "Prohibido (derrite/opaca)",
+        "Disolvente genérico"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Tsukineko StazOn All-Purpose Stamp Cleaner (56 ml)",
+      "badge": "Imprescindible con StazOn",
+      "bestFor": "Limpiar sellos de caucho, madera y fotopolímero justo después de usar tintas solventes o permanentes",
+      "category": "Limpiador acondicionador de sellos",
+      "impressionSize": "Botella de 56 ml (2 fl oz) con esponja aplicadora integrada",
+      "inkOrMaterial": "Fórmula suave con aceites acondicionadores y olor cítrico ligero",
+      "priceRange": "8 € – 12 €",
+      "keySpecs": [
+        "Disuelve al instante StazOn, Ranger Archival Ink y tintas base aceite",
+        "Cabezal con esponja suave integrado para frotar sin ensuciarse ni desperdiciar líquido",
+        "Contiene agentes acondicionadores que mantienen el caucho flexible",
+        "Un bote de 56 ml rinde para cientos de limpiezas de sellos"
+      ],
+      "pros": [
+        "Mucho más cómodo y limpio que empapar trapos con disolvente",
+        "Aroma cítrico suave en lugar del olor químico penetrante de otros disolventes",
+        "Evita que la tinta StazOn se endurezca en los surcos y arruine detalles finos"
+      ],
+      "cons": [
+        "No quita tinciones antiguas que llevan meses incrustadas en fotopolímero",
+        "En sellos clear y bloques acrílicos hay que aclarar con agua húmeda justo después"
+      ],
+      "analysis": "Si compras un tampón de tinta solvente StazOn, deberías meter el StazOn Cleaner en el mismo carrito. El motivo es simple: StazOn está formulada para adherirse químicamente a plástico, metal y cristal en segundos, así que también se seca en segundos dentro de los surcos de tu sello. Si intentas lavarlo con agua, la tinta ni se inmuta; si usas quitaesmalte o acetona, resecas el caucho hasta agrietarlo. El aplicador de esponja del StazOn Cleaner disuelve la tinta fresca en dos pasadas suaves y deja la goma nutrida y lista para el siguiente uso.",
+      "queryES": "Tsukineko StazOn Cleaner limpiador sellos",
+      "queryUS": "Tsukineko StazOn all purpose stamp cleaner"
+    },
+    {
+      "name": "Tsukineko StazOn Jet Black Tampón Solvente",
+      "badge": "La tinta compañera",
+      "bestFor": "Estampar sobre plástico, vidrio, metal, acetato, cerámica esmaltada y papel satinado",
+      "category": "Tampón de tinta solvente permanente",
+      "impressionSize": "Almohadilla estándar 96 × 63 mm (con tapa interior protectora)",
+      "inkOrMaterial": "Tinta base solvente de secado rápido (3–5 s poroso / 1–3 min no poroso)",
+      "priceRange": "10 € – 14 €",
+      "keySpecs": [
+        "Adhiere sobre superficies no porosas donde cualquier otra tinta se borra",
+        "Incluye tapa plástica interior obligatoria para frenar la evaporación",
+        "Negro intenso resistente al agua tras el curado"
+      ],
+      "pros": [
+        "Versatilidad enorme para envases, etiquetas brillantes y acetato",
+        "Compatible con acuarelas una vez seco"
+      ],
+      "cons": [
+        "Se seca rápido en la almohadilla si olvidas poner la tapa interior",
+        "Exige StazOn Cleaner para limpiar el sello después"
+      ],
+      "analysis": "El dúo StazOn Jet Black + StazOn Cleaner es el estándar de taller para personalizar envases brillantes, bolsas laminadas o tarjetas de acetato. Limpiar el sello nada más terminar evita que el tampón siguiente contamine colores claros.",
+      "queryES": "Tsukineko StazOn Jet Black almohadilla",
+      "queryUS": "Tsukineko StazOn Jet Black ink pad"
+    },
+    {
+      "name": "Noris Diluyente y Limpiador 410 (Para Tintas Industriales)",
+      "badge": "Alternativa industrial pesada",
+      "bestFor": "Talleres de packaging que usan sellos de goma roja con tintas industriales Noris 191/199",
+      "category": "Disolvente técnico de taller",
+      "impressionSize": "Botella de 50 ml o 250 ml",
+      "inkOrMaterial": "Solvente industrial específico para gama Noris",
+      "priceRange": "9 € – 16 €",
+      "keySpecs": [
+        "Formulado para disolver tintas industriales de secado ultrarrápido",
+        "Útil también para reactivar tampones endurecidos con Noris 191",
+        "Pensado exclusivamente para caucho natural resistente a solventes"
+      ],
+      "pros": [
+        "Mayor poder de arrastre en tintas industriales pesadas que llevan horas secas",
+        "Económico por mililitro en uso intensivo"
+      ],
+      "cons": [
+        "Olor más fuerte y demasiado agresivo para sellos transparentes de fotopolímero"
+      ],
+      "analysis": "Cuando pasas de manualidades a marcaje industrial continuo con tintas Noris 191 o 199 sobre caucho rojo, el Noris 410 ofrece una limpieza más rápida de residuos secos en tampones grandes, mientras que para scrapbooking y sellos mixtos el StazOn Cleaner sigue siendo mucho más amable y seguro.",
+      "queryES": "Noris 410 diluyente limpiador sellos",
+      "queryUS": "Noris 410 solvent stamp cleaner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-agua-no-limpia-stazon",
+      "heading": "Por qué el agua no quita StazOn y la acetona destruye tus sellos",
+      "level": 2,
+      "paragraphs": [
+        "Las tintas permanentes para plástico y vidrio no utilizan agua como vehículo, sino resinas disueltas en alcoholes y ésteres volátiles. Al ser hidrofóbicas una vez evaporado el solvente, el agua del grifo resbala por encima sin despegarlas. Si frotas con fuerza bajo el agua, solo consigues desgastar los bordes de las letras.",
+        "Por el lado opuesto, intentar ahorrar usando acetona pura o aguarrás industrial ataca directamente los plastificantes del caucho y derrite o vuelve opacos al instante los sellos transparentes y los bloques acrílicos. El StazOn Cleaner emplea disolventes suaves equilibrados con agentes acondicionadores que rompen la resina de la tinta sin resecar la goma."
+      ]
+    },
+    {
+      "id": "como-usar-stazon-cleaner-en-sellos-clear",
+      "heading": "Cómo usar StazOn Cleaner en sellos transparentes sin dañarlos",
+      "level": 2,
+      "paragraphs": [
+        "Aunque StazOn y su limpiador están pensados originalmente para sellos de caucho rojo, puedes usarlos con sellos transparentes de fotopolímero siguiendo una precaución sencilla:"
+      ],
+      "bullets": [
+        "Desmonta el sello del bloque acrílico antes de aplicar el limpiador (o protege la tapa de tu plataforma).",
+        "Presiona suavemente la esponja del StazOn Cleaner sobre la goma entintada dando toques hasta que se disuelva el negro.",
+        "Pasa inmediatamente una gamuza húmeda con agua limpia (como Stamp Shammy) o aclara bajo el grifo con una gota de jabón para retirar cualquier resto de limpiador.",
+        "Seca al aire y devuelve el sello a su acetato."
+      ],
+      "callout": {
+        "label": "Limpia la esponja del bote",
+        "text": "Tras pasar el cabezal de esponja por un sello muy cargado de tinta negra, frota suavemente la esponja del bote sobre un trozo de papel de cocina limpio antes de poner el tapón. Así no ensuciarás el siguiente sello con tinta vieja."
+      }
+    },
+    {
+      "id": "errores-habituales-con-tinta-solvente",
+      "heading": "Errores frecuentes al limpiar sellos de madera y caucho con StazOn Cleaner",
+      "level": 2,
+      "paragraphs": [
+        "Si limpias un sello montado en bloque de madera, evita inclinar el bote demasiado o apretar en exceso contra los bordes de la goma para que el líquido no se filtre por la unión entre el caucho y la espuma adhesiva. Con el tiempo, un exceso de limpiador en los cantos puede ablandar el pegamento del montaje.",
+        "Tampoco utilices StazOn Cleaner para intentar limpiar tinta dye escolar o pigmentos normales al agua: no hace falta gastar limpiador solvente en tintas que salen perfectamente bajo el grifo con una gamuza húmeda. Reserva el bote exclusivamente para tintas solventes (StazOn, Noris) y tintas permanentes base aceite (Archival Ink, VersaFine Clair)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: ¿es obligatorio comprar el StazOn Cleaner?",
+    "paragraphs": [
+      "Si utilizas tintas solventes como StazOn o tintas permanentes base aceite como Ranger Archival Ink con frecuencia, el Tsukineko StazOn Cleaner es una compra obligatoria de 10 € que protege sellos mucho más caros.",
+      "Su aplicador con esponja evita derrames, acondiciona el caucho y te ahorra tener que frotar detalles delicados que acabarían deformándose."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el StazOn Cleaner para quitar manchas viejas de hace meses en un sello?",
+      "answer": "Quita con facilidad la tinta fresca o seca de unos días. Si un sello de fotopolímero absorbió pigmento hace meses, el tinte residual dentro del polímero no saldrá del todo, pero eso no afecta a la estampación ni mancha los nuevos colores."
+    },
+    {
+      "question": "¿Puedo usarlo directamente sobre la tapa transparente de mi MISTI?",
+      "answer": "No es recomendable aplicarlo directamente sobre acrílico o metacrilato porque los disolventes pueden provocar microfisuras (crazing). Para limpiar restos de StazOn en la tapa de la MISTI usa un poco de aceite mineral o limpiador específico seguro para acrílico."
+    },
+    {
+      "question": "¿Cuánto dura un bote de 56 ml de StazOn Cleaner?",
+      "answer": "Al aplicarse por contacto con esponja y sin derramar gotas, un bote de 56 ml suele durar entre uno y dos años de uso habitual en taller."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tintas-indelebles-y-secado-rapido-sellos",
+    "tsukineko-stazon-tinta-solvente-analisis",
+    "como-cambiar-almohadilla-trodat-printy",
+    "como-cambiar-almohadilla-colop-printer-shiny"
+  ]
+}

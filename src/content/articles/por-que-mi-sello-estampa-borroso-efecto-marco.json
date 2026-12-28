@@ -1,0 +1,192 @@
+{
+  "id": 182,
+  "slug": "por-que-mi-sello-estampa-borroso-efecto-marco",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sellos-automaticos-oficina",
+  "title": "Por Qué tu Sello Estampa Borroso o con Marco y Cómo Arreglarlo",
+  "metaDescription": "Diagnóstico rápido de los 6 fallos más comunes al sellar: exceso de tinta, presión excesiva, goma despegada, polvo en el relieve y papel satinado.",
+  "primaryKeyword": "por que mi sello estampa borroso",
+  "secondaryKeywords": [
+    "sello mancha bordes",
+    "sello no marca bien",
+    "arreglar sello borroso"
+  ],
+  "searchIntentSummary": "Guía de solución de problemas de calidad de estampación.",
+  "amazonBrandsModels": [
+    "Trodat 6/4912",
+    "Trodat Printy 4912"
+  ],
+  "stampSpecBadge": {
+    "category": "Diagnóstico y Reparación de Estampación",
+    "impressionSize": "Válido para sellos automáticos (Trodat, Colop, Shiny) y manuales",
+    "replacementPad": "Recambio nuevo Trodat 6/4912 o limpieza de placa de caucho",
+    "idealSurface": "Papel poroso 80–120 g/m² sobre mesa rígida (con alfombrilla fina debajo)",
+    "keyAlert": "Presionar con fuerza excesiva aplasta la goma y hace que los bordes de la placa manchen el papel (efecto marco)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1177,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un sello estampa borroso o dibuja un marco rectangular sucio alrededor del texto principalmente por dos motivos: ejercer demasiada presión al bajar la carcasa (lo que aplasta el caucho y hace que el borde plástico toque la tinta) o tener la almohadilla saturada tras reentintar en exceso. Limpia el relieve con un cepillo suave húmedo, apoya el papel sobre una superficie plana firme y sustituye el cartucho si la esponja está hundida.",
+  "products": [
+    {
+      "name": "Trodat 6/4912 Almohadilla de Repuesto Original",
+      "badge": "Solución si la esponja está hundida",
+      "bestFor": "Recuperar la nitidez de fábrica cuando el tampón viejo deja huecos o bordes sucios",
+      "category": "Cartucho Swop-Pad de recambio",
+      "impressionSize": "47 × 18 mm",
+      "inkOrMaterial": "Espuma bicapa con tinta documental ISO 14145-2",
+      "priceRange": "5 € – 9 €",
+      "keySpecs": [
+        "Superficie plana nueva sin surcos ni deformaciones por uso",
+        "Carga exacta de tinta calibrada para no encharcar las letras",
+        "Cambio limpio mediante pestañas laterales"
+      ],
+      "pros": [
+        "Elimina de raíz el exceso de tinta acumulado tras reentintados caseros",
+        "Devuelve el contraste negro o azul uniforme en segundos"
+      ],
+      "cons": [
+        "Solo compatible con el modelo Trodat Printy 4912 (verifica tu código)",
+        "No corrige una placa de goma mal pegada o torcida"
+      ],
+      "analysis": "Cuando un sello lleva miles de usos y se ha reentintado varias veces con tinta de bote, la esponja acaba deformada y encharcada en el centro. Cambiar el cartucho por un Trodat 6/4912 nuevo es la forma más rápida y limpia de eliminar las letras empastadas y recuperar bordes definidos.",
+      "queryES": "Trodat 6/4912 almohadilla repuesto original",
+      "queryUS": "Trodat 6/4912 replacement ink pad"
+    },
+    {
+      "name": "Trodat Printy 4912 Sello Automático Personalizado",
+      "badge": "Referencia de precisión",
+      "bestFor": "Reemplazar un sello antiguo cuya goma o mecanismo interno ya tiene holgura",
+      "category": "Sello automático de oficina",
+      "impressionSize": "47 × 18 mm (4–5 líneas)",
+      "inkOrMaterial": "Carcasa ergonómica Printy 4.0 con placa de caucho grabada por láser",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "Guía de impacto estable que evita el balanceo lateral al bajar",
+        "Ventanilla inferior transparente para alinear sin mover el sello",
+        "Mecanismo de retorno suave calibrado para no aplastar el relieve"
+      ],
+      "pros": [
+        "Grabado láser profundo en caucho de alta densidad que reduce el efecto marco",
+        "Base antideslizante que evita el doble trazo fantasma sobre el papel"
+      ],
+      "cons": [
+        "Solo apto para papel y cartulina no satinada con su tinta de serie",
+        "Si se cae con fuerza, puede desajustarse el eje del cartucho"
+      ],
+      "analysis": "Si tu sello actual es muy antiguo, tiene la goma desgastada o su mecanismo plástico presenta holgura lateral, ningún truco de limpieza lo hará estampar recto. El Trodat Printy 4912 actual incorpora pies antideslizantes y un guiado vertical rígido que reparte la presión de forma homogénea sin necesidad de golpear la mesa.",
+      "queryES": "Trodat Printy 4912 sello personalizado",
+      "queryUS": "Trodat Printy 4912 custom stamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-diagnostico-sello-borroso",
+      "heading": "Diagnóstico rápido: identifica por qué falla tu estampación",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tirar un sello o comprar otro nuevo, observa el patrón exacto del defecto sobre un folio blanco de 80 g/m². Cada tipo de mancha o calva apunta a un problema mecánico o de tinta distinto."
+      ],
+      "table": {
+        "caption": "Guía de solución de los 6 fallos más comunes al estampar",
+        "headers": [
+          "Síntoma en el papel",
+          "Causa probable",
+          "Cómo solucionarlo ahora"
+        ],
+        "rows": [
+          [
+            "Rectángulo sucio rodeando el texto (efecto marco)",
+            "Presión excesiva al sellar o relieve de goma demasiado bajo",
+            "Sella con un toque suave y firme sin apretar; recorta los bordes de goma sobrantes si es manual"
+          ],
+          [
+            "Letras empastadas, gordas o con charcos",
+            "Exceso de tinta en la almohadilla recién rellenada",
+            "Seca la superficie de la almohadilla presionando suavemente con papel absorbente"
+          ],
+          [
+            "Centro vacío o una esquina sin marcar",
+            "Superficie de apoyo irregular o almohadilla hundida en el centro",
+            "Coloca una libreta o alfombrilla fina bajo el folio y revisa si la goma está nivelada"
+          ],
+          [
+            "Doble contorno borroso (efecto fantasma)",
+            "Deslizamiento del sello al apoyar o levantar sobre papel liso",
+            "Sujeta los laterales de la carcasa con firmeza y levanta completamente vertical"
+          ],
+          [
+            "Tinta corrida al tocar con el dedo",
+            "Papel estucado, plastificado o fotográfico incompatible con tinta base agua",
+            "Cambia a tinta solvente (StazOn) o espera sin frotar si el papel es semi-satinado"
+          ],
+          [
+            "Pelos o manchas puntuales junto a las letras",
+            "Pelusa de papel o polvo adherido al caucho entintado",
+            "Limpia el caucho con un cepillo de dientes suave húmedo y jabón neutro"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "efecto-marco-presion-excesiva",
+      "heading": "El efecto marco: por qué sale un recuadro negro alrededor del texto",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más frecuente en oficinas ocurre cuando el usuario golpea o aprieta el sello automático con toda la fuerza de la mano. Al comprimir demasiado el caucho, no solo se ensanchan las letras por aplastamiento, sino que el fondo de la placa (que también toca la almohadilla de tinta cuando el grabado es poco profundo) alcanza el papel dejando un marco sucio.",
+        "La técnica correcta exige bajar la carcasa de forma vertical con una presión moderada y constante durante medio segundo, sin rebotar ni balancear la muñeca. Si incluso presionando suave sigue marcando el borde exterior, retira la goma y recorta con un cúter afilado el exceso de caucho perimetral en bisel."
+      ]
+    },
+    {
+      "id": "exceso-de-tinta-y-limpieza-caucho",
+      "heading": "Exceso de tinta y acumulación de pelusas en el relieve",
+      "level": 2,
+      "paragraphs": [
+        "Cuando reentintas una almohadilla con gotero y aplicas demasiadas gotas, la tinta inunda los huecos entre las letras. Al estampar, esa tinta acumulada se desborda creando letras ilegibles. Para rescatar una almohadilla encharcada, apoya una servilleta de papel doblada encima durante 10 segundos para absorber el sobrante sin deformar la esponja.",
+        "También conviene revisar el caucho con buena luz: el papel reciclado y el cartón sueltan microfibras que se pegan a la tinta húmeda y forman grumos en las letras «a», «e» y «o». Bloquea el sello en posición intermedia y cepilla la goma suavemente con agua tibia y un cepillo de cerdas blandas; sécala al aire antes de volver a sellar."
+      ],
+      "callout": {
+        "label": "Superficie de apoyo ideal",
+        "text": "Nunca selles una factura suelta encima de una mesa de cristal duro ni sobre una pila gruesa de folios blandos. Coloca debajo un bloc de notas fino o una alfombrilla de ratón rígida: amortigua lo justo para que toda la placa haga contacto uniforme."
+      }
+    },
+    {
+      "id": "goma-despegada-o-papel-satinado",
+      "heading": "Goma despegada y papel satinado: los dos errores invisibles",
+      "level": 2,
+      "paragraphs": [
+        "Si el sello funcionaba perfecto y de repente marca solo la mitad derecha, mira la placa desde abajo: es posible que el adhesivo de doble cara que une la goma al soporte plástico haya cedido por calor o humedad. Despega la placa con cuidado, limpia los restos de pegamento y fíjala de nuevo con cinta de doble cara ultrafina de montaje.",
+        "Por último, recuerda que la tinta estándar de oficina (base agua) necesita celulosa porosa para absorberse al instante. Si intentas sellar tarjetas de visita plastificadas, bolsas de envío o papel cuché brillante con un Trodat convencional, la tinta formará gotitas microscópicas que se emborronarán al instante."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo limpiar la goma de mi sello automático con alcohol o acetona?",
+      "answer": "No uses acetona ni disolventes agresivos porque resecan y agrietan el caucho y pueden dañar la carcasa de plástico ABS. Usa agua tibia con una gota de jabón neutro o un limpiador específico para sellos."
+    },
+    {
+      "question": "¿Por qué mi sello nuevo recién comprado marca entrecortado en el primer uso?",
+      "answer": "El caucho virgen grabado por láser a veces conserva un ligero polvo residual de fábrica. Haz 4 o 5 estampaciones seguidas sobre un papel borrador para que la goma se impregne de tinta de manera uniforme."
+    },
+    {
+      "question": "¿Tiene arreglo una almohadilla que ya se ha hundido en el centro?",
+      "answer": "No de forma duradera. Aunque le añadas tinta líquida, el centro quedará por debajo del nivel de las letras. La única solución fiable es cambiar el cartucho completo por un recambio nuevo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-automaticos-personalizados",
+    "trodat-printy-4912-analisis",
+    "trodat-professional-5204-analisis",
+    "mejores-sellos-imprentilla-diy-componibles"
+  ]
+}

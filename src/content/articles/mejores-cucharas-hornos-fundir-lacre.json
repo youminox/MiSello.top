@@ -1,0 +1,234 @@
+{
+  "id": 165,
+  "slug": "mejores-cucharas-hornos-fundir-lacre",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "sellos-de-lacre",
+  "title": "Mejores Cucharas Antiadherentes y Hornos Calentadores para Lacre",
+  "metaDescription": "Diferencias entre cucharas de latón clásico, acero inoxidable y revestimiento cerámico antiadherente para limpiar la cera en segundos.",
+  "primaryKeyword": "cuchara y horno para derretir lacre",
+  "secondaryKeywords": [
+    "cuchara derretir lacre",
+    "quemador vela lacre",
+    "accesorios fundir cera"
+  ],
+  "searchIntentSummary": "Guía comercial de herramientas de fundición manual.",
+  "amazonBrandsModels": [
+    "Cuchara Laton Mango Madera CRASPIRE",
+    "Cuchara Antiadherente Ceramica",
+    "Horno Calentador Madera Laton"
+  ],
+  "stampSpecBadge": {
+    "category": "Herramientas de Fundición de Lacre",
+    "impressionSize": "Cucharas de 3 a 6 perlas de capacidad (~2,5–4 ml)",
+    "replacementPad": "Velas de té sin olor (4 horas) o calentador eléctrico regulable",
+    "idealSurface": "Mesa de trabajo protegida con tapete de silicona para lacre",
+    "keyAlert": "No laves las cucharas de lacre con agua y jabón: límpialas en caliente con un pañuelo de papel seco"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-19",
+  "publishedAt": "2027-02-19",
+  "updatedAt": "2027-02-19",
+  "readTime": "8 min de lectura",
+  "wordCount": 1536,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si quieres cambiar de color de lacre en segundos sin rascar restos quemados, elige una cuchara con revestimiento cerámico antiadherente y boca estrecha de vertido junto a un horno calentador de madera y metal que libere tus manos. Las cucharas tradicionales de latón lucen más bonitas en fotos, pero retienen cera en el metal y oscurecen si se sobrecalientan.",
+  "comparisonTable": {
+    "caption": "Comparativa de cucharas y hornos para derretir perlas de lacre",
+    "headers": [
+      "Producto / Material",
+      "Capacidad",
+      "Facilidad de limpieza",
+      "Retención de calor",
+      "Recomendado para"
+    ],
+    "rows": [
+      [
+        "Cuchara Antiadherente Cerámica",
+        "4 – 6 perlas (XXL)",
+        "Excelente (sale en frío o con papel)",
+        "Media-Alta y muy uniforme",
+        "Cambios frecuentes de color y producción rápida"
+      ],
+      [
+        "Cuchara Latón Mango Madera (CRASPIRE)",
+        "3 – 4 perlas",
+        "Media (requiere limpiar en caliente)",
+        "Alta",
+        "Estética clásica, sets de regalo y un solo color"
+      ],
+      [
+        "Horno Calentador Madera + Latón",
+        "Soporta cucharas estándar",
+        "Fácil (portavelas estable)",
+        "Calor constante sin cansar el brazo",
+        "Tiradas de bodas (20–100 sellos)"
+      ],
+      [
+        "Horno Eléctrico Fundidor de Lacre",
+        "Cazo o cuchara sin llama",
+        "Muy fácil (cerámica/aluminio)",
+        "Temperatura exacta sin hollín",
+        "Uso intensivo en estudio sin velas ni humo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cuchara Antiadherente Cerámica / PTFE para Lacre (Tamaño XL)",
+      "badge": "Más práctica y rápida",
+      "bestFor": "Alternar entre colores claros, metálicos y oscuros sin mezclar restos",
+      "category": "Cuchara antiadherente de lacre",
+      "impressionSize": "Cazo profundo de ~32 mm (caben 5–6 perlas)",
+      "inkOrMaterial": "Aleación metálica con recubrimiento antiadherente + mango madera",
+      "priceRange": "8 € – 14 €",
+      "keySpecs": [
+        "Superficie antiadherente donde la cera fría se despega en una sola lámina",
+        "Boquilla lateral afilada para verter círculos exactos sin goteos",
+        "Capacidad XL para sellos grandes de 30–35 mm o doble vertido",
+        "Mango largo de madera aislante para no quemarse los dedos"
+      ],
+      "pros": [
+        "Se limpia en 3 segundos pasando un trozo de papel de cocina en caliente",
+        "El revestimiento evita que la cera blanca o rosa pastel se ensucie con hollín previo"
+      ],
+      "cons": [
+        "No debes rascarla nunca con cuchillos o herramientas metálicas para no rayar la capa",
+        "Estética algo más moderna que el latón dorado envejecido"
+      ],
+      "analysis": "La cuchara antiadherente es la mejora más barata y agradecida si haces sellos de lacre con regularidad. En una cuchara de latón desnudo, siempre queda una fina película de cera pegada a las paredes que al siguiente uso se recalienta y contamina los colores claros (como el blanco o el marfil). Con el recubrimiento antiadherente cerámico, la cera resbala por completo al verterla y los últimos restos se retiran de una pasada con papel absorbente o se despegan enteros con los dedos una vez fríos.",
+      "queryES": "cuchara antiadherente derretir lacre",
+      "queryUS": "non stick wax seal melting spoon"
+    },
+    {
+      "name": "Cuchara de Latón Clásica con Mango de Madera (CRASPIRE)",
+      "badge": "Estética tradicional",
+      "bestFor": "Sets de regalo, papelería vintage y trabajar con un mismo tono de cera",
+      "category": "Cuchara clásica de latón",
+      "impressionSize": "Cazo de ~25 mm (3–4 perlas)",
+      "inkOrMaterial": "Latón macizo con mango torneado",
+      "priceRange": "7 € – 12 €",
+      "keySpecs": [
+        "Acabado dorado clásico a juego con sellos de latón y hornos vintage",
+        "Pared gruesa que mantiene la cera fluida unos segundos extra fuera de la llama",
+        "Pico vertedor doble o lateral según modelo",
+        "Muy duradera: no tiene recubrimientos que puedan desgastarse con los años"
+      ],
+      "pros": [
+        "Indestructible incluso si la usas a diario durante décadas",
+        "Estética impecable para fotografía de producto y kits de regalo"
+      ],
+      "cons": [
+        "La parte inferior se ennegrece con el hollín de la vela si toca la llama",
+        "Cuesta un poco más limpiar los restos si dejas enfriar la cera dentro"
+      ],
+      "analysis": "La cuchara de latón de CRASPIRE es el icono clásico del lacre tradicional. Al carecer de revestimientos sintéticos, puedes usarla indefinidamente sin preocuparte por rayarla. Su truco de uso consiste en limpiarla siempre mientras la cera restante sigue líquida: vierte el sello, pasa de inmediato una bola de papel de cocina por el interior del cazo (con cuidado de no quemarte) y quedará brillante para el siguiente color.",
+      "queryES": "CRASPIRE cuchara laton lacre mango madera",
+      "queryUS": "CRASPIRE brass wax seal spoon wooden handle"
+    },
+    {
+      "name": "Horno Calentador de Madera y Latón + Portavelas",
+      "badge": "Manos libres en bodas",
+      "bestFor": "Fundir cera cómodamente mientras preparas los sobres y enfrías el sello",
+      "category": "Horno calentador para cuchara",
+      "impressionSize": "Altura estándar 38–42 mm para vela de té",
+      "inkOrMaterial": "Base de madera maciza con aro superior de latón/metal",
+      "priceRange": "10 € – 17 €",
+      "keySpecs": [
+        "Ranura superior calibrada para apoyar el mango de la cuchara sin que vuelque",
+        "Altura calculada para mantener el cazo justo encima de la punta de la llama (sin hollín)",
+        "Libera ambas manos para sujetar el sobre, limpiar el sello o preparar perlas",
+        "Incluye habitualmente bandeja metálica inferior para la vela de té"
+      ],
+      "pros": [
+        "Evita quemaduras de muñeca al sujetar la cuchara a pulso durante minutos",
+        "Reduce muchísimo el humo negro al fijar la distancia exacta sobre la vela"
+      ],
+      "cons": [
+        "El aro metálico superior se calienta tras 15 minutos de uso continuo",
+        "Requiere recambios de velas de té (mejor sin aroma y de cera vegetal)"
+      ],
+      "analysis": "Sujetar la cuchara a pulso encima de una vela funciona para dos sobres, pero en cuanto tienes que hacer 15 o 20 invitaciones se vuelve incómodo e impreciso. Un horno calentador de madera y latón mantiene la cuchara a la distancia exacta sobre la llama: mientras las 4 perlas se funden en unos 45 segundos, tú tienes las dos manos libres para enfriar el sello en un bloque frío o posicionar el siguiente sobre. Si haces más de 50 sellos de golpe, considera un horno eléctrico sin llama.",
+      "queryES": "horno calentador derretir lacre madera laton",
+      "queryUS": "wax seal warmer furnace wood brass"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-evitar-burbujas-y-hollin",
+      "heading": "Por qué salen burbujas y manchas negras en la cuchara (y cómo evitarlo)",
+      "level": 2,
+      "paragraphs": [
+        "Dos fallos arruinan la cera antes incluso de tocar el papel: el hollín negro que cae desde la parte exterior de la cuchara y las burbujas de aire dentro de la cera líquida.",
+        "El hollín aparece cuando colocas el cazo demasiado cerca de la mecha de la vela, ahogando la llama. Mantén la cuchara a unos 1,5–2 cm por encima de la punta de la llama usando un horno calentador. Por su parte, las burbujas salen cuando la cera hierve por exceso de calor: aparta la cuchara en cuanto la última perla se haya derretido y espera 5 segundos antes de verter para que el aire escape."
+      ]
+    },
+    {
+      "id": "como-limpiar-cuchara-sin-agua",
+      "heading": "Cómo limpiar la cuchara de lacre en 5 segundos (prohibido usar agua)",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente mete la cuchara bajo el grifo para quitar los restos de cera. Hacer eso solo endurece la cera al instante y la pega más al metal, además de poder manchar el fregadero.",
+        "El método correcto es limpiar siempre en seco y en caliente: justo después de verter la cera sobre el sobre o el tapete, coge un trozo doblado de papel de cocina o una toallita seca y limpia el interior de la cuchara mientras aún está líquida. Si la cera ya se ha enfriado, vuelve a calentar la cuchara vacía 10 segundos sobre la vela para ablandar los restos y pásale el papel."
+      ],
+      "callout": {
+        "label": "Regla de seguridad con el papel",
+        "text": "Dobla el papel de cocina en cuatro capas gruesas antes de limpiar la cuchara caliente para no quemarte los dedos, y no lo hagas nunca directamente encima de la llama abierta de la vela."
+      }
+    },
+    {
+      "id": "horno-vela-vs-calentador-electrico",
+      "heading": "Horno tradicional de vela vs. calentador eléctrico de lacre",
+      "level": 2,
+      "paragraphs": [
+        "El horno de madera y latón con vela de té es barato, portátil y no depende de enchufes, siendo perfecto para sesiones ocasionales de 5 a 30 sellos. Sin embargo, las velas acaban generando algo de humo negro en la base de la cuchara y en sesiones largas requieren recambio.",
+        "Si tienes un estudio de papelería nupcial o sellas lotes de más de 50 invitaciones, un calentador eléctrico de lacre con placa térmica regulable elimina la llama abierta, mantiene la cera a temperatura constante sin hervir y permite limpiar el cazo sin nada de hollín."
+      ],
+      "bullets": [
+        "Usa siempre velas de té blancas sin perfume (las velas perfumadas llevan aceites que humean más).",
+        "Recorta ligeramente la mecha de la vela a 4–5 mm si ves que la llama baila o saca humo negro.",
+        "Coloca el horno sobre una superficie resistente al calor o un posavasos de corcho/silicona."
+      ]
+    },
+    {
+      "id": "cuantas-perlas-caben-en-cada-cuchara",
+      "heading": "Capacidad de perlas según el diámetro de tu sello de lacre",
+      "level": 2,
+      "paragraphs": [
+        "Las cucharas pequeñas clásicas (de unos 22 mm de diámetro) admiten justo 3 perlas octogonales, que es la medida exacta para un sello redondo de 25 mm. Si trabajas con sellos grandes de 30 mm o 35 mm (o formas ovaladas), te obligarán a hacer dos tandas si no compras una cuchara XL.",
+        "Para sellos de 30 mm necesitas entre 4 y 5 perlas por estampación, por lo que una cuchara XL de 32 mm antiadherente te ahorrará tiempo y evitará que la cera rebose al derretirse."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Recomendación final: el dúo más cómodo para empezar",
+    "paragraphs": [
+      "La combinación más equilibrada en precio y comodidad es comprar una cuchara XL con recubrimiento antiadherente cerámico junto a un horno calentador de madera y latón. Podrás cambiar de color en segundos limpiando con papel y tendrás las manos libres para estampar con precisión.",
+      "Si vas a hacer regalos o prefieres la estética vintage pura, la cuchara de latón CRASPIRE es eterna siempre que recuerdes limpiarla en caliente con papel antes de que la cera solidifique."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántas perlas de lacre se necesitan por cada sello?",
+      "answer": "Para un sello estándar de 25 mm se usan 3 perlas octogonales (o 4 si te gusta un borde grueso). Para sellos grandes de 30 mm hacen falta 4–5 perlas."
+    },
+    {
+      "question": "¿Se puede usar una cuchara de cocina normal de acero inoxidable?",
+      "answer": "Sirve para una emergencia, pero el mango corto metálico se calienta muy rápido y te quemarás los dedos, además de no tener boquilla de vertido y quedar inutilizada para uso alimentario después."
+    },
+    {
+      "question": "¿Cómo quito el hollín negro de la base de mi cuchara de latón?",
+      "answer": "Deja enfriar por completo la cuchara y limpia la parte exterior inferior con una esponja jabonosa o un poco de pasta de bicarbonato y limón; después sécala bien antes de volver a ponerla al fuego."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-sellos-de-lacre-bodas",
+    "j-herbin-lacre-tradicional-y-flexible-analisis",
+    "mejores-pistolas-y-barras-cera-lacre",
+    "como-hacer-sellos-lacre-perfectos-paso-a-paso"
+  ]
+}

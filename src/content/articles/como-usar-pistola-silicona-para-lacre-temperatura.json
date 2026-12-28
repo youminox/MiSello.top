@@ -1,0 +1,191 @@
+{
+  "id": 206,
+  "slug": "como-usar-pistola-silicona-para-lacre-temperatura",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sellos-de-lacre",
+  "title": "¿Puedo Usar una Pistola de Silicona Normal para Barras de Lacre?",
+  "metaDescription": "Por qué las pistolas de alta temperatura hierven la cera creando burbujas, cómo purgar restos de silicona y por qué elegir baja temperatura (20W).",
+  "primaryKeyword": "puedo usar pistola de silicona para lacre",
+  "secondaryKeywords": [
+    "pistola baja temperatura cera",
+    "diametro barras lacre",
+    "burbujas pistola lacre"
+  ],
+  "searchIntentSummary": "Duda técnica muy frecuente antes de comprar pistola.",
+  "amazonBrandsModels": [
+    "Pistola Lacre Baja Temperatura 20W",
+    "J. Herbin Barras Pistola"
+  ],
+  "stampSpecBadge": {
+    "category": "Fundición de Lacre con Pistola",
+    "impressionSize": "Barras de 7 mm (mini) o 11 mm (estándar)",
+    "replacementPad": "Pistola termofusible de baja temperatura (20W, ~105–120 °C)",
+    "idealSurface": "Sobres de papel algodón, cartulina 250–300 g/m² y tapete de silicona",
+    "keyAlert": "Nunca mezcles barras de lacre en una pistola que haya tenido silicona caliente sin purgarla antes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-11",
+  "publishedAt": "2027-03-11",
+  "updatedAt": "2027-03-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1197,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Solo puedes usar una pistola de silicona normal para barras de lacre si es de baja temperatura (unos 20 W y 105–120 °C), coincide con el diámetro de tu barra (7 mm u 11 mm) y está completamente limpia de silicona. Una pistola estándar de alta temperatura (180–200 °C) hierve la cera de lacre, genera burbujas antiestéticas, vuelve el sello demasiado líquido y puede quemar o oscurecer el color.",
+  "products": [
+    {
+      "name": "Pistola de Baja Temperatura para Lacre (20W, Boquilla Fina)",
+      "badge": "Temperatura calibrada",
+      "bestFor": "Bodas e invitaciones en serie sin burbujas ni olor a cera quemada",
+      "category": "Pistola termofusible baja temperatura",
+      "impressionSize": "Compatible con barras de 7 mm u 11 mm según modelo",
+      "inkOrMaterial": "Resistencia de 20 W (~110 °C) con soporte metálico",
+      "priceRange": "12 € – 19 €",
+      "keySpecs": [
+        "Temperatura de trabajo estable entre 105 °C y 120 °C",
+        "Gatillo dosificador suave para soltar la cantidad exacta por sello",
+        "Boquilla estrecha antigoteo para centrar el charco de cera",
+        "Compatible con barras de lacre flexible de 7 mm o 11 mm"
+      ],
+      "pros": [
+        "La cera sale densa y cremosa: mantiene forma redonda sin desparramarse",
+        "Cero burbujas de ebullición en el acabado final",
+        "Permite hacer entre 60 y 90 sellos por hora sin cansancio"
+      ],
+      "cons": [
+        "Solo sirve para barras de lacre en formato cilíndrico (no para perlas ni tacos con mecha)",
+        "Necesita 5 minutos de precalentamiento antes de la primera pulsación"
+      ],
+      "analysis": "Una pistola dedicada de baja temperatura (20 W) elimina el 90 % de los problemas de principiante al trabajar con barras de lacre. Al mantenerse en torno a los 110 °C, la cera flexible sale con la viscosidad justa para formar un disco grueso y moldeable sin hervir ni gotear en exceso sobre la mesa.",
+      "queryES": "pistola baja temperatura para lacre 20W",
+      "queryUS": "low temperature wax seal glue gun"
+    },
+    {
+      "name": "J. Herbin Barras de Lacre Flexible para Pistola (11 mm)",
+      "badge": "Cera flexible profesional",
+      "bestFor": "Sobres que se envían por correo postal sin riesgo de fractura",
+      "category": "Barras de lacre para pistola",
+      "impressionSize": "Diámetro 11 mm × 10 cm (rinde ~10–12 sellos por barra)",
+      "inkOrMaterial": "Resina y cera flexible sintética-natural",
+      "priceRange": "11 € – 16 € (caja 4 o 6 barras)",
+      "keySpecs": [
+        "Diámetro estándar de 11 mm compatible con pistolas grandes de baja temperatura",
+        "Fórmula flexible que resiste los rodillos de clasificación postal sin quebrarse",
+        "Colores profundos (burdeos, oro viejo, marfil, verde bosque)",
+        "Fusión limpia sin hollín ni humo"
+      ],
+      "pros": [
+        "No se parte ni se desmenuza al doblar el sobre",
+        "Acabado satinado muy uniforme con relieve nítido"
+      ],
+      "cons": [
+        "Más cara por sello que las barras genéricas chinas",
+        "No cabe en pistolas mini de 7 mm"
+      ],
+      "analysis": "Las barras J. Herbin diseñadas para pistola ofrecen una fluidez muy superior a las barras rígidas tradicionales con mecha. Al tener un diámetro exacto de 11 mm, encajan en el casquillo de alimentación sin atascos ni fugas traseras.",
+      "queryES": "J Herbin barras lacre pistola",
+      "queryUS": "J Herbin sealing wax sticks glue gun"
+    }
+  ],
+  "sections": [
+    {
+      "id": "alta-vs-baja-temperatura-en-pistolas",
+      "heading": "Por qué la temperatura de la pistola lo cambia todo en el lacre",
+      "level": 2,
+      "paragraphs": [
+        "Las pistolas de silicona de bricolaje suelen ser de alta temperatura (40 W a 100 W, entre 180 °C y 210 °C) porque la silicona termofusible necesita mucho calor para volverse fluida. Sin embargo, las barras de lacre flexible están formuladas para fundirse entre 95 °C y 115 °C.",
+        "Si metes una barra de lacre en una pistola de alta temperatura, la cera entra literalmente en ebullición dentro de la cámara metálica. Al apretar el gatillo saldrá disparada, demasiado líquida, llena de microburbujas de aire y con un color ligeramente tostado o quemado. Además, tardará el doble en enfriarse, lo que hace que el sello de latón se quede pegado o desplace la cera hacia los bordes dejando un relieve plano."
+      ],
+      "table": {
+        "caption": "Comportamiento del lacre según la potencia y temperatura de la pistola",
+        "headers": [
+          "Tipo de pistola",
+          "Temperatura aprox.",
+          "Comportamiento de la cera",
+          "Resultado en el sello"
+        ],
+        "rows": [
+          [
+            "Baja temperatura (15–20 W)",
+            "105 °C – 120 °C",
+            "Cremosa, sin burbujas, control total",
+            "Disco grueso, borde elevado y dibujo nítido"
+          ],
+          [
+            "Doble temperatura (en modo Low)",
+            "120 °C – 135 °C",
+            "Algo fluida; requiere esperar 5 s antes de sellar",
+            "Bueno si no mantienes la pistola enchufada mucho rato"
+          ],
+          [
+            "Alta temperatura (40–80 W)",
+            "180 °C – 210 °C",
+            "Hierve, gotea sin parar y humea",
+            "Burbujas, manchas de cera fina y riesgo de quemar papel"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diametro-barras-7mm-vs-11mm",
+      "heading": "Cuidado con el diámetro: barras de 7 mm frente a 11 mm",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar barras de lacre o una pistola en Amazon, mide el diámetro de entrada trasera. Existen dos estándares universales: las pistolas mini utilizan barras de 7 mm (entre 7,0 y 7,5 mm), mientras que las pistolas grandes estándar utilizan barras de 11 mm (entre 10,8 y 11,5 mm).",
+        "Si metes una barra de 7 mm en una pistola de 11 mm, la barra bailará dentro, no hará presión contra la recámara caliente y el lacre derretido saldrá hacia atrás manchando el gatillo. Y por supuesto, una barra de 11 mm jamás entrará en una pistola mini. Para bodas de más de 50 invitaciones, el formato de 11 mm resulta mucho más cómodo porque no tienes que recargar barras cada 5 minutos."
+      ]
+    },
+    {
+      "id": "como-purgar-una-pistola-usada-con-silicona",
+      "heading": "Cómo limpiar una pistola de baja temperatura que ya tuvo silicona",
+      "level": 2,
+      "paragraphs": [
+        "Si ya tienes en casa una pistola de baja temperatura que usaste alguna vez con barras de silicona transparente, puedes aprovecharla para lacre siempre que la purgues por completo. Si queda silicona dentro, el primer sello saldrá mezclado con hilos elásticos blanquecinos que no toman el relieve del latón.",
+        "Para purgarla, sigue estos pasos sobre un trozo de cartón desechable:"
+      ],
+      "bullets": [
+        "1. Calienta la pistola 5 minutos con la barra de silicona que quede dentro y empuja suavemente hasta que no salga más.",
+        "2. Introduce una barra de lacre económica (o del mismo color que vas a usar) para que empuje los últimos restos de silicona.",
+        "3. Aprieta el gatillo sobre el cartón desechando todo el material hasta que salga cera 100 % pura, opaca y sin vetas elásticas (normalmente media barra).",
+        "4. A partir de ese momento, dedica esa pistola exclusivamente a lacre; cuesta menos de 15 € tener una separada para cada uso."
+      ],
+      "callout": {
+        "label": "Truco para evitar el goteo y ahorrar cera",
+        "text": "Desenchufa la pistola cada 15 o 20 minutos durante una sesión larga si notas que la cera empieza a salir demasiado líquida, o apoya la boquilla sobre un tapete de silicona mientras sellas los sobres ya servidos."
+      }
+    },
+    {
+      "id": "cuando-descartar-pistola-y-usar-cuchara",
+      "heading": "Cuándo NO te conviene usar pistola para lacrar",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la pistola de baja temperatura es imbatible en velocidad para tiradas uniformes de un solo color, tiene dos limitaciones claras. La primera es la limpieza entre colores: cambiar de barra burdeos a barra dorada en la misma pistola obliga a purgar media barra intermedia con tonos mezclados.",
+        "La segunda es el efecto marmoleado: si quieres combinar perlas de dos o tres colores en un mismo sello, o si solo vas a hacer 10 sellos puntuales con perlas sobrantes, la cuchara sobre hornillo sigue siendo mucho más práctica y limpia."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas pulsaciones de gatillo hacen falta para un sello de 25 mm?",
+      "answer": "En una pistola de 11 mm suelen bastar 2 pulsaciones completas (o 3 en una mini de 7 mm) para formar un círculo de cera de unos 22 mm de diámetro antes de presionar el sello."
+    },
+    {
+      "question": "¿Qué hago si la pistola empieza a sacar burbujas en la cera?",
+      "answer": "Es señal de exceso de temperatura. Desenchúfala 2 minutos mientras sigues sellando con el calor residual de la recámara y vuelve a conectarla cuando la cera recupere textura cremosa."
+    },
+    {
+      "question": "¿Puedo sacar la barra de lacre de la pistola cuando termino de trabajar?",
+      "answer": "No intentes tirar hacia atrás de una barra parcialmente derretida porque atascarás la boquilla fría. Déjala puesta en la pistola para la próxima sesión."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-sellos-de-lacre-bodas",
+    "j-herbin-lacre-tradicional-y-flexible-analisis",
+    "mejores-pistolas-y-barras-cera-lacre",
+    "mejores-perlas-cera-lacre-flexible-colores"
+  ]
+}

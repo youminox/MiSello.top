@@ -1,0 +1,200 @@
+{
+  "id": 280,
+  "slug": "errores-usar-impresora-inkjet-mano-envases",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sellos-textiles-y-portatiles",
+  "title": "5 Errores al Usar Impresoras Inkjet de Mano en Botellas y Bolsas Curvas",
+  "metaDescription": "Cómo mantener la distancia focal de 2-5 mm, usar plantilla guía en superficies cilíndricas y tapar el cartucho solvente al instante.",
+  "primaryKeyword": "como usar impresora portatil de mano",
+  "secondaryKeywords": [
+    "impresion borrosa inkjet mano",
+    "cuidar cartucho solvente",
+    "codificar botellas curvas"
+  ],
+  "searchIntentSummary": "Guía técnica de manejo de codificadoras manuales.",
+  "amazonBrandsModels": [
+    "Bentsai B2",
+    "Evebot PrintPods"
+  ],
+  "stampSpecBadge": {
+    "category": "Codificadoras Inkjet Portátiles",
+    "impressionSize": "Altura de cabezal 12,7 mm (TIJ 2.5) a 25,4 mm",
+    "replacementPad": "Cartucho de tinta solvente de secado rápido (42 ml)",
+    "idealSurface": "Botellas PET/vidrio, latas, bolsas doypack, cartón plastificado y tuberías",
+    "keyAlert": "No dejes el cartucho solvente destapado más de 5 minutos sin imprimir o los inyectores se obstruirán por evaporación"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-17",
+  "publishedAt": "2027-04-17",
+  "updatedAt": "2027-04-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 1208,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los fallos más habituales al usar una impresora inkjet de mano sobre botellas o bolsas son superar los 2–5 mm de distancia entre el cabezal y el envase, deslizar la máquina sin apoyar ambas ruedas del encoder en superficies curvas, no usar una plantilla guía rígida en bolsas blandas y olvidar poner el clip protector al cartucho solvente tras cada tanda.",
+  "products": [
+    {
+      "name": "Bentsai B2 (Codificadora Inkjet Portátil)",
+      "badge": "Estándar industrial ligero",
+      "bestFor": "Lotes de producción, fechas de caducidad, códigos de barras y botellas con guía",
+      "category": "Impresora inkjet térmica de mano (TIJ 2.5)",
+      "impressionSize": "Altura máxima de impresión 12,7 mm (hasta 5 líneas)",
+      "inkOrMaterial": "Cartucho de tinta solvente negra o de color de 42 ml",
+      "priceRange": "260 € – 340 €",
+      "keySpecs": [
+        "Resolución de 300/600 DPI válida para códigos QR y fechas legibles",
+        "Incluye placa posicionadora metálica para bordes estrechos y botellas",
+        "Ruedas codificadoras (encoder) de alta sensibilidad para arrastre manual",
+        "Pantalla táctil integrada sin necesidad de depender del móvil"
+      ],
+      "pros": [
+        "Muy fiable en plásticos, vidrio y aluminio con el cartucho solvente adecuado",
+        "La placa guía metálica incluida resuelve el 80 % de los errores en envases pequeños"
+      ],
+      "cons": [
+        "Los cartuchos solventes originales de 42 ml tienen un coste elevado por unidad"
+      ],
+      "analysis": "La Bentsai B2 es una de las codificadoras manuales más equilibradas para pequeños obradores de alimentación, cosmética y talleres de envasado. Su diseño ergonómico con dos rodillos sincronizados mantiene el cabezal HP TIJ 2.5 a la distancia óptima sobre superficies planas, y su placa metálica auxiliar permite apoyar la impresora en paralelo sobre botellas o fondos de lata sin que el texto salga distorsionado.",
+      "queryES": "Bentsai B2 impresora portatil mano",
+      "queryUS": "Bentsai B2 handheld inkjet printer"
+    },
+    {
+      "name": "Evebot PrintPods (Mini Impresora Portátil)",
+      "badge": "Compacta creativa",
+      "bestFor": "Personalización rápida de bolsas kraft, cajas pequeñas y objetos curvos amplios",
+      "category": "Impresora portátil por Wi-Fi/App",
+      "impressionSize": "Altura de impresión de 26 mm (ancho hasta 1 metro)",
+      "inkOrMaterial": "Cartuchos intercambiables estándar, textil o permanente",
+      "priceRange": "130 € – 180 €",
+      "keySpecs": [
+        "Cabezal ancho de 26 mm ideal para logotipos pequeños en una sola pasada",
+        "Control desde aplicación móvil iOS/Android mediante conexión Wi-Fi",
+        "Peso ligero de ~160 g fácil de maniobrar en curvas suaves",
+        "Regla guía de plástico transparente incluida en la caja"
+      ],
+      "pros": [
+        "Cabezal el doble de alto que las codificadoras industriales de 12,7 mm",
+        "Muy cómoda para imprimir logos creativos en bolsas de café o sobres"
+      ],
+      "cons": [
+        "Menor adherencia en plásticos lisos que los cartuchos solventes industriales de 42 ml"
+      ],
+      "analysis": "A diferencia de las codificadoras pensadas solo para lotes y caducidades, la Evebot PrintPods apunta a emprendedores que necesitan estampar su logotipo o un mensaje en bolsas de papel, cartón o textiles suaves. Su cabezal de 26 mm ofrece mucho más margen vertical que el estándar industrial, aunque al depender de un rodillo más pequeño conviene usar siempre su regla guía sobre bolsas flexibles para evitar saltos en las letras.",
+      "queryES": "Evebot PrintPods impresora portatil",
+      "queryUS": "Evebot PrintPods handheld printer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-errores-inkjet-mano",
+      "heading": "Diagnóstico rápido de errores al imprimir con codificadora manual",
+      "level": 2,
+      "paragraphs": [
+        "Las impresoras inkjet portátiles no tocan el envase: disparan gotas microscópicas de tinta a través del aire. Cualquier variación de distancia, ángulo o velocidad altera el resultado al instante."
+      ],
+      "table": {
+        "caption": "Los 5 fallos frecuentes y su corrección en taller",
+        "headers": [
+          "Error detectado",
+          "Causa mecánica o química",
+          "Solución práctica"
+        ],
+        "rows": [
+          [
+            "Texto borroso o doble sombra",
+            "Distancia superior a 5 mm entre boquilla y envase",
+            "Ajustar la placa guía para mantener el cabezal a 2–3 mm"
+          ],
+          [
+            "Letras estiradas o comprimidas",
+            "Una de las ruedas del encoder patina sobre la curva",
+            "Rodar la botella contra la impresora fija o usar plantilla"
+          ],
+          [
+            "Rayas blancas horizontales en el texto",
+            "Inyectores parcialmente secos por dejar el cartucho abierto",
+            "Limpiar boquilla con paño sin pelusa y realizar purga"
+          ],
+          [
+            "La tinta se corre en bolsas flexibles",
+            "Arruga en el plástico durante el arrastre",
+            "Llenar la bolsa primero o apoyarla sobre una tabla plana"
+          ],
+          [
+            "Impresión incompleta al final",
+            "Movimiento demasiado rápido o giro brusco de muñeca",
+            "Deslizar a velocidad constante (~15–20 cm/s) sin levantar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "error-distancia-focal-2-5mm",
+      "heading": "1. Perder la distancia focal de 2 a 5 mm en superficies curvas",
+      "level": 2,
+      "paragraphs": [
+        "En un envase plano, los rodillos de la impresora mantienen automáticamente los inyectores a unos 2–3 mm de la superficie. Pero cuando intentas imprimir a lo ancho de una botella cilíndrica estrecha, la curvatura aleja los extremos mientras el centro casi roza el cabezal.",
+        "La solución es imprimir en sentido longitudinal (a lo largo de la botella, donde la superficie es recta) o utilizar un soporte en V para girar la botella suavemente mientras mantienes la impresora inmóvil y apoyada en la mesa."
+      ]
+    },
+    {
+      "id": "error-plantilla-guia-bolsas",
+      "heading": "2. No usar plantilla guía en bolsas doypack o envases blandos",
+      "level": 2,
+      "paragraphs": [
+        "Las bolsas stand-up (doypack) vacías tienen pliegues y aire atrapado que se hunden al pasar los rodillos de la codificadora. Si el rodillo encoder pierde contacto durante una décima de segundo, la impresora deja de saber cuánto has avanzado y corta la fecha por la mitad.",
+        "Coloca siempre las bolsas vacías sobre una mesa dura, alísalas con la mano y apoya encima la plantilla metálica posicionadora que traen modelos como Bentsai o Mbrush. Desliza la impresora sobre el carril de la plantilla para garantizar un contacto firme y recto."
+      ]
+    },
+    {
+      "id": "error-cuidado-cartucho-solvente",
+      "heading": "3. Dejar el cartucho solvente destapado entre tandas",
+      "level": 2,
+      "paragraphs": [
+        "La tinta solvente de secado rápido (necesaria para plástico, vidrio y aluminio) contiene disolventes muy volátiles diseñados para evaporarse en 2–3 segundos. Si terminas de codificar un lote de 50 botellas y dejas la impresora sobre la mesa 15 minutos sin poner el clip plástico al cartucho, la tinta se secará dentro de las boquillas.",
+        "Acostúmbrate a retirar el cartucho y encajar su tapa protectora en cuanto pauses el trabajo más de cinco minutos. Si ya se ha obstruido parcialmente, pasa suavemente una toallita sin pelusa humedecida con un poco de alcohol isopropílico en una sola dirección sobre la placa de inyectores (nunca frotes hacia adelante y atrás)."
+      ],
+      "callout": {
+        "label": "Regla de oro antes de imprimir",
+        "text": "Antes de empezar un lote sobre envases reales, haz siempre dos pasadas de prueba sobre un trozo de cartón o papel absorbente para despertar todos los inyectores del cabezal."
+      }
+    },
+    {
+      "id": "error-velocidad-y-secado",
+      "heading": "4 y 5. Deslizar a tirones y apilar envases antes del curado",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el sensor encoder adapta la frecuencia de disparo a la velocidad de tu mano, los cambios bruscos de aceleración al inicio o al final deforman ligeramente los códigos QR pequeños. Mantén un ritmo fluido y continuo, y supera en un par de centímetros el punto donde termina el texto antes de levantar la máquina.",
+        "Por último, recuerda que sobre plásticos como PEAD o polipropileno la tinta solvente está seca al tacto en 3 segundos, pero alcanza su resistencia máxima al roce tras 20–30 segundos. Evita apilar bolsas recién codificadas unas encima de otras de inmediato."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar tinta base agua en botellas de plástico con una impresora de mano?",
+      "answer": "No. La tinta base agua solo sirve para papel y cartón sin plastificar; sobre vidrio, metal o plástico se limpia con un dedo incluso horas después. Necesitas cartucho de tinta solvente."
+    },
+    {
+      "question": "¿Cuántas impresiones rinde un cartucho de 42 ml?",
+      "answer": "Para una fecha de caducidad y lote estándar en dos líneas pequeñas, un cartucho de 42 ml suele rendir entre 80.000 y 120.000 impresiones si se conserva bien tapado."
+    },
+    {
+      "question": "¿Se puede imprimir dentro de la base cóncava de una lata o bote?",
+      "answer": "Solo si el rebaje tiene menos de 4 mm de profundidad. Si el fondo de la lata está más hundido de 5 mm, la gota de tinta se dispersará en el aire y el código saldrá ilegible."
+    },
+    {
+      "question": "¿Qué hago si el cartucho lleva semanas guardado y no imprime?",
+      "answer": "Presiona suavemente la boquilla contra un paño doblado humedecido con alcohol isopropílico durante 10 segundos y desliza en un solo sentido; luego haz varias impresiones de prueba en papel."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-para-marcar-ropa-escolar",
+    "colop-marky-sello-textil-analisis",
+    "colop-e-mark-go-sello-digital-analisis",
+    "mejores-sellos-electronicos-impresoras-portatiles"
+  ]
+}

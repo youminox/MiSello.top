@@ -1,0 +1,182 @@
+{
+  "id": 44,
+  "slug": "que-tinta-usar-numerador-metalico-sin-danarlo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fechadores-y-numeradores",
+  "title": "Qué Tinta Usar en un Numerador Metálico (¡Nunca Tinta al Agua Normal!)",
+  "metaDescription": "Por qué la tinta normal base agua oxida las ruedas metálicas de Reiner o KW-Trio, y cómo entintar correctamente su almohadilla con tinta oleosa.",
+  "primaryKeyword": "que tinta usar en un numerador metalico",
+  "secondaryKeywords": [
+    "entintar foliador metalico",
+    "tinta aceite numerador",
+    "oxidacion ruedas foliador"
+  ],
+  "searchIntentSummary": "Guía técnica crítica que evita arruinar foliadores metálicos.",
+  "amazonBrandsModels": [
+    "Reiner Tinta Color S",
+    "KW-Trio 20600"
+  ],
+  "stampSpecBadge": {
+    "category": "Tintas Técnicas para Numeradores Metálicos",
+    "impressionSize": "Botellas de 25 ml o 28 ml con dosificador fino",
+    "replacementPad": "Almohadilla interna de fieltro + tinta oleosa Reiner Color S / Noris 110",
+    "idealSurface": "Ruedas metálicas de latón, acero y aleación de zinc",
+    "keyAlert": "La tinta base agua (Trodat 7011 / Colop 801) oxida los muelles internos y empasta las ruedas metálicas en semanas"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "5 min de lectura",
+  "wordCount": 1043,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En un numerador automático metálico debes usar exclusivamente tinta especial base aceite (oleosa) para metal, como la Reiner Color S o la Noris 110. Nunca utilices tinta estándar base agua de oficina (como Trodat 7011 o Colop 801): el agua oxida los ejes y trinquetes internos de acero, mientras que la tinta oleosa lubrica el mecanismo, evita la corrosión y se adhiere limpiamente a las cifras metálicas.",
+  "products": [
+    {
+      "name": "Reiner Tinta Color S (Base Aceite para Numeradores Metálicos)",
+      "badge": "Fórmula oficial recomendada",
+      "bestFor": "Mantener lubricado y libre de óxido cualquier foliador metálico Reiner, KW-Trio o Trodat",
+      "category": "Tinta oleosa para ruedas metálicas",
+      "impressionSize": "Frasco de 25 ml o 28 ml",
+      "inkOrMaterial": "Tinta base aceite sin ácido ni agua",
+      "priceRange": "9 € – 14 €",
+      "keySpecs": [
+        "Formulada específicamente para metal: lubrica los ejes al tiempo que entinta",
+        "No forma costra seca ni gotitas sobre las cifras metálicas lisas",
+        "Disponible en negro, azul y rojo con boquilla de precisión",
+        "Compatible con todas las almohadillas de fieltro de foliadores metálicos"
+      ],
+      "pros": [
+        "Alarga la vida útil del numerador durante décadas sin atascos",
+        "Transferencia nítida sin saltos en las líneas finas de los dígitos"
+      ],
+      "cons": [
+        "Tarda unos segundos más en secar sobre papel muy satinado que la tinta al agua",
+        "No debe usarse nunca en sellos de goma o fotopolímero blando (hincha el caucho)"
+      ],
+      "analysis": "La tinta Reiner Color S es la póliza de seguro de cualquier numerador metálico profesional. A diferencia de las tintas acuosas pensadas para goma, la base oleosa de Color S moja uniformemente las ruedas de aleación metálica y penetra suavemente en los ejes de giro reduciendo la fricción mecánica. Un bote de 25 ml dura años en una oficina media.",
+      "queryES": "Reiner tinta Color S numerador",
+      "queryUS": "Reiner Color S numbering machine ink"
+    },
+    {
+      "name": "KW-Trio 20600 Numerador Automático Metálico",
+      "badge": "Foliador metálico compatible",
+      "bestFor": "Oficinas que necesitan un foliador metálico económico listo para usar con tinta oleosa",
+      "category": "Numerador metálico de 6 dígitos",
+      "impressionSize": "6 dígitos × 4,5 mm",
+      "inkOrMaterial": "Cuerpo y ruedas metálicas con almohadilla interna recargable",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "Ruedas metálicas que exigen tinta base aceite para no perder fluidez",
+        "Selector de saltos 0, 1, 2, 3, 4, 6 y 12",
+        "Almohadilla desmontable en la parte frontal"
+      ],
+      "pros": [
+        "Excelente relación calidad/precio si lo mantienes con tinta oleosa desde el primer día",
+        "Estructura metálica sólida"
+      ],
+      "cons": [
+        "Si rellenas su almohadilla con tinta de sello de goma normal se trabará en pocos meses",
+        "El botecito genérico incluido en algunos kits es pequeño"
+      ],
+      "analysis": "El KW-Trio 20600 es uno de los foliadores metálicos más vendidos en Amazon, y también uno de los que más quejas injustificadas recibe cuando el usuario le echa tinta escolar o tinta Trodat 7011 al terminarse la primera carga. Usado con Reiner Color S, funciona con total suavidad.",
+      "queryES": "KW-Trio 20600 numerador metalico",
+      "queryUS": "KW-Trio 20600 numbering machine"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-la-tinta-al-agua-destruye-numeradores-metalicos",
+      "heading": "Por qué la tinta normal de oficina arruina un numerador metálico",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de sellos automáticos de escritorio (como Trodat Printy o Colop Printer) tienen la placa de impresión hecha de caucho o fotopolímero y usan tinta base agua (Trodat 7011 / Colop 801). Sin embargo, un numerador foliador clásico como el Reiner B6K o el KW-Trio 20600 tiene las ruedas de los números fabricadas en metal.",
+        "Cuando aplicas tinta base agua sobre ruedas metálicas ocurren tres problemas inmediatos: primero, el agua no se adhiere bien al metal liso y forma gotas desiguales que dejan números borrosos; segundo, la humedad penetra entre las ruedas y oxida los muelles internos de acero; tercero, al evaporarse deja residuos pegajosos que bloquean el trinquete."
+      ]
+    },
+    {
+      "id": "tabla-compatibilidad-tintas-sellos",
+      "heading": "Tabla de compatibilidad: qué tinta corresponde a cada tipo de sello",
+      "level": 2,
+      "paragraphs": [
+        "La regla química en el mundo de los sellos es inversa: la tinta que salva un sello metálico destruye un sello de goma, y viceversa. Consulta esta tabla antes de rellenar cualquier almohadilla."
+      ],
+      "table": {
+        "caption": "Guía de compatibilidad química entre tintas y materiales de sellos",
+        "headers": [
+          "Tipo de tinta",
+          "Numerador metálico (Reiner/KW-Trio)",
+          "Sello automático de goma (Printy/Colop)",
+          "Motivo técnico"
+        ],
+        "rows": [
+          [
+            "Base aceite (Reiner Color S / Noris 110)",
+            "APTA (Recomendada)",
+            "PROHIBIDA",
+            "Lubrica el metal y no oxida; pero hincha y deforma el caucho"
+          ],
+          [
+            "Base agua (Trodat 7011 / Colop 801)",
+            "PROHIBIDA",
+            "APTA (Recomendada)",
+            "Cuida el caucho; pero oxida el acero y forma gotas en el metal"
+          ],
+          [
+            "Base solvente / alcohol (StazOn / Noris 191)",
+            "Solo modelos especiales (y con precaución)",
+            "Solo goma caucho natural (no fotopolímero)",
+            "Seca demasiado rápido y puede atascar ruedas si no se limpia"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-entintar-almohadilla-foliador",
+      "heading": "Cómo aplicar la tinta oleosa en la almohadilla del foliador",
+      "level": 2,
+      "paragraphs": [
+        "Para recargar un numerador metálico sin ensuciar el escritorio, bloquea el mango a media altura con el seguro lateral y extrae la pequeña caja de la almohadilla frontal (tirando suavemente de su pestaña plástica o metálica).",
+        "Aplica entre 5 y 8 gotas de tinta base aceite Reiner Color S repartidas a lo largo del fieltro, espera unos 10 minutos a que se absorba por completo y vuelve a encajar la almohadilla en su carril hasta que haga tope."
+      ],
+      "bullets": [
+        "No eches tinta directamente sobre las ruedas numéricas: solo conseguirás manchar el papel alrededor de los números.",
+        "Si la almohadilla lleva tinta seca de años o ya se usó tinta al agua por error, cámbiala por un repuesto de almohadilla virgen nuevo.",
+        "En impresiones sobre papel couché o muy satinado, deja secar 10 segundos antes de apilar las hojas."
+      ],
+      "callout": {
+        "label": "Excepción importante: numeradores con bandas de goma",
+        "text": "Algunos fechadores o numeradores económicos manuales (como los Trodat 4810 o 4820 de carcasa plástica) tienen bandas giratorias de caucho, no ruedas de metal. En esos modelos con bandas de goma SÍ debes usar tinta base agua Trodat 7011 y nunca tinta de aceite."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar aceite de máquina de coser o WD-40 en lugar de tinta aceitosa para destrabar las ruedas?",
+      "answer": "Para limpiar un eje atascado externamente puedes usar una gota mínima de aceite fino y limpiar el exceso, pero nunca lo eches en la almohadilla de tinta ni lo mezcles con la tinta de impresión."
+    },
+    {
+      "question": "¿Qué hago si ya eché tinta normal Trodat 7011 a mi numerador metálico?",
+      "answer": "Extrae la almohadilla cuanto antes y tírala (si es posible, pon una nueva). Limpia las ruedas metálicas con un cepillo de dientes suave y alcohol isopropílico para quitar los restos acuosos, deja secar y coloca una almohadilla nueva cargada con Reiner Color S."
+    },
+    {
+      "question": "¿La tinta Reiner Color S sirve también para papel autocopiativo?",
+      "answer": "Sí, es totalmente compatible con talonarios autocopiativos, papel estándar de 80 g/m² y cartulina porosa sin borrar la copia química inferior."
+    },
+    {
+      "question": "¿Dónde encuentro almohadillas de repuesto para mi Reiner B6K o KW-Trio?",
+      "answer": "Están disponibles en Amazon y suministros de oficina buscando exactamente la referencia del modelo ('Almohadilla Reiner B6K' o 'KW-Trio 20600 pad'), tanto preentintadas en aceite como vírgenes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-fechadores-automaticos",
+    "mejores-numeradores-automaticos-metalicos",
+    "reiner-b6k-numerador-analisis",
+    "trodat-printy-4810-analisis"
+  ]
+}

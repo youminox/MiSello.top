@@ -1,0 +1,185 @@
+{
+  "id": 222,
+  "slug": "como-lacrar-botellas-vino-aceite-artesanal",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sellos-de-lacre",
+  "title": "Cómo Lacrar Cuellos de Botellas de Vino, Aceite o Licor Artesanal",
+  "metaDescription": "Diferencia entre cera de lacre de inmersión (baño de cuello) y sello de lacre frontal, temperatura de inmersión y truco del cordón de apertura.",
+  "primaryKeyword": "como lacrar botellas de vino artesanal",
+  "secondaryKeywords": [
+    "cera sellar botellas vino",
+    "lacrado artesanal botellas",
+    "inmersion cera botella"
+  ],
+  "searchIntentSummary": "Guía para bodegas pequeñas, aceites y regalos gourmet.",
+  "amazonBrandsModels": [
+    "J. Herbin Cera Flexible",
+    "Horno Electrico Lacre CRASPIRE"
+  ],
+  "stampSpecBadge": {
+    "category": "Lacrado de Botellas Gourmet y Bodegas",
+    "impressionSize": "Inmersión de cuello (3–5 cm) o sello frontal de 20–25 mm",
+    "replacementPad": "Cera de inmersión en perlas/bloques + crisol eléctrico o cacillo",
+    "idealSurface": "Botellas limpias y secas de vidrio con corcho natural o tapón de madera",
+    "keyAlert": "No uses cera quebradiza de papelería para sumergir cuellos: al descorchar saltará en astillas dentro de la copa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1143,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lacrar cuellos de botellas de vino, aceite o licor artesanal, funde cera flexible de inmersión (nunca lacre rígido quebradizo) en un crisol eléctrico a unos 110–125 °C, asegúrate de que el cuello y el corcho estén secos y a temperatura ambiente, sumerge la botella boca abajo 3–4 cm durante 2 segundos, gírala suavemente al sacarla para cortar el goteo y mantenla horizontal 15 segundos hasta que solidifique.",
+  "products": [
+    {
+      "name": "J. Herbin Cera Flexible de Lacre (Barras / Bloques para Inmersión)",
+      "badge": "Elasticidad sin astillas",
+      "bestFor": "Bodegas artesanales, aceites gourmet y botellas de regalo que se descorchan en mesa",
+      "category": "Cera flexible de lacre",
+      "impressionSize": "Rinde ~10–15 cuellos de botella por cada 100 g según grosor",
+      "inkOrMaterial": "Resina flexible libre de goteo quebradizo",
+      "priceRange": "12 € – 24 €",
+      "keySpecs": [
+        "Fórmula elástica que se deja cortar con cuchillo de sumiller sin estallar en trozos",
+        "Acabado satinado profundo (borgoña, negro, oro viejo, verde botella)",
+        "Excelente adherencia sobre vidrio limpio y corcho natural"
+      ],
+      "pros": [
+        "Evita que caigan virutas duras dentro de la botella al descorchar",
+        "Permite también estampar un sello de latón en el frontal del cuello si se desea"
+      ],
+      "cons": [
+        "Requiere fundir bastante cantidad en un recipiente hondo si vas a sumergir el cuello entero"
+      ],
+      "analysis": "La cera flexible J. Herbin aporta la elasticidad necesaria para sellar botellas de forma segura. Mientras que el lacre antiguo de resina dura estalla en fragmentos cortantes al clavar el sacacorchos, una cera flexible cede limpiamente bajo la cuchilla del sumiller y envuelve el cuello de vidrio con un acabado uniforme.",
+      "queryES": "J Herbin cera lacre flexible botellas",
+      "queryUS": "J Herbin flexible sealing wax bottles"
+    },
+    {
+      "name": "Horno / Crisol Eléctrico para Fundir Cera (CRASPIRE / Genérico 100–200 ml)",
+      "badge": "Control térmico estable",
+      "bestFor": "Lotes de 20 a 200 botellas manteniendo la cera líquida sin humos",
+      "category": "Crisol eléctrico de inmersión",
+      "impressionSize": "Depósito profundo apto para sumergir cuellos estándar de 28–32 mm",
+      "inkOrMaterial": "Cazo metálico con termostato eléctrico",
+      "priceRange": "20 € – 34 €",
+      "keySpecs": [
+        "Mantiene la cera a temperatura constante sin riesgo de incendio ni hollín",
+        "Profundidad suficiente para bañar 3 a 4 cm del cuello de una sola inmersión",
+        "Limpieza sencilla retirando la cera sólida restante"
+      ],
+      "pros": [
+        "Imprescindible si vas a lacrar más de 10 botellas seguidas",
+        "Evita que la cera hierva y forme burbujas en el cuello de la botella"
+      ],
+      "cons": [
+        "Para botellas muy anchas (magnum o licoreras cuadradas) mide antes el diámetro del cazo"
+      ],
+      "analysis": "Intentar sumergir una botella dentro de una cuchara pequeña de papelería es imposible. Un crisol eléctrico estrecho y profundo permite mantener 150–250 gramos de cera a temperatura homogénea para bañar decenas de botellas en pocos minutos con un grosor constante.",
+      "queryES": "crisol electrico fundir cera lacre botellas",
+      "queryUS": "electric wax melting pot bottle dipping"
+    }
+  ],
+  "sections": [
+    {
+      "id": "inmersion-de-cuello-vs-sello-frontal",
+      "heading": "Dos formas de lacrar botellas: baño de cuello por inmersión vs. sello frontal",
+      "level": 2,
+      "paragraphs": [
+        "Existen dos técnicas distintas según el efecto que busques. El baño de cuello por inmersión consiste en sumergir la parte superior de la botella (corcho + 3 cm de vidrio) en un baño de cera fundida para sustituir la cápsula de aluminio tradicional. Es la técnica más rápida y hermética para vinos, aceites de oliva virgen extra y licores.",
+        "El sello de lacre frontal, en cambio, consiste en aplicar una gota de cera con pistola o cuchara directamente sobre la panza de la botella (o sobre la etiqueta de papel) y presionar un sello de latón de 20–25 mm con tu logotipo. Incluso puedes combinar ambos: bañar el cuello y estampar un pequeño sello en la parte superior del tapón o en la caída lateral."
+      ],
+      "table": {
+        "caption": "Comparativa de técnicas de lacrado en botellas artesanales",
+        "headers": [
+          "Técnica",
+          "Temperatura óptima",
+          "Grosor de capa",
+          "Ventaja principal"
+        ],
+        "rows": [
+          [
+            "Inmersión de cuello (baño)",
+            "110 °C – 125 °C",
+            "Fina (1–1,5 mm)",
+            "Sella el corcho y sustituye la cápsula plástica"
+          ],
+          [
+            "Doble inmersión (goteo grueso)",
+            "100 °C – 110 °C",
+            "Gruesa (2–3 mm)",
+            "Crea goterones laterales muy artesanales"
+          ],
+          [
+            "Sello de latón en vidrio frontal",
+            "95 °C – 105 °C",
+            "Disco 3 mm",
+            "Muestra logotipo en relieve en la etiqueta/vidrio"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "preparacion-del-corcho-y-temperatura-del-baño",
+      "heading": "Preparación del tapón y control de temperatura para que no haga burbujas",
+      "level": 2,
+      "paragraphs": [
+        "El peor enemigo del lacrado en botellas es la humedad o el aceite en el vidrio. Si estás envasando aceite de oliva artesanal, limpia minuciosamente el cuello exterior de la botella con un paño humedecido en alcohol antes de sumergir; cualquier microgota de aceite impedirá que la cera se agarre.",
+        "Además, el corcho debe estar completamente seco y enrasado con la boca de la botella (o ligeramente hundido 1–2 mm). Si la cera del crisol supera los 130 °C, formará burbujas al tocar el corcho por el aire atrapado en los poros de la madera y quedará una capa demasiado fina y transparente."
+      ]
+    },
+    {
+      "id": "paso-a-paso-inmersion-y-truco-cordon-apertura",
+      "heading": "Paso a paso de inmersión y el truco del cordón de apertura fácil",
+      "level": 2,
+      "paragraphs": [
+        "Un problema clásico de las botellas lacradas es que al cliente le cuesta abrirlas en la mesa. Puedes resolverlo con un simple cordón de yute o algodón encerado:"
+      ],
+      "bullets": [
+        "1. Antes de sumergir, pasa un cordón fino por encima del corcho dejando dos extremos colgando por el cuello (sujétalo con un trocito de cinta o presión en la base del cuello).",
+        "2. Agarra la botella limpia por la base, ponla boca abajo y sumerge el cuello recto hasta la profundidad deseada (3 a 4 cm) durante 2 segundos.",
+        "3. Saca la botella suavemente y gírala en el aire 360 grados sobre su eje mientras la inclinas en ángulo de 45° durante 10 segundos para cortar el hilo de cera sin que chorree.",
+        "4. Si quieres una capa más gruesa o gotas laterales decorativas, espera 30 segundos y haz una segunda inmersión rápida de 1 segundo.",
+        "5. Para abrir la botella sin esfuerzo, el cliente solo tendrá que tirar del extremo del cordón hacia arriba para rasgar la cera limpiamente."
+      ],
+      "callout": {
+        "label": "Sellar encima del tapón plano",
+        "text": "Si quieres estampar tu sello de latón en la parte superior del cuello recién bañado, deposita una gota extra de cera en el centro del tapón 10 segundos después de la inmersión y presiona el sello frío durante 15 segundos."
+      }
+    },
+    {
+      "id": "conservacion-en-bodega-y-envios",
+      "heading": "Resistencia al transporte y almacenamiento en bodega",
+      "level": 2,
+      "paragraphs": [
+        "Las botellas lacradas con cera flexible soportan perfectamente el transporte en cajas de cartón con separadores y el almacenamiento horizontal en botelleros frescos (12–18 °C). Evita exponer las botellas recién lacradas al sol directo de un escaparate en verano, ya que por encima de 45–50 °C la cera puede reblandecerse y marcarse si roza con otro objeto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánta cera necesito para lacrar 50 botellas de vino?",
+      "answer": "Cada cuello estándar consume entre 5 y 8 gramos de cera en una inmersión normal. Para 50 botellas necesitarás unos 350–400 gramos, más unos 150 gramos extra en el fondo del crisol para mantener el nivel de inmersión (unos 500–600 g en total)."
+    },
+    {
+      "question": "¿Se puede descorchar una botella lacrada atravesando la cera directamente con el sacacorchos?",
+      "answer": "Si has usado cera flexible de inmersión, sí: puedes clavar la espiral del sacacorchos directamente por el centro tras retirar o rasgar el borde superior, aunque siempre es más limpio cortar el aro superior o usar el truco del cordón."
+    },
+    {
+      "question": "¿Sirven las perlas de lacre normales de bodas para sumergir botellas?",
+      "answer": "Las perlas flexibles de buena calidad sirven para lotes pequeños de 5 a 15 botellas, pero para tiradas de bodega resulta mucho más económico comprar cera específica de inmersión en bloques por kilos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-sellos-de-lacre-bodas",
+    "j-herbin-lacre-tradicional-y-flexible-analisis",
+    "mejores-pistolas-y-barras-cera-lacre",
+    "mejores-perlas-cera-lacre-flexible-colores"
+  ]
+}

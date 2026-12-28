@@ -1,0 +1,229 @@
+{
+  "id": 5,
+  "slug": "reiner-b6k-numerador-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "fechadores-y-numeradores",
+  "title": "Reiner B6K: Análisis del Numerador Automático Alemán de 6 Dígitos",
+  "metaDescription": "Evaluamos el Reiner B6K (ruedas de aleación especial, carcasa ligera y salto 0-1-2-3-4-6-12): por qué lidera notarías y oficinas exigentes.",
+  "primaryKeyword": "reiner b6k",
+  "secondaryKeywords": [
+    "numerador reiner b6k",
+    "foliador aleman reiner",
+    "tinta reiner b6k"
+  ],
+  "searchIntentSummary": "Análisis comercial del numerador Reiner B6K.",
+  "amazonBrandsModels": [
+    "Reiner B6K",
+    "Reiner B6",
+    "KW-Trio 20600"
+  ],
+  "stampSpecBadge": {
+    "category": "Foliador Automático Alemán",
+    "impressionSize": "6 dígitos · 4,5 mm (tipografía bloque)",
+    "replacementPad": "Almohadilla Reiner Colorbox Tipo 2 + tinta oleosa",
+    "idealSurface": "Escrituras notariales, expedientes, facturas y libros de registro",
+    "keyAlert": "Usa únicamente tinta oleosa original Reiner o Noris 110S para evitar oxidación"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1462,
+  "requiresImage": true,
+  "image": "/images/articles/reiner-b6k-numerador-analisis.webp",
+  "imageAlt": "Numerador automático alemán Reiner B6K de 6 ruedas metálicas y carcasa negro mate sobre escritorio de archivo",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El Reiner B6K es el mejor numerador automático de 6 dígitos para trabajo diario en notarías, gestorías y archivos porque combina ruedas de aleación metálica de alta precisión con una carcasa ligera de solo 260 g. Ofrece saltos programables (0, 1, 2, 3, 4, 6 y 12) y ceros escamoteables; frente al Reiner B6 totalmente metálico ahorra peso sin perder exactitud, mientras que el KW-Trio 20600 es la alternativa si buscas gastar menos de 30 €.",
+  "comparisonTable": {
+    "caption": "Reiner B6K frente a Reiner B6 metálico y KW-Trio 20600",
+    "headers": [
+      "Modelo",
+      "Peso aproximado",
+      "Altura dígito",
+      "Carcasa exterior",
+      "Rango de precio"
+    ],
+    "rows": [
+      [
+        "Reiner B6K",
+        "260 g",
+        "4,5 mm (6 ruedas)",
+        "Plástico técnico reforzado + chasis acero",
+        "54 € – 72 €"
+      ],
+      [
+        "Reiner B6",
+        "360 g",
+        "4,5 mm (6 ruedas)",
+        "Fundición metálica cromada integral",
+        "85 € – 110 €"
+      ],
+      [
+        "KW-Trio 20600",
+        "330 g",
+        "4,5 mm (6 ruedas)",
+        "Acero cromado estándar",
+        "22 € – 32 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Reiner B6K Numerador Automático 6 Dígitos",
+      "badge": "Líder en notarías",
+      "bestFor": "Foliado diario intensivo con mínima fatiga de muñeca y cero atascos",
+      "category": "Foliador automático profesional",
+      "impressionSize": "6 dígitos · 4,5 mm de altura",
+      "inkOrMaterial": "Ruedas de aleación especial / Chasis acero y carcasa ligera",
+      "priceRange": "54 € – 72 €",
+      "keySpecs": [
+        "6 ruedas de aleación especial mecanizadas en Alemania con avance suave",
+        "Selector de repetición de 7 posiciones: 0, 1, 2, 3, 4, 6 y 12 veces",
+        "Primeros 5 ceros escamoteables (hundibles) mediante punzón incluido",
+        "Peso optimizado de ~260 g con empuñadura anatómica mate"
+      ],
+      "pros": [
+        "Cien gramos más ligero que los foliadores totalmente metálicos, ideal para turnos largos",
+        "Tolerancia mecánica excelente: no salta dos números ni se traba al cambiar de centena",
+        "Almohadilla Reiner Colorbox fácil de extraer y recargar con tinta oleosa"
+      ],
+      "cons": [
+        "Precio elevado frente a copias económicas de supermercado",
+        "No admite tintas base agua ni solventes agresivos de secado ultrarrápido"
+      ],
+      "analysis": "El Reiner B6K resuelve el mayor defecto histórico de los numeradores profesionales: el peso excesivo. La marca alemana Ernst Reiner mantuvo intacto el bloque mecánico de acero y las seis ruedas de aleación especial de su famoso B6, pero sustituyó la carcasa exterior maciza por un polímero técnico de alto impacto con acabado negro mate. El resultado es una máquina de unos 260 gramos que se siente ágil en la mano después de foliar trescientas escrituras notariales seguidas. Su trinquete interno engrana con un clic limpio y permite programar desde repetición infinita (0) hasta series de 12 copias antes de sumar un dígito. Además, incluye botellita de tinta oleosa y punzón para ocultar los ceros iniciales.",
+      "queryES": "Reiner B6K numerador",
+      "queryUS": "Reiner B6K automatic numbering machine"
+    },
+    {
+      "name": "Reiner B6 Totalmente Metálico",
+      "badge": "Blindado",
+      "bestFor": "Entornos industriales, bancos o usuarios que prefieren peso macizo",
+      "category": "Foliador automático heavy duty",
+      "impressionSize": "6 dígitos · 4,5 mm de altura",
+      "inkOrMaterial": "Armazón y carcasa de metal fundido cromado",
+      "priceRange": "85 € – 110 €",
+      "keySpecs": [
+        "Construcción íntegra en metal cromado de alta resistencia a caídas",
+        "Mismo juego de 6 ruedas de aleación especial que el B6K",
+        "Modos de repetición 0, 1, 2, 3, 4, 6 y 12",
+        "Peso de ~360 g para mayor inercia sobre papel autocopiativo grueso"
+      ],
+      "pros": [
+        "Soporta caídas accidentales sobre suelos de hormigón o almacenes sin inmutarse",
+        "La masa extra ayuda a marcar juegos autocopiativos de 3 o 4 hojas",
+        "Vida útil prácticamente vitalicia con limpieza y engrase anual"
+      ],
+      "cons": [
+        "Cansa la mano en sesiones largas de más de 150 folios",
+        "Cuesta alrededor de 35 € más que el B6K por el mismo mecanismo interno"
+      ],
+      "analysis": "El Reiner B6 es el hermano mayor totalmente metálico del B6K. Por dentro comparten la misma precisión de ruedas y trinquete, pero el B6 añade una envolvente cromada que eleva el peso hasta unos 360 gramos. Esa inercia adicional resulta útil cuando trabajas con talonarios autocopiativos gruesos o en mesas de almacén donde el sello puede caerse al suelo con frecuencia. Para el trabajo normal de escritorio sobre papel de 80 g/m², el B6K es más cómodo y bastante más económico.",
+      "queryES": "Reiner B6 numerador metalico",
+      "queryUS": "Reiner B6 metal numbering machine"
+    },
+    {
+      "name": "KW-Trio 20600 Foliador 6 Dígitos",
+      "badge": "Alternativa económica",
+      "bestFor": "Pequeñas empresas que folian menos de 50 documentos al día",
+      "category": "Foliador automático metálico",
+      "impressionSize": "6 dígitos · 4,5 mm de altura",
+      "inkOrMaterial": "Acero cromado / Almohadilla de fieltro",
+      "priceRange": "22 € – 32 €",
+      "keySpecs": [
+        "6 ruedas metálicas con ceros hundibles y tipografía estándar de 4,5 mm",
+        "Saltos 0, 1, 2, 3, 4, 6 y 12 impresiones",
+        "Cuerpo metálico cromado con seguro lateral",
+        "Incluye tinta de inicio y varilla plástica"
+      ],
+      "pros": [
+        "Menos de la mitad de precio que el Reiner B6K",
+        "Recambios de almohadilla muy económicos y fáciles de localizar",
+        "Cumple bien en facturación semanal y archivo moderado"
+      ],
+      "cons": [
+        "Ruedas con ligera holgura tras uso intensivo frente a Reiner",
+        "Más pesado y ruidoso al estampar rápido"
+      ],
+      "analysis": "Si tu volumen de foliado se reduce a unas decenas de albaranes o facturas a la semana, el KW-Trio 20600 ofrece las mismas funciones sobre el papel que el Reiner B6K por menos de la mitad de inversión. No alcanza la suavidad de gatillo ni la durabilidad de aleación del modelo alemán en tiradas de cientos de páginas diarias, pero es una alternativa honesta y muy resistente para presupuestos ajustados.",
+      "queryES": "KW-Trio 20600 numerador",
+      "queryUS": "KW-Trio 20600 numbering machine"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ergonomia-y-peso-reiner-b6k",
+      "heading": "Por qué esos 100 gramos menos del B6K importan tanto en oficina",
+      "level": 2,
+      "paragraphs": [
+        "Quien no ha foliado un tomo de 400 páginas a mano suele pensar que cuanto más pesado sea un numerador metálico, mejor. En la práctica ocurre justo lo contrario: levantar y presionar 360 gramos cuatrocientas veces seguidas carga el antebrazo y hace que al final de la jornada apoyes el sello torcido.",
+        "El Reiner B6K baja el peso a unos 260 gramos gracias a su carcasa superior de polímero técnico de tacto cálido, manteniendo el bloque de ruedas de aleación y el bastidor interior en metal. En invierno, además, no resulta frío al tacto como los cromados integrales."
+      ],
+      "callout": {
+        "label": "Detalle de diseño alemán",
+        "text": "La base del Reiner B6K incorpora una ventana frontal abierta que deja ver claramente el borde de la línea base, facilitando encajar el número dentro de casillas estrechas de 6 mm sin tapar la vista."
+      }
+    },
+    {
+      "id": "como-programar-saltos-y-hundir-ceros",
+      "heading": "Cómo configurar los saltos (0-1-2-3-4-6-12) y ocultar los ceros",
+      "level": 2,
+      "paragraphs": [
+        "En la parte frontal del Reiner B6K encontrarás una pequeña palanca selectora junto a una escala grabada con los números 0, 1, 2, 3, 4, 6 y 12. En la posición 1 avanza un número en cada pulsación; en 0 repite indefinidamente el mismo número; en 2 o 3 imprime cada número dos o tres veces seguidas (ideal para original y copias).",
+        "Para hundir los ceros a la izquierda, presiona el cabezal ligeramente hasta bloquearlo con el seguro lateral, coloca el punzón de plástico incluido sobre el cero que quieras ocultar y empújalo hacia dentro del eje girándolo un milímetro hasta notar el clic de retención."
+      ]
+    },
+    {
+      "id": "tinta-reiner-y-mantenimiento-colorbox",
+      "heading": "Tinta recomendada y cuidado de la almohadilla Colorbox",
+      "level": 2,
+      "paragraphs": [
+        "Reiner incluye en la caja un frasco pequeño de su tinta oleosa negra especial para ruedas metálicas. Cuando necesites recargar la almohadilla interna Colorbox, basta con pulsar ligeramente el mango, deslizar el cajetín hacia fuera y aplicar 5 o 6 gotas repartidas sobre el fieltro.",
+        "Evita a toda costa rellenar el B6K con tinta base agua de sellos automáticos Trodat o Colop: esa tinta seca en las rendijas entre ruedas, endurece el avance y puede generar corrosión superficial en el mecanismo interno."
+      ]
+    },
+    {
+      "id": "tipografia-y-tamano-de-digitos-4-5mm",
+      "heading": "Tipografía de 4,5 mm y legibilidad en escáneres documentales",
+      "level": 2,
+      "paragraphs": [
+        "Los dígitos del Reiner B6K miden 4,5 mm de altura y están grabados con tipografía bloque romana (con trazos firmes y bien separados). Esta geometría evita que el 3, el 8 y el 6 se confundan cuando el papel absorbe ligeramente la tinta o cuando digitalizas expedientes antiguos con software OCR.",
+        "El ancho total de los 6 dígitos juntos ronda los 21 mm, una medida muy compacta que entra sin problemas en la esquina superior derecha de cualquier folio DIN A4."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: cuándo elegir el Reiner B6K",
+    "paragraphs": [
+      "Compra el Reiner B6K si trabajas en una notaría, gestoría, despacho jurídico o departamento de contabilidad donde el foliado correlativo es diario y un salto mal dado obliga a repetir documentos oficiales.",
+      "Solo merece la pena pasar al Reiner B6 totalmente metálico si el aparato va a sufrir golpes frecuentes en un almacén, o bajar al KW-Trio 20600 si solo numeras un talonario al mes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Reiner B6K sirve para numerar billetes, rifas o entradas en papel estucado?",
+      "answer": "Su tinta oleosa de fábrica está pensada para papel poroso normal de 70 a 120 g/m². En papel estucado brillante tarda bastante en secar y puede manchar al apilar las hojas; para ese uso habría que dejar secar cada hoja por separado."
+    },
+    {
+      "question": "¿Qué recambio de almohadilla usa exactamente el Reiner B6K?",
+      "answer": "Utiliza el cartucho de almohadilla de fieltro Reiner Tipo 2 (Colorbox). Conviene tener uno de repuesto si cambias de color (negro, azul o rojo) para no mezclar tintas sobre el mismo fieltro."
+    },
+    {
+      "question": "¿Se puede fijar el Reiner B6K para que avance cada 5 copias?",
+      "answer": "No. Las posiciones mecánicas disponibles de fábrica en el selector son exactamente 0, 1, 2, 3, 4, 6 y 12 repeticiones."
+    },
+    {
+      "question": "¿Viene ya entintado de fábrica o hay que cargarlo antes de usarlo?",
+      "answer": "La almohadilla suele venir seca o ligeramente impregnada según el lote para evitar fugas en transporte, pero en la caja se incluye un bote de tinta original Reiner lista para aplicar en un minuto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-fechadores-automaticos",
+    "mejores-numeradores-automaticos-metalicos",
+    "como-configurar-saltos-repeticion-numerador-automatico",
+    "que-tinta-usar-numerador-metalico-sin-danarlo"
+  ]
+}

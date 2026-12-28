@@ -1,0 +1,229 @@
+{
+  "id": 89,
+  "slug": "tsukineko-versafine-clair-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "estampado-creativo-y-scrapbooking",
+  "title": "Tsukineko VersaFine Clair: Análisis de la Tinta Pigmento de Máximo Detalle",
+  "metaDescription": "Por qué VersaFine Clair (Nocturne y colores intensos) es insuperable para textos diminutos, sellos botánicos y contornos resistentes al agua.",
+  "primaryKeyword": "versafine clair tinta",
+  "secondaryKeywords": [
+    "versafine clair nocturne",
+    "mejor tinta negra detalles",
+    "tinta pigmento base aceite"
+  ],
+  "searchIntentSummary": "Reseña comercial de VersaFine Clair.",
+  "amazonBrandsModels": [
+    "Tsukineko VersaFine Clair",
+    "Ranger Archival Ink",
+    "Tsukineko Memento"
+  ],
+  "stampSpecBadge": {
+    "category": "Tinta Pigmento Base Aceite de Alta Definición",
+    "impressionSize": "Tampón estándar 96 × 57 mm (almohadilla de fieltro firme)",
+    "replacementPad": "Botellas de recarga VersaFine Clair Re-Inker (15 ml)",
+    "idealSurface": "Cartulina lisa, papel acuarela 300 g/m², papel vegetal (vellum) y cartón kraft",
+    "keyAlert": "Impermeable al agua para acuarela, pero NO compatible con rotuladores de alcohol (Copic/Ohuhu)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1466,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tsukineko VersaFine Clair (especialmente en su tono negro Nocturne) es la tinta líder indiscutible para estampar textos diminutos, sellos botánicos con tramas finas y contornos de acuarela con una nitidez fotográfica. Su fórmula de pigmento con base aceite sobre un fieltro firme evita que el sello se hunda y empaste los detalles, siendo además resistente al agua tras secar y compatible con embossing en caliente transparente.",
+  "comparisonTable": {
+    "caption": "Duelo de tintas negras de referencia: VersaFine Clair vs. Ranger Archival vs. Memento",
+    "headers": [
+      "Tinta",
+      "Química",
+      "Nitidez en microdetalle",
+      "Compatible con Acuarela",
+      "Compatible con Copic (Alcohol)"
+    ],
+    "rows": [
+      [
+        "Tsukineko VersaFine Clair (Nocturne)",
+        "Pigmento base aceite",
+        "Sobresaliente (la más nítida)",
+        "Sí (esperar 2–3 min o calor)",
+        "No (se corre con el alcohol)"
+      ],
+      [
+        "Ranger Archival Ink (Jet Black)",
+        "Dye permanente base aceite",
+        "Muy buena",
+        "Sí (secado muy rápido)",
+        "No (se corre con el alcohol)"
+      ],
+      [
+        "Tsukineko Memento (Tuxedo Black)",
+        "Dye base agua",
+        "Buena (requiere 2 pasadas)",
+        "No (se disuelve con agua)",
+        "Sí (estándar para Copic/Ohuhu)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Tsukineko VersaFine Clair (Nocturne / Colores)",
+      "badge": "Reina del microdetalle",
+      "bestFor": "Sentimientos pequeños, sellos botánicos de línea fina, acuarela y embossing",
+      "category": "Tampón de tinta pigmento base aceite",
+      "impressionSize": "96 × 57 mm (caja biselada hermética)",
+      "inkOrMaterial": "Almohadilla de fieltro firme con tinta pigmentada base aceite",
+      "priceRange": "9 € – 13 €",
+      "keySpecs": [
+        "Superficie de fieltro denso y firme que entinta solo las crestas del sello sin hundirlo",
+        "Negros intensos y aterciopelados en una sola estampación (tono Nocturne)",
+        "Caja con cierre hermético mejorado respecto a la VersaFine clásica",
+        "Resistente al agua y a la decoloración por luz (archival quality)"
+      ],
+      "pros": [
+        "Captura hasta el último punto y serifa de textos de 6 pt sin empastar",
+        "Permite hacer embossing en caliente con polvos transparentes gracias a su secado lento en superficies lisas",
+        "Dura entre 3 y 5 veces más que una almohadilla de espuma convencional antes de necesitar recarga"
+      ],
+      "cons": [
+        "Tarda entre 1 y 3 minutos en secar en cartulinas satinadas (y más en vellum)",
+        "Tiñe los sellos transparentes de fotopolímero y no sirve para rotuladores de alcohol"
+      ],
+      "analysis": "VersaFine Clair es la evolución mejorada de la mítica VersaFine Onyx Black. La clave de su fama entre tarjeteros e ilustradores está en dos factores combinados: su tinta pigmentada densa con base aceite y la firmeza de su almohadilla de fieltro textil (en lugar de espuma blanda). Al presionar un sello de texto minúsculo o un grabado botánico sobre ese fieltro firme, la tinta se deposita exclusivamente en la cara superior del relieve sin colarse en los huecos. El resultado en color Nocturne es un negro sólido, mate y profundo en una sola pasada, incluso sobre papel de acuarela de 300 g/m².",
+      "queryES": "Tsukineko VersaFine Clair Nocturne",
+      "queryUS": "Tsukineko VersaFine Clair Nocturne ink pad"
+    },
+    {
+      "name": "Ranger Archival Ink Jet Black (#0)",
+      "badge": "Secado rápido en acuarela",
+      "bestFor": "Quienes pintan con acuarela muy húmeda de inmediato o sellan superficies semi-lisas",
+      "category": "Tinta permanente base aceite (Dye)",
+      "impressionSize": "95 × 64 mm",
+      "inkOrMaterial": "Fieltro firme con tinta dye permanente resistente al agua",
+      "priceRange": "9 € – 14 €",
+      "keySpecs": [
+        "Seca más rápido que VersaFine Clair sobre papel de acuarela",
+        "100 % impermeable al agua incluso con lavados intensos",
+        "No requiere espera larga antes de empezar a pintar"
+      ],
+      "pros": [
+        "Ideal si eres impaciente y quieres aplicar agua a los 30 segundos de estampar",
+        "También adhiere bien en cartón satinado y algunas superficies no porosas"
+      ],
+      "cons": [
+        "El negro es un punto menos opaco y aterciopelado que Nocturne",
+        "Los bordes de la caja no cierran tan herméticos como los de VersaFine Clair"
+      ],
+      "analysis": "Si comparamos VersaFine Clair Nocturne frente a Ranger Archival Jet Black, la diferencia práctica está en el tiempo de secado y el acabado. VersaFine Clair deja un negro ligeramente más denso, nítido en microtextos y permite embossing; Archival Ink seca mucho antes y soporta mejor el agua inmediata sin necesidad de pistola de calor.",
+      "queryES": "Ranger Archival Ink Jet Black",
+      "queryUS": "Ranger Archival Ink Jet Black pad"
+    },
+    {
+      "name": "Tsukineko Memento Tuxedo Black",
+      "badge": "Obligatoria para Copic",
+      "bestFor": "Colorear sellos con rotuladores de alcohol (Copic, Ohuhu, Promarker)",
+      "category": "Tinta dye base agua",
+      "impressionSize": "96 × 63 mm",
+      "inkOrMaterial": "Esponja suave con tinta dye hidrosoluble",
+      "priceRange": "8 € – 12 €",
+      "keySpecs": [
+        "No reacciona con rotuladores de base alcohol",
+        "Secado instantáneo en cartulina normal (5–10 s)",
+        "Fácil limpieza con agua y toallitas sin alcohol"
+      ],
+      "pros": [
+        "Imprescindible si coloreas con marcadores de alcohol",
+        "No mancha permanentemente los sellos clear"
+      ],
+      "cons": [
+        "Totalmente soluble al agua (inservible para acuarela)",
+        "Requiere 2 o 3 estampaciones en MISTI para igualar la intensidad de VersaFine"
+      ],
+      "analysis": "Memento no compite directamente con VersaFine Clair porque cubre el territorio opuesto: los rotuladores de alcohol. Si intentas usar VersaFine Clair con tus Copic, el alcohol disolverá el contorno negro; por eso casi todas las mesas de scrapbooking tienen un tampón VersaFine Clair Nocturne para sentimientos/acuarela y un Memento Tuxedo Black para marcadores de alcohol.",
+      "queryES": "Tsukineko Memento Tuxedo Black",
+      "queryUS": "Tsukineko Memento Tuxedo Black ink pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-versafine-clair-es-unica",
+      "heading": "El secreto de VersaFine Clair: fieltro firme + pigmento base aceite",
+      "level": 2,
+      "paragraphs": [
+        "Muchas tintas pigmentadas (como VersaColor o ColorBox) vienen en almohadillas de esponja muy blanda que resultan estupendas para sellos sólidos o embossing, pero que inundan los sellos de texto pequeño. VersaFine Clair combina partículas de pigmento ultrafinas en un vehículo oleoso sobre un fieltro compacto de baja compresión.",
+        "Esa combinación física hace que la almohadilla se comporte casi como un tampón de imprenta tradicional. Cuando aplicas el tampón sobre un sello de fotopolímero con letras de 6 puntos o un grabado vintage lleno de sombreados cruzados, cada línea conserva un espacio limpio alrededor."
+      ]
+    },
+    {
+      "id": "mejores-colores-versafine-clair",
+      "heading": "Más allá del negro Nocturne: los colores más útiles de la gama",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el color Nocturne (negro intenso) representa la mayoría de las ventas, la línea Clair cuenta con más de 20 tonos que mantienen exactamente la misma definición de detalle. Dos tonos grises/marrones destacan especialmente para proyectos elegantes:"
+      ],
+      "bullets": [
+        "Nocturne (Negro): El estándar absoluto para sentimientos, códigos, sellos botánicos y contornos nítidos.",
+        "Morning Mist (Gris medio) y Fallen Leaves / Pine Cone (Marrón oscuro): Ideales para estampaciones suaves menos agresivas que el negro puro o estilo vintage.",
+        "Twilight (Azul marino oscuro) y Shady Lane (Verde bosque): Muy populares para tarjetas masculinas, Navidad y motivos botánicos sin usar negro."
+      ],
+      "callout": {
+        "label": "Cuidado con el papel satinado y el papel vegetal (vellum)",
+        "text": "Al ser una tinta de pigmento con base aceite, VersaFine Clair tarda en secar sobre superficies poco porosas. En cartulina normal seca en 15–30 segundos; en papel satinado o vellum puede seguir manchando tras 10 minutos si no la fijas con polvos de embossing transparentes o la secas con pistola de calor."
+      }
+    },
+    {
+      "id": "tincion-sellos-y-limpieza",
+      "heading": "Cómo limpiar VersaFine Clair y qué hacer si tiñe tus sellos claros",
+      "level": 2,
+      "paragraphs": [
+        "VersaFine Clair tiñe el fotopolímero transparente, especialmente en tonos intensos como Nocturne, Tulip Red o Glamorous. Esto es completamente normal y no afecta en absoluto a futuras estampaciones con tintas más claras una vez que el sello está limpio.",
+        "Para limpiarlo, pasa primero un papel absorbente en seco, luego una toallita sin alcohol o una gota de limpiador específico (como StazOn Cleaner seguido de un paño húmedo con agua). Nunca dejes el sello sucio durante días con restos de pigmento oleoso porque se resecan en los huecos."
+      ]
+    },
+    {
+      "id": "recarga-y-vida-util",
+      "heading": "Duración del tampón y cómo reentintar con VersaFine Clair Re-Inker",
+      "level": 2,
+      "paragraphs": [
+        "Una de las grandes sorpresas de VersaFine Clair es lo muchísimo que dura sin secarse: su caja blanca con tapa ajustada sella muy bien el aire, y la base oleosa no se evapora como las tintas al agua. Un solo tampón puede durar años de uso aficionado.",
+        "Cuando notes que las estampaciones salen grisáceas, compra el frasco de recarga oficial de 15 ml del mismo tono exacto. Aplica de 10 a 15 gotas en zigzag sobre el fieltro, extiéndelas suavemente con el borde de una tarjeta plástica vieja y deja reposar el tampón cerrado boca arriba durante la noche para que el pigmento se distribuya de manera uniforme."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: ¿debes tener VersaFine Clair en tu mesa?",
+    "paragraphs": [
+      "Si estampas sentimientos en tarjetas, sellos botánicos detallados, fondos con texto caligráfico o contornos para pintar con acuarela, Tsukineko VersaFine Clair Nocturne es la mejor inversión de 10 € que puedes hacer en tintas.",
+      "Solo recuerda complementarla con un tampón Memento Tuxedo Black si también coloreas con rotuladores de alcohol (Copic/Ohuhu), ya que ninguna tinta base aceite resiste el disolvente de esos marcadores."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre VersaFine Onyx Black y VersaFine Clair Nocturne?",
+      "answer": "VersaFine Clair es la línea renovada de Tsukineko: ofrece una paleta de colores mucho más amplia, una caja más hermética que evita que la tinta se seque, y una fórmula ligeramente optimizada para una impresión aún más sólida y aterciopelada (Nocturne sustituye a Onyx Black como el negro de la gama Clair)."
+    },
+    {
+      "question": "¿Sirve VersaFine Clair para estampar sobre tela, plástico o madera?",
+      "answer": "En madera sin barnizar (porosa) funciona muy bien. En tela aguanta si se fija con plancha caliente, aunque para ropa lavable es mejor una tinta textil específica. En plástico liso o vidrio no seca por sí sola y se borrará al tocarla (para eso usa StazOn)."
+    },
+    {
+      "question": "¿Puedo hacer embossing en caliente con VersaFine Clair?",
+      "answer": "Sí, es una de las mejores tintas para embossing en caliente usando polvos transparentes (Clear) sobre sus colores intensos, porque permanece húmeda unos segundos extra para atrapar el polvo."
+    },
+    {
+      "question": "¿Por qué me ha manchado el sello al pasar acuarela encima?",
+      "answer": "Porque pintaste demasiado pronto. VersaFine Clair es resistente al agua una vez seca, pero en papel acuarela grueso necesita esperar 2 a 3 minutos (o 5 segundos de pistola de calor) antes de aplicar el pincel mojado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plataformas-estampacion-scrapbooking",
+    "vaessen-creative-stamp-easy-analisis",
+    "guia-embossing-en-caliente-paso-a-paso-errores",
+    "por-que-sellos-transparentes-repelen-tinta-priming"
+  ]
+}

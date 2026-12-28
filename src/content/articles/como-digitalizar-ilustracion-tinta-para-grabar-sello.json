@@ -1,0 +1,188 @@
+{
+  "id": 260,
+  "slug": "como-digitalizar-ilustracion-tinta-para-grabar-sello",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maquinas-y-fabricacion-de-sellos",
+  "title": "Cómo Digitalizar un Dibujo Hecho a Mano en Papel para Convertirlo en Sello",
+  "metaDescription": "Flujo completo desde tinta china negra en papel liso hasta vectorización automática limpia en Inkscape para grabado láser o Silhouette Mint.",
+  "primaryKeyword": "convertir dibujo a mano en sello",
+  "secondaryKeywords": [
+    "dibujo a sello personalizado",
+    "vectorizar ilustracion sello",
+    "escanear dibujo sello"
+  ],
+  "searchIntentSummary": "Guía paso a paso para ilustradores y creadores de sellos.",
+  "amazonBrandsModels": [
+    "Silhouette Mint",
+    "xTool S1"
+  ],
+  "stampSpecBadge": {
+    "category": "Digitalización y Vectorización de Ilustraciones",
+    "impressionSize": "Escaneo mínimo a 600 DPI (blanco y negro puro / escala de grises)",
+    "replacementPad": "Exportación en SVG, PDF vectorial o PNG de 1 bit",
+    "idealSurface": "Papel Bristol liso de 180–250 g/m² + rotulador calibrado negro pigmentado",
+    "keyAlert": "Nunca dibujes sobre papel rugoso de acuarela ni con lápiz gris: el escáner captará ruido en los bordes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para convertir un dibujo hecho a mano en un sello nítido, dibuja con rotulador negro pigmentado (mínimo 0,4 mm) o tinta china sobre papel Bristol liso y blanco. Escanea la lámina a 600 DPI (o haz una foto cenital bien iluminada), ajusta los niveles de contraste en blanco y negro puro, y vectorízalo en Inkscape usando «Vectorizar mapa de bits» (corte de luminosidad) para exportar un archivo SVG limpio sin grises intermedios.",
+  "products": [
+    {
+      "name": "Silhouette Mint (Creadora de Sellos desde Ilustraciones)",
+      "badge": "Fácil para ilustradores",
+      "bestFor": "Pasar ilustraciones vectorizadas o PNG en blanco y negro a sello térmico en 2 minutos",
+      "category": "Máquina térmica de sellos",
+      "impressionSize": "Hasta 45 × 90 mm",
+      "inkOrMaterial": "Software Mint Studio compatible con PNG/JPG de alto contraste",
+      "priceRange": "110 € – 150 €",
+      "keySpecs": [
+        "Importa directamente tus dibujos escaneados sin necesidad de vectorizar si tienen buen contraste",
+        "Graba líneas finas de ilustración botánica o lettering manuscrito con gran fidelidad",
+        "No requiere extractor de humos ni químicos de lavado"
+      ],
+      "pros": [
+        "Ideal para ilustradores que quieren probar sus propios sellos en casa sin maquinaria industrial",
+        "Convierte el dibujo en espejo automáticamente al enviar a imprimir"
+      ],
+      "cons": [
+        "Láminas propietarias con coste unitario elevado para producción comercial"
+      ],
+      "analysis": "Si eres ilustrador y quieres materializar tus dibujos a tinta en sellos pequeños de papelería o firmas de autor, la Silhouette Mint ofrece el camino más corto desde el papel hasta la estampación. Basta limpiar el fondo blanco del escaneo y arrastrar el archivo al software Mint Studio.",
+      "queryES": "Silhouette Mint maquina sellos",
+      "queryUS": "Silhouette Mint custom stamp maker"
+    },
+    {
+      "name": "xTool S1 (Grabadora Láser Cerrada para Taller)",
+      "badge": "Calidad de estudio",
+      "bestFor": "Grabar planchas de caucho para sellos de madera y automáticos desde archivos SVG",
+      "category": "Grabadora láser de taller",
+      "impressionSize": "Amplia área de trabajo de 498 × 319 mm",
+      "inkOrMaterial": "Carcasa cerrada con extracción integrada y enfoque automático",
+      "priceRange": "1.300 € – 1.900 €",
+      "keySpecs": [
+        "Lee directamente archivos SVG exportados desde Inkscape o Illustrator en xTool Creative Space",
+        "Permite grabar el caucho del sello y cortar la base de madera en la misma máquina",
+        "Recinto cerrado clase 1 con extracción de humos segura para estudio"
+      ],
+      "pros": [
+        "Reproduce trazos de plumilla y grabados estilo ex-libris con precisión profesional",
+        "No requiere calibración manual compleja de espejos"
+      ],
+      "cons": [
+        "Inversión elevada orientada a negocios o talleres de ilustración consolidados"
+      ],
+      "analysis": "Para talleres de ilustración que venden sus propios sellos de madera o ex-libris personalizados, trabajar con un archivo SVG limpio nacido en Inkscape sobre una máquina cerrada como la xTool S1 permite replicar cada trazo de tinta con total fidelidad y consistencia.",
+      "queryES": "xTool S1 grabadora laser",
+      "queryUS": "xTool S1 laser engraver"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparar-el-dibujo-en-papel",
+      "heading": "Paso 1: Cómo dibujar en papel para que el sello no pierda detalles",
+      "level": 2,
+      "paragraphs": [
+        "La calidad del sello final se decide antes de encender el ordenador. Si dibujas con lápiz de grafito o bolígrafo azul sobre papel con grano, las fibras del papel romperán la línea y obligarán a hacer retoques interminables en pantalla.",
+        "Utiliza papel Bristol satinado o cartulina blanca lisa (180–250 g/m²) y rotuladores calibrados de tinta negra pigmentada (tipo Sakura Pigma Micron 04, 05 o 08) o plumilla con tinta china negra mate. Dibuja al doble del tamaño final que tendrá el sello: al reducirlo luego al 50 %, cualquier pequeño temblor del pulso desaparecerá y las líneas se verán más firmes."
+      ]
+    },
+    {
+      "id": "escanear-vs-fotografiar",
+      "heading": "Paso 2: Escaneo a 600 DPI frente a fotografía con móvil",
+      "level": 2,
+      "paragraphs": [
+        "Siempre que tengas acceso a un escáner plano, escanea en modo «Escala de grises» (o blanco y negro) a 600 DPI. Evita los filtros automáticos de «texto» que suelen comerse las líneas finas.",
+        "Si no tienes escáner, coloca el dibujo junto a una ventana con luz natural difusa (sin sombras de tu mano), encuadra el móvil completamente paralelo al papel para evitar perspectiva trapezoidal y usa una app de escaneo limpia en modo documento sin filtros agresivos."
+      ]
+    },
+    {
+      "id": "limpieza-y-vectorizacion-inkscape",
+      "heading": "Paso 3: Limpieza de contraste y vectorización gratuita en Inkscape",
+      "level": 2,
+      "paragraphs": [
+        "Antes de enviar tu dibujo a una tienda de sellos o a tu máquina láser, elimina el tono grisáceo del papel y convierte los píxeles en nodos vectoriales escalables:"
+      ],
+      "table": {
+        "headers": [
+          "Fase en ordenador",
+          "Acción exacta",
+          "Valor recomendado",
+          "Objetivo técnico"
+        ],
+        "rows": [
+          [
+            "1. Ajuste de niveles (GIMP/PS)",
+            "Mover deslizador blanco a la izquierda y negro a la derecha",
+            "Fondo 255 blanco puro / Trazo 0 negro",
+            "Eliminar textura del papel sin morder trazos"
+          ],
+          [
+            "2. Vectorización (Inkscape)",
+            "Trayecto → Vectorizar mapa de bits → Detección única",
+            "Umbral de luminosidad: 0,45 – 0,55",
+            "Convertir imagen en curvas SVG limpias"
+          ],
+          [
+            "3. Simplificación de nodos",
+            "Trayecto → Simplificar (Ctrl + L)",
+            "1 pasada suave si hay dientes",
+            "Reducir peso del archivo y suavizar curvas"
+          ],
+          [
+            "4. Comprobación de grosor",
+            "Medir la línea más fina a tamaño real de sello",
+            "Mínimo 0,35 mm en sello de caucho",
+            "Evitar que el láser queme o rompa el trazo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "inversion-espejo-y-exportacion",
+      "heading": "Paso 4: Exportación final y cuándo aplicar el modo espejo",
+      "level": 2,
+      "paragraphs": [
+        "Una vez vectorizado en Inkscape, borra la imagen rasterizada original que queda debajo del vector y guarda el archivo en formato SVG o PDF vectorial. Comprueba que todo el dibujo está en color negro sólido (#000000) sin trazos grises ni rellenos semitransparentes.",
+        "Un detalle importante sobre el modo espejo: si vas a encargar el sello a un proveedor externo o a usar Silhouette Mint, envía el archivo en lectura normal (derecha), porque su software lo invierte automáticamente. Solo debes voltear horizontalmente (espejo) el diseño si eres tú quien opera directamente una grabadora láser o una insoladora UV."
+      ],
+      "callout": {
+        "label": "Evita los «trazos sin expandir»",
+        "text": "Si añades un borde o texto en Inkscape o Illustrator, ejecuta siempre «Objeto a trayecto» (o Expandir apariencia) antes de exportar para que las líneas mantengan su grosor real al escalar el sello."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve dibujar en iPad con Procreate para hacer un sello?",
+      "answer": "Sí, es una de las mejores opciones. Usa un pincel sólido de tinta sin textura (Monoline o Studio Pen) sobre un lienzo a 600 DPI, exporta en PNG blanco y negro y vectorízalo en Inkscape."
+    },
+    {
+      "question": "¿Por qué no puedo enviar simplemente un JPG hecho con el móvil?",
+      "answer": "Los JPG comprimen los bordes generando halos grises (artefactos) y suelen tener fondos amarillentos o sombreados que el láser interpreta como relieve sucio."
+    },
+    {
+      "question": "¿Cuál es el grosor mínimo de línea para un dibujo hecho a mano?",
+      "answer": "En escala final 1:1 del sello, procura que ninguna línea baje de 0,35 mm en caucho láser (o 0,5 mm si lo vas a carvar a mano con gubias)."
+    },
+    {
+      "question": "¿Cómo sé si mi dibujo tiene demasiados detalles pequeños?",
+      "answer": "Imprímelo en un folio al tamaño exacto del sello (por ejemplo 4 × 4 cm). Si dos líneas casi se tocan en el papel impreso, en goma con tinta se fusionarán formando una mancha."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-carvado-sellos-gubias-goma",
+    "silhouette-mint-maquina-sellos-analisis",
+    "mejores-maquinas-hacer-sellos-caucho-negocio",
+    "omtech-k40-plus-laser-co2-sellos-analisis"
+  ]
+}

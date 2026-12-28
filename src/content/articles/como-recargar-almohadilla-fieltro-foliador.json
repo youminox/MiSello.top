@@ -1,0 +1,188 @@
+{
+  "id": 264,
+  "slug": "como-recargar-almohadilla-fieltro-foliador",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fechadores-y-numeradores",
+  "title": "Cómo Recargar la Almohadilla de Fieltro de un Foliador sin Gotear",
+  "metaDescription": "Dosis exacta en gotas, tiempo de absorción y cuándo sustituir el fieltro completo en foliadores Reiner, KW-Trio y Deli.",
+  "primaryKeyword": "como recargar tinta foliador",
+  "secondaryKeywords": [
+    "echar tinta numerador",
+    "almohadilla repuesto foliador",
+    "foliador mancha tinta"
+  ],
+  "searchIntentSummary": "Tutorial de mantenimiento para numeradores metálicos.",
+  "amazonBrandsModels": [
+    "Reiner B6K",
+    "KW-Trio 20600"
+  ],
+  "stampSpecBadge": {
+    "category": "Mantenimiento de Foliadores y Numeradores",
+    "impressionSize": "Almohadillas de fieltro internas (Reiner Tamaño 2, KW-Trio 20600)",
+    "replacementPad": "Tinta oleosa para metal (Reiner Color S / Noris 191 metal / Pelikan foliador)",
+    "idealSurface": "Fieltro de lana prensada en cartuchos extraíbles de foliadores metálicos",
+    "keyAlert": "Echar demasiada tinta de golpe provoca goteo sobre el papel y emborrona los dígitos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-09",
+  "publishedAt": "2027-04-09",
+  "updatedAt": "2027-04-09",
+  "readTime": "5 min de lectura",
+  "wordCount": 965,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para recargar la almohadilla de fieltro de un foliador (como Reiner B6K, KW-Trio o Deli) sin que gotee, extrae primero la cubeta con cuidado usando unas pinzas o guantes. Aplica entre 8 y 12 gotas de tinta oleosa específica para numeradores metálicos repartidas en zigzag, espera 15 minutos a que el fieltro absorba todo el líquido y retira cualquier exceso superficial con papel secante antes de volver a encajarla.",
+  "products": [
+    {
+      "name": "Reiner B6K Numerador Automático (con Cubeta Extraíble)",
+      "badge": "Fácil recarga",
+      "bestFor": "Oficinas que buscan un foliador con extracción limpia del cartucho de fieltro",
+      "category": "Numerador automático 6 dígitos",
+      "impressionSize": "6 ruedas de 4,5 mm",
+      "inkOrMaterial": "Almohadilla de fieltro Reiner Tamaño 2",
+      "priceRange": "42 € – 56 €",
+      "keySpecs": [
+        "La cubeta de tinta sale deslizando lateralmente tras bloquear el cabezal a media altura",
+        "Fieltro de alta densidad que dosifica la tinta oleosa sin encharcar las ruedas",
+        "Admite recargas sucesivas con tinta Reiner Color S antes de endurecerse"
+      ],
+      "pros": [
+        "Cambio y recarga de almohadilla mucho más limpio que en foliadores antiguos",
+        "Ruedas metálicas que no sufren oxidación con la tinta adecuada"
+      ],
+      "cons": [
+        "La tinta oleosa incluida en bote pequeño requiere cuidado para no manchar los dedos"
+      ],
+      "analysis": "El Reiner B6K facilita enormemente el mantenimiento periódico gracias a su sistema de bloqueo de servicio y cubeta deslizable. En lugar de intentar meter la boquilla del bote a ciegas debajo de las ruedas metálicas, sacas el fieltro fuera de la máquina, lo dosificas con precisión y lo vuelves a insertar limpio.",
+      "queryES": "Reiner B6K numerador automatico",
+      "queryUS": "Reiner B6K automatic numbering machine"
+    },
+    {
+      "name": "KW-Trio 20600 Foliador Automático Metálico",
+      "badge": "Económico de batalla",
+      "bestFor": "Talleres y almacenes que usan numeradores metálicos estándar con recambios universales",
+      "category": "Numerador metálico 6 dígitos",
+      "impressionSize": "6 dígitos metálicos estándar",
+      "inkOrMaterial": "Cuerpo metálico con bandeja inferior de fieltro",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "Incluye botecito dosificador de tinta negra especial para metal en la caja",
+        "Almohadilla de fieltro sustituible cuando pierde elasticidad",
+        "Repeticiones clásicas (0, 1, 2, 3, 4, 6, 12)"
+      ],
+      "pros": [
+        "Precio muy accesible para puestos secundarios de almacén",
+        "Fácil de abrir la bandeja frontal para inspeccionar el estado del fieltro"
+      ],
+      "cons": [
+        "El fieltro de serie suele ser algo más blando y requiere dosificación muy moderada"
+      ],
+      "analysis": "En modelos económicos como el KW-Trio 20600 o los foliadores Deli de Amazon, la dosificación exacta en gotas es todavía más crítica porque su fieltro es menos denso que el de Reiner. Aplicar 10 gotas espaciadas evita que la primera docena de albaranes salga emborronada.",
+      "queryES": "KW-Trio 20600 numerador metalico",
+      "queryUS": "KW-Trio 20600 numbering machine"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-nunca-echar-tinta-sin-sacar-fieltro",
+      "heading": "Por qué no debes echar tinta directamente dentro del foliador",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un numerador empieza a imprimir pálido, la tentación rápida es apretar el bote de tinta apuntando al hueco entre las ruedas y la base. Hacer eso es el camino seguro hacia un desastre de manchas: la tinta cae sobre los ejes metálicos, se acumula en los muelles internos y acaba goteando sobre tus documentos durante días.",
+        "Todos los foliadores modernos (Reiner, KW-Trio, Shiny, Deli) tienen una cubeta extraíble que aloja la pieza de fieltro. Sacar esa cubeta te permite ver si el fieltro está realmente seco o si simplemente está saturado de tinta vieja y sucia."
+      ]
+    },
+    {
+      "id": "dosis-exacta-y-tiempos-absorcion",
+      "heading": "Dosis exacta en gotas y tiempo de absorción paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "La tinta para foliadores metálicos es más densa que la tinta al agua y tarda más en repartirse por las fibras del fieltro. Sigue esta tabla de dosificación según el estado de tu almohadilla:"
+      ],
+      "table": {
+        "headers": [
+          "Estado de la almohadilla",
+          "Dosis recomendada",
+          "Tiempo de reposo",
+          "Acción previa"
+        ],
+        "rows": [
+          [
+            "Almohadilla algo pálida (uso reciente)",
+            "6 – 8 gotas repartidas",
+            "10 minutos",
+            "Ninguna (solo sacar cubeta)"
+          ],
+          [
+            "Almohadilla muy seca (meses parada)",
+            "10 – 12 gotas en zigzag",
+            "20 – 30 minutos",
+            "Masajear suavemente con la boquilla"
+          ],
+          [
+            "Almohadilla nueva sin entintar",
+            "14 – 16 gotas en dos tandas",
+            "30 minutos",
+            "Secar exceso superficial con papel"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-recarga-limpia",
+      "heading": "Procedimiento limpio en 5 pasos para Reiner, KW-Trio y Deli",
+      "level": 2,
+      "paragraphs": [
+        "Prepara un trozo de papel de cocina doblado sobre la mesa antes de abrir el bote de tinta oleosa:"
+      ],
+      "bullets": [
+        "1. Bloquea el foliador: presiona ligeramente el mango hacia abajo y activa el seguro lateral (en Reiner o KW-Trio) para liberar la cubeta inferior.",
+        "2. Extrae la cubeta de fieltro: tira de la pestaña lateral hacia afuera evitando tocar el fieltro con los dedos.",
+        "3. Aplica las gotas en línea zigzag: reparte de 8 a 12 gotas de tinta oleosa especial para foliador a lo largo de la zona donde apoyan los 6 dígitos.",
+        "4. Deja absorber 15 minutos en horizontal: no la metas al instante; espera a que desaparezca el brillo líquido superficial.",
+        "5. Seca el sobrante y prueba en papel sucio: pasa un papel absorbente sin apretar por encima si ves charquitos, coloca la cubeta y haz 5 pruebas en un folio reciclado."
+      ],
+      "callout": {
+        "label": "Señal de que toca cambiar el fieltro entero",
+        "text": "Si al tocar el fieltro con la punta del bote notas que está duro como una piedra, agrietado o hundido en el centro por miles de golpes, no intentes recuperarlo echando más tinta: compra un recambio de almohadilla nuevo."
+      }
+    },
+    {
+      "id": "cuando-sustituir-el-fieltro-completo",
+      "heading": "Cuándo sustituir el fieltro completo en lugar de recargar",
+      "level": 2,
+      "paragraphs": [
+        "Una almohadilla de fieltro de calidad soporta entre tres y cinco recargas bien hechas. Con el tiempo, el fieltro acumula fibras de papel desprendidas de los documentos y restos de tinta polimerizada que forman una costra dura en la superficie.",
+        "Cuando esa costra aparece, las ruedas metálicas dejan de hundirse ligeramente en el fieltro y solo entintan los bordes exteriores de los números. Sustituir el cartucho completo (que cuesta pocos euros) devuelve la nitidez original al instante."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi foliador sigue manchando el borde de los números tras recargarlo?",
+      "answer": "Has aplicado demasiada tinta y las ruedas se empapan hasta los laterales. Saca la cubeta, presiona suavemente un trozo de papel absorbente sobre el fieltro para retirar el exceso y limpia las ruedas con un papel seco."
+    },
+    {
+      "question": "¿Puedo usar tinta de sello automático normal (base agua) si no tengo tinta de foliador?",
+      "answer": "No es aconsejable. La tinta base agua no adhiere bien al metal de las ruedas, produce impresiones deslavadas y a medio plazo puede oxidar los ejes internos del numerador."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que recargar un foliador de oficina?",
+      "answer": "Depende del volumen, pero una recarga moderada suele rendir entre 2.000 y 4.000 impresiones. Al usar tinta oleosa que casi no se evapora, puede durar meses operativo."
+    },
+    {
+      "question": "¿Cómo quito la tinta de foliador si me mancho las manos?",
+      "answer": "Al ser tinta base aceite, el agua sola no la quita bien. Lávate con jabón líquido mezclado con un poco de aceite vegetal o crema de manos, o usa alcohol isopropílico seguido de agua y jabón."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-fechadores-automaticos",
+    "mejores-numeradores-automaticos-metalicos",
+    "reiner-b6k-numerador-analisis",
+    "trodat-printy-4810-analisis"
+  ]
+}

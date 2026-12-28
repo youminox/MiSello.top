@@ -1,0 +1,229 @@
+{
+  "id": 24,
+  "slug": "trodat-printy-4810-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "fechadores-y-numeradores",
+  "title": "Trodat Printy 4810: Análisis del Mini Fechador Automático Más Vendido",
+  "metaDescription": "Revisión del Trodat Printy 4810 (fecha 3,8 mm, 12 años de bandas): ergonomía, recambio 6/4910 y cuándo conviene pasar al 4820 o Colop S120.",
+  "primaryKeyword": "trodat printy 4810",
+  "secondaryKeywords": [
+    "fechador trodat 4810",
+    "almohadilla trodat 4810",
+    "mini fechador oficina"
+  ],
+  "searchIntentSummary": "Análisis comercial del superventas Trodat Printy 4810.",
+  "amazonBrandsModels": [
+    "Trodat Printy 4810",
+    "Colop S120 Mini Dater",
+    "Shiny S-300"
+  ],
+  "stampSpecBadge": {
+    "category": "Mini Fechador Automático",
+    "impressionSize": "20 × 3,8 mm (solo fecha · formato DD MES AAAA)",
+    "replacementPad": "Trodat 6/4910 (negro, azul, rojo, verde, violeta)",
+    "idealSurface": "Albaranes, facturas, cheques, correos y papel de 80 g/m²",
+    "keyAlert": "Comprueba en la ficha de Amazon si el mes viene abreviado en español (ENE, FEB) o en inglés/numérico"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1178,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Trodat Printy 4810 es el mini fechador automático más fiable y vendido para uso diario en oficina gracias a su tamaño compacto, sus bandas de caucho de 3,8 mm con 12 años de vigencia, sus ruedas protegidas para no mancharse los dedos y el recambio universal 6/4910. Frente al Colop S120 destaca por la disponibilidad de sus almohadillas en cualquier papelería, y frente al Trodat 4820 es más ligero y económico para casillas estándar.",
+  "comparisonTable": {
+    "caption": "Trodat Printy 4810 frente a Colop S120 Mini Dater y Shiny S-300",
+    "headers": [
+      "Modelo",
+      "Altura de fecha",
+      "Vigencia años",
+      "Almohadilla",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Trodat Printy 4810",
+        "3,8 mm (20 × 3,8 mm)",
+        "12 años",
+        "Trodat 6/4910",
+        "12 € – 17 €"
+      ],
+      [
+        "Colop S120 Mini Dater",
+        "3,8 mm (20 × 3,8 mm)",
+        "12 años",
+        "Colop E/10",
+        "11 € – 16 €"
+      ],
+      [
+        "Shiny S-300",
+        "3,8 mm (20 × 3,8 mm)",
+        "10–12 años",
+        "Shiny S-300-7",
+        "8 € – 12 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Trodat Printy 4810 Mini Fechador Automático",
+      "badge": "Superventas oficina",
+      "bestFor": "Fechar facturas, albaranes, libros de registro y controles diarios de calidad",
+      "category": "Fechador automático compacto",
+      "impressionSize": "20 × 3,8 mm (solo fecha)",
+      "inkOrMaterial": "Carcasa ABS reciclado / Bandas de caucho vulcanizado",
+      "priceRange": "12 € – 17 €",
+      "keySpecs": [
+        "Caracteres de 3,8 mm de altura que caben en cualquier recuadro de formulario",
+        "Banda giratoria de años con 12 años consecutivos de uso",
+        "Ruedas dentadas con cubiertas laterales que mantienen los dedos limpios",
+        "Almohadilla Trodat 6/4910 con tinta indeleble ISO 14145-2"
+      ],
+      "pros": [
+        "Recambios 6/4910 disponibles en todas las papelerías y en Amazon",
+        "Base transparente que permite encuadrar la fecha con precisión milimétrica",
+        "Cuerpo ligero que cabe en cualquier bolsillo de bata o estuche"
+      ],
+      "cons": [
+        "No permite añadir texto personalizado alrededor de la fecha",
+        "Si necesitas dígitos más grandes (4 mm gruesos), conviene mirar el Trodat 4820"
+      ],
+      "analysis": "El Trodat Printy 4810 es un clásico absoluto de escritorio porque hace exactamente una cosa y la hace sin fallos durante más de una década. Sus cuatro bandas de caucho (dos para el día, una para el mes y una para el año) giran mediante ruedas dentadas muy accesibles desde el frente y protegidas para que no tengas que tocar la zona entintada. Con 20 mm de ancho y 3,8 mm de alto, la fecha queda nítida y discreta dentro de los recuadros estrechos de cheques, albaranes y fichas de archivo.",
+      "queryES": "Trodat Printy 4810 fechador",
+      "queryUS": "Trodat Printy 4810 date stamp"
+    },
+    {
+      "name": "Colop S120 Mini Dater",
+      "badge": "Alternativa con giro suave",
+      "bestFor": "Quienes ya usan recambios Colop E/10 o buscan base antideslizante",
+      "category": "Fechador automático compacto",
+      "impressionSize": "20 × 3,8 mm",
+      "inkOrMaterial": "Polímero de alto impacto / Tinta base agua Colop E/10",
+      "priceRange": "11 € – 16 €",
+      "keySpecs": [
+        "Mismo tamaño de impresión de 20 × 3,8 mm",
+        "Tacos inferiores de goma antideslizante",
+        "Cartucho Colop E/10 de extracción lateral limpia",
+        "Banda de 12 años consecutivos"
+      ],
+      "pros": [
+        "Engranajes de cambio de fecha muy suaves",
+        "Excelente agarre sobre superficies lisas",
+        "Precio muy competitivo"
+      ],
+      "cons": [
+        "Recambio E/10 algo menos común en tiendas físicas que el 6/4910",
+        "Carcasa ligeramente más ancha"
+      ],
+      "analysis": "El Colop S120 es el espejo austriaco del Trodat 4810. Ofrece la misma altura de 3,8 mm y una gran estabilidad al apoyar gracias a sus puntos de goma en la base. Si lo encuentras en oferta por debajo del Trodat, es una compra igual de sólida.",
+      "queryES": "Colop S120 Mini Dater",
+      "queryUS": "Colop S120 Mini Dater stamp"
+    },
+    {
+      "name": "Shiny S-300 Mini Fechador",
+      "badge": "Opción económica",
+      "bestFor": "Uso doméstico o puntual con el menor desembolso",
+      "category": "Fechador automático económico",
+      "impressionSize": "20 × 3,8 mm",
+      "inkOrMaterial": "Plástico ABS ligero / Almohadilla Shiny S-300-7",
+      "priceRange": "8 € – 12 €",
+      "keySpecs": [
+        "Fecha estándar de 3,8 mm",
+        "Almohadilla Shiny S-300-7 reemplazable",
+        "Cuerpo compacto y ligero",
+        "Bloqueo lateral sencillo"
+      ],
+      "pros": [
+        "El más barato de los tres",
+        "Cumple bien para uso ocasional en casa o archivo pequeño",
+        "Fácil de reentintar"
+      ],
+      "cons": [
+        "Ruedas ligeramente más duras al girar",
+        "Menor solidez plástica en uso diario intensivo"
+      ],
+      "analysis": "El Shiny S-300 es la alternativa low-cost cuando solo vas a poner la fecha cinco veces por semana. Para uso diario en oficina o comercio, los 3 o 4 euros extra del Trodat 4810 merecen mucho la pena.",
+      "queryES": "Shiny S-300 fechador",
+      "queryUS": "Shiny S-300 mini dater"
+    }
+  ],
+  "sections": [
+    {
+      "id": "trodat-4810-vs-4820-vs-4750",
+      "heading": "Trodat 4810 frente a 4820 y 4750: cuál elegir de la familia Printy",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de Trodat existen tres fechadores muy parecidos en nombre pero distintos en uso. El Trodat Printy 4810 imprime la fecha a 3,8 mm de altura (formato compacto de unos 20 mm de ancho). El Trodat Printy 4820 sube a 4 mm de altura con dígitos ligeramente más anchos y robustos.",
+        "Por su parte, el Trodat Printy 4750 ya no es un mini fechador de solo fecha, sino un sello con placa personalizada de 41 × 24 mm donde puedes añadir el nombre de tu empresa o 'RECIBIDO' arriba y abajo de la fecha."
+      ],
+      "callout": {
+        "label": "Ojo con el idioma del mes al comprar",
+        "text": "En Amazon conviven vendedores españoles, alemanes y británicos. Revisa en la descripción si el 4810 trae los meses en español (ENE, FEB, DIC), en inglés (JAN, FEB, DEC) o en formato numérico ISO (2026-12-28)."
+      }
+    },
+    {
+      "id": "como-cambiar-almohadilla-6-4910",
+      "heading": "Cómo cambiar la almohadilla 6/4910 en diez segundos",
+      "level": 2,
+      "paragraphs": [
+        "El Trodat 4810 comparte exactamente el mismo cartucho de tinta que el sello de texto Trodat 4910: la referencia 6/4910. Para sustituirlo, presiona el sello unos 5 mm hacia abajo, desliza el seguro lateral a la posición cerrada y empuja el cartucho viejo hacia fuera.",
+        "Sujeta el recambio 6/4910 nuevo por sus lengüetas laterales, insértalo hasta oír clic y libera el seguro. Tendrás tinta para otras 3.000 a 5.000 fechas."
+      ]
+    },
+    {
+      "id": "truco-para-cambiar-fecha-sin-mancharse",
+      "heading": "Cómo girar las ruedas de fecha sin mancharte ni romper las bandas",
+      "level": 2,
+      "paragraphs": [
+        "Nunca gires las bandas de goma directamente tocando los números por debajo mientras el sello está en reposo: están pegados a la almohadilla de tinta. Presiona el sello ligeramente hacia abajo y bloquea el seguro lateral para separar las bandas del tampón.",
+        "Usa únicamente las ruedas dentadas de plástico sobresalientes en el frontal para avanzar el día, el mes o el año."
+      ]
+    },
+    {
+      "id": "uso-en-alimentacion-y-etiquetas",
+      "heading": "¿Sirve el Trodat 4810 para marcar fechas de caducidad en envases?",
+      "level": 2,
+      "paragraphs": [
+        "Si estampas sobre etiquetas de papel mate adhesivas o bolsas de papel kraft, la tinta estándar del 4810 seca en 3 segundos y funciona de maravilla. Sin embargo, si intentas fechar directamente sobre envases de plástico, tarrinas o papel laminado brillante, la tinta base agua se correrá.",
+        "Para envases plásticos necesitarías pedir una almohadilla seca (6/4910/0) y cargarla con tinta solvente rápida, limpiando las bandas con frecuencia."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto sobre el Trodat Printy 4810",
+    "paragraphs": [
+      "Si buscas un fechador automático pequeño, limpio, económico y con recambios universales para oficina, farmacia, cocina o despacho, el Trodat Printy 4810 sigue siendo la compra más redonda de Amazon.",
+      "Solo da el salto al Trodat 4817 si quieres añadir fórmulas como RECIBIDO o PAGADO junto a la fecha, o al 4750 si necesitas el nombre personalizado de tu negocio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la referencia exacta de recambio del Trodat Printy 4810?",
+      "answer": "La almohadilla oficial es la Trodat 6/4910 (la misma que usa el sello de texto 4910). Se vende en negro, azul, rojo, verde, violeta y seca."
+    },
+    {
+      "question": "¿Cuántos años trae la banda del Trodat 4810?",
+      "answer": "Las unidades actuales traen una banda de 12 años consecutivos. Comprueba en la ficha del vendedor que el año inicial sea el actual para aprovechar toda la década."
+    },
+    {
+      "question": "¿Se puede poner la fecha en formato todo numérico (28.12.2026) en el 4810?",
+      "answer": "Sí, existe una variante específica llamada Trodat 4810 numérico (con meses del 01 al 12) y otra versión ISO (AAAA-MM-DD), además de la clásica con meses abreviados en letras."
+    },
+    {
+      "question": "¿Cuántas impresiones dura una almohadilla 6/4910?",
+      "answer": "Entre 3.000 y 5.000 impresiones nítidas en papel poroso de oficina."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-fechadores-automaticos",
+    "mejores-numeradores-automaticos-metalicos",
+    "reiner-b6k-numerador-analisis",
+    "como-configurar-saltos-repeticion-numerador-automatico"
+  ]
+}

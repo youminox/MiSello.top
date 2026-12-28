@@ -1,0 +1,222 @@
+{
+  "id": 32,
+  "slug": "trodat-printy-4910-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "sellos-automaticos-oficina",
+  "title": "Trodat Printy 4910: Análisis del Sello Mini 26x9 mm para Firma",
+  "metaDescription": "Todo sobre el Trodat Printy 4910 (26x9 mm): cuándo elegir este formato compacto de 2-3 líneas, recambio 6/4910 y comparativa con Colop P10.",
+  "primaryKeyword": "trodat printy 4910",
+  "secondaryKeywords": [
+    "trodat 4910 medidas",
+    "sello pequeño nombre",
+    "almohadilla 6/4910"
+  ],
+  "searchIntentSummary": "Reseña de modelo individual del Trodat Printy 4910.",
+  "amazonBrandsModels": [
+    "Trodat Printy 4910",
+    "Colop Printer 10",
+    "Shiny S-841"
+  ],
+  "stampSpecBadge": {
+    "category": "Sello Automático Mini de Bolsillo",
+    "impressionSize": "26 × 9 mm (1 a 2 líneas de texto)",
+    "replacementPad": "Trodat 6/4910 (negro, azul, rojo, verde, violeta)",
+    "idealSurface": "Recetas médicas, albaranes, libros escolares y casillas estrechas",
+    "keyAlert": "No intentes meter más de 2 líneas: por encima de 20 caracteres por línea la letra pierde legibilidad"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1343,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Trodat Printy 4910 es el sello automático compacto de referencia cuando solo necesitas estampar 1 o 2 líneas de texto (26 × 9 mm), como un nombre y número de colegiado, un NIF o una palabra de estado ('PAGADO', 'COPIA'). Su tamaño minúsculo cabe en el bolsillo de una bata sanitaria y utiliza la almohadilla estándar Trodat 6/4910.",
+  "comparisonTable": {
+    "caption": "Comparativa de sellos automáticos mini de 2 líneas: Trodat Printy 4910 vs. Colop Printer 10 vs. Shiny S-841",
+    "headers": [
+      "Modelo",
+      "Medida impresión",
+      "Capacidad óptima",
+      "Almohadilla repuesto",
+      "Ventaja principal"
+    ],
+    "rows": [
+      [
+        "Trodat Printy 4910",
+        "26 × 9 mm",
+        "1–2 líneas (18–20 car.)",
+        "Trodat 6/4910",
+        "Ventana panorámica inferior y cambio limpio de tinta"
+      ],
+      [
+        "Colop Printer 10",
+        "27 × 10 mm",
+        "1–2 líneas (20–22 car.)",
+        "Colop E/10",
+        "1 mm extra de ancho/alto y tapa protectora opcional"
+      ],
+      [
+        "Shiny S-841",
+        "26 × 9 mm",
+        "1–2 líneas (18–20 car.)",
+        "Shiny S-841-7",
+        "Precio económico en Amazon para uso esporádico"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Trodat Printy 4910 Personalizado (26 × 9 mm)",
+      "badge": "Estándar sanitario y firma",
+      "bestFor": "Médicos, enfermeros, farmacéuticos, docentes y sellos de estado en oficina",
+      "category": "Sello automático compacto",
+      "impressionSize": "26 × 9 mm (máximo 2 líneas cómodas)",
+      "inkOrMaterial": "Carcasa Printy 4.0 con plástico reciclado y almohadilla 6/4910",
+      "priceRange": "12 € – 17 €",
+      "keySpecs": [
+        "Área exacta de 26 × 9 mm optimizada para casillas estrechas de formularios",
+        "Peso ligero de unos 35 gramos que cabe en el bolsillo de una camisa o bata",
+        "Base transparente inferior para alinear el sello milimétricamente sobre la línea",
+        "Almohadilla 6/4910 con tinta documental negra/azul (ISO 14145-2)"
+      ],
+      "pros": [
+        "Mecanismo suave y silencioso con una estabilidad excelente pese a su pequeño tamaño",
+        "Almohadilla con pestañas laterales para sustituirla sin mancharte los dedos",
+        "Recambios 6/4910 disponibles en cualquier tienda de oficina y Amazon"
+      ],
+      "cons": [
+        "Insuficiente para dirección fiscal completa (para 3 líneas necesitas el 4911)",
+        "Si añades un logotipo pequeño, apenas queda espacio para 1 línea de texto"
+      ],
+      "analysis": "El Trodat Printy 4910 es el hermano menor de la serie Printy 4.0 y está pensado para un trabajo muy concreto: estampar datos breves en espacios reducidos. En clínicas y hospitales es el formato favorito para 'Dr./Dra. + Nombre + N.º Colegiado' porque entra en cualquier recuadro de receta médica sin tapar el texto impreso. Su base transparente en los cuatro lados permite ver exactamente dónde caerá la línea de texto antes de bajar el cuerpo del sello, algo fundamental cuando firmas decenas de albaranes al día.",
+      "queryES": "Trodat Printy 4910 personalizado",
+      "queryUS": "Trodat Printy 4910 custom stamp"
+    },
+    {
+      "name": "Colop Printer 10 (27 × 10 mm)",
+      "badge": "Alternativa 1 mm mayor",
+      "bestFor": "Quienes necesitan un milímetro extra de altura para tipografías algo más grandes",
+      "category": "Sello automático mini",
+      "impressionSize": "27 × 10 mm",
+      "inkOrMaterial": "Carcasa ABS Colop con almohadilla E/10",
+      "priceRange": "11 € – 16 €",
+      "keySpecs": [
+        "Superficie de 27 × 10 mm (1 mm más ancha y alta que el 4910)",
+        "Incluye tapa inferior en versiones de bolsillo/viaje",
+        "Usa almohadilla de repuesto Colop E/10",
+        "Visor superior amplio para identificar el texto del sello"
+      ],
+      "pros": [
+        "Ese milímetro extra se agradece cuando el nombre y los dos apellidos son largos",
+        "Tacto de pulsación firme y uniforme"
+      ],
+      "cons": [
+        "La carcasa es ligeramente más voluminosa que la del Printy 4910",
+        "Sus almohadillas E/10 no son intercambiables con las de Trodat"
+      ],
+      "analysis": "El Colop Printer 10 compite cara a cara con el Trodat 4910 ofreciendo 27 × 10 mm en lugar de 26 × 9 mm. Sobre el papel parece una diferencia mínima, pero en tipografías de 7 u 8 puntos te da ese margen necesario para que dos líneas largas no se toquen entre sí. Si ya usas otros sellos Colop en tu despacho, es una opción igual de fiable.",
+      "queryES": "Colop Printer 10 personalizado",
+      "queryUS": "Colop Printer 10 custom stamp"
+    },
+    {
+      "name": "Shiny S-841 (26 × 9 mm)",
+      "badge": "Alternativa económica",
+      "bestFor": "Sellos de una sola palabra ('URGENTE', 'REVISADO') y uso ocasional",
+      "category": "Sello automático económico",
+      "impressionSize": "26 × 9 mm",
+      "inkOrMaterial": "Carcasa Shiny con almohadilla S-841-7",
+      "priceRange": "9 € – 13 €",
+      "keySpecs": [
+        "Misma huella útil de 26 × 9 mm que el Trodat 4910",
+        "Almohadilla de repuesto Shiny S-841-7",
+        "Diseño compacto con bloqueo lateral para guardar"
+      ],
+      "pros": [
+        "Más barato en pedidos de varios sellos de estado para oficina",
+        "Ligero y sencillo de usar"
+      ],
+      "cons": [
+        "Plástico de la carcasa algo menos robusto que el Trodat Printy 4.0",
+        "Recambios ligeramente menos comunes en papelerías de barrio que los 6/4910"
+      ],
+      "analysis": "El Shiny S-841 es una alternativa funcional si necesitas encargar cinco o seis sellos cortos con palabras fijas para clasificar facturas ('CONTABILIZADO', 'PAGADO', 'PENDIENTE') y buscas ahorrar unos euros por unidad. Para un sello personal de uso diario durante años, el Trodat 4910 mantiene mejor la alineación.",
+      "queryES": "Shiny S-841 sello personalizado",
+      "queryUS": "Shiny S-841 self inking stamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-cabe-en-un-trodat-4910",
+      "heading": "Qué texto cabe realmente en los 26 × 9 mm del Trodat 4910",
+      "level": 2,
+      "paragraphs": [
+        "Con 26 mm de ancho y 9 mm de alto, el Trodat Printy 4910 está diseñado para una o dos líneas de texto. Si intentas forzar tres líneas, cada renglón quedará con menos de 2 mm de altura y los bucles de letras como la 'e' o la 'a' se empastarán con la tinta tras pocas semanas de uso.",
+        "La regla práctica para que salga nítido es limitar cada línea a un máximo de 18–22 caracteres (contando espacios). Ejemplos que quedan perfectos: 'Dra. Laura Gómez / Col. 28/14592', 'NIF: 12345678A / Madrid' o una palabra única grande como 'PAGADO' o 'ORIGINAL'."
+      ]
+    },
+    {
+      "id": "trodat-4910-vs-4911-diferencia",
+      "heading": "Trodat 4910 vs. Trodat 4911: no te quedes corto por 5 euros",
+      "level": 2,
+      "paragraphs": [
+        "Muchos compradores dudan entre el 4910 (26 × 9 mm) y el 4911 (38 × 14 mm). La diferencia de precio en Amazon suele ser de apenas 2 a 4 euros, pero la capacidad de texto cambia radicalmente: el 4911 admite 3 o incluso 4 líneas cortas (nombre, cargo, teléfono y correo electrónico o NIF).",
+        "Elige el 4910 únicamente si tienes la certeza de que solo vas a poner 1 o 2 líneas o si el espacio físico de las casillas donde estampas (por ejemplo, libros de notas o recetas) no supera los 3 cm de ancho."
+      ],
+      "bullets": [
+        "1 línea grande (ej. 'REVISADO' o solo nombre): Trodat 4910.",
+        "2 líneas cortas (Nombre + N.º Colegiado / Teléfono): Trodat 4910.",
+        "3 o 4 líneas (Empresa + CIF + Dirección + Web): sube al Trodat 4911 o 4912."
+      ]
+    },
+    {
+      "id": "como-cambiar-almohadilla-6-4910",
+      "heading": "Cómo cambiar la almohadilla Trodat 6/4910 sin mancharte",
+      "level": 2,
+      "paragraphs": [
+        "Una almohadilla 6/4910 nueva rinde entre 2.000 y 3.000 estampaciones antes de empezar a aclarar. Cuando llegue el momento de sustituirla, presiona el sello unos 3 mm hacia abajo y desliza el seguro trasero/lateral para dejarlo bloqueado en posición intermedia.",
+        "Sujeta el cartucho viejo por las dos pestañas laterales de plástico (nunca por la espuma entintada), deslízalo hacia fuera y empuja el repuesto 6/4910 nuevo con la cara de tinta mirando hacia abajo hasta que haga clic."
+      ],
+      "callout": {
+        "label": "No reentintes con tinta genérica si buscas archivo oficial",
+        "text": "Aunque puedes añadir 3 gotas de tinta Trodat 7011 a la almohadilla usada, si la espuma ya está hundida por el uso es mejor cambiar el cartucho completo 6/4910 (cuesta unos 4–6 €) para recuperar la nitidez original."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión sobre el Trodat Printy 4910",
+    "paragraphs": [
+      "El Trodat Printy 4910 es el mejor sello automático mini del mercado para médicos, enfermeros, firmas breves y sellos de estado de oficina gracias a su ventana de alineación transparente y la facilidad de encontrar repuestos 6/4910.",
+      "Antes de confirmar tu pedido personalizado en Amazon, escribe tu texto en dos líneas y mide 26 × 9 mm con una regla sobre un papel: si ves que necesitas una tercera línea de datos, pasa directamente al Trodat Printy 4911."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cabe un nombre, apellidos, NIF y teléfono en el Trodat 4910?",
+      "answer": "No con buena legibilidad. Para esos tres o cuatro datos necesitas como mínimo el Trodat Printy 4911 (38 × 14 mm) o el 4912 (47 × 18 mm). El 4910 está limitado a 1 o 2 líneas."
+    },
+    {
+      "question": "¿Qué tinta lleva de fábrica la almohadilla Trodat 6/4910?",
+      "answer": "Las almohadillas negras, azules, rojas y verdes de Trodat utilizan tinta base agua no tóxica; concretamente la tinta negra y azul cumplen la norma DIN ISO 14145-2 de indelebilidad documental en papel poroso."
+    },
+    {
+      "question": "¿Sirve el Trodat 4910 para estampar ropa o bolsas plastificadas?",
+      "answer": "No con la almohadilla estándar base agua. Para bolsas plastificadas o envases brillantes la tinta se correrá; y para ropa necesitarías tinta textil específica sobre una almohadilla especial."
+    },
+    {
+      "question": "¿Trae tapa protectora para llevarlo en el bolsillo de la bata?",
+      "answer": "El Printy 4910 normal tiene la goma retraída hacia arriba contra la almohadilla cuando está en reposo, pero la base inferior queda abierta. Si lo llevas suelto en un bolsillo con llaves, busca la versión Pocket Printy 9511 o guárdalo en una fundita."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-automaticos-personalizados",
+    "trodat-printy-4912-analisis",
+    "trodat-professional-5204-analisis",
+    "que-datos-debe-llevar-sello-empresa-autonomo"
+  ]
+}

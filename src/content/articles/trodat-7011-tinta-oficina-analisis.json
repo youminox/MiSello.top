@@ -1,0 +1,222 @@
+{
+  "id": 39,
+  "slug": "trodat-7011-tinta-oficina-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "tintas-y-almohadillas",
+  "title": "Trodat 7011: Análisis de la Tinta Oficial Base Agua 28 ml para Sellos",
+  "metaDescription": "Revisamos la tinta Trodat 7011 (negro, azul, rojo, verde, violeta): boquilla dosificadora antigoteo, compatibilidad con Printy y normativa documental.",
+  "primaryKeyword": "trodat 7011 tinta",
+  "secondaryKeywords": [
+    "tinta trodat 7011 colores",
+    "recargar sello trodat",
+    "tinta base agua 28ml"
+  ],
+  "searchIntentSummary": "Análisis comercial de la tinta estándar Trodat 7011.",
+  "amazonBrandsModels": [
+    "Trodat 7011",
+    "Colop 801",
+    "Pelikan 84"
+  ],
+  "stampSpecBadge": {
+    "category": "Tinta Base Agua para Sellos de Oficina",
+    "impressionSize": "Bote dosificador de 28 ml (rinde 20–30 recargas de almohadilla)",
+    "replacementPad": "Compatible con Trodat Printy, Professional, 9051/9052/9053 y Colop/Shiny",
+    "idealSurface": "Papel de oficina, facturas, cartón mate y madera sin tratar",
+    "keyAlert": "NO usar nunca en numeradores metálicos automáticos (oxida los engranajes) ni en plásticos brillantes"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1243,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Trodat 7011 es la tinta oficial de referencia en formato de 28 ml para recargar almohadillas de sellos automáticos (Trodat Printy, Colop, Shiny) y tampones manuales de fieltro. Su fórmula base agua es higroscópica para que la almohadilla no se seque con facilidad, y sus versiones negra y azul cumplen la norma documental DIN ISO 14145-2 de resistencia al agua y a la luz en papel poroso.",
+  "comparisonTable": {
+    "caption": "Trodat 7011 frente a Colop 801 y Pelikan 84 (tintas de oficina de 25–28 ml)",
+    "headers": [
+      "Tinta",
+      "Capacidad",
+      "Base química",
+      "Certificación documental",
+      "Compatibilidad principal"
+    ],
+    "rows": [
+      [
+        "Trodat 7011",
+        "28 ml",
+        "Base agua higroscópica",
+        "DIN ISO 14145-2 (negro y azul)",
+        "Sellos automáticos Printy/Professional y tampones 905x"
+      ],
+      [
+        "Colop 801",
+        "25 ml",
+        "Base agua documental",
+        "DIN ISO 14145-2 (negro, azul, verde)",
+        "Sellos Colop Printer/Classic y tampones Micro"
+      ],
+      [
+        "Pelikan 84",
+        "28 ml / 30 ml",
+        "Base agua sin aceite",
+        "Estándar oficina clásico",
+        "Tampones de sobremesa manuales de fieltro"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Trodat 7011 Tinta para Sellos (Frasco 28 ml)",
+      "badge": "Estándar universal",
+      "bestFor": "Recargar almohadillas Trodat Printy, tampones 9051/9052/9053 y sellos de goma",
+      "category": "Tinta base agua para sellos",
+      "impressionSize": "Frasco de 28 ml con gotero dosificador de precisión",
+      "inkOrMaterial": "Tinta líquida base agua sin metales pesados ni disolventes",
+      "priceRange": "5 € – 8 €",
+      "keySpecs": [
+        "Gotero integrado con boquilla estrecha que permite dosificar gota a gota",
+        "Colores disponibles: negro, azul, rojo, verde y violeta",
+        "Ventana lateral transparente en la botella para ver el nivel restante",
+        "Cumple norma DIN ISO 14145-2 (indeleble y resistente a luz/agua en papel) en negro y azul"
+      ],
+      "pros": [
+        "Un solo bote de 28 ml permite recargar una almohadilla estándar más de 25 veces",
+        "No daña ni hincha las gomas de caucho ni los fotopolímeros transparentes",
+        "Secado rápido por absorción en folios y albaranes (1–2 segundos)"
+      ],
+      "cons": [
+        "No sirve para plástico, metal, papel couché brillante ni ropa",
+        "Totalmente prohibida en numeradores foliadores metálicos (causa oxidación y atascos)"
+      ],
+      "analysis": "La Trodat 7011 es la botella de tinta más vendida en Amazon por una razón sencilla: funciona con la misma fluidez tanto en las almohadillas de espuma microporosa de los sellos automáticos (Trodat Printy, Colop, Shiny) como en los tampones de fieltro de sobremesa. Su secreto técnico es el equilibrio entre pigmento y humectantes: mantiene la almohadilla húmeda durante meses incluso en oficinas con aire acondicionado seco, pero al tocar el folio de papel de 80 g/m² se absorbe en menos de dos segundos sin emborronar.",
+      "queryES": "Trodat 7011 tinta sellos 28ml",
+      "queryUS": "Trodat 7011 stamp pad ink 28ml"
+    },
+    {
+      "name": "Colop 801 Tinta Documental (Frasco 25 ml)",
+      "badge": "Alternativa documental",
+      "bestFor": "Quienes buscan tinta certificada de archivo en negro, azul o verde para Colop y Trodat",
+      "category": "Tinta base agua documental",
+      "impressionSize": "Frasco de 25 ml con boquilla antigoteo",
+      "inkOrMaterial": "Tinta base agua certificada DIN ISO 14145-2",
+      "priceRange": "5 € – 8 €",
+      "keySpecs": [
+        "Fórmula no tóxica sin aceites minerales",
+        "Boquilla dosificadora muy cómoda para aplicar en zigzag",
+        "Compatible con almohadillas Colop E/20, E/30, Micro y también con Trodat"
+      ],
+      "pros": [
+        "Negro muy intenso y opaco sobre papel blanco o reciclado",
+        "Excelente resistencia a la decoloración en archivos a largo plazo"
+      ],
+      "cons": [
+        "Contiene 3 ml menos que el frasco de Trodat (25 ml frente a 28 ml)",
+        "Tampoco es válida para superficies no porosas ni numeradores metálicos"
+      ],
+      "analysis": "La Colop 801 es químicamente equivalente a la Trodat 7011 y totalmente compatible entre marcas mientras mantengas el mismo color. Su trazo negro destaca por una densidad ligeramente más mate y profunda en papel de oficina.",
+      "queryES": "Colop 801 tinta sellos 25ml",
+      "queryUS": "Colop 801 stamp ink 25ml"
+    },
+    {
+      "name": "Pelikan 84 Tinta para Tampones (30 ml)",
+      "badge": "Clásica de papelería",
+      "bestFor": "Tampones manuales de fieltro clásicos en colegios y almacenes",
+      "category": "Tinta base agua clásica",
+      "impressionSize": "Frasco de 28–30 ml",
+      "inkOrMaterial": "Tinta sin aceite para tampones de goma y polímero",
+      "priceRange": "4 € – 7 €",
+      "keySpecs": [
+        "Fórmula tradicional de papelería disponible en colores básicos",
+        "Apta para tampones de fieltro metálicos y plásticos",
+        "Precio muy económico en lotes escolares"
+      ],
+      "pros": [
+        "Fácil de encontrar y muy barata",
+        "Limpia con agua y jabón si cae en las manos"
+      ],
+      "cons": [
+        "Menos optimizada para la espuma de alta densidad de los sellos automáticos Printy modernos",
+        "No siempre especifica certificación DIN ISO 14145-2 en todos sus colores"
+      ],
+      "analysis": "La Pelikan 84 es un clásico para rellenar tampones de sobremesa manuales. No obstante, para sellos automáticos modernos tipo Trodat Printy o Colop Printer, la viscosidad calibrada de la Trodat 7011 evita que la tinta se acumule en exceso en la espuma.",
+      "queryES": "Pelikan 84 tinta sellos",
+      "queryUS": "Pelikan 84 stamp pad ink"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-reentintar-almohadilla-con-trodat-7011",
+      "heading": "Cuántas gotas aplicar y cómo recargar sin encharcar la almohadilla",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más frecuente al comprar un bote de Trodat 7011 es echar demasiada tinta pensando que durará el doble. Si saturas la espuma de un sello automático, la goma recogerá un exceso de líquido y las letras saldrán gordas, borrosas y con manchas en el borde.",
+        "Saca siempre la almohadilla del sello antes de recargarla y aplica esta dosificación:"
+      ],
+      "bullets": [
+        "Almohadilla pequeña (6/4910, 6/4911): entre 4 y 6 gotas repartidas en línea.",
+        "Almohadilla mediana (6/4912, 6/4913): entre 6 y 10 gotas en zigzag.",
+        "Tampón de sobremesa (9052 / 110 × 70 mm): entre 12 y 18 gotas repartidas por toda la superficie.",
+        "Espera de 15 a 30 minutos con la almohadilla horizontal antes de volver a introducirla en el sello."
+      ]
+    },
+    {
+      "id": "donde-no-debes-usar-trodat-7011",
+      "heading": "Dónde está prohibido usar Trodat 7011 (evita averías)",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la Trodat 7011 es la tinta estándar más versátil, hay dos casos en los que nunca debes utilizarla: en numeradores automáticos metálicos (como Reiner B6K o KW-Trio 20600) y en plásticos o envases brillantes.",
+        "En un numerador metálico con ruedas de acero y latón, la base acuosa de la Trodat 7011 provoca corrosión interna, agarrota el mecanismo de salto y hace que el foliador deje de avanzar. Para numeradores metálicos debes usar exclusivamente tinta base aceite (como Reiner Color S o Noris 110). Para plásticos y metal necesitas tinta solvente de secado rápido."
+      ],
+      "callout": {
+        "label": "Regla de compatibilidad de colores",
+        "text": "Nunca recargues una almohadilla azul con tinta negra ni una roja con tinta azul. Aunque ambas sean Trodat 7011, la mezcla en la espuma produce un tono marrón sucio irreversible. Usa un color por almohadilla."
+      }
+    },
+    {
+      "id": "tinta-vs-almohadilla-nueva",
+      "heading": "¿Sale más rentable comprar tinta Trodat 7011 o almohadillas nuevas?",
+      "level": 2,
+      "paragraphs": [
+        "Un bote de Trodat 7011 cuesta unos 6 € y rinde unas 25 recargas completas, lo que deja cada recarga a menos de 0,25 € frente a los 4–6 € de un cartucho de repuesto 6/4912. Sin embargo, la espuma de la almohadilla también sufre desgaste mecánico tras miles de golpes.",
+        "Lo óptimo en una oficina es reentintar cada almohadilla 3 o 4 veces con Trodat 7011 y, cuando notes que la espuma está hundida en el centro, cambiar el cartucho completo por uno nuevo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto sobre la tinta Trodat 7011",
+    "paragraphs": [
+      "Si tienes varios sellos automáticos Trodat, Colop o Shiny en tu oficina y sellas papel normal cada día, tener un bote de Trodat 7011 de 28 ml en el cajón es la forma más barata y limpia de no quedarte nunca tirado sin tinta.",
+      "Solo recuerda que es una tinta base agua para papel poroso: si necesitas marcar bolsas plásticas, vidrio o usar un numerador metálico, necesitarás una tinta técnica específica."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve la tinta Trodat 7011 para sellos Colop y Shiny?",
+      "answer": "Sí, es 100 % compatible con las almohadillas estándar de Colop Printer, Shiny y tampones de sobremesa de cualquier marca siempre que la almohadilla anterior también fuera base agua y del mismo color."
+    },
+    {
+      "question": "¿La tinta Trodat 7011 es tóxica o peligrosa para sellos infantiles?",
+      "answer": "La fórmula base agua de Trodat está libre de metales pesados y disolventes agresivos, cumpliendo las normativas europeas de seguridad, aunque no es tinta cosmética para estampar directamente sobre la piel."
+    },
+    {
+      "question": "¿Caduca la tinta Trodat 7011 si la guardo años?",
+      "answer": "Bien cerrada con su tapón en un cajón fresco y sin luz solar directa, conserva sus propiedades entre 3 y 5 años sin espesarse."
+    },
+    {
+      "question": "¿Qué significa que cumple la norma DIN ISO 14145-2?",
+      "answer": "Significa que la tinta negra y azul de Trodat 7011 ofrece resistencia documental en papel frente al borrado químico, el agua, la luz y el paso del tiempo, siendo apta para documentos legales y contratos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tintas-indelebles-y-secado-rapido-sellos",
+    "tsukineko-stazon-tinta-solvente-analisis",
+    "como-cambiar-almohadilla-trodat-printy",
+    "como-cambiar-almohadilla-colop-printer-shiny"
+  ]
+}

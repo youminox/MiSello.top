@@ -1,0 +1,183 @@
+{
+  "id": 220,
+  "slug": "que-es-tinta-documental-din-iso-14145",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tintas-y-almohadillas",
+  "title": "Qué es la Tinta Documental (DIN ISO 14145-2) y Cuándo es Obligatoria",
+  "metaDescription": "Propiedades de resistencia a la luz, agua, etanol y blanqueadores que exigen notarías, bancos y administraciones públicas.",
+  "primaryKeyword": "que es tinta documental sellos",
+  "secondaryKeywords": [
+    "tinta indeleble documentos oficiales",
+    "certificado din iso sello",
+    "tinta notarial"
+  ],
+  "searchIntentSummary": "Guía técnica sobre estándares documentales.",
+  "amazonBrandsModels": [
+    "Colop 801",
+    "Trodat 7011"
+  ],
+  "stampSpecBadge": {
+    "category": "Normativa DIN ISO 14145-2 (Tinta Documental)",
+    "impressionSize": "Válida para sellos automáticos, fechadores y foliadores oficiales",
+    "replacementPad": "Tintas certificadas Trodat 7011 (negro/azul/verde) y Colop 801",
+    "idealSurface": "Papel oficial, actas notariales, contratos, cheques y expedientes públicos",
+    "keyAlert": "No todos los colores de una misma marca cumplen DIN ISO 14145-2: el rojo o violeta estándar suelen carecer de certificación"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "5 min de lectura",
+  "wordCount": 1019,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La tinta documental certificada según la norma DIN ISO 14145-2 es una tinta de archivo formulada para que la estampación de un sello no pueda borrarse, alterarse químicamente ni decolorarse con el paso de las décadas. Resiste agua, exposición a la luz UV, disolventes como el etanol y agentes blanqueadores, siendo el estándar exigido en notarías, registros, bancos, juzgados y administraciones públicas.",
+  "products": [
+    {
+      "name": "Trodat 7011 Tinta de Oficina Documental (28 ml, Negro / Azul / Verde)",
+      "badge": "Certificada DIN ISO 14145-2",
+      "bestFor": "Recargar sellos automáticos y tampones de notarías, gestorías y oficinas públicas",
+      "category": "Tinta documental de archivo",
+      "impressionSize": "Botella de 28 ml con indicador de nivel y gotero",
+      "inkOrMaterial": "Tinta base agua indeleble certificada DIN ISO 14145-2",
+      "priceRange": "6 € – 10 €",
+      "keySpecs": [
+        "Cumple norma internacional DIN ISO 14145-2 en colores negro, azul y verde",
+        "Secado rápido en papel poroso de oficina sin traspasar la hoja",
+        "Mantiene humectada la almohadilla del sello sin dañar la goma vulcanizada",
+        "Boquilla dosificadora antigoteo para recargar cartuchos 6/4912"
+      ],
+      "pros": [
+        "Garantía legal frente a falsificaciones o borrados químicos en contratos",
+        "Fácilmente disponible en Amazon y papelerías técnicas"
+      ],
+      "cons": [
+        "Solo es indeleble sobre papel poroso (no fija en plástico ni papel satinado)",
+        "Los colores rojo y violeta de la gama 7011 no suelen llevar la certificación documental completa"
+      ],
+      "analysis": "La tinta Trodat 7011 es la tinta de oficina estándar más utilizada en Europa, pero pocos usuarios saben que sus versiones negra, azul y verde cuentan con certificación oficial DIN ISO 14145-2. Esto asegura que, una vez seca en las fibras de un contrato o escritura, ni el agua ni los disolventes ni la luz solar de archivo podrán borrar el sello.",
+      "queryES": "Trodat 7011 tinta documental",
+      "queryUS": "Trodat 7011 stamp ink archival"
+    },
+    {
+      "name": "Colop 801 Tinta para Sellos (25 ml, Calidad Documental)",
+      "badge": "Estándar oficial Colop",
+      "bestFor": "Despachos legales, ayuntamientos y recarga de almohadillas Colop E/20 y E/30",
+      "category": "Tinta documental de archivo",
+      "impressionSize": "Botella de 25 ml",
+      "inkOrMaterial": "Tinta pigmentada/base agua conforme a DIN ISO 14145-2",
+      "priceRange": "6 € – 10 €",
+      "keySpecs": [
+        "Formulación no tóxica libre de metales pesados",
+        "Alta resistencia a la luz, al agua y a reactivos de borrado",
+        "Secado instantáneo por absorción en papel estándar de 70–100 g/m²"
+      ],
+      "pros": [
+        "Colores intensos de alto contraste aptos para escaneo y digitalización documental",
+        "Compatible con cualquier sello automático o tampón de fieltro"
+      ],
+      "cons": [
+        "No válida para superficies no porosas (plásticos, metales o vidrio)"
+      ],
+      "analysis": "La tinta Colop 801 ofrece prestaciones equivalentes a la Trodat 7011 bajo la misma normativa DIN ISO 14145-2. Su contraste uniforme es especialmente valorado en gestorías y administraciones donde los documentos sellados deben digitalizarse mediante escáner sin que las líneas finas pierdan nitidez.",
+      "queryES": "Colop 801 tinta sellos 25ml",
+      "queryUS": "Colop 801 stamp pad ink"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-exige-exactamente-la-norma-din-iso-14145",
+      "heading": "Qué pruebas supera una tinta certificada DIN ISO 14145-2",
+      "level": 2,
+      "paragraphs": [
+        "La norma DIN ISO 14145-2 (originalmente desarrollada para bolígrafos de tinta líquida y adoptada como estándar de calidad documental para sellos en Europa) somete la tinta estampada sobre papel estándar a pruebas de laboratorio extremas para verificar que un documento firmado y sellado no pueda ser manipulado fraudulentamente.",
+        "Para obtener el sello de conformidad, la impresión debe permanecer legible tras ser sumergida en agua, expuesta a luz ultravioleta intensa (simulando décadas de archivo), tratada con etanol, ácido clorhídrico, amoníaco y lejía blanqueadora, además de resistir pruebas de borrado mecánico con goma abrasiva."
+      ],
+      "table": {
+        "caption": "Requisitos técnicos de resistencia en tinta documental DIN ISO 14145-2",
+        "headers": [
+          "Agente de prueba",
+          "Tinta escolar / dye común",
+          "Tinta documental (Trodat 7011 / Colop 801)"
+        ],
+        "rows": [
+          [
+            "Inmersión en agua",
+            "Se corre y mancha todo el papel",
+            "Permanece fija y legible en las fibras"
+          ],
+          [
+            "Etanol / disolventes suaves",
+            "Se disuelve o borra parcialmente",
+            "Resiste sin perder el trazo"
+          ],
+          [
+            "Blanqueadores (lejía / ácido)",
+            "Desaparece por completo",
+            "Mantiene pigmento residual detectable"
+          ],
+          [
+            "Exposición solar / luz UV",
+            "Decolora en pocos meses",
+            "Estabilidad de archivo a largo plazo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-es-obligatoria-o-recomendable",
+      "heading": "Cuándo es obligatoria (o altamente recomendable) la tinta documental",
+      "level": 2,
+      "paragraphs": [
+        "En organismos públicos, registros mercantiles, notarías, colegios profesionales, entidades bancarias y juzgados se exige que los sellos oficiales de compulsa, registro de entrada o visado empleen tintas indelebles de archivo. El motivo es legal: si un documento tiene validez jurídica durante 15, 30 o 50 años, el sello no puede desvanecerse dentro de una carpeta.",
+        "Incluso en empresas privadas y autónomos, usar tinta certificada en contratos laborales, recibos de entrega, actas de junta o certificados médicos evita problemas ante inspecciones o reclamaciones si un papel se moja accidentalmente."
+      ]
+    },
+    {
+      "id": "el-papel-importa-tanto-como-la-tinta",
+      "heading": "Por qué la tinta documental solo funciona sobre papel poroso",
+      "level": 2,
+      "paragraphs": [
+        "Es importante no confundir 'tinta documental indeleble' (como Trodat 7011 o Colop 801) con 'tinta solvente permanente multi-superficie' (como StazOn o Noris 191). Las tintas documentales DIN ISO 14145-2 están diseñadas para anclarse químicamente a las fibras de celulosa del papel estándar.",
+        "Si estampas con tinta documental sobre una carpeta de plástico, papel fotográfico brillante o papel couché plastificado, la tinta no podrá penetrar en la celulosa y se correrá al pasar el dedo, por muy certificada que esté."
+      ],
+      "callout": {
+        "label": "Ojo con el color rojo en oficina",
+        "text": "En la mayoría de fabricantes, las tintas roja y violeta usan colorantes menos estables a la luz UV y NO cuentan con certificación DIN ISO 14145-2. Para documentos legales con validez permanente, sella siempre en negro, azul documental o verde documental."
+      }
+    },
+    {
+      "id": "como-saber-si-tu-sello-lleva-tinta-documental",
+      "heading": "Cómo comprobar si tu sello actual lleva tinta certificada",
+      "level": 2,
+      "paragraphs": [
+        "Todos los cartuchos originales de fábrica incluidos en los sellos Trodat Printy y Trodat Professional (en color negro, azul y verde) vienen cargados de serie con tinta documental Trodat 7011. Lo mismo ocurre con los cartuchos estándar Colop en negro y azul.",
+        "El riesgo de perder la certificación aparece al recargar: si rellenas tu sello con tinta genérica muy barata de origen desconocido o tinta de manualidades dye, pierdes la resistencia al agua y a la luz. Comprueba siempre que el frasco de recarga indique expresamente 'DIN ISO 14145-2' en su etiqueta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los cartuchos de recambio Trodat 6/4912 negros ya vienen con tinta DIN ISO 14145-2?",
+      "answer": "Sí, las almohadillas originales Trodat en negro, azul y verde vienen impregnadas de fábrica con tinta documental certificada DIN ISO 14145-2."
+    },
+    {
+      "question": "¿La tinta documental mancha más las manos si me toco al sellar?",
+      "answer": "Al ser indeleble en fibras porosas, si te manchas la piel tarda un poco más en salir que una tinta escolar lavable, aunque con agua tibia y jabón desaparece de la piel en uno o dos lavados."
+    },
+    {
+      "question": "¿Sirve la tinta documental para sellar fotografías o diplomas plastificados?",
+      "answer": "No. Sobre superficies plastificadas o papel couché muy brillante debes usar tinta solvente de secado rápido (como Noris 191 o StazOn), ya que la tinta documental necesita absorberse en papel poroso."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tintas-indelebles-y-secado-rapido-sellos",
+    "tsukineko-stazon-tinta-solvente-analisis",
+    "mejores-tampones-almohadillas-sobremesa-sellos",
+    "trodat-7011-tinta-oficina-analisis"
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "id": 234,
+  "slug": "que-tejidos-se-pueden-estampar-tinta-textil",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sellos-textiles-y-portatiles",
+  "title": "En Qué Telas Funciona el Sello Textil (Algodón, Poliéster, Lana y Lycra)",
+  "metaDescription": "Tabla de adherencia por fibra textil: por qué el algodón 100% absorbe perfecto mientras que los impermeables y poliéster técnico requieren cinta.",
+  "primaryKeyword": "en que telas funciona el sello textil",
+  "secondaryKeywords": [
+    "sellar poliester deportivo",
+    "tinta textil en lana",
+    "marcar chubasquero escolar"
+  ],
+  "searchIntentSummary": "Tabla técnica de compatibilidad textil.",
+  "amazonBrandsModels": [
+    "Colop Marky",
+    "Noris Color 110S"
+  ],
+  "stampSpecBadge": {
+    "category": "Compatibilidad Textil y Tintas de Ropa",
+    "impressionSize": "Sellos textiles de 38 × 14 mm (3 líneas)",
+    "replacementPad": "Almohadilla textil Colop E/200 o tinta Noris Color 110S",
+    "idealSurface": "Algodón 100 %, lino, mezcla algodón-poliéster y etiquetas de raso cosidas",
+    "keyAlert": "La tinta textil directa se borra en chubasqueros impermeables o tejido técnico repelente: usa cinta termoadhesiva"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1193,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El sello textil funciona con nitidez y permanencia sobre fibras naturales absorbentes y lisas: algodón 100 %, lino, batista y mezclas de algodón-poliéster (hasta 50/50), soportando más de 40 lavados a 60–90 °C tras 24 horas de secado. En cambio, sobre poliéster deportivo repelente, chubasqueros impermeables, lana gruesa de punto abierto o ropa oscura debes estampar primero sobre la cinta termoadhesiva blanca incluida en el kit y plancharla en la prenda.",
+  "products": [
+    {
+      "name": "Colop Marky (Sello Textil Personalizable con Cinta Termoadhesiva)",
+      "badge": "Kit completo para familias",
+      "bestFor": "Marcar ropa escolar de algodón, uniformes, baberos y etiquetas blancas",
+      "category": "Sello textil automático componible",
+      "impressionSize": "38 × 14 mm (hasta 3 líneas con iconos infantiles)",
+      "inkOrMaterial": "Tinta textil negra dermatológicamente testada + 1 m cinta termoadhesiva",
+      "priceRange": "17 € – 24 €",
+      "keySpecs": [
+        "Incluye tipografía componible con pinzas para cambiar el nombre entre hermanos",
+        "Tinta resistente hasta 90 °C en algodón tras 24 h de curado",
+        "Trae 20 etiquetas adhesivas para objetos rígidos y 1 metro de cinta termoadhesiva"
+      ],
+      "pros": [
+        "Cubre tanto prendas de algodón directo como tejidos oscuros o sintéticos mediante la cinta",
+        "Almohadilla sellada que dura hasta 1.000 impresiones y no mancha al guardarlo"
+      ],
+      "cons": [
+        "En poliéster 100 % brillante directo sin cinta la tinta puede aclararse tras 5–8 lavados",
+        "Montar letras pequeñas con las pinzas requiere 5 minutos de paciencia la primera vez"
+      ],
+      "analysis": "El Colop Marky es la solución más equilibrada para marcar ropa escolar y deportiva porque incluye de fábrica la respuesta a las telas difíciles: un metro de cinta termoadhesiva blanca de algodón. Cuando estampas un polo de algodón, aplicas el sello directo en la etiqueta o el cuello; cuando toca marcar un chubasquero de poliéster o un jersey azul marino de lana, estampas en la cinta, la cortas y la fijas con 15 segundos de plancha.",
+      "queryES": "Colop Marky sello textil ropa",
+      "queryUS": "Colop Marky clothing stamp kit"
+    },
+    {
+      "name": "Noris Color 110S (Tinta Textil Profesional 25 ml)",
+      "badge": "Reentintado de alta resistencia",
+      "bestFor": "Residencias, lavanderías, hoteles y recarga de tampones textiles",
+      "category": "Tinta textil indeleble de secado rápido",
+      "impressionSize": "Frasco aplicador de 25 ml",
+      "inkOrMaterial": "Tinta textil base pigmento/solvente suave resistente al lavado",
+      "priceRange": "9 € – 14 €",
+      "keySpecs": [
+        "Resiste lavados industriales a alta temperatura (hasta 95 °C) en algodón",
+        "Secado rápido en pocos segundos sobre etiquetas de composición",
+        "Apta para tampones manuales de fieltro y sellos de caucho"
+      ],
+      "pros": [
+        "Máxima durabilidad en uniformes de trabajo y sábanas sometidas a lejía suave",
+        "Muy nítida incluso en etiquetas sintéticas blancas cosidas"
+      ],
+      "cons": [
+        "No debe mezclarse en cartuchos automáticos de oficina estándar (como Trodat 7011)",
+        "Requiere trabajar en zona ventilada al rellenar tampones grandes"
+      ],
+      "analysis": "Si gestionas un volumen alto de prendas en una residencia o campamento y usas sellos manuales con tampón virgen, Noris Color 110S es la tinta de referencia alemana. Penetra en fibras de algodón y lino con una solidez al lavado muy superior a las tintas escolares básicas, manteniendo el texto legible incluso tras ciclos de secadora frecuentes.",
+      "queryES": "Noris Color 110S tinta textil",
+      "queryUS": "Noris 110S textile marking ink"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-compatibilidad-por-fibra",
+      "heading": "Tabla de adherencia textil: qué pasa según el tejido",
+      "level": 2,
+      "paragraphs": [
+        "No todas las telas absorben la tinta igual. La regla física es sencilla: cuanto más natural y lisa sea la fibra, mejor penetra la tinta; cuanto más sintética, elástica o rugosa sea, más tiende a resbalar o deformarse el texto."
+      ],
+      "table": {
+        "caption": "Comportamiento de la tinta textil según el tipo de tejido",
+        "headers": [
+          "Tipo de tejido",
+          "Estampado directo",
+          "Resultado tras 20 lavados",
+          "Qué hacer para asegurar fijación"
+        ],
+        "rows": [
+          [
+            "Algodón 100 % (camisetas, sábanas, batas)",
+            "Excelente",
+            "Nítido (soporta 60–90 °C)",
+            "Esperar 24 h antes del primer lavado"
+          ],
+          [
+            "Lino y loneta clara",
+            "Muy bueno",
+            "Nítido (ligera textura)",
+            "Estirar bien la tela sobre mesa dura"
+          ],
+          [
+            "Mezcla Algodón / Poliéster (50/50 o 65/35)",
+            "Bueno",
+            "Muy duradero hasta 40–60 °C",
+            "No usar suavizante antes de sellar"
+          ],
+          [
+            "Poliéster deportivo / Lycra / Mallas",
+            "Regular (resbala o expande)",
+            "Se atenúa tras varios lavados",
+            "Usar cinta termoadhesiva o estampar en etiqueta blanca"
+          ],
+          [
+            "Chubasqueros / Nylon / Tejido impermeable",
+            "Nulo (la tinta forma gotas)",
+            "Se borra al primer roce o lavado",
+            "Obligatorio usar etiqueta adhesiva para ropa o cinta"
+          ],
+          [
+            "Lana gruesa, felpa o toallas de rizo",
+            "Malo (el texto se parte entre los bucles)",
+            "Ilegible por textura",
+            "Estampar sobre cinta termoadhesiva y planchar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-falla-en-poliester-y-chubasqueros",
+      "heading": "Por qué el poliéster deportivo y los impermeables rechazan la tinta",
+      "level": 2,
+      "paragraphs": [
+        "Las fibras naturales como el algodón tienen celulosa porosa: cuando apoyas el sello, el líquido entra en el interior de cada hilo y se fija químicamente. En cambio, el poliéster de las equipaciones de fútbol o el nylon de un chubasquero son hilos plásticos extruidos y a menudo tratados con acabados hidrofugantes (DWR) para repeler el sudor y la lluvia.",
+        "Si estampas directamente sobre un chubasquero, la tinta textil base agua se queda en la superficie formando microgotas y se lava con el primer aguacero. Y en tejidos muy elásticos como la lycra de bañadores, al estirarse la tela al vestirla, las letras estampadas se agrietan y pierden contraste."
+      ]
+    },
+    {
+      "id": "como-marcar-lana-felpa-y-ropa-oscura",
+      "heading": "Soluciones para lana, toallas de rizo y prendas negras",
+      "level": 2,
+      "paragraphs": [
+        "La tinta textil más segura dermatológicamente es de color negro, porque los pigmentos blancos textiles suelen ser demasiado espesos para sellos automáticos pequeños. Eso significa que en un pantalón negro, una sudadera azul marino o un jersey de lana de punto abierto, el estampado directo no se verá o quedará ilegible entre los hilos.",
+        "En esos casos tienes dos vías limpias: estampar en la etiqueta blanca de composición interior que llevan casi todas las prendas (suele ser de raso sintético o algodón donde el negro contrasta bien tras 24 horas de secado), o bien estampar sobre la cinta termoadhesiva blanca de tu kit y fijarla con plancha sin vapor durante 15 segundos."
+      ],
+      "callout": {
+        "label": "Regla de las 24 horas",
+        "text": "Nunca laves una prenda recién sellada el mismo día. La tinta textil necesita 24 horas completas de curado a temperatura ambiente para polimerizar dentro de la fibra de algodón antes de entrar en la lavadora."
+      }
+    },
+    {
+      "id": "consejos-para-que-no-traspase-en-telas-finas",
+      "heading": "Cómo evitar que la tinta traspase al otro lado de la prenda",
+      "level": 2,
+      "paragraphs": [
+        "En camisetas blancas finas o sábanas de cuna de algodón ligero, presionar el sello con demasiada fuerza hace que la tinta atraviese el tejido y manche la parte delantera de la prenda o la mesa."
+      ],
+      "bullets": [
+        "Introduce siempre un cartón fino o una hoja de papel doblada dentro de la prenda antes de estampar.",
+        "Estampa preferiblemente en el dobladillo inferior interior o en la costura del cuello donde hay doble capa de tela.",
+        "Si la prenda es nueva de tienda, lávala antes sin suavizante para quitar el apresto de fábrica que hace que la tinta se expanda en halo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede usar un sello de oficina normal (Trodat 7011) para marcar ropa?",
+      "answer": "No. La tinta de oficina estándar es hidrosoluble y desaparecerá por completo en el primer lavado de lavadora, dejando además una mancha grisácea."
+    },
+    {
+      "question": "¿Cuánto aguanta la cinta termoadhesiva planchada en calcetines o mallas?",
+      "answer": "Si la planchas sin vapor durante 15–20 segundos con presión firme (protegida con papel vegetal), aguanta entre 30 y 50 lavados a 40 °C sin despegarse las esquinas."
+    },
+    {
+      "question": "¿Puedo planchar encima de la tinta textil recién estampada para que seque antes?",
+      "answer": "Sí, en tejidos 100 % algodón pasar la plancha tibia sin vapor durante 10 segundos (con un papel encima) acelera el fijado, aunque dejarla secar 24 horas al aire ya garantiza el mismo resultado sin riesgo de quemar fibras sintéticas."
+    },
+    {
+      "question": "¿Qué hago si el sello cae en una prenda que luego quiero donar o vender?",
+      "answer": "La tinta textil fija es prácticamente permanente en algodón. Si prevés reutilizar o vender abrigos y uniformes, estampa siempre sobre cinta termoadhesiva (que se puede despegar aplicando calor fuerte después) o sobre la etiqueta interior de lavado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-para-marcar-ropa-escolar",
+    "colop-marky-sello-textil-analisis",
+    "colop-e-mark-go-sello-digital-analisis",
+    "mejores-sellos-electronicos-impresoras-portatiles"
+  ]
+}

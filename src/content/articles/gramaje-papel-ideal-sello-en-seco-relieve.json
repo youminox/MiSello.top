@@ -1,0 +1,205 @@
+{
+  "id": 64,
+  "slug": "gramaje-papel-ideal-sello-en-seco-relieve",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "relieve-seco-y-ex-libris",
+  "title": "Qué Gramaje de Papel (g/m²) Soporta un Sello en Seco sin Rasgarse",
+  "metaDescription": "Tabla de resultados desde papel fino de 70 g (libros) hasta cartulinas de 300 g: cuándo basta tenaza de bolsillo y cuándo necesitas prensa de mesa.",
+  "primaryKeyword": "gramaje papel sello en seco",
+  "secondaryKeywords": [
+    "sello seco rompe papel",
+    "papel 300g sello relieve",
+    "grosor maximo embosser"
+  ],
+  "searchIntentSummary": "Guía técnica de compatibilidad con gramajes de papel.",
+  "amazonBrandsModels": [
+    "Trodat Ideal Seal",
+    "Shiny Embosser ED Sobremesa"
+  ],
+  "stampSpecBadge": {
+    "category": "Compatibilidad de Gramajes en Relieve Seco",
+    "impressionSize": "Placas circulares Ø 41 mm o rectangulares 50 × 25 mm",
+    "replacementPad": "Sin tinta: funciona por machihembrado de pinzas macho/hembra",
+    "idealSurface": "Óptimo entre 80 y 160 g/m² (tenaza de bolsillo) | Hasta 250–300 g/m² (prensa de mesa)",
+    "keyAlert": "En papel fino de 60–70 g/m² (hojas de libro), presiona suave o coloca un folio auxiliar debajo para no cortar el papel"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "7 min de lectura",
+  "wordCount": 1316,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El gramaje ideal para un sello en seco (embosser) está entre 80 y 160 g/m², donde una tenaza de bolsillo marca un relieve nítido sin esfuerzo ni riesgo de rotura. Por debajo de 70 g/m² (páginas de libros finos) conviene reducir la presión o intercalar una hoja de apoyo; por encima de 200 g/m² (cartulinas de 250–300 g/m²) una tenaza portátil se queda corta y necesitas una prensa de sobremesa.",
+  "products": [
+    {
+      "name": "Trodat Ideal Seal Tenaza de Relieve en Seco (Ø 41 mm)",
+      "badge": "Estándar de mano",
+      "bestFor": "Papel de oficina de 80–120 g/m², sobres de boda de hasta 160 g/m² y ex libris en libros",
+      "category": "Tenaza embosser portátil",
+      "impressionSize": "Ø 41 mm (alcance de garganta ~45 mm)",
+      "inkOrMaterial": "Cuerpo metálico con multiplicador de palanca e inserto intercambiable",
+      "priceRange": "35 € – 48 €",
+      "keySpecs": [
+        "Mecanismo ergonómico que reduce la fuerza necesaria en un 30 % frente a tenazas básicas",
+        "Inserto de delrin/polímero de alta definición intercambiable sin herramientas",
+        "Rinde con limpieza desde 80 g/m² hasta 160 g/m² (hasta 180 g/m² en papel algodón blando)",
+        "Incluye caja protectora y guía de centrado"
+      ],
+      "pros": [
+        "Ligera y muy cómoda para marcar lotes de 50–100 sobres con una mano",
+        "Permite cambiar el diseño comprando solo otro inserto de pinza"
+      ],
+      "cons": [
+        "En cartulina rígida de 300 g/m² el relieve queda plano o exige apretar con las dos manos",
+        "El alcance desde el borde del papel está limitado a unos 45 mm"
+      ],
+      "analysis": "La Trodat Ideal Seal es la referencia en tenazas portátiles gracias a su desmultiplicación mecánica: logra marcar papel de 120 a 160 g/m² con un clic firme sin que duela la muñeca. Para ex libris en libros de papel estándar (80–100 g/m²) o invitaciones en papel verjurado medio funciona con enorme precisión, aunque su límite físico aparece cuando intentas marcar tarjetones rígidos de 300 g/m².",
+      "queryES": "Trodat Ideal Seal sello seco relieve",
+      "queryUS": "Trodat Ideal Seal embosser stamp"
+    },
+    {
+      "name": "Shiny Embosser ED Heavy Duty (Prensa de Sobremesa)",
+      "badge": "Para cartulina gruesa",
+      "bestFor": "Cartulinas de 200–300 g/m², diplomas, certificados notariales y estudios gráficos",
+      "category": "Prensa de relieve en seco de escritorio",
+      "impressionSize": "Ø 41 mm o rectangular 50 × 25 mm",
+      "inkOrMaterial": "Chasis de fundición metálica pesado con palanca superior larga",
+      "priceRange": "55 € – 75 €",
+      "keySpecs": [
+        "Base pesada estable para apoyar sobre la mesa y presionar con todo el brazo",
+        "Capaz de marcar cartulinas de 220 a 300 g/m² con relieve profundo y uniforme",
+        "Garganta más amplia para centrar mejor en diplomas y cubiertas",
+        "Compatible con insertos intercambiables Shiny serie ED"
+      ],
+      "pros": [
+        "Multiplica la presión sin fatigar la mano en tiradas largas",
+        "Relieve uniforme en todo el círculo incluso en cartulinas estucadas o prensadas"
+      ],
+      "cons": [
+        "Pesa más de 1,2 kg y ocupa sitio fijo en el escritorio",
+        "Exige dos manos si la usas sobre libros gruesos abiertos"
+      ],
+      "analysis": "Cuando el proyecto exige cartulina de 250 o 300 g/m² (diplomas, tarjetones de boda gruesos o carpetas corporativas), ninguna tenaza de bolsillo tiene suficiente brazo de palanca. La prensa de sobremesa Shiny ED resuelve ese límite apoyando todo el peso sobre la mesa y aprovechando una palanca larga que hunde el papel grueso dentro de la matriz sin deformar los bordes.",
+      "queryES": "Shiny Embosser ED prensa sobremesa sello seco",
+      "queryUS": "Shiny Heavy Duty desk embosser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-resultados-gramaje-sello-seco",
+      "heading": "Tabla de resultados por gramaje: de 60 g/m² a 300 g/m²",
+      "level": 2,
+      "paragraphs": [
+        "Un sello en seco no deposita tinta: deforma físicamente las fibras de celulosa atrapando el papel entre una matriz positiva (macho) y una negativa (hembra). Si el papel es demasiado fino y quebradizo, las aristas del diseño actúan como un troquel y lo cortan; si es demasiado grueso, las fibras no ceden y el dibujo apenas se nota.",
+        "Esta tabla resume el comportamiento real según el gramaje y el tipo de prensa:"
+      ],
+      "table": {
+        "caption": "Compatibilidad de gramajes de papel con tenaza de bolsillo y prensa de sobremesa",
+        "headers": [
+          "Gramaje del papel",
+          "Ejemplos reales",
+          "Con tenaza portátil (Trodat Ideal)",
+          "Con prensa de mesa (Shiny ED)"
+        ],
+        "rows": [
+          [
+            "60 – 75 g/m²",
+            "Libros de bolsillo, papel Biblia",
+            "Riesgo de rasgado si aprietas fuerte",
+            "Demasiada fuerza: corta el papel"
+          ],
+          [
+            "80 – 120 g/m²",
+            "Folios oficina, sobres estándar, libros tapa dura",
+            "Óptimo: relieve nítido y limpio",
+            "Excelente (aplicar presión moderada)"
+          ],
+          [
+            "130 – 180 g/m²",
+            "Sobres boda algodón, papel verjurado",
+            "Muy bueno (mejor en papel algodón blando)",
+            "Óptimo con relieve profundo"
+          ],
+          [
+            "200 – 250 g/m²",
+            "Tarjetas invitación, diplomas ligeros",
+            "Justo: exige apretar con ambas manos",
+            "Muy bueno y uniforme"
+          ],
+          [
+            "280 – 320 g/m²",
+            "Tarjetones rígidos, cartulina kraft gruesa",
+            "Insuficiente: apenas marca el centro",
+            "Bueno en fibras largas; moderado en estucado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-evitar-que-el-sello-seco-rompa-el-papel",
+      "heading": "Cómo evitar que el sello en seco rasgue libros finos o papel reciclado",
+      "level": 2,
+      "paragraphs": [
+        "Si coleccionas libros y quieres estampar tu ex libris en seco sobre páginas finas de 65–70 g/m², o si trabajas con papel reciclado de fibra corta, notarás que los bordes circulares o las líneas rectas largas del diseño pueden llegar a cortar la hoja como una línea de puntos.",
+        "Existen dos trucos muy sencillos para salvar esas páginas delicadas sin cambiar de sello: primero, no aprietes la tenaza hasta el tope metálico —basta con notar el primer punto de resistencia firme—; segundo, coloca un folio normal de 80 g/m² doblado o suelto justo detrás de la página del libro al presionar. Esa hoja auxiliar amortigua la mordida del macho y reparte la tensión de las fibras."
+      ],
+      "callout": {
+        "label": "No solo importa el gramaje: ojo a la fibra",
+        "text": "Un papel de algodón 100 % de 220 g/m² (blando y esponjoso) se marca con mucha más facilidad y profundidad que una cartulina estucada o laminada de 200 g/m², cuya capa superficial plástica es rígida y tiende a cuartearse."
+      }
+    },
+    {
+      "id": "que-hacer-con-cartulinas-de-300g",
+      "heading": "Qué hacer cuando necesitas marcar cartulina de 250–300 g/m²",
+      "level": 2,
+      "paragraphs": [
+        "En invitaciones de boda gruesas o certificados oficiales en cartulina de 300 g/m², las tenazas de mano habituales se quedan sin recorrido y dejan el centro del logotipo plano mientras los bordes apenas se insinúan. Si solo vas a usar una tenaza portátil, evita diseños con fondos sólidos grandes y elige un diseño lineal limpio.",
+        "Si vas a trabajar habitualmente con esos gramajes altos, la inversión correcta es una prensa de sobremesa (como la Shiny ED o la Trodat Seal Press de escritorio). También puedes humedecer ligeramente el reverso de la cartulina con un pulverizador muy fino (una bruma mínima a 30 cm) segundos antes de prensar: la humedad ablanda la lignina del papel y permite un relieve escultórico sin agrietar la superficie."
+      ]
+    },
+    {
+      "id": "etiquetas-adhesivas-metalicas-como-solucion",
+      "heading": "La alternativa para soportes imposibles: sellos adhesivos dorados o plateados",
+      "level": 2,
+      "paragraphs": [
+        "Cuando necesites poner tu sello en seco sobre carpetas de cartón de 600 g/m², tapas duras de libros o sobres plastificados que no entran en la garganta de la tenaza ni ceden a la presión, utiliza pegatinas circulares dentadas (tipo «notary seals» dorados, plateados o blancos de 45–50 mm).",
+        "Estas etiquetas tienen un gramaje calibrado (~90 g/m² con adhesivo) que toma un relieve espectacular con cualquier tenaza portátil, y luego se pegan directamente sobre la superficie rígida donde sería imposible introducir la prensa."
+      ],
+      "bullets": [
+        "Las pegatinas dentadas de Ø 50 mm encajan perfectas con insertos estándar de Ø 41 mm.",
+        "Estampa la pegatina todavía pegada en su papel soporte siliconado para que no se rompa, y despégala después.",
+        "Son la solución estándar para certificaciones de ingeniería, notarías y diplomas en cartulina muy rígida."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es el gramaje máximo que soporta una tenaza de mano estándar?",
+      "answer": "En condiciones cómodas de uso, hasta 160–180 g/m². A partir de 200 g/m² el esfuerzo en la mano crece mucho y la definición del relieve empieza a perder profundidad, especialmente en cartulinas satinadas."
+    },
+    {
+      "question": "¿Por qué mi sello en seco marca bien por un lado y casi nada por el otro?",
+      "answer": "Suele ocurrir por dos razones: o bien estás usando un papel demasiado grueso que flexiona la pinza, o el inserto plástico interior no está encajado hasta el fondo en su guía y ha quedado ligeramente inclinado."
+    },
+    {
+      "question": "¿Puedo usar un sello en seco sobre papel vegetal (vellum) o sobres transparentes?",
+      "answer": "Sí, el papel vegetal de 100–150 g/m² queda precioso en relieve seco porque las fibras comprimidas se vuelven más blancas y opacas, creando un contraste natural sin tinta. Haz una prueba previa suave porque el vellum es más quebradizo que el algodón."
+    },
+    {
+      "question": "¿Sirve un sello en seco para marcar cartón de cajas de envío?",
+      "answer": "No. El cartón ondulado o microcanal se aplasta de forma irregular y no entra en la garganta de un embosser. Para cajas de cartón necesitas un sello de caucho tradicional con tinta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-en-seco-relieve-embosser",
+    "trodat-ideal-seal-tenaza-relieve-analisis",
+    "mejores-sellos-ex-libris-personalizados-libros",
+    "shiny-embosser-em-ed-analisis"
+  ]
+}

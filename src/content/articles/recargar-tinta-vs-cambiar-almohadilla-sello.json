@@ -1,0 +1,221 @@
+{
+  "id": 289,
+  "slug": "recargar-tinta-vs-cambiar-almohadilla-sello",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "tintas-y-almohadillas",
+  "title": "Recargar con Tinta Líquida vs Cambiar Almohadilla Nueva: Qué Conviene",
+  "metaDescription": "Análisis de costo real, riesgo de encharcamiento, desgaste de la espuma por compresión y cuándo sale mejor comprar cartucho nuevo.",
+  "primaryKeyword": "recargar tinta o cambiar almohadilla sello",
+  "secondaryKeywords": [
+    "conviene recargar sello automatico",
+    "precio cartucho vs bote tinta",
+    "almohadilla hundida"
+  ],
+  "searchIntentSummary": "Comparativa decisoria de reposición de consumibles.",
+  "amazonBrandsModels": [
+    "Trodat 6/4912",
+    "Trodat 7011",
+    "Colop E/30"
+  ],
+  "stampSpecBadge": {
+    "category": "Reposición de Tinta en Sellos Automáticos",
+    "impressionSize": "Cartuchos estándar 47×18 mm (6/4912, E/30) y botes de 28 ml (Trodat 7011)",
+    "replacementPad": "Trodat 6/4912 | Colop E/30 | Shiny S-843-7",
+    "idealSurface": "Sellos automáticos de oficina con tinta base agua",
+    "keyAlert": "Si la espuma de tu almohadilla vieja tiene un surco hundido donde golpea la goma, recargar con bote líquido no devolverá la nitidez"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-22",
+  "publishedAt": "2027-04-22",
+  "updatedAt": "2027-04-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1324,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Recargar la almohadilla con un bote de tinta líquida (como Trodat 7011 de 28 ml) es hasta tres veces más barato por recarga y merece la pena las 2 o 3 primeras veces cuando la espuma aún está plana. Sin embargo, cuando la esponja presenta un surco hundido por miles de golpes, acumula polvo o quieres cambiar de color, compensa cambiar el cartucho completo (Trodat 6/4912 o Colop E/30).",
+  "comparisonTable": {
+    "caption": "Comparativa económica y práctica: Bote de tinta líquida vs. Cartucho nuevo",
+    "headers": [
+      "Criterio",
+      "Recargar con bote (ej. Trodat 7011)",
+      "Cambiar cartucho (ej. 6/4912 o E/30)"
+    ],
+    "rows": [
+      [
+        "Precio habitual en Amazon",
+        "6 € – 9 € (bote de 28 ml)",
+        "4 € – 7 € (1 cartucho) / 8–12 € (pack 2)"
+      ],
+      [
+        "Recargas equivalentes",
+        "8 a 12 recargas completas",
+        "1 carga lista de fábrica (~4.000 usos)"
+      ],
+      [
+        "Limpieza del proceso",
+        "Requiere cuidado para no manchar",
+        "Cero manchas (sistema clic limpio)"
+      ],
+      [
+        "Riesgo de encharcamiento",
+        "Alto si echas más de 10–12 gotas",
+        "Nulo (dosificación industrial exacta)"
+      ],
+      [
+        "Soluciona espuma hundida",
+        "No",
+        "Sí (espuma nueva plana al 100 %)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Trodat 7011 (Bote de Tinta Base Agua 28 ml)",
+      "badge": "Más económico a medio plazo",
+      "bestFor": "Oficinas con varios sellos del mismo color que buscan ahorrar por recarga",
+      "category": "Tinta líquida de recarga para sellos de goma",
+      "impressionSize": "Bote de 28 ml con gotero de precisión",
+      "inkOrMaterial": "Tinta base agua libre de aceites minerales y tóxicos",
+      "priceRange": "6 € – 9 €",
+      "keySpecs": [
+        "Compatible con todas las almohadillas Trodat, Colop y Shiny de papel",
+        "Un bote de 28 ml rinde para recargar entre 8 y 12 almohadillas medianas",
+        "Boquilla dosificadora fina para repartir gotas en zigzag sin derramar",
+        "Disponible en negro, azul, rojo, verde y violeta"
+      ],
+      "pros": [
+        "Reduce el coste de cada recarga a menos de 1 euro",
+        "Sirve tanto para almohadillas de sellos automáticos como para tampones de mesa"
+      ],
+      "cons": [
+        "Si aplicas demasiadas gotas, el sello escupe tinta y emborrona las letras durante días"
+      ],
+      "analysis": "El bote de tinta Trodat 7011 de 28 ml es la compra más rentable cuando en una oficina hay tres o cuatro sellos automáticos funcionando a diario. Aplicando entre 8 y 12 gotas repartidas en líneas paralelas sobre una almohadilla limpia y dejándola absorber boca arriba 15 minutos, recuperas la intensidad del primer día por una fracción del precio de un cartucho nuevo.",
+      "queryES": "Trodat 7011 tinta sello 28ml",
+      "queryUS": "Trodat 7011 stamp pad ink"
+    },
+    {
+      "name": "Trodat 6/4912 (Cartucho de Almohadilla Original)",
+      "badge": "Cero manchas y espuma nueva",
+      "bestFor": "Sellos con más de 1–2 años de uso o cambio de color de tinta",
+      "category": "Almohadilla de recambio original",
+      "impressionSize": "Para sellos Trodat 4912 / 4952 (47 × 18 mm)",
+      "inkOrMaterial": "Fieltro microporoso de doble capa preentintado",
+      "priceRange": "4 € – 7 € (más barato en packs de 2 o 3)",
+      "keySpecs": [
+        "Dos pestañas laterales de plástico para extraer e insertar sin tocar la tinta",
+        "Espuma de doble densidad con depósito inferior y superficie firme",
+        "Dosificación exacta de fábrica para entre 3.000 y 5.000 impresiones limpias",
+        "Permite cambiar el color de tu sello (ej. de negro a azul) al instante"
+      ],
+      "pros": [
+        "Recupera la planitud exacta de la esponja para estampar textos finos",
+        "Cambio en 5 segundos sin riesgo de manchar el escritorio"
+      ],
+      "cons": [
+        "Más caro por ciclo si tiras el cartucho tras cada descarga en lugar de recargarlo"
+      ],
+      "analysis": "El cartucho Trodat 6/4912 no es un simple trozo de esponja: está fabricado con una capa superior densa que dosifica la tinta de manera uniforme y no se hunde fácilmente. Cambiar el cartucho completo es obligatorio cuando la espuma vieja ya tiene la forma del texto marcada en bajorrelieve o cuando quieres pasar de tinta negra a tinta roja sin contaminar los colores.",
+      "queryES": "Trodat 6/4912 almohadilla recambio",
+      "queryUS": "Trodat 6/4912 replacement ink pad"
+    },
+    {
+      "name": "Colop E/30 (Almohadilla de Recambio Original)",
+      "badge": "Estándar Colop 47×18 mm",
+      "bestFor": "Usuarios de Colop Printer 30 y Green Line 30 que buscan máxima nitidez",
+      "category": "Almohadilla de recambio original",
+      "impressionSize": "Para Colop Printer 30 / C30 (47 × 18 mm)",
+      "inkOrMaterial": "Esponja de poro fino preentintada con tinta base agua Colop",
+      "priceRange": "4 € – 7 €",
+      "keySpecs": [
+        "Encaje exacto en el carril del Colop Printer 30 sin holguras",
+        "Tinta certificada indeleble según norma ISO 14145-2 (en negro/azul)",
+        "Superficie firme que evita el empastado en logotipos pequeños",
+        "Disponible también en versión bicolor o sin tinta (para tintas especiales)"
+      ],
+      "pros": [
+        "Instalación limpia en segundos y secado rápido sobre papel de oficina",
+        "Packs dobles muy económicos en Amazon"
+      ],
+      "cons": [
+        "Solo compatible con modelos Colop de la serie 30"
+      ],
+      "analysis": "Para quienes usan Colop Printer 30, sustituir la almohadilla por una E/30 original garantiza que la presión de la goma de caucho siga siendo homogénea en las cuatro esquinas. Cuando una almohadilla lleva dos o tres recargas con bote líquido, suele perder firmeza en los bordes; estrenar una E/30 nueva devuelve al instante los trazos nítidos.",
+      "queryES": "Colop E/30 almohadilla recambio",
+      "queryUS": "Colop E/30 replacement ink pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-del-hundimiento-espuma",
+      "heading": "El desgaste mecánico: por qué la espuma se hunde con el tiempo",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios piensan que una almohadilla solo se queda sin tinta, pero en realidad sufre dos desgastes paralelos: químico (agotamiento de tinta) y mecánico (fatiga de la espuma). Cada vez que presionas el sello automático, la placa de caucho golpea la almohadilla en posición de reposo y vuelve a hacerlo al subir.",
+        "Tras unas 8.000 o 10.000 estampaciones (dos o tres recargas con bote), las fibras de la esponja quedan permanentemente hundidas en la zona central donde están las letras. Cuando eso pasa, por mucha tinta líquida que eches con un bote, el centro del sello apenas toca la esponja o, si la inundas de tinta, los bordes del texto salen empastados."
+      ]
+    },
+    {
+      "id": "como-recargar-sin-encharcar",
+      "heading": "Cómo recargar con bote líquido sin encharcar el sello",
+      "level": 2,
+      "paragraphs": [
+        "Si tu almohadilla todavía está plana y solo ha perdido intensidad por evaporación o uso moderado, recargar con Trodat 7011 es muy sencillo si respetas la dosis máxima:"
+      ],
+      "bullets": [
+        "1. Extrae la almohadilla del sello y apóyala sobre un folio viejo.",
+        "2. Aplica entre 8 y 12 gotas repartidas en dos líneas finas (nunca formes un charco en el centro).",
+        "3. Espera 15 minutos con la almohadilla fuera para que la tinta baje por capilaridad al depósito inferior.",
+        "4. Si ves brillo líquido en la superficie tras 15 minutos, apoya un trozo de papel absorbente sin apretar para retirar el exceso antes de meterla en el sello."
+      ],
+      "callout": {
+        "label": "La regla 3 a 1 del taller",
+        "text": "Recarga tu almohadilla con bote líquido un máximo de 2 o 3 veces. A la tercera o cuarta vez que pierda fuerza, cambia el cartucho completo (6/4912 o E/30) para estrenar espuma plana y libre de polvo."
+      }
+    },
+    {
+      "id": "calculo-coste-real",
+      "heading": "Cálculo real de ahorro: ¿cuánto dinero ahorras de verdad?",
+      "level": 2,
+      "paragraphs": [
+        "Un bote de Trodat 7011 de 28 ml cuesta alrededor de 8 € y permite recargar unas 10 veces una almohadilla mediana (~0,80 € por recarga). Un cartucho nuevo cuesta unos 5 € suelto o 3,80 € en pack de tres.",
+        "Si en tu despacho tienes un solo sello que recargas una vez al año, ahorrar 3 euros al año no compensa el riesgo de mancharte la camisa ni de encharcar el sello: compra el cartucho nuevo. Si tienes cinco sellos funcionando a diario en logística o administración, tener un bote de 28 ml en el cajón combinado con un cambio anual de cartucho es la estrategia más inteligente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: cuándo comprar bote y cuándo cartucho nuevo",
+    "paragraphs": [
+      "Compra el cartucho nuevo (Trodat 6/4912, Colop E/30, etc.) si tu sello tiene más de un año, la espuma está hundida, quieres cambiar de color o simplemente buscas comodidad en 5 segundos sin mancharte.",
+      "Compra el bote de tinta líquida (Trodat 7011) si gestionas varios sellos en la oficina, usas el sello poco y se evapora antes de desgastar la espuma, o quieres estirar 2–3 ciclos cada cartucho gastando menos de un euro por recarga."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar tinta Trodat 7011 en un sello Colop o Shiny?",
+      "answer": "Sí, todas las tintas estándar de oficina para papel de Trodat, Colop y Shiny son base agua y totalmente compatibles entre sí, siempre que no las mezcles con tintas solventes o de aceite."
+    },
+    {
+      "question": "¿Se puede cambiar el color de un sello recargando la almohadilla vieja con otro color?",
+      "answer": "No funciona bien: los restos del color anterior (por ejemplo, negro) ensuciarán la tinta nueva (azul o rojo) y saldrá un tono sucio. Para cambiar de color compra siempre un cartucho nuevo y limpia la goma del sello."
+    },
+    {
+      "question": "¿Qué hago si ya he echado demasiada tinta y el sello mancha?",
+      "answer": "Saca la almohadilla, presiónala suavemente entre dos servilletas de papel absorbente para extraer el exceso y estampa 15 veces seguidas sobre un folio borrador."
+    },
+    {
+      "question": "¿Caduca el bote de tinta líquida si lo guardo abierto?",
+      "answer": "Bien cerrado con su tapón de rosca en un cajón fresco, un bote de Trodat 7011 dura entre 3 y 5 años en perfecto estado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tintas-indelebles-y-secado-rapido-sellos",
+    "tsukineko-stazon-tinta-solvente-analisis",
+    "como-cambiar-almohadilla-trodat-printy",
+    "como-cambiar-almohadilla-colop-printer-shiny"
+  ]
+}

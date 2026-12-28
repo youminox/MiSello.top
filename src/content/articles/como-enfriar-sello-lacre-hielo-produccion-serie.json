@@ -1,0 +1,175 @@
+{
+  "id": 142,
+  "slug": "como-enfriar-sello-lacre-hielo-produccion-serie",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sellos-de-lacre",
+  "title": "Por Qué se Pega el Sello de Latón a la Cera y el Truco del Bloque de Hielo",
+  "metaDescription": "Cómo usar una bolsa de hielo bajo una toalla seca o una losa de mármol frío para enfriar el cabezal cada 3 sellos sin condensación de agua.",
+  "primaryKeyword": "por que se pega el sello de lacre a la cera",
+  "secondaryKeywords": [
+    "sello lacre pegado cera",
+    "enfriar cabezal laton",
+    "hacer muchos sellos lacre"
+  ],
+  "searchIntentSummary": "Solución al problema número 1 en sesiones largas de lacrado.",
+  "amazonBrandsModels": [
+    "Base Marmol Enfriador Lacre",
+    "CRASPIRE Kit Lacre Completo"
+  ],
+  "stampSpecBadge": {
+    "category": "Técnica de Producción en Serie",
+    "impressionSize": "Sellos de latón de 20 a 35 mm",
+    "replacementPad": "Bolsa de hielo bajo toalla seca o losa de mármol natural",
+    "idealSurface": "Cera flexible de polietileno/resina y lacre tradicional",
+    "keyAlert": "Seca SIEMPRE la cara grabada del latón antes de tocar la cera caliente: una sola gota de condensación crea burbujas y huecos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "5 min de lectura",
+  "wordCount": 1017,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El sello de lacre de latón se queda pegado a la cera cuando acumula calor tras 3 o 4 estampaciones seguidas, impidiendo que la cera solidifique alrededor del grabado. El truco del bloque de hielo consiste en enfriar el cabezal cada 3 sellos apoyándolo sobre una bolsa de hielo cubierta con una toalla seca —o mejor aún, sobre una losa de mármol frío— para bajar la temperatura sin condensar agua sobre el metal.",
+  "products": [
+    {
+      "name": "Base de Mármol Enfriador para Sellos de Lacre",
+      "badge": "Sin agua ni condensación",
+      "bestFor": "Enfriar el cabezal de latón entre sellos sin riesgo de manchar sobres de boda",
+      "category": "Placa disipadora de mármol",
+      "impressionSize": "10 × 10 cm o 15 × 15 cm",
+      "inkOrMaterial": "Mármol natural pulido de alta densidad",
+      "priceRange": "10 € – 16 €",
+      "keySpecs": [
+        "Disipa el calor del latón en apenas 3–5 segundos de contacto",
+        "Cero humedad superficial en condiciones normales de habitación",
+        "Sirve también como base rígida para fabricar sellos desmoldables"
+      ],
+      "pros": [
+        "Elimina el riesgo de mojar el papel verjurado con gotas de hielo derretido",
+        "No hay que estar cambiando bolsas ni secando el metal constantemente"
+      ],
+      "cons": [
+        "En tiradas de más de 50 sellos seguidos conviene tener dos losas e ir rotándolas"
+      ],
+      "analysis": "Aunque el truco del bloque de hielo funciona muy bien en casa, una losa de mármol frío es mucho más cómoda y segura cuando trabajas rodeado de sobres de papel algodón caros. Apoyas el sello de latón sobre el mármol mientras fundes la siguiente cuchara de cera y, cuando vuelves a estampar, el cabezal está frío y seco sin haber tocado ni una gota de agua.",
+      "queryES": "base marmol enfriador sello lacre",
+      "queryUS": "marble cooling plate wax seal"
+    },
+    {
+      "name": "CRASPIRE Kit Completo de Sellos de Lacre con Base y Cuchara",
+      "badge": "Todo listo para empezar",
+      "bestFor": "Quienes inician la producción de invitaciones y necesitan cabezal de latón desmontable",
+      "category": "Kit de lacrado completo",
+      "impressionSize": "Cabezal estándar de latón de 25 mm o 30 mm",
+      "inkOrMaterial": "Latón macizo con mango de madera + cuchara y perlas",
+      "priceRange": "16 € – 24 €",
+      "keySpecs": [
+        "Cabezal de latón roscado compatible con mangos estándar M8",
+        "Grabado profundo limpio que facilita el desmoldeo en frío",
+        "Incluye perlas de cera flexible que no se rompen al despegar"
+      ],
+      "pros": [
+        "Permite intercambiar diseños manteniendo el mismo mango",
+        "Buena masa de latón que conserva el frío durante varios sellos seguidos"
+      ],
+      "cons": [
+        "Las velas de té incluidas suelen durar poco en sesiones largas"
+      ],
+      "analysis": "Un cabezal de latón macizo de buena masa como los de CRASPIRE tarda más en calentarse que los sellos huecos muy finos y responde de maravilla tanto al enfriado sobre mármol como al truco de la toalla sobre hielo.",
+      "queryES": "CRASPIRE kit sello lacre completo",
+      "queryUS": "CRASPIRE wax seal stamp kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-pega-el-sello-a-la-cera",
+      "heading": "La física detrás del problema: por qué el sello se pega a partir del cuarto intento",
+      "level": 2,
+      "paragraphs": [
+        "El primer sello de la tarde siempre sale perfecto, pero al cuarto o quinto intento empiezas a notar que al tirar del mango la cera se viene pegada al latón como un chicle o se rompe por la mitad. No es culpa de la cera ni de tu pulso: es pura transferencia térmica.",
+        "Cada vez que apoyas el sello durante 10 segundos sobre cera fundida a 90–110 °C, el latón absorbe calor. Al principio el metal está a temperatura ambiente (unos 20 °C) y enfría la capa superficial de la cera al instante, haciendo que se contraiga y se suelte sola. Pero cuando el cabezal alcanza los 45–50 °C, ya no enfría la cera con suficiente rapidez; la cera sigue blanda dentro de los surcos del grabado y se adhiere por succión."
+      ]
+    },
+    {
+      "id": "truco-bloque-hielo-sin-condensacion",
+      "heading": "Cómo aplicar el truco del bloque de hielo sin arruinar los sellos con agua",
+      "level": 2,
+      "paragraphs": [
+        "Si pones el sello directamente encima de un cubito de hielo desnudo, el latón quedará empapado de agua. Cuando presiones ese metal húmedo contra cera líquida a 100 °C, el agua hervirá microscópicamente creando burbujas, cráteres y manchas opacas en el relieve.",
+        "La forma correcta es meter un acumulador frío de nevera o una bolsa hermética con cubitos de hielo dentro de un plato y cubrirla con una toalla de algodón doblada o un paño de microfibra completamente seco. Apoya el sello sobre la tela seca durante 5 segundos cada 3 estampaciones: el frío traspasa la tela por conducción sin transferir humedad líquida al latón."
+      ],
+      "bullets": [
+        "Toca con el dorso de la mano el paño antes de apoyar el sello: si notas humedad traspasada, añade otra capa de tela seca.",
+        "Deja reposar el sello sobre la cera entre 10 y 15 segundos completos antes de levantarlo; tirar antes de tiempo también arranca la cera blanda.",
+        "Si el sello ya se quedó pegado una vez, no lo arranques en caliente: mételo 5 minutos en la nevera o espera a que enfríe del todo y la cera saltará limpia."
+      ],
+      "callout": {
+        "label": "El doble sello para bodas",
+        "text": "Si vas a estampar más de 80 invitaciones, comprar una segunda cabeza de latón idéntica (solo la rosca de latón cuesta poco) te permite dejar una enfriándose sobre el mármol mientras estampas con la otra, duplicando la velocidad sin pausas."
+      }
+    },
+    {
+      "id": "comparativa-metodos-enfriamiento",
+      "heading": "Hielo con toalla vs. mármol frío vs. doble cabezal",
+      "level": 2,
+      "paragraphs": [
+        "Dependiendo de cuántos sellos vayas a fabricar en tu sesión, un método de enfriamiento resulta más práctico que otro."
+      ],
+      "table": {
+        "caption": "Comparativa de métodos para enfriar cabezales de latón en serie",
+        "headers": [
+          "Método",
+          "Velocidad de enfriado",
+          "Riesgo de humedad/manchas",
+          "Recomendado para"
+        ],
+        "rows": [
+          [
+            "Acumulador de hielo bajo toalla seca",
+            "Muy alta (3–5 segundos)",
+            "Bajo (si la toalla está bien seca)",
+            "Tiradas medias de 20–50 sellos en casa"
+          ],
+          [
+            "Losa de mármol natural (enfriada antes)",
+            "Alta (4–6 segundos)",
+            "Nulo (totalmente seco)",
+            "Trabajo directo sobre sobres delicados"
+          ],
+          [
+            "Dos cabezales de latón alternados",
+            "Continuo sin esperas",
+            "Nulo",
+            "Producción profesional de +100 invitaciones"
+          ]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo debo dejar el sello sobre la cera antes de levantarlo?",
+      "answer": "Entre 10 y 15 segundos suele ser suficiente si el cabezal está frío. Cuando notes que al intentar inclinar suavemente el mango la cera ofrece firmeza y suelta el borde sin estirarse, ya puedes levantarlo verticalmente."
+    },
+    {
+      "question": "¿Sirve echar aceite o spray desmoldante al sello para que no se pegue?",
+      "answer": "No es necesario y puede engrasar la superficie del lacre volviéndola mate o manchando el papel del sobre. Mantener el latón frío y esperar a que solidifique la cera es mucho más limpio."
+    },
+    {
+      "question": "¿Por qué salen burbujas en el centro del sello?",
+      "answer": "Ocurre por dos motivos: o bien has sobrecalentado la cera hasta hacerla hervir en la cuchara, o bien el cabezal de latón tenía condensación de agua por haberlo enfriado directamente sobre hielo sin tela seca."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-sellos-de-lacre-bodas",
+    "j-herbin-lacre-tradicional-y-flexible-analisis",
+    "mejores-pistolas-y-barras-cera-lacre",
+    "mejores-perlas-cera-lacre-flexible-colores"
+  ]
+}

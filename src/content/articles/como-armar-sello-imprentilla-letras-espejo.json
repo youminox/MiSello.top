@@ -1,0 +1,169 @@
+{
+  "id": 150,
+  "slug": "como-armar-sello-imprentilla-letras-espejo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sellos-automaticos-oficina",
+  "title": "Cómo Armar un Sello de Imprentilla en Espejo Paso a Paso sin Errores",
+  "metaDescription": "Truco definitivo para colocar letras de derecha a izquierda con pinzas en un Trodat Typomatic o Colop Set, alinear líneas y evitar que se caigan.",
+  "primaryKeyword": "como armar un sello imprentilla",
+  "secondaryKeywords": [
+    "colocar letras sello diy",
+    "armar sello espejo",
+    "como usar typomatic"
+  ],
+  "searchIntentSummary": "Tutorial paso a paso para usuarios de kits imprentilla DIY.",
+  "amazonBrandsModels": [
+    "Trodat Printy 4912 Typo",
+    "Colop Printer Set S200"
+  ],
+  "stampSpecBadge": {
+    "category": "Sellos Componibles DIY (Imprentilla)",
+    "impressionSize": "Placas con ranuras de 3 a 5 líneas (ej. 47 × 18 mm o 58 × 22 mm)",
+    "replacementPad": "Trodat 6/4912 (para Typomatic 4912) o Colop E/200 (para Set S200)",
+    "idealSurface": "Papel estándar, etiquetas de envío, tarjetas y bolsas de papel",
+    "keyAlert": "Coloca las letras de DERECHA A IZQUIERDA (en espejo) sobre la placa ranurada; si las pones de izquierda a derecha el texto saldrá invertido"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "readTime": "5 min de lectura",
+  "wordCount": 993,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para armar un sello de imprentilla sin errores, bloquea el aparato en posición abierta, coloca la placa con la base hacia arriba y ve insertando los caracteres con las pinzas de DERECHA A IZQUIERDA empezando por la última letra de cada línea (con los pies de la letra mirando hacia ti o siguiendo la muesca guía). Haz siempre una prueba sobre papel borrador antes de sellar el documento definitivo.",
+  "products": [
+    {
+      "name": "Trodat Printy 4912 Typo (Sello Imprentilla DIY 47 × 18 mm)",
+      "badge": "El kit componible más popular",
+      "bestFor": "Cambiar datos de eventos, precios, teléfonos o lotes de forma autónoma sin encargar sellos nuevos",
+      "category": "Sello automático componible Typomatic",
+      "impressionSize": "47 × 18 mm (hasta 4 líneas)",
+      "inkOrMaterial": "Carcasa Trodat 4912 con plancha de caracteres de 3 mm y 4 mm + pinzas",
+      "priceRange": "22 € – 30 €",
+      "keySpecs": [
+        "Incluye dos juegos de caracteres de goma (3 mm y 4 mm) más símbolos (@, €, tel, etc.)",
+        "Pinzas de precisión incluidas para encajar cada letra en las ranuras",
+        "Almohadilla reemplazable estándar Trodat 6/4912"
+      ],
+      "pros": [
+        "Permite cambiar una cifra o teléfono en dos minutos sin comprar otro sello",
+        "Doble anclaje (dos patitas) en las letras para que no se caigan al estampar"
+      ],
+      "cons": [
+        "El espacio entre letras es fijo (monoespaciado); menos estético que un sello láser",
+        "Requiere paciencia los primeros 10 minutos para componer el texto en espejo"
+      ],
+      "analysis": "El Trodat Printy 4912 Typo es la solución ideal cuando tus datos cambian cada pocos meses (teléfonos temporales, precios, códigos de almacén o fechas de ferias). Su sistema de doble patita en la base de cada carácter encaja con firmeza en las ranuras de la placa para evitar que una letra salte al golpear el papel.",
+      "queryES": "Trodat Printy 4912 Typo sello imprentilla",
+      "queryUS": "Trodat Printy 4912 DIY stamp kit"
+    },
+    {
+      "name": "Colop Printer Set S200 / 20 (Imprentilla Automática)",
+      "badge": "Alternativa Colop muy cómoda",
+      "bestFor": "Quienes buscan placa con guía visual clara y tacto de prensado suave",
+      "category": "Sello automático componible",
+      "impressionSize": "38 × 14 mm o 47 × 18 mm según kit",
+      "inkOrMaterial": "Carcasa Colop con plancha de tipos de goma y pinzas",
+      "priceRange": "19 € – 28 €",
+      "keySpecs": [
+        "Incluye plancha completa de letras, números y pictogramas",
+        "Recorrido suave de carcasa con ventana superior para la tarjeta de muestra",
+        "Almohadilla Colop E/20 o E/30 fácil de reponer"
+      ],
+      "pros": [
+        "Buena sujeción de los tipos en las ranuras",
+        "Precio competitivo para uso en oficinas y comercios"
+      ],
+      "cons": [
+        "Algunas letras muy usadas (E, A, O) pueden quedarse justas en textos largos"
+      ],
+      "analysis": "El Colop Set ofrece la misma versatilidad que el Typomatic de Trodat, destacando por la suavidad de su muelle y por incluir pictogramas muy útiles para tarjetas de visita improvisadas o paquetería.",
+      "queryES": "Colop Printer Set sello imprentilla DIY",
+      "queryUS": "Colop DIY stamp set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "truco-espejo-sin-equivocarse",
+      "heading": "El truco infalible para colocar las letras en espejo sin volverte loco",
+      "level": 2,
+      "paragraphs": [
+        "Casi todo el mundo que arma una imprentilla por primera vez comete uno de estos dos fallos: o coloca la palabra leyendo de izquierda a derecha (y al estampar sale al revés como en una ambulancia), o gira cada letra boca abajo intentando compensar.",
+        "Para no equivocarte nunca, escribe primero tu texto exacto en un papel delante de ti. Pon el sello bloqueado boca arriba con la placa mirando hacia el techo. Trabaja línea por línea empezando por la ÚLTIMA letra de la palabra en el lado IZQUIERDO de la ranura, o bien empieza por la primera letra en el lado DERECHO y avanza hacia la izquierda. Dicho de forma visual: lee la palabra de derecha a izquierda manteniendo las letras de pie (no cabeza abajo)."
+      ],
+      "bullets": [
+        "Regla rápida con las letras 'b', 'd', 'p' y 'q': compruébalo siempre mirando el sello reflejado frente a un espejo real antes de entintar.",
+        "Deja un hueco vacío (o inserta un espaciador plano si tu kit trae) entre palabras para que no salgan pegadas.",
+        "Si ves que una línea queda descentrada respecto a la de arriba, cuenta los caracteres totales de cada línea y reparte los huecos sobrantes a izquierda y derecha."
+      ]
+    },
+    {
+      "id": "como-evitar-que-se-caigan-las-letras",
+      "heading": "Cómo fijar los tipos de goma para que no se suelten al estampar",
+      "level": 2,
+      "paragraphs": [
+        "Si alguna letra se cae sobre el papel al primer golpe, es porque sus patitas traseras no han entrado hasta el fondo de la ranura. Al insertar cada carácter con las pinzas, presiona suavemente hacia abajo con la parte plana de las pinzas o con el dedo hasta notar que la base del tipo queda al ras de los vecinos.",
+        "Nunca arrastres las letras lateralmente por la ranura una vez encajadas, ya que puedes doblar o arrancar las patitas de goma. Si te equivocas de posición, tira hacia arriba con las pinzas y vuelve a pincharla en el sitio correcto."
+      ],
+      "table": {
+        "caption": "Solución rápida a fallos frecuentes en sellos de imprentilla",
+        "headers": [
+          "Problema al hacer la prueba",
+          "Causa",
+          "Corrección inmediata"
+        ],
+        "rows": [
+          [
+            "La palabra sale escrita al revés",
+            "Colocada de izquierda a derecha en la placa",
+            "Reordenar de derecha a izquierda (en espejo)"
+          ],
+          [
+            "Una letra imprime mucho más oscura o gorda",
+            "No entró hasta el fondo de la ranura y sobresale 0,5 mm",
+            "Apretarla con el dedo o pinzas hasta nivelarla"
+          ],
+          [
+            "La 'p' sale como 'b' o la 'd' como 'q'",
+            "Letra insertada boca abajo (180°)",
+            "Sacar con pinzas y girar respetando la muesca guía"
+          ],
+          [
+            "Faltan letras 'E' o 'A' para un texto muy largo",
+            "Plancha estándar limitada en vocales",
+            "Abreviar palabras o comprar plancha de tipos extra"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Prueba siempre en seco antes",
+        "text": "Antes de colocar la almohadilla con tinta dentro del sello, puedes hacer una prueba visual rápida mirando el sello frente al espejo del baño o haciendo una foto con el móvil en modo espejo. Si ya pusiste la tinta, estampa 2 veces en papel sucio."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo armar un sello imprentilla de 3 líneas con letras de dos tamaños distintos?",
+      "answer": "Sí, kits como el Trodat 4912 Typo incluyen caracteres de 4 mm (ideales para la primera línea con el nombre o título) y de 3 mm (para teléfono, dirección o correo en las líneas inferiores)."
+    },
+    {
+      "question": "¿Se pueden volver a usar las letras si cambio el texto meses después?",
+      "answer": "Sí, todas las letras son reutilizables decenas de veces. Al desmontarlas con las pinzas, límpialas con una toallita húmeda para quitar la tinta seca y guárdalas en una cajita con compartimentos."
+    },
+    {
+      "question": "¿Qué pasa si me faltan letras repetidas (como varias 'S' o 'E')?",
+      "answer": "Los fabricantes venden planchas de caracteres de repuesto sueltas (tanto de 3 mm como de 4 mm) muy económicas para ampliar cualquier kit Typomatic o Colop Set."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-automaticos-personalizados",
+    "trodat-printy-4912-analisis",
+    "trodat-professional-5204-analisis",
+    "mejores-sellos-imprentilla-diy-componibles"
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "id": 134,
+  "slug": "normativa-medidas-sellos-medicos-enfermeros-colegiados",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sellos-automaticos-oficina",
+  "title": "Sello para Médicos, Enfermeros y Colegiados: Datos y Medidas Ideales",
+  "metaDescription": "Qué datos incluir en un sello sanitario o de arquitecto/abogado (nombre, especialidad, número de colegiado/CMP) y mejores formatos portátiles.",
+  "primaryKeyword": "sello medico medidas datos obligatorios",
+  "secondaryKeywords": [
+    "sello enfermera datos",
+    "sello numero colegiado",
+    "sello recetas medicas"
+  ],
+  "searchIntentSummary": "Guía especializada para profesionales colegiados y sanitarios.",
+  "amazonBrandsModels": [
+    "Trodat Printy 4911",
+    "Trodat Mobile Printy 9411"
+  ],
+  "stampSpecBadge": {
+    "category": "Sellos Profesionales Colegiados",
+    "impressionSize": "38 × 14 mm (3–4 líneas) o 47 × 18 mm (4–5 líneas)",
+    "replacementPad": "Trodat 6/4911 (para 4911) o Trodat 6/4912 (para 4912)",
+    "idealSurface": "Recetas médicas, volantes, informes clínicos y planos visados",
+    "keyAlert": "Verifica que la tinta sea indeleble o azul/negro oscuro de alto contraste para que las copias escaneadas de farmacia sean 100 % legibles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "readTime": "5 min de lectura",
+  "wordCount": 1001,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un sello para médicos, enfermeros o profesionales colegiados debe incluir obligatoriamente nombre y apellidos completos, titulación o especialidad y número de colegiado (con provincia o colegio profesional). Las medidas ideales son 38 × 14 mm (como el Trodat Printy 4911) para 3–4 líneas en recetas y volantes, o formato compacto de bolsillo (Trodat Mobile Printy 9411) para pasar planta o hacer visitas domiciliarias.",
+  "products": [
+    {
+      "name": "Trodat Printy 4911 (38 × 14 mm) Personalizado",
+      "badge": "Medida estándar consulta",
+      "bestFor": "Médicos, enfermeros, fisioterapeutas y abogados en despacho o consulta fija",
+      "category": "Sello automático de bolsillo/escritorio",
+      "impressionSize": "38 × 14 mm (hasta 3–4 líneas claras)",
+      "inkOrMaterial": "Carcasa compacta reciclada con almohadilla 6/4911",
+      "priceRange": "14 € – 22 € (personalizado)",
+      "keySpecs": [
+        "Formato rectangular de 38 × 14 mm que encaja en los recuadros de recetas privadas y volantes",
+        "Tinta azul o negra de alta definición para lectura en farmacia y escáner",
+        "Base transparente que permite cuadrar el sello exactamente en la casilla de firma"
+      ],
+      "pros": [
+        "Cabe en el bolsillo de la bata médica sin abultar en exceso",
+        "Recambio 6/4911 disponible en cualquier papelería técnica",
+        "Permite 3 o 4 líneas legibles con cuerpo de letra de 8–9 pt"
+      ],
+      "cons": [
+        "Si necesitas incluir dirección completa, teléfono y correo además del colegiado, conviene subir al 4912 (47 × 18 mm)"
+      ],
+      "analysis": "El Trodat Printy 4911 es el formato más extendido en hospitales, centros de salud y clínicas privadas porque sus 38 × 14 mm coinciden con el espacio reservado para el facultativo en la mayoría de recetas y partes de asistencia. Su mecanismo automático entinta el caucho en cada ciclo y su ventana inferior transparente evita tapar el texto impreso del documento.",
+      "queryES": "Trodat Printy 4911 sello medico personalizado",
+      "queryUS": "Trodat Printy 4911 custom medical stamp"
+    },
+    {
+      "name": "Trodat Mobile Printy 9411 (Sello de Bolsillo)",
+      "badge": "Apertura con una mano",
+      "bestFor": "Enfermería, médicos de urgencias, visitas a domicilio y guardias hospitalarias",
+      "category": "Sello automático de bolsillo",
+      "impressionSize": "38 × 14 mm (misma área que 4911)",
+      "inkOrMaterial": "Cuerpo piramidal plegable con clip de sujeción para bata",
+      "priceRange": "16 € – 24 € (personalizado)",
+      "keySpecs": [
+        "Mecanismo abatible con una sola mano y cierre totalmente estanco",
+        "Clip integrado para sujetarlo al bolsillo superior de la bata o pijama sanitario",
+        "Almohadilla interna recargable de larga duración"
+      ],
+      "pros": [
+        "Imposible que manche la tela de la bata al llevarlo encima todo el turno",
+        "Mucho más compacto y ligero que un sello automático de escritorio"
+      ],
+      "cons": [
+        "Requiere dos segundos de práctica para abrirlo y cerrarlo con una sola mano",
+        "Algo menos estable que un 4911 si sellas 50 documentos seguidos en mesa"
+      ],
+      "analysis": "Para personal de enfermería o médicos en rotación que se mueven constantemente entre habitaciones, boxes de urgencias y ambulancias, el Trodat Mobile Printy 9411 soluciona el gran problema de los sellos convencionales: el volumen y el riesgo de manchas en la bata. Se abre con un movimiento del pulgar, estampa sus 38 × 14 mm con la misma nitidez que un sello de sobremesa y se vuelve a cerrar herméticamente.",
+      "queryES": "Trodat Mobile Printy 9411 sello bolsillo medico",
+      "queryUS": "Trodat Mobile Printy 9411 pocket stamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "datos-obligatorios-sello-colegiado",
+      "heading": "Qué datos debe llevar un sello médico, de enfermería o colegiado",
+      "level": 2,
+      "paragraphs": [
+        "Aunque cada colegio profesional y servicio autonómico de salud puede tener matices propios en sus impresos, la práctica clínica y administrativa exige que el sello identifique sin ambigüedad al profesional responsable del acto. Omitir el número de colegiado o abreviar en exceso el nombre suele provocar rechazos en farmacias (especialmente en recetas privadas o visados) y en aseguradoras."
+      ],
+      "bullets": [
+        "Línea 1: Nombre y dos apellidos completos (puedes anteponer Dr./Dra. o Enf. si lo deseas, aunque no es obligatorio).",
+        "Línea 2: Titulación o especialidad oficial (ej. Medicina Familiar y Comunitaria, Enfermería, Odontología, Arquitecto Técnico).",
+        "Línea 3: Número de colegiado completo incluyendo el código provincial o colegio (ej. Col. Nº 28/12345 o CMP 054321).",
+        "Línea 4 (opcional): Centro de trabajo, clínica o teléfono profesional si el sello es de 47 × 18 mm."
+      ]
+    },
+    {
+      "id": "medidas-ideales-segun-uso",
+      "heading": "Medidas recomendadas según profesión y tamaño de casilla",
+      "level": 2,
+      "paragraphs": [
+        "Elegir un sello demasiado grande hace que te salgas de la casilla de la receta; elegir uno demasiado pequeño obliga a reducir la letra por debajo de 6 puntos y la vuelve ilegible al fotocopiar."
+      ],
+      "table": {
+        "caption": "Guía de medidas y modelos para profesionales colegiados",
+        "headers": [
+          "Profesión / Uso principal",
+          "Medida recomendada",
+          "Líneas cómodas",
+          "Formato sugerido"
+        ],
+        "rows": [
+          [
+            "Médico / Enfermero en recetas y volantes",
+            "38 × 14 mm",
+            "3 a 4 líneas",
+            "Trodat 4911 / Colop Printer 20 / Mobile 9411"
+          ],
+          [
+            "Consulta privada con clínica + teléfono",
+            "47 × 18 mm",
+            "4 a 5 líneas",
+            "Trodat 4912 / Colop Printer 30"
+          ],
+          [
+            "Arquitecto / Ingeniero (planos y visados)",
+            "58 × 22 mm o 70 × 25 mm",
+            "5 a 6 líneas + logo",
+            "Trodat 4913 / 4915"
+          ],
+          [
+            "Abogado / Procurador / Perito",
+            "47 × 18 mm",
+            "4 líneas",
+            "Trodat 4912 o sello de bolsillo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "color-tinta-y-consejos-diseno",
+      "heading": "Color de tinta y tipografía recomendada para evitar rechazos",
+      "level": 2,
+      "paragraphs": [
+        "En recetas médicas y documentos oficiales se recomienda utilizar tinta azul oscuro o negra. El azul tiene la ventaja de distinguir a simple vista un sello original estampado en el momento frente a una fotocopia en blanco y negro, mientras que el negro ofrece el máximo contraste en escáneres antiguos.",
+        "Evita tipografías cursivas, manuscritas o excesivamente finas. Una fuente palo seco limpia como Arial, Helvetica, Calibri o Verdana en negrita para el nombre (9–10 pt) y regular para la especialidad y el número de colegiado (7,5–8,5 pt) garantiza lectura perfecta incluso cuando la almohadilla lleva meses de uso."
+      ],
+      "callout": {
+        "label": "Firma manuscrita + sello",
+        "text": "Recuerda que el sello colegiado no sustituye a tu firma manuscrita (o firma electrónica en receta digital), sino que la acompaña e identifica. Deja siempre espacio libre junto al recuadro para estampar el sello sin tapar tu rúbrica."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo incluir el logotipo de mi clínica o el caduceo médico en un sello de 38 × 14 mm?",
+      "answer": "Es posible añadir un icono muy sencillo a la izquierda (de unos 10 × 10 mm), pero reduce el ancho útil para el texto a 25 mm. Si quieres icono y 4 líneas claras, es mejor elegir el tamaño 47 × 18 mm (Trodat 4912)."
+    },
+    {
+      "question": "¿Es obligatorio poner el DNI/NIF en el sello médico?",
+      "answer": "No es habitual ni recomendable por privacidad si vas a usar el sello en muchos documentos externos; el identificador profesional estándar es el número de colegiado (o CMP según país)."
+    },
+    {
+      "question": "¿Qué pasa si cambio de centro de trabajo pero mantengo mi número de colegiado?",
+      "answer": "Si tu sello solo lleva nombre, especialidad y número de colegiado, te servirá toda tu carrera profesional aunque cambies de hospital o clínica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-automaticos-personalizados",
+    "trodat-printy-4912-analisis",
+    "trodat-professional-5204-analisis",
+    "mejores-sellos-imprentilla-diy-componibles"
+  ]
+}

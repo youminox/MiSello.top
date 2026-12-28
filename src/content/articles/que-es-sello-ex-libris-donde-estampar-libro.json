@@ -1,0 +1,176 @@
+{
+  "id": 48,
+  "slug": "que-es-sello-ex-libris-donde-estampar-libro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "relieve-seco-y-ex-libris",
+  "title": "Qué es un Sello Ex Libris, Frases Clásicas y en Qué Página Estamparlo",
+  "metaDescription": "Origen histórico del Ex Libris, ideas de textos en latín y español, y en qué hoja exacta (guarda o portadilla) marcar tu libro sin dañarlo.",
+  "primaryKeyword": "que es un sello ex libris",
+  "secondaryKeywords": [
+    "donde poner sello ex libris",
+    "frases para ex libris",
+    "significado ex libris"
+  ],
+  "searchIntentSummary": "Guía pilar informativa de altísima tendencia literaria.",
+  "amazonBrandsModels": [
+    "Trodat Ideal Seal Ex Libris",
+    "Sello Ex Libris Madera Caucho"
+  ],
+  "stampSpecBadge": {
+    "category": "Tradición Bibliófila: Sellos Ex Libris",
+    "impressionSize": "Redondo 40–42 mm o rectangular 50 × 30 mm",
+    "replacementPad": "Tenaza en seco (sin tinta) o tampón de tinta libre de ácido",
+    "idealSurface": "Hoja de cortesía (guardas) o esquina inferior derecha de la portadilla",
+    "keyAlert": "Evita estampar sellos de tinta normal en ediciones antiguas valiosas: usa relieve en seco o etiqueta adhesiva"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "5 min de lectura",
+  "wordCount": 977,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un sello Ex Libris (expresión latina que significa 'de entre los libros de') es una marca personalizada con el nombre o escudo del propietario que identifica la pertenencia de un libro a una biblioteca personal. Por tradición bibliófila se estampa en la página de cortesía (la primera hoja en blanco tras la cubierta) o en la parte inferior de la portadilla, utilizando una tenaza en seco sin tinta o un sello de caucho con tinta de archivo.",
+  "products": [
+    {
+      "name": "Trodat Ideal Seal Ex Libris (Tenaza en Seco 41 mm)",
+      "badge": "Sin tinta para libros valiosos",
+      "bestFor": "Marcar primeras ediciones, novelas de tapa dura y regalos bibliófilos con relieve limpio",
+      "category": "Tenaza de sello en seco",
+      "impressionSize": "41 mm de diámetro",
+      "inkOrMaterial": "Mecanismo metálico con placas grabadas en relieve",
+      "priceRange": "34 € – 46 €",
+      "keySpecs": [
+        "No añade tinta ni humedad a las páginas del libro",
+        "Clic sonoro que confirma el relieve perfecto con poco esfuerzo",
+        "Personalizable en Amazon con iniciales, nombre y motivos literarios"
+      ],
+      "pros": [
+        "Jamás traspasa el papel ni mancha la página opuesta al cerrar el libro",
+        "Aporta un relieve elegante y permanente muy apreciado en bibliotecas"
+      ],
+      "cons": [
+        "Solo alcanza unos 4 cm desde el borde exterior de la hoja",
+        "Menos llamativo a simple vista que un sello de tinta negra o sepia"
+      ],
+      "analysis": "Para quienes coleccionan libros y quieren evitar cualquier riesgo de manchar una edición especial, la tenaza Trodat Ideal Seal de 41 mm es la elección perfecta. Marca el papel mediante presión limpia dejando un bajorrelieve táctil que no altera el color del papel.",
+      "queryES": "Trodat Ideal Seal Ex Libris",
+      "queryUS": "Trodat Ideal Seal book embosser"
+    },
+    {
+      "name": "Sello Ex Libris Personalizado de Madera y Caucho",
+      "badge": "Estética clásica con tinta",
+      "bestFor": "Ilustraciones detalladas, grabados botánicos o literarios con tinta sepia o negra",
+      "category": "Sello manual de madera",
+      "impressionSize": "40 mm redondo o 50 × 30 mm",
+      "inkOrMaterial": "Mango de madera de haya + caucho grabado a láser",
+      "priceRange": "18 € – 29 €",
+      "keySpecs": [
+        "Permite estampar en el centro exacto de la página de cortesía sin límite de margen",
+        "Admite tintas de archivo libres de ácido en negro, sepia, verde o burdeos",
+        "Ideal para diseños complejos con búhos, libros abiertos o filigranas"
+      ],
+      "pros": [
+        "Máxima definición visual incluso en ilustraciones muy recargadas",
+        "Precio muy económico y estética decorativa sobre la estantería"
+      ],
+      "cons": [
+        "Requiere tampón de tinta aparte y unos segundos de secado antes de cerrar",
+        "En papeles muy finos (<70 g/m²) puede transparentar por el reverso"
+      ],
+      "analysis": "El sello de madera tradicional permite estampar el Ex Libris justo en el centro de la primera página en blanco, algo imposible con las tenazas de borde. Combinado con un tampón libre de ácido (como Tsukineko Versafine Clair), el resultado es nítido y duradero.",
+      "queryES": "sello ex libris madera personalizado",
+      "queryUS": "custom wooden ex libris book stamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "origen-y-significado-ex-libris",
+      "heading": "Origen y significado real de 'Ex Libris'",
+      "level": 2,
+      "paragraphs": [
+        "La locución latina 'Ex Libris' se traduce literalmente como 'de entre los libros de' o 'procedente de la biblioteca de'. Su uso nació en el siglo XV junto con la imprenta en forma de pequeñas estampas grabadas en papel (xilografías o calcografías) que los nobles, monasterios y eruditos pegaban en el interior de sus volúmenes para evitar extravíos tras un préstamo.",
+        "Con el tiempo, la etiqueta pegada evolucionó hacia el sello de caucho y la tenaza de relieve en seco, manteniendo la misma función: dejar constancia elegante de quién es el dueño del ejemplar sin resultar intrusivo como escribir el nombre a bolígrafo."
+      ]
+    },
+    {
+      "id": "en-que-pagina-se-estampa-el-ex-libris",
+      "heading": "En qué página exacta del libro se estampa el Ex Libris",
+      "level": 2,
+      "paragraphs": [
+        "Aunque cada lector es libre de marcar sus libros donde prefiera, el protocolo bibliófilo tradicional distingue tres ubicaciones concretas según el tipo de sello y la encuadernación:"
+      ],
+      "table": {
+        "caption": "Ubicaciones recomendadas para estampar un sello Ex Libris según el tipo de libro",
+        "headers": [
+          "Ubicación en el libro",
+          "Tipo de sello ideal",
+          "Por qué se recomienda"
+        ],
+        "rows": [
+          [
+            "Página de cortesía (primera hoja blanca tras la guarda)",
+            "Sello de madera con tinta o tenaza en borde inferior",
+            "Es el lugar clásico por excelencia; respeta la portada interior y no tapa texto"
+          ],
+          [
+            "Portadilla (esquina inferior derecha)",
+            "Tenaza en seco (41 mm) o sello compacto",
+            "Queda muy elegante junto al título breve en libros sin hoja de cortesía"
+          ],
+          [
+            "Etiqueta adhesiva pegada en la guarda interior",
+            "Tenaza en seco o sello de tinta sobre papel verjurado",
+            "Imprescindible en libros antiguos o con papel muy fino donde la tinta calaría"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "frases-clasicas-y-modernas-para-ex-libris",
+      "heading": "Frases clásicas y modernas para personalizar tu sello",
+      "level": 2,
+      "paragraphs": [
+        "Al encargar tu sello en Amazon o en una imprenta, además de tu nombre y apellidos puedes acompañar el diseño con una leyenda corta. Estas son las fórmulas que mejor funcionan en espacio de 40 mm:"
+      ],
+      "bullets": [
+        "Clásicas en latín: 'Ex Libris [Nombre]', 'Ex Bibliotheca [Apellido]', 'Inter Folia Fructus' (Entre las hojas, el fruto).",
+        "Elegantes en español: 'De la biblioteca de [Nombre]', 'Este libro pertenece a [Nombre]', 'Biblioteca personal de [Nombre]'.",
+        "Originales y cercanas: 'Leído y prestado por [Nombre]', 'Por favor, devuélveme a [Nombre]', 'Un libro más en la estantería de [Nombre]'."
+      ],
+      "callout": {
+        "label": "Precaución con el papel del libro",
+        "text": "Antes de estampar un sello de tinta en un libro nuevo, apoya un cartón fino o una tabla plana debajo de la página para compensar el desnivel del lomo. Si estampas sobre un libro abierto sin apoyo firme debajo, la mitad del sello saldrá borrosa."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor un sello Ex Libris en seco (relieve) o de tinta?",
+      "answer": "El sello en seco es mejor si tienes libros de papel fino, ediciones antiguas o quieres un acabado discreto sin riesgo de manchas. El sello de tinta (de madera o automático) destaca más visualmente y permite ilustraciones detalladas en el centro de la página."
+    },
+    {
+      "question": "¿Se escribe 'Ex Libris' o 'Ex-Libris' con guion?",
+      "answer": "En latín y según la ortografía académica actual en español se escribe separado y sin guion: 'Ex Libris' (o en minúsculas 'ex libris')."
+    },
+    {
+      "question": "¿Puedo estampar una tenaza en seco en la tapa dura de un libro?",
+      "answer": "No. Las tenazas en seco solo funcionan sobre hojas de papel sueltas (de 70 a 160 g/m²). Si intentas meter una cubierta rígida de cartón puedes romper las placas internas de la tenaza."
+    },
+    {
+      "question": "¿Qué tinta debo usar con un sello de madera para que no estropee el papel con los años?",
+      "answer": "Usa siempre tintas libres de ácido (acid-free) y de calidad archivo, como Tsukineko Versafine Clair o Ranger Archival Ink, evitando tintas escolares baratas o tintas al alcohol agresivas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-en-seco-relieve-embosser",
+    "trodat-ideal-seal-tenaza-relieve-analisis",
+    "mejores-sellos-ex-libris-personalizados-libros",
+    "shiny-embosser-em-ed-analisis"
+  ]
+}

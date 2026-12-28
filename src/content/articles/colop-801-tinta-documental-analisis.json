@@ -1,0 +1,220 @@
+{
+  "id": 40,
+  "slug": "colop-801-tinta-documental-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "tintas-y-almohadillas",
+  "title": "Colop 801: Análisis de la Tinta Documental Indeleble DIN ISO 14145-2",
+  "metaDescription": "Evaluamos la tinta Colop 801 de 25 ml: certificada para documentos notariales y oficiales que no deben decolorarse ni borrarse con agua.",
+  "primaryKeyword": "colop 801 tinta",
+  "secondaryKeywords": [
+    "tinta documental colop 801",
+    "tinta din iso 14145-2",
+    "recarga colop printer"
+  ],
+  "searchIntentSummary": "Reseña comercial de la tinta documental Colop 801.",
+  "amazonBrandsModels": [
+    "Colop 801",
+    "Trodat 7011",
+    "Pelikan 84"
+  ],
+  "stampSpecBadge": {
+    "category": "Tinta Documental Base Agua (25 ml)",
+    "impressionSize": "Botella de 25 ml con dosificador antigoteo",
+    "replacementPad": "Compatible con Colop E/10–E/60, Micro 1/2/3, Trodat y Shiny",
+    "idealSurface": "Papel de contratos, actas, notarías, facturas y archivos oficiales",
+    "keyAlert": "La certificación documental DIN ISO 14145-2 aplica sobre papel poroso estándar, nunca sobre plástico ni papel couché"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1205,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La tinta Colop 801 (25 ml) es la tinta base agua de referencia para oficinas, notarías y gestorías que exigen permanencia documental según la norma DIN ISO 14145-2. Resiste la decoloración por luz, la humedad y los intentos de borrado químico en papel poroso, y es totalmente compatible tanto con sellos automáticos Colop como con almohadillas Trodat y tampones de fieltro.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Colop 801 vs. Trodat 7011 vs. Pelikan 84",
+    "headers": [
+      "Producto",
+      "Volumen",
+      "Norma documental",
+      "Resistencia en papel",
+      "Mejor uso"
+    ],
+    "rows": [
+      [
+        "Colop 801",
+        "25 ml",
+        "DIN ISO 14145-2 (negro, azul, verde)",
+        "Muy alta (agua, luz y etanol)",
+        "Notarías, contratos, archivos legales y Colop Printer"
+      ],
+      [
+        "Trodat 7011",
+        "28 ml",
+        "DIN ISO 14145-2 (negro y azul)",
+        "Muy alta (agua y luz)",
+        "Oficina general y sellos Trodat Printy"
+      ],
+      [
+        "Pelikan 84",
+        "28–30 ml",
+        "Estándar oficina",
+        "Media (base tinte clásico)",
+        "Tampones de sobremesa económicos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Colop 801 Tinta Documental para Sellos (25 ml)",
+      "badge": "Certificada DIN ISO 14145-2",
+      "bestFor": "Documentos legales, actas, contratos, contabilidad y recarga de sellos Colop y Trodat",
+      "category": "Tinta documental base agua",
+      "impressionSize": "Botella de 25 ml con punta gotero",
+      "inkOrMaterial": "Tinta pigmentada base agua no tóxica de calidad archivo",
+      "priceRange": "5 € – 8 €",
+      "keySpecs": [
+        "Certificación DIN ISO 14145-2 (en negro, azul y verde) contra falsificación y borrado",
+        "Fórmula base agua libre de disolventes volátiles y olor",
+        "Secado rápido por absorción en papel de 70–120 g/m²",
+        "Compatible con todas las almohadillas Colop (E/10 a E/60), Micro y Trodat"
+      ],
+      "pros": [
+        "Tono negro profundo y muy contrastado incluso en papel reciclado",
+        "No daña las gomas de caucho ni el fotopolímero de los sellos automáticos",
+        "Boquilla limpia que permite dosificar gotas exactas sin manchar la mesa"
+      ],
+      "cons": [
+        "Envase de 25 ml (3 ml menos que el bote de Trodat 7011 al mismo precio)",
+        "No adhiere sobre plásticos, envases brillantes ni metales"
+      ],
+      "analysis": "A simple vista cualquier tinta negra de papelería parece igual, pero cuando firmas un contrato o sellas una escritura que debe permanecer legible durante décadas, la diferencia entre una tinta corriente de colorante soluble y la Colop 801 certificada DIN ISO 14145-2 es crítica. La Colop 801 resiste salpicaduras de agua, exposición prolongada a la luz solar y disolventes suaves empleados para intentar alterar cifras. Además, su densidad pigmentada evita el aspecto grisáceo en las primeras impresiones tras recargar.",
+      "queryES": "Colop 801 tinta sellos 25ml",
+      "queryUS": "Colop 801 stamp pad ink 25ml"
+    },
+    {
+      "name": "Trodat 7011 Tinta Oficial (28 ml)",
+      "badge": "Alternativa con 3 ml extra",
+      "bestFor": "Oficinas que usan mayoritariamente sellos Trodat Printy y buscan un frasco algo mayor",
+      "category": "Tinta base agua de oficina",
+      "impressionSize": "Botella de 28 ml",
+      "inkOrMaterial": "Tinta base agua higroscópica",
+      "priceRange": "5 € – 8 €",
+      "keySpecs": [
+        "28 ml de contenido con ventana de nivel lateral",
+        "Norma DIN ISO 14145-2 en negro y azul",
+        "Compatible también con sellos Colop y Shiny"
+      ],
+      "pros": [
+        "12 % más de producto por un precio prácticamente idéntico",
+        "Gran resistencia a secarse dentro de la almohadilla en climas áridos"
+      ],
+      "cons": [
+        "Mismas limitaciones en superficies no porosas que la Colop 801",
+        "No apta para numeradores metálicos"
+      ],
+      "analysis": "La Trodat 7011 es la competidora directa de la Colop 801. Si encuentras ambas al mismo precio, Trodat te da 28 ml frente a los 25 ml de Colop, mientras que Colop incluye la certificación DIN ISO 14145-2 también en su versión verde además de negro y azul.",
+      "queryES": "Trodat 7011 tinta sellos",
+      "queryUS": "Trodat 7011 stamp ink"
+    },
+    {
+      "name": "Pelikan 84 Tinta para Tampones (30 ml)",
+      "badge": "Opción básica",
+      "bestFor": "Uso escolar o almacenes sin requisitos de archivo legal",
+      "category": "Tinta base agua económica",
+      "impressionSize": "Botella de 28–30 ml",
+      "inkOrMaterial": "Tinta clásica para tampones de fieltro",
+      "priceRange": "4 € – 7 €",
+      "keySpecs": [
+        "Válida para tampones de sobremesa manuales",
+        "Colores tradicionales de papelería"
+      ],
+      "pros": [
+        "Muy económica y fácil de lavar de la piel",
+        "Suficiente para sellos de juego o clasificación interna"
+      ],
+      "cons": [
+        "Sin certificación documental DIN ISO 14145-2 en la gama estándar",
+        "Menor definición en espuma microcelular de sellos automáticos"
+      ],
+      "analysis": "Para tareas internas sin valor legal (como marcar cuadernos o cajas de cartón), la Pelikan 84 cumple su función. Para documentos oficiales, facturas y contratos, la Colop 801 aporta la garantía documental que necesitas.",
+      "queryES": "Pelikan 84 tinta sellos",
+      "queryUS": "Pelikan 84 stamp ink"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-norma-din-iso-14145-2",
+      "heading": "Qué exige realmente la norma documental DIN ISO 14145-2",
+      "level": 2,
+      "paragraphs": [
+        "La norma DIN ISO 14145-2 es el estándar internacional que evalúa la permanencia e inviolabilidad de las tintas de escritura y sellado en documentos oficiales. Para obtener esta certificación, una tinta debe superar pruebas de laboratorio muy estrictas:",
+        "Resistencia al secado rápido sin emborronar, resistencia al agua tras sumergir el papel, resistencia a la luz UV prolongada (para que no se vuelva amarilla ni desaparezca en archivos) y resistencia frente a disolventes químicos como etanol o ácido clorhídrico diluido."
+      ]
+    },
+    {
+      "id": "diferencias-practicas-colop-801-en-oficina",
+      "heading": "Rendimiento real y comportamiento en distintos gramajes de papel",
+      "level": 2,
+      "paragraphs": [
+        "En pruebas de uso diario sobre folio estándar de 80 g/m², papel reciclado y cartulina de carpetas archivadoras de 220 g/m², la Colop 801 muestra una absorción rápida en 1,5 a 3 segundos sin traspasar el reverso de la hoja. Esto resulta especialmente útil cuando sellas facturas a doble cara o talonarios autocopiativos finos.",
+        "Al mantener una formulación libre de disolventes volátiles y aceites minerales, la tinta no reblandece ni deforma las planchas de goma láser o de fotopolímero con el paso de los años. Un solo bote de 25 ml permite realizar entre 20 y 25 recargas completas de almohadillas medianas como la Colop E/30 o la Trodat 6/4912."
+      ]
+    },
+    {
+      "id": "como-aplicar-colop-801-en-almohadillas",
+      "heading": "Cómo recargar almohadillas Colop y Trodat con tinta Colop 801",
+      "level": 2,
+      "paragraphs": [
+        "Para recargar cualquier sello automático o tampón manual con Colop 801, extrae siempre la almohadilla de la carcasa. Aplica unas 6 a 10 gotas en forma de zigzag sobre la superficie de espuma o fieltro —nunca viertas un chorro continuo— y deja reposar la almohadilla boca arriba durante 20 minutos para que la tinta se distribuya por capilaridad.",
+        "Si es una almohadilla muy vieja con la superficie sucia de polvo de papel, limpia suavemente los bordes con un paño seco antes de añadir la tinta nueva."
+      ],
+      "bullets": [
+        "Color negro, azul y verde de Colop 801: cuentan con certificación documental ISO 14145-2.",
+        "Color rojo y violeta: ideales para correcciones, avisos urgentes y contabilidad interna.",
+        "Nunca uses Colop 801 en numeradores metálicos ni sobre plástico o vidrio."
+      ],
+      "callout": {
+        "label": "Evita emborronar al pasar el subrayador",
+        "text": "Aunque la tinta Colop 801 es resistente al agua una vez seca, espera al menos 5–10 segundos tras estampar sobre papel grueso antes de pasar un rotulador fluorescente húmedo por encima para que la punta del subrayador no arrastre el pigmento superficial."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión sobre la tinta Colop 801",
+    "paragraphs": [
+      "La Colop 801 es una tinta de confianza absoluta para despachos profesionales, gestorías, notarías y cualquier empresa que archive documentación en papel durante años.",
+      "Su compatibilidad universal con sellos Colop, Trodat y Shiny la convierte en un consumible práctico y económico; si buscas el máximo volumen por euro, compárala con la Trodat 7011 (28 ml) y elige la que mejor precio tenga en el momento de tu pedido."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar tinta Colop 801 para rellenar un sello Trodat Printy?",
+      "answer": "Sí, sin ningún problema. Ambas marcas utilizan tintas base agua compatibles con el caucho de los sellos automáticos, siempre que respetes el mismo color que ya tenía la almohadilla."
+    },
+    {
+      "question": "¿Sirve la Colop 801 para sellar bolsas de papel kraft o cartón de envío?",
+      "answer": "Sí, funciona perfectamente sobre papel kraft, cartón ondulado sin barniz y sobres porosos, secándose en 2–3 segundos por absorción."
+    },
+    {
+      "question": "¿Qué tinta debo usar si necesito sellar envases de plástico o botellas?",
+      "answer": "Debes usar una tinta base solvente de secado rápido (como Tsukineko StazOn o Noris 191) sobre una almohadilla adecuada, ya que la Colop 801 base agua resbala sobre el plástico."
+    },
+    {
+      "question": "¿Sirve para recargar el sello electrónico Colop e-mark?",
+      "answer": "No. El Colop e-mark es una impresora inkjet y utiliza exclusivamente cartuchos electrónicos específicos (como el Colop C2); nunca intentes rellenarlo con tinta líquida de tampón."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tintas-indelebles-y-secado-rapido-sellos",
+    "tsukineko-stazon-tinta-solvente-analisis",
+    "como-cambiar-almohadilla-trodat-printy",
+    "como-cambiar-almohadilla-colop-printer-shiny"
+  ]
+}

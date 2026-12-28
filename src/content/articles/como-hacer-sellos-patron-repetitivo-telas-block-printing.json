@@ -1,0 +1,198 @@
+{
+  "id": 228,
+  "slug": "como-hacer-sellos-patron-repetitivo-telas-block-printing",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maquinas-y-fabricacion-de-sellos",
+  "title": "Introducción al Block Printing: Cómo Carvar Sellos de Patrón Continuo para Tela",
+  "metaDescription": "Diseño de rapport sin costuras, elección de rodillo brayer, tinta textil de grabado y presión uniforme sobre lino y algodón.",
+  "primaryKeyword": "tecnica block printing tela sellos",
+  "secondaryKeywords": [
+    "estampar tela block printing",
+    "patron repetitivo sello",
+    "carvado textil artesanal"
+  ],
+  "searchIntentSummary": "Tendencia craft en crecimiento.",
+  "amazonBrandsModels": [
+    "Speedball Speedy-Carve",
+    "Speedball Rodillo Brayer",
+    "Speedball Tinta Block Printing"
+  ],
+  "stampSpecBadge": {
+    "category": "Grabado y Estampación Textil (Block Printing)",
+    "impressionSize": "Bloques modulares de 10 × 10 cm o 15 × 15 cm",
+    "replacementPad": "Rodillo brayer de goma blanda + tinta textil de grabado",
+    "idealSurface": "Lino lavado, algodón 100 %, loneta y bolsas tote sin apresto",
+    "keyAlert": "Lava siempre la tela antes de estampar para eliminar el apresto industrial que impide que la tinta fije"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1310,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer block printing textil con patrón continuo (rapport), dibuja el motivo en un cuadrado, córtalo en cuatro cuadrantes e intercambia sus esquinas opuestas para que los bordes encajen sin costuras. Carva el diseño en goma blanda como Speedball Speedy-Carve, entinta con un rodillo brayer de goma usando tinta específica de block printing para tela, estampa sobre algodón o lino prelavado con base acolchada debajo y fija con plancha tras el secado.",
+  "products": [
+    {
+      "name": "Speedball Speedy-Carve (Plancha Rosa 10 × 15 cm o 15 × 30 cm)",
+      "badge": "Goma estándar de carvado",
+      "bestFor": "Tallar sellos botánicos y patrones modulares con curvas limpias",
+      "category": "Plancha de goma blanda para grabado",
+      "impressionSize": "Recortable a medida (espesor ~6 mm)",
+      "inkOrMaterial": "Goma sintética libre de látex de alta flexibilidad",
+      "priceRange": "9 € – 18 €",
+      "keySpecs": [
+        "Textura blanda tipo goma de borrar que no se desmorona en esquinas finas",
+        "Permite transferir dibujos con lápiz grafito o plancha de calor desde impresora láser",
+        "Flexible para adaptarse ligeramente a la trama irregular del lino o algodón"
+      ],
+      "pros": [
+        "Mucho más fácil de tallar que el linóleo tradicional gris sin calentarla",
+        "Resiste cientos de estampaciones textiles y se lava fácil con agua"
+      ],
+      "cons": [
+        "Más cara por centímetro cuadrado que las planchas escolares de linóleo",
+        "Las gubias muy desafiladas pueden pellizcar si no se hace corte continuo"
+      ],
+      "analysis": "La plancha rosa Speedball Speedy-Carve es la base preferida en talleres de block printing textil porque combina facilidad de tallado con la ligera elasticidad necesaria para estampar sobre tejido. A diferencia del linóleo rígido, que exige una prensa de grabado o mucha fuerza para que la tinta entre en la trama de una bolsa de algodón, el grosor de 6 mm de Speedy-Carve cede lo justo al presionar con la mano para dejar una impresión llena y uniforme.",
+      "queryES": "Speedball Speedy-Carve plancha carvado",
+      "queryUS": "Speedball Speedy-Carve block printing"
+    },
+    {
+      "name": "Speedball Rodillo Brayer de Goma Blanda (10 cm / 4\") + Tinta Fabric Block Printing",
+      "badge": "Entintado uniforme",
+      "bestFor": "Aplicar capas finas y homogéneas de tinta textil sobre sellos medianos y grandes",
+      "category": "Rodillo entintador y tinta de grabado textil",
+      "impressionSize": "Ancho de rodillo de 10 cm (4 pulgadas)",
+      "inkOrMaterial": "Rodillo de caucho natural 40/42 shore + tinta base aceite lavable con agua",
+      "priceRange": "16 € – 24 € (rodillo) | 12 € – 16 € (tinta 75 ml)",
+      "keySpecs": [
+        "El brayer distribuye la tinta en micrómetros sin encharcar los huecos carvados",
+        "La tinta Speedball Fabric Block Printing cura al aire sin necesitar plancha obligatoria",
+        "Limpieza de herramientas con agua y jabón antes de que seque"
+      ],
+      "pros": [
+        "Evita el efecto pastoso de los tampones textiles pequeños en sellos de más de 8 cm",
+        "Acabado suave al tacto sobre la tela sin efecto plástico rígido"
+      ],
+      "cons": [
+        "La tinta textil de grabado tarda entre 4 y 7 días en curar por completo antes del primer lavado",
+        "Requiere una bandeja de cristal o metacrilato para extender la tinta con el rodillo"
+      ],
+      "analysis": "Cuando pasas de sellitos de 3 cm a bloques de patrón continuo de 10 × 10 cm, un tampón de tinta textil convencional se queda pequeño y deja marcas de los bordes. El dúo de rodillo brayer de goma blanda y tinta Speedball Fabric Block Printing en tubo resuelve el problema: extiendes una pequeña nuez de tinta sobre una placa acrílica hasta oír un sonido aterciopelado, cargas el rodillo y pasas dos veces sobre el sello tallado. El resultado sobre lino es nítido y soporta lavados domésticos.",
+      "queryES": "Speedball rodillo brayer tinta textil block printing",
+      "queryUS": "Speedball soft rubber brayer fabric block printing ink"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-disenar-patron-repetitivo-rapport",
+      "heading": "Cómo diseñar un patrón continuo (rapport) sin costuras visibles",
+      "level": 2,
+      "paragraphs": [
+        "El secreto de las telas estampadas a mano que parecen impresas en metro continuo es el método del intercambio de cuadrantes. En lugar de intentar dibujar motivos que coincidan a ojo en los bordes del sello, trabaja sobre un cuadrado exacto de papel (por ejemplo, 10 × 10 cm).",
+        "Dibuja tus elementos centrales sin tocar los cuatro bordes exteriores. Después, corta el papel en cuatro cuadrados iguales con una cruz en el centro, intercambia la esquina superior izquierda con la inferior derecha (y la superior derecha con la inferior izquierda) manteniendo los bordes originales hacia dentro, y pégalos con celo por detrás. El nuevo espacio en blanco del centro lo rellenas con más dibujos, transfieres todo a la goma y tendrás un módulo que encaja infinitamente en todas direcciones."
+      ]
+    },
+    {
+      "id": "paso-a-paso-carvado-y-preparacion-tela",
+      "heading": "Preparación de la tela, carvado y entintado con rodillo brayer",
+      "level": 2,
+      "paragraphs": [
+        "Incluso el sello mejor carvado fallará si la tela tiene apresto de fábrica o si estampas directamente sobre una mesa dura de madera. Sigue esta secuencia técnica:"
+      ],
+      "bullets": [
+        "1. Lava y plancha la tela sin suavizante: el algodón y el lino nuevos llevan ceras y almidones industriales que repelen la tinta. Lávalos a 40 °C y plánchalos bien lisos.",
+        "2. Coloca una base acolchada debajo: extiende una manta fina, un fieltro de 5 mm o varias hojas de papel periódico bajo la tela para que la trama absorba la presión del sello.",
+        "3. Carva con profundidad suficiente: en sellos textiles conviene vaciar el fondo al menos 2 mm con gubias en U para que la tela al ceder no recoja tinta de las zonas no deseadas.",
+        "4. Carga la tinta en placa lisa: extiende la tinta con el brayer hasta lograr una textura fina como piel de naranja; si hace picos, sobra tinta.",
+        "5. Marca guías de registro: usa cinta de carrocero o un hilo tensado sobre la tela para alinear cada repetición del sello sin torcer las filas."
+      ]
+    },
+    {
+      "id": "tabla-tintas-y-soportes-textiles",
+      "heading": "Compatibilidad de tintas y telas en block printing",
+      "level": 2,
+      "paragraphs": [
+        "Elegir bien la combinación de fibra textil y tinta determina la suavidad del tejido y la resistencia tras los lavados:"
+      ],
+      "table": {
+        "caption": "Guía técnica de tejidos y tintas para block printing artesanal",
+        "headers": [
+          "Tejido",
+          "Absorción y nitidez",
+          "Tinta recomendada",
+          "Curado antes de lavar"
+        ],
+        "rows": [
+          [
+            "Algodón 100 % (loneta, tote bag)",
+            "Excelente (trama uniforme)",
+            "Speedball Fabric Block Printing / VersaCraft",
+            "4–7 días al aire (o plancha según fabricante)"
+          ],
+          [
+            "Lino natural lavado",
+            "Muy buena (efecto orgánico)",
+            "Tinta block printing textil densa",
+            "7 días al aire sin suavizante"
+          ],
+          [
+            "Mezcla algodón-poliéster (50/50)",
+            "Buena (requiere buena presión)",
+            "Tinta textil con fijación térmica con plancha",
+            "Fijar 3–5 min con plancha sin vapor"
+          ],
+          [
+            "Poliéster técnico o tejido impermeable",
+            "Mala (la tinta resbala)",
+            "No apto para block printing tradicional",
+            "Requiere serigrafía solvente o vinilo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-frecuentes-al-estampar-tela",
+      "heading": "Cómo evitar halos de tinta y sellos mal transferidos",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más habitual al empezar es presionar el sello sobre la tela y balancearlo hacia los lados para intentar que agarre mejor. En tela, cualquier micromovimiento lateral emborrona los bordes. Apoya el bloque plano, presiona con el talón de la mano de forma vertical en el centro y en las cuatro esquinas, y levántalo recto hacia arriba.",
+        "Si ves que la tela queda con zonas moteadas donde se nota el hilo sin tinta, no añadas más tinta al bloque: añade una capa más de fieltro debajo de la tela o aplica un poco más de presión vertical constante durante 3 segundos."
+      ],
+      "callout": {
+        "label": "Truco para sellos grandes sin mango",
+        "text": "Pega un trozo de cinta de carrocero doblada formando un asa en la parte trasera de tu plancha Speedy-Carve, o monta la goma sobre un tablero de DM de 10 mm con cinta de doble cara para poder presionarla con firmeza y levantarla recto sin mancharte los dedos."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar pintura acrílica normal para hacer block printing en tela?",
+      "answer": "La pintura acrílica sola deja la tela acartonada y se agrieta tras varios lavados. Si quieres usar acrílico, debes mezclarlo al 50 % con un médium textil específico y fijarlo con plancha, aunque la tinta Fabric Block Printing da mucha mejor definición con el rodillo."
+    },
+    {
+      "question": "¿Cómo se limpia el sello después de usar tinta textil de grabado?",
+      "answer": "Si usas Speedball Fabric Block Printing (fórmula miscible con agua), limpia el sello y el rodillo inmediatamente con agua tibia y jabón neutro usando un cepillo de dientes suave. Si usas tintas tradicionales al aceite, necesitarás aguarrás mineral o aceite vegetal."
+    },
+    {
+      "question": "¿Cuánto tiempo debo esperar para lavar una camiseta o mantel estampado?",
+      "answer": "Con tinta Speedball Fabric Block Printing se recomienda dejar curar la pieza al aire en un lugar ventilado entre 4 y 7 días antes del primer lavado en agua fría."
+    },
+    {
+      "question": "¿Sirven los sellos de fotopolímero para estampar patrones en tela?",
+      "answer": "Sí, pero tienen un relieve muy bajo (1–2 mm) y es más fácil que la tela toque el fondo si presionas fuerte. Para patrones continuos artesanales, la goma carvada de 6 mm ofrece mucho más margen de profundidad y tacto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-carvado-sellos-gubias-goma",
+    "silhouette-mint-maquina-sellos-analisis",
+    "mejores-maquinas-hacer-sellos-caucho-negocio",
+    "omtech-k40-plus-laser-co2-sellos-analisis"
+  ]
+}

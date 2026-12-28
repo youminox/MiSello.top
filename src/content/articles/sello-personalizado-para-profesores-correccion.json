@@ -1,0 +1,181 @@
+{
+  "id": 294,
+  "slug": "sello-personalizado-para-profesores-correccion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sellos-automaticos-oficina",
+  "title": "Cómo Elegir Sellos Motivacionales y de Corrección para Profesores",
+  "metaDescription": "Ideas de frases, rúbricas rápidas, colores que no traspasan la hoja del cuaderno y formatos apilables o autoentintables para docentes.",
+  "primaryKeyword": "sellos para profesores motivacionales",
+  "secondaryKeywords": [
+    "sellos docentes primaria",
+    "sellos corregir cuadernos",
+    "sello profesor personalizado"
+  ],
+  "searchIntentSummary": "Guía informativa sobre uso pedagógico de sellos escolares.",
+  "amazonBrandsModels": [
+    "Trodat Printy 4911",
+    "Colop Printer 20"
+  ],
+  "stampSpecBadge": {
+    "category": "Sellos Escolares y Pedagógicos",
+    "impressionSize": "38 × 14 mm (rúbricas/frases) o 17–25 mm redondos (motivación)",
+    "replacementPad": "Trodat 6/4911 | Colop E/20",
+    "idealSurface": "Cuadernos escolares de 70–90 g/m², fichas fotocopiadas y agendas",
+    "keyAlert": "Evita sellos con grandes masas rellenas de tinta negra en cuadernos finos de 70 g/m²: la tinta traspasa a la página siguiente"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-24",
+  "publishedAt": "2027-04-24",
+  "updatedAt": "2027-04-24",
+  "readTime": "5 min de lectura",
+  "wordCount": 904,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para corregir cuadernos sin traspasar el papel escolar fino (70–80 g/m²), elige sellos autoentintables compactos de trazo fino y contorno abierto (como el Trodat Printy 4911 o el Colop Printer 20 de 38 × 14 mm) en tintas verde, azul o violeta. Combina un sello motivacional breve con otro de rúbrica rápida (casillas de ortografía, presentación y firma familiar) para ahorrar horas de corrección.",
+  "products": [
+    {
+      "name": "Trodat Printy 4911 (Personalizado para Docentes)",
+      "badge": "Favorito para corrección",
+      "bestFor": "Frases motivadoras con nombre del profe o mini rúbricas de 3 líneas",
+      "category": "Sello automático compacto",
+      "impressionSize": "38 × 14 mm (3–4 líneas)",
+      "inkOrMaterial": "Plástico reciclado ligero con almohadilla 6/4911",
+      "priceRange": "14 € – 20 €",
+      "keySpecs": [
+        "Tamaño ideal para los márgenes de cuadernos A4 y agendas escolares",
+        "Disponible en tinta verde, violeta, azul, rojo o negro",
+        "Visor inferior transparente para apuntar justo debajo del ejercicio",
+        "Recargable durante años con almohadillas 6/4911"
+      ],
+      "pros": [
+        "Mucho más duradero y nítido que los packs de sellos apilables de bazar",
+        "No mancha el estuche si se guarda con tapa o en vertical"
+      ],
+      "cons": [
+        "Solo incluye un diseño por carcasa (frente a torres multi-sello)"
+      ],
+      "analysis": "El Trodat Printy 4911 es el formato más práctico en el aula porque sus 38 × 14 mm caben en cualquier hueco al final de una ficha sin tapar los ejercicios del alumno. Frente a los sellos de gomaespuma baratos que se secan en dos meses, un Printy 4911 personalizado aguanta varios cursos escolares enteros y permite cambiar el color de la almohadilla en segundos.",
+      "queryES": "Trodat Printy 4911 personalizado profesor",
+      "queryUS": "Trodat Printy 4911 custom teacher stamp"
+    },
+    {
+      "name": "Colop Printer 20 (Personalizado Escolar)",
+      "badge": "Alternativa con visor XL",
+      "bestFor": "Profesores que llevan 3 o 4 sellos distintos en el estuche",
+      "category": "Sello automático compacto",
+      "impressionSize": "38 × 14 mm (3–4 líneas)",
+      "inkOrMaterial": "Plástico ABS con ventana superior panorámica",
+      "priceRange": "13 € – 19 €",
+      "keySpecs": [
+        "Ventana superior grande para identificar de un vistazo qué frase es cada sello",
+        "Mecanismo suave ideal para corregir 25–30 cuadernos seguidos sin cansar la mano",
+        "Almohadilla E/20 limpia y segura para uso infantil/escolar",
+        "Compatible con textos bilingües (español/inglés)"
+      ],
+      "pros": [
+        "Si tienes 4 sellos sobre la mesa, su visor grande evita confundir '¡Genial!' con 'Incompleto'",
+        "Tinta base agua lavable fácilmente de manos y mesas"
+      ],
+      "cons": [
+        "En papel muy fino requiere presión suave para no calcar al reverso"
+      ],
+      "analysis": "Cuando un docente utiliza tres o cuatro sellos de colores distintos durante la misma tarde de corrección, la ventana panorámica superior del Colop Printer 20 agiliza mucho el trabajo porque ves la frase exacta antes de cogerlo. Además, su gama ofrece carcasas de colores vivos fáciles de distinguir en el escritorio.",
+      "queryES": "Colop Printer 20 personalizado profesor",
+      "queryUS": "Colop Printer 20 custom teacher stamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "frases-y-rubricas-que-funcionan",
+      "heading": "Ideas de frases motivacionales y rúbricas que ahorran tiempo",
+      "level": 2,
+      "paragraphs": [
+        "Un buen sello escolar no sustituye el comentario pedagógico, pero acelera el feedback repetitivo y refuerza la autoestima en Primaria e Infantil. Lo más efectivo es combinar un sello positivo con otro de seguimiento:"
+      ],
+      "table": {
+        "caption": "Tipos de sellos más útiles según etapa educativa",
+        "headers": [
+          "Tipo de sello",
+          "Ejemplo de texto / diseño",
+          "Medida ideal",
+          "Uso principal"
+        ],
+        "rows": [
+          [
+            "Motivacional breve",
+            "'¡Gran esfuerzo! – Profe Laura' + estrella",
+            "38 × 14 mm o Ø 25 mm",
+            "Infantil y Primer Ciclo de Primaria"
+          ],
+          [
+            "Rúbrica rápida (checklist)",
+            "[ ] Orden  [ ] Letra  [ ] Completo",
+            "47 × 18 mm (Trodat 4912)",
+            "Segundo/Tercer Ciclo y ESO"
+          ],
+          [
+            "Control de tarea / firma",
+            "'Revisado en clase · Firma familia: ____'",
+            "38 × 14 mm",
+            "Agendas y deberes diarios"
+          ],
+          [
+            "Apoyo constructivo",
+            "'¡Casi perfecto! Repasa los detalles'",
+            "38 × 14 mm",
+            "Evitar el rojo punitivo manteniendo exigencia"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "evitar-que-traspase-la-hoja",
+      "heading": "Cómo evitar que la tinta traspase a la otra cara del cuaderno",
+      "level": 2,
+      "paragraphs": [
+        "Los cuadernos escolares económicos suelen usar papel de 70 u 80 g/m², mucho más fino que una cartulina. Si estampas un sello de dibujo relleno con mucha tinta líquida negra o roja, el pigmento calará al reverso y emborronará los ejercicios de la página siguiente.",
+        "Para evitarlo, sigue tres reglas simples al diseñar tu sello: pide dibujos de línea fina (contorno abierto para que los niños puedan incluso colorearlo), evita letras en negrita muy gruesa y elige tinta verde, azul o violeta en lugar de negro saturado. Si acabas de estrenar almohadilla y notas exceso de tinta, haz 10 pruebas en un folio sucio antes de pasar a los cuadernos."
+      ],
+      "callout": {
+        "label": "Autoentintable vs. Torres apilables de bazar",
+        "text": "Los packs de sellos preentintados apilables de plástico blando son baratos, pero suelen secarse en un trimestre, no tienen recambio y sus dibujos se ven borrosos. Un sello autoentintable Trodat o Colop cuesta poco más y te acompaña varios cursos."
+      }
+    },
+    {
+      "id": "sellos-bilingues-y-autonomos",
+      "heading": "Sellos bilingües y autoevaluación del alumnado",
+      "level": 2,
+      "paragraphs": [
+        "En aulas bilingües de inglés o francés funcionan muy bien sellos con mensajes cortos como 'Well done!', 'Try again' o 'Keep it up!' en 38 × 14 mm. También es muy útil encargar un sello de tres casillas (semáforo o caritas de autoevaluación) para que el propio alumno marque cómo se ha sentido con la tarea antes de entregar el cuaderno."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La tinta de los sellos escolares es tóxica para los niños?",
+      "answer": "Las tintas base agua de marcas certificadas como Trodat (7011) y Colop cumplen las normativas europeas de seguridad, no contienen metales pesados ni disolventes agresivos y se lavan de la piel con agua y jabón."
+    },
+    {
+      "question": "¿Qué color de tinta es mejor para corregir sin desmotivar?",
+      "answer": "Muchos docentes sustituyen el rojo tradicional por verde, violeta o azul intenso para las anotaciones de mejora y reservan el verde o naranja para los sellos de felicitación."
+    },
+    {
+      "question": "¿Se puede poner un dibujo propio o Bitmoji en el sello?",
+      "answer": "Sí, siempre que conviertas la imagen a blanco y negro puro (alto contraste sin escalas de grises) antes de subirla al personalizador."
+    },
+    {
+      "question": "¿Cuánto dura la almohadilla de un sello de profesor?",
+      "answer": "Con unas 3.000–4.000 impresiones por cartucho, suele durar un curso escolar completo o incluso más antes de necesitar recambio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-automaticos-personalizados",
+    "trodat-printy-4912-analisis",
+    "trodat-professional-5204-analisis",
+    "mejores-sellos-imprentilla-diy-componibles"
+  ]
+}

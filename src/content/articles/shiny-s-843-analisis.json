@@ -1,0 +1,242 @@
+{
+  "id": 205,
+  "slug": "shiny-s-843-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "sellos-automaticos-oficina",
+  "title": "Shiny S-843: Análisis, Medidas 47x18 mm y Relación Calidad-Precio",
+  "metaDescription": "Análisis técnico del Shiny S-843 (línea Printer rPET): mecanismo fluido, ventana transparente panorámica, recambio S-843-7 y comparativa.",
+  "primaryKeyword": "shiny s-843",
+  "secondaryKeywords": [
+    "sello shiny 843 medidas",
+    "recambio shiny s-843-7",
+    "shiny printer rpet"
+  ],
+  "searchIntentSummary": "Análisis comercial del Shiny S-843.",
+  "amazonBrandsModels": [
+    "Shiny S-843",
+    "Trodat Printy 4912",
+    "Colop Printer 30"
+  ],
+  "stampSpecBadge": {
+    "category": "Sello Automático de Oficina",
+    "impressionSize": "47 × 18 mm (hasta 4–5 líneas de texto)",
+    "replacementPad": "Shiny S-843-7 (negro, azul, rojo, verde, violeta o virgen)",
+    "idealSurface": "Papel de oficina de 70–120 g/m², facturas, albaranes y sobres",
+    "keyAlert": "Para cambiar la almohadilla S-843-7 presiona ligeramente y usa el bloqueo lateral para no forzar la pestaña"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-11",
+  "publishedAt": "2027-03-11",
+  "updatedAt": "2027-03-11",
+  "readTime": "8 min de lectura",
+  "wordCount": 1602,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Shiny S-843 es el sello automático de 47 × 18 mm con mejor relación calidad-precio del catálogo de oficina actual. Comparte exactamente las mismas dimensiones de huella y capacidad (4–5 líneas) que el Trodat Printy 4912 y el Colop Printer 30, pero suele costar entre un 15 % y un 25 % menos, incorpora carcasa ecológica rPET y ofrece una ventana panorámica superior muy amplia para leer el contenido del sello de un vistazo.",
+  "comparisonTable": {
+    "caption": "Comparativa directa: Shiny S-843 frente a Trodat Printy 4912 y Colop Printer 30",
+    "headers": [
+      "Característica",
+      "Shiny S-843 (rPET)",
+      "Trodat Printy 4912",
+      "Colop Printer 30"
+    ],
+    "rows": [
+      [
+        "Área de impresión",
+        "47 × 18 mm",
+        "47 × 18 mm",
+        "47 × 18 mm"
+      ],
+      [
+        "Líneas recomendadas",
+        "4 a 5 líneas",
+        "4 a 5 líneas",
+        "4 a 5 líneas"
+      ],
+      [
+        "Código de almohadilla",
+        "Shiny S-843-7",
+        "Trodat 6/4912",
+        "Colop E/30"
+      ],
+      [
+        "Material de carcasa",
+        "Plástico reciclado rPET",
+        "Plástico reciclado neutro CO2",
+        "ABS de alta resistencia"
+      ],
+      [
+        "Precio medio en Amazon",
+        "13 € – 18 €",
+        "16 € – 24 €",
+        "15 € – 22 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Shiny S-843 (Línea Printer rPET, 47 × 18 mm)",
+      "badge": "Mejor calidad-precio",
+      "bestFor": "Autónomos, despachos y comercios que buscan formato 47 × 18 mm económico y fiable",
+      "category": "Sello automático de oficina",
+      "impressionSize": "47 × 18 mm",
+      "inkOrMaterial": "Carcasa rPET reciclada + almohadilla S-843-7",
+      "priceRange": "13 € – 18 €",
+      "keySpecs": [
+        "Tamaño de placa estándar 47 × 18 mm apto para razón social, NIF, dirección y teléfono",
+        "Ventana panorámica superior de 360° para identificar el diseño desde cualquier ángulo",
+        "Tapa protectora inferior opcional según lote y base transparente para alinear",
+        "Compatible con recambios oficiales Shiny S-843-7 en 5 colores"
+      ],
+      "pros": [
+        "Precio más contenido que sus rivales europeos manteniendo un giro suave",
+        "Base transparente amplia que facilita cuadrar el sello en casillas de formularios",
+        "Fabricado con material reciclado postconsumo (rPET) resistente a golpes cotidianos"
+      ],
+      "cons": [
+        "Los recambios S-843-7 se encuentran más fácil en Amazon que en papelerías de barrio",
+        "El tacto de los botones laterales de bloqueo es algo más firme que en Trodat"
+      ],
+      "analysis": "El Shiny S-843 es la respuesta directa de Shiny al formato rey de oficina (47 × 18 mm). En uso diario sobre facturas, albaranes y sobres, su mecanismo de volteo resulta sorprendentemente silencioso y estable, sin cabeceos laterales gracias a sus patas antideslizantes. Su ventana panorámica superior ocupa casi todo el cabezal, permitiendo leer el texto real a tamaño completo sin confundirlo con otros sellos sobre la mesa. Aunque Trodat sigue teniendo mayor capilaridad en papelerías físicas, en Amazon el Shiny S-843 y sus recambios S-843-7 ofrecen un ahorro claro sin sacrificar nitidez.",
+      "queryES": "Shiny S-843 sello automatico 47x18",
+      "queryUS": "Shiny S-843 self inking stamp"
+    },
+    {
+      "name": "Trodat Printy 4912 (47 × 18 mm)",
+      "badge": "Alternativa más popular",
+      "bestFor": "Quienes prefieren encontrar recambios en cualquier papelería física",
+      "category": "Sello automático de oficina",
+      "impressionSize": "47 × 18 mm",
+      "inkOrMaterial": "Plástico reciclado neutro en CO2 + almohadilla 6/4912",
+      "priceRange": "16 € – 24 €",
+      "keySpecs": [
+        "Almohadilla 6/4912 con pestañas laterales limpias (cero manchas en los dedos)",
+        "Ventana inferior transparente para posicionamiento exacto",
+        "Disponible en versión personalizada o en kit DIY imprentilla (Typo)",
+        "Muelle de retorno suave calibrado para miles de pulsaciones"
+      ],
+      "pros": [
+        "El recambio Trodat 6/4912 se vende en prácticamente cualquier tienda de suministros",
+        "Ergonomía muy refinada en los botones de bloqueo laterales",
+        "Excelente consistencia de presión en las esquinas"
+      ],
+      "cons": [
+        "Suele costar entre 3 € y 6 € más que el Shiny S-843",
+        "Ventana superior ligeramente más pequeña que la panorámica del Shiny"
+      ],
+      "analysis": "El Trodat Printy 4912 es el rival natural del Shiny S-843 y el modelo más extendido en oficinas españolas y latinoamericanas. Si valoras la comodidad absoluta al cambiar el cartucho —gracias a sus aletas laterales que impiden tocar la esponja— y quieres asegurarte de poder comprar un recambio 6/4912 de urgencia en la papelería de la esquina, el sobreprecio de unos pocos euros frente al Shiny está justificado.",
+      "queryES": "Trodat Printy 4912 personalizado",
+      "queryUS": "Trodat Printy 4912 custom stamp"
+    },
+    {
+      "name": "Colop Printer 30 (47 × 18 mm)",
+      "badge": "Alternativa robusta",
+      "bestFor": "Oficinas que valoran carcasa sólida y gran variedad de colores de cuerpo",
+      "category": "Sello automático de oficina",
+      "impressionSize": "47 × 18 mm",
+      "inkOrMaterial": "Polímero ABS + almohadilla Colop E/30",
+      "priceRange": "15 € – 22 €",
+      "keySpecs": [
+        "Área útil idéntica de 47 × 18 mm para 4 o 5 líneas",
+        "Cartucho de tinta Colop E/30 de fácil extracción lateral",
+        "Ventana XXL personalizable en la parte superior",
+        "Topes de goma en la base para evitar deslizamientos en papel satinado"
+      ],
+      "pros": [
+        "Construcción muy sólida que aguanta caídas frecuentes del escritorio",
+        "Giro firme y seco sin vibraciones",
+        "Amplia gama de colores de carcasa para diferenciar departamentos"
+      ],
+      "cons": [
+        "Diseño ligeramente más cuadrado y menos compacto en altura que el Shiny",
+        "Recambio E/30 incompatible con Shiny y Trodat"
+      ],
+      "analysis": "El Colop Printer 30 cierra el trío de referentes en 47 × 18 mm. Destaca por una sensación ligeramente más robusta en la mano y una ventana superior amplia que rivaliza directamente con la del Shiny S-843. Es una alternativa excelente si ya tienes otros sellos Colop en la oficina y quieres unificar repuestos bajo la referencia E/30.",
+      "queryES": "Colop Printer 30 sello 47x18",
+      "queryUS": "Colop Printer 30 custom stamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "medidas-47x18-capacidad-real",
+      "heading": "Qué cabe realmente en los 47 × 18 mm del Shiny S-843",
+      "level": 2,
+      "paragraphs": [
+        "La medida de 47 × 18 mm es el estándar universal para sellos de empresa y autónomos porque ofrece el equilibrio justo entre legibilidad y tamaño compacto de escritorio. En un Shiny S-843 caben cómodamente entre 4 y 5 líneas de texto con una tipografía clara de 7 a 9 puntos.",
+        "Una distribución clásica incluye: nombre comercial o razón social en la línea 1 (en negrita a 9–10 pt), NIF/CIF en la línea 2, dirección postal en la línea 3 y teléfono o correo electrónico en la línea 4. También admite un logotipo sencillo a la izquierda de unos 15 × 15 mm acompañado de 3 o 4 líneas a la derecha, siempre que el logo no tenga tramas grises ni detalles microscópicos."
+      ],
+      "callout": {
+        "label": "Evita saturar la placa",
+        "text": "Aunque técnicamente puedes apretar 6 líneas en 18 mm de alto, el texto bajará de 6 puntos y con el uso diario la tinta acabará rellenando los huecos de letras como la 'e' o la 'a'. Si necesitas 6 líneas, pasa al Shiny S-844 (58 × 22 mm)."
+      }
+    },
+    {
+      "id": "diseno-rpet-ergonomia-y-ventana",
+      "heading": "Construcción rPET, ventana panorámica y fluidez mecánica",
+      "level": 2,
+      "paragraphs": [
+        "La generación actual del Shiny S-843 pertenece a la línea Printer rPET, fabricada con plástico reciclado de botellas postconsumo sin perder rigidez estructural. En la mano se siente ligero pero estable: al presionar, las dos guías laterales descienden de forma paralela para que la goma impacte plana sobre el papel.",
+        "Uno de sus puntos fuertes frente a carcasas más antiguas es la ventana transparente superior de gran formato. Permite colocar la tarjeta de muestra impresa debajo y ver el texto completo desde arriba sin tener que girar el sello ni abrirlo, algo muy práctico cuando conviven cuatro o cinco sellos parecidos sobre la misma mesa."
+      ]
+    },
+    {
+      "id": "recambio-shiny-s-843-7-como-cambiarlo",
+      "heading": "Recambio Shiny S-843-7: cómo sustituirlo sin mancharte",
+      "level": 2,
+      "paragraphs": [
+        "La almohadilla compatible exclusiva de este modelo es la Shiny S-843-7 (no sirven las de Trodat 6/4912 ni Colop E/30, aunque midan lo mismo, porque cambian las guías plásticas). Viene disponible en negro, azul, rojo, verde, violeta y en versión virgen seca para tintas especiales.",
+        "Para cambiarla, presiona el sello unos 4 o 5 milímetros hacia abajo hasta que la almohadilla se separe de la goma, activa el bloqueo lateral y empuja el cartucho usado desde la parte trasera para que salga por el frente. Introduce el cartucho S-843-7 nuevo hasta el tope, libera el bloqueo y haz dos pruebas sobre papel borrador."
+      ],
+      "bullets": [
+        "Un cartucho original S-843-7 rinde entre 3.000 y 5.000 estampaciones antes de perder intensidad.",
+        "Si la carcasa y la goma están en buen estado, reentintar el cartucho con 4 o 5 gotas de tinta base agua (como Trodat 7011 o Shiny Premium) alarga su vida útil.",
+        "Guarda el sello en posición vertical en un lugar alejado de radiadores o sol directo para evitar que la almohadilla se seque."
+      ]
+    },
+    {
+      "id": "diferencia-s843-vs-s842-y-s844",
+      "heading": "Shiny S-843 frente a S-842 y S-844: cuál elegir",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de la misma familia Printer de Shiny, los tres modelos más vendidos se diferencian únicamente por el tamaño de su huella. El Shiny S-842 mide 38 × 14 mm (3 líneas, ideal para nombre y número de colegiado o 'PAGADO' con fecha corta). El Shiny S-843 sube a 47 × 18 mm (4–5 líneas, el estándar fiscal).",
+        "Por encima queda el Shiny S-844 de 58 × 22 mm, pensado para empresas con direcciones largas, dos teléfonos o logotipos anchos de hasta 6 líneas. Si tienes dudas para un sello fiscal completo con dirección y correo, el S-843 suele ser el mínimo recomendable."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: ¿merece la pena comprar el Shiny S-843?",
+    "paragraphs": [
+      "El Shiny S-843 es una compra totalmente recomendable si buscas un sello automático de 47 × 18 mm fiable, ecológico y con mejor precio que Trodat o Colop. Su mecánica soporta perfectamente el ritmo de trabajo diario de una pyme, un comercio o un despacho profesional.",
+      "Solo te aconsejamos pagar la diferencia por el Trodat Printy 4912 si sabes que vas a comprar los recambios exclusivamente en papelerías físicas pequeñas donde no trabajen la marca Shiny. Si compras tus repuestos en Amazon, el Shiny S-843 y su almohadilla S-843-7 cumplen con nota."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La almohadilla Trodat 6/4912 sirve para el Shiny S-843?",
+      "answer": "No. Aunque ambas imprimen 47 × 18 mm, la carcasa plástica del cartucho tiene muescas y carriles diferentes. El Shiny S-843 utiliza exclusivamente la referencia Shiny S-843-7."
+    },
+    {
+      "question": "¿Cuántas líneas de texto caben en un Shiny S-843 sin que queden pequeñas?",
+      "answer": "Lo ideal son 4 líneas holgadas o 5 líneas ajustadas. Con 4 líneas puedes usar un cuerpo de letra muy legible incluso en papeles rugosos o albaranes autocopiativos."
+    },
+    {
+      "question": "¿Se puede usar el Shiny S-843 sobre bolsas de papel kraft o cartón?",
+      "answer": "Sí, siempre que la superficie esté apoyada completamente plana y no sea plástico brillante ni papel barnizado (couché), ya que la tinta estándar base agua resbalaría."
+    },
+    {
+      "question": "¿Incluye tapa protectora para llevar en el bolso o mochila?",
+      "answer": "Algunos packs comerciales incluyen tapa inferior tipo clip, pero de serie el S-843 es un sello de sobremesa con bloqueo lateral. Para transporte diario en bolsillo es mejor optar por la serie Shiny Handy Stamp."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-automaticos-personalizados",
+    "trodat-printy-4912-analisis",
+    "trodat-professional-5204-analisis",
+    "que-datos-debe-llevar-sello-empresa-autonomo"
+  ]
+}

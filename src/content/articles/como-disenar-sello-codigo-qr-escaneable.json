@@ -1,0 +1,199 @@
+{
+  "id": 70,
+  "slug": "como-disenar-sello-codigo-qr-escaneable",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sellos-automaticos-oficina",
+  "title": "Cómo Diseñar un Sello con Código QR que Sí Escanee a la Primera",
+  "metaDescription": "Tamaño mínimo en mm, nivel de corrección de error, margen silencioso y tipo de papel para que tu sello con QR funcione sin fallos en móviles.",
+  "primaryKeyword": "como hacer sello con codigo qr",
+  "secondaryKeywords": [
+    "sello qr tamaño minimo",
+    "errores sello codigo qr",
+    "sello qr packaging"
+  ],
+  "searchIntentSummary": "Guía técnica sobre diseño de sellos con QR en tendencia para negocios.",
+  "amazonBrandsModels": [
+    "Trodat Printy 4924",
+    "Colop Printer Q43"
+  ],
+  "stampSpecBadge": {
+    "category": "Diseño Técnico de Sellos con Código QR",
+    "impressionSize": "Mínimo seguro 30 × 30 mm (óptimo 40 × 40 mm / 43 × 43 mm)",
+    "replacementPad": "6/4924 (Trodat) | E/Q43 (Colop) — tinta negra o azul oscuro",
+    "idealSurface": "Papel liso mate, bolsas kraft finas y tarjetas de visita no estucadas",
+    "keyAlert": "Nunca pongas texto pegado al QR: respeta una zona tranquila (margen blanco) de al menos 4 módulos alrededor"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1370,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para que un sello con código QR escanee a la primera en cualquier móvil, acorta primero la URL para reducir la densidad de cuadraditos (máximo versión 2 o 3), exporta el código en SVG o PNG a 600 DPI sin suavizado, dales al menos 30 × 30 mm de tamaño real al QR (óptimo 35–40 mm en un sello 40×40 o 43×43 mm), usa corrección de errores baja/media (L o M) para no saturar módulos y respeta un margen blanco limpio alrededor.",
+  "products": [
+    {
+      "name": "Trodat Printy 4924 Sello Automático Cuadrado (40 × 40 mm)",
+      "badge": "Medida ideal QR",
+      "bestFor": "Packaging de cafeterías, tarjetas de fidelización, cartas de restaurante y facturas",
+      "category": "Sello automático cuadrado",
+      "impressionSize": "40 × 40 mm",
+      "inkOrMaterial": "Carcasa compacta + almohadilla 6/4924 negra de alto contraste",
+      "priceRange": "24 € – 34 €",
+      "keySpecs": [
+        "Superficie útil de 40 × 40 mm: permite QR de 32 × 32 mm + frase corta debajo",
+        "Base cuadrada con ventana transparente para alinear sin torcer",
+        "Recambio estándar 6/4924 con tinta negra mate de alta lectura óptica",
+        "Mecanismo estable que reparte la presión homogénea en las cuatro esquinas"
+      ],
+      "pros": [
+        "Tamaño perfecto para que cada módulo del QR mida más de 1 mm y no se empaste",
+        "Suficiente espacio para añadir «Escanea la carta» o tu @usuario debajo"
+      ],
+      "cons": [
+        "En cartón ondulado muy rugoso cuesta que apoyen todos los cuadraditos por igual",
+        "Requiere archivo vectorial (SVG/PDF) limpio al encargarlo"
+      ],
+      "analysis": "El Trodat Printy 4924 es la carcasa más equilibrada para sellos con código QR en negocios locales. Su huella de 40 × 40 mm deja margen suficiente para generar un QR de 32–34 mm de lado con su margen silencioso intacto y una línea inferior de llamada a la acción, evitando el error clásico de encoger el QR a 18 mm dentro de un sello rectangular estándar.",
+      "queryES": "Trodat Printy 4924 personalizado",
+      "queryUS": "Trodat Printy 4924 custom stamp"
+    },
+    {
+      "name": "Colop Printer Q43 Sello Cuadrado (43 × 43 mm)",
+      "badge": "Extra margen 43 mm",
+      "bestFor": "Códigos QR con URLs algo más largas o marcos decorativos alrededor",
+      "category": "Sello automático cuadrado grande",
+      "impressionSize": "43 × 43 mm",
+      "inkOrMaterial": "Carcasa robusta + almohadilla E/Q43",
+      "priceRange": "25 € – 36 €",
+      "keySpecs": [
+        "Área de impresión de 43 × 43 mm (3 mm extra por lado frente al 4924)",
+        "Admisión cómoda de logotipos pequeños o texto perimetral sin invadir el QR",
+        "Tinta documental negra de secado rápido en papel y cartulina",
+        "Tapa protectora inferior incluida en muchos kits para transporte"
+      ],
+      "pros": [
+        "Esos 3 mm adicionales marcan la diferencia si incluyes marco + QR + texto",
+        "Impresión muy nítida con goma grabada a 1000 DPI"
+      ],
+      "cons": [
+        "Algo más voluminoso en mano que un sello rectangular de oficina",
+        "No recomendable con tintas de colores claros (amarillo, naranja o rojo claro)"
+      ],
+      "analysis": "Si quieres combinar el código QR con un pequeño marco o el nombre de tu marca arriba y abajo sin sacrificar la legibilidad de la cámara del móvil, el Colop Printer Q43 ofrece 43 × 43 mm reales. Es el formato preferido por tiendas online que sellan bolsas kraft o tarjetas de agradecimiento con enlace directo a reseñas de Google o Instagram.",
+      "queryES": "Colop Printer Q43 personalizado",
+      "queryUS": "Colop Printer Q43 custom stamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-fallan-los-sellos-qr",
+      "heading": "Por qué la mayoría de sellos con QR caseros no escanean (y cómo evitarlo)",
+      "level": 2,
+      "paragraphs": [
+        "Un código QR funciona por contraste binario entre cuadrados negros (módulos) y espacios blancos. Cuando imprimes un QR en papel con impresora láser, cada borde es perfecto; pero al estampar con tinta líquida y caucho flexible, la tinta se expande ligeramente por capilaridad en las fibras del papel (ganancia de punto). Si los cuadraditos son demasiado pequeños, los módulos negros se hinchan, invaden los huecos blancos y la cámara del teléfono no logra descifrar la matriz.",
+        "Para compensar esa expansión natural de la tinta, el diseño del sello QR debe seguir cuatro reglas estrictas antes de enviarlo a grabar:"
+      ],
+      "bullets": [
+        "1. Acorta la URL al máximo: nunca metas un enlace de 120 caracteres con parámetros UTM. Usa un dominio corto (ej. tudominio.es/qr) o un acortador estable para generar un QR de cuadrícula simple (21×21 o 25×25 módulos).",
+        "2. Tamaño mínimo del QR de 30 × 30 mm: por debajo de 25 mm en caucho normal, la tasa de fallo en papel kraft se dispara. El rango seguro es de 32 a 40 mm.",
+        "3. Usa corrección de error Nivel L (7 %) o M (15 %): aunque parezca contradictorio, los niveles altos (Q o H) multiplican el número de cuadraditos y los hacen más pequeños. Salvo que pongas un logo en el centro, usa nivel L o M para tener módulos más grandes y gordos.",
+        "4. Mantén módulos cuadrados puros: evita generadores de QR con puntitos redondos, degradados o formas artísticas; los cuadrados rectos estampan mucho mejor."
+      ]
+    },
+    {
+      "id": "tabla-parametros-optimos-sello-qr",
+      "heading": "Parámetros técnicos recomendados para diseñar tu sello QR",
+      "level": 2,
+      "paragraphs": [
+        "Antes de generar el archivo vectorial para tu proveedor o máquina láser, revisa que tu código cumpla estos valores mínimos de ingeniería de estampación:"
+      ],
+      "table": {
+        "caption": "Especificaciones técnicas seguras para un sello de caucho con código QR",
+        "headers": [
+          "Parámetro",
+          "Valor recomendado",
+          "Qué ocurre si no se cumple"
+        ],
+        "rows": [
+          [
+            "Longitud de la URL",
+            "Menos de 35 caracteres",
+            "Matriz muy densa con módulos diminutos que se empastan"
+          ],
+          [
+            "Tamaño mínimo de módulo",
+            "≥ 1,0 mm × 1,0 mm",
+            "La tinta se junta con el cuadrado vecino en papel poroso"
+          ],
+          [
+            "Tamaño total del QR",
+            "30 × 30 mm a 40 × 40 mm",
+            "Fallos de enfoque en cámaras móviles con poca luz"
+          ],
+          [
+            "Zona tranquila (margen)",
+            "4 módulos blancos libres por cada lado",
+            "El móvil no detecta dónde empieza el código"
+          ],
+          [
+            "Color de tinta",
+            "Negro (óptimo) o azul oscuro",
+            "Rojos, verdes claros o amarillos pierden contraste en cámara"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "eleccion-tinta-y-papel-para-qr",
+      "heading": "Elección de tinta, papel y tecnología (Automático vs. Flash)",
+      "level": 2,
+      "paragraphs": [
+        "Incluso un QR perfectamente diseñado puede fallar si estampas sobre un papel inadecuado o con una almohadilla recién encharcada. En papel de oficina de 80–120 g/m² o bolsas de papel kraft liso, la tinta negra estándar de Trodat o Colop ofrece un contraste excelente siempre que presiones con firmeza vertical sin deslizar el sello.",
+        "Si necesitas estampar el QR en un tamaño más compacto (por ejemplo, 25 × 25 mm en una tarjeta de visita) o sobre papel ligeramente satinado, considera encargar un sello pre-entintado Flash (como Colop EOS) en lugar de caucho tradicional: al no tener relieve que se aplaste con la presión, los cuadrados salen con bordes afilados sin ganancia de punto."
+      ],
+      "callout": {
+        "label": "Prueba obligatoria antes de sellar 500 bolsas",
+        "text": "Cuando recibas tu sello QR, haz cinco estampaciones seguidas sobre el mismo papel o bolsa definitiva y escanéalas con dos teléfonos distintos (iOS y Android) bajo luz interior normal. Si alguna tarda más de 2 segundos, revisa si estás presionando demasiado fuerte."
+      }
+    },
+    {
+      "id": "como-exportar-archivo-para-grabar",
+      "heading": "Cómo exportar el archivo para que la imprenta o el láser no lo pixelen",
+      "level": 2,
+      "paragraphs": [
+        "Nunca envíes una captura de pantalla del móvil ni un JPG comprimido descargado de WhatsApp. Genera el QR en un creador que permita descarga vectorial en formato SVG, EPS o PDF puro (100 % negro #000000 sobre fondo transparente o blanco).",
+        "Si solo dispones de imagen rasterizada (PNG), expórtala a un mínimo de 600 DPI a tamaño real y desactiva cualquier filtro de «suavizado» o antialiasing al escalar, para que cada píxel del borde sea negro sólido o blanco puro sin escalas de grises."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es el tamaño mínimo real para un sello con código QR?",
+      "answer": "El mínimo práctico en sellos de caucho automático es 30 × 30 mm solo para el código QR (con URL corta). Si quieres añadir texto debajo o un marco, sube a una carcasa de 40 × 40 mm (Trodat 4924) o 43 × 43 mm (Colop Q43)."
+    },
+    {
+      "question": "¿Puedo poner el logotipo de mi tienda en el centro del código QR del sello?",
+      "answer": "Es mejor evitarlo en sellos de tinta. Poner un logo en el centro obliga a subir la corrección de errores a nivel H (30 %), lo que hace los cuadraditos mucho más pequeños y aumenta el riesgo de que la tinta los empaste."
+    },
+    {
+      "question": "¿Funciona un sello QR con tinta roja o verde?",
+      "answer": "Las cámaras de los móviles leen el QR en escala de grises analizando el contraste luminoso. El negro y el azul marino funcionan a la primera; el rojo, naranja, verde claro o dorado tienen muy poco contraste bajo luz artificial y suelen fallar."
+    },
+    {
+      "question": "¿Qué hago si mi sello QR ya fabricado no escanea porque salen los cuadros muy gordos?",
+      "answer": "Prueba a estampar con menos presión (un toque suave y rápido) y sobre papel más liso. Si la almohadilla está recién cargada y muy húmeda, haz 10 pruebas en papel absorbente para rebajar el exceso de tinta superficial."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-automaticos-personalizados",
+    "trodat-printy-4912-analisis",
+    "trodat-professional-5204-analisis",
+    "mejores-sellos-imprentilla-diy-componibles"
+  ]
+}

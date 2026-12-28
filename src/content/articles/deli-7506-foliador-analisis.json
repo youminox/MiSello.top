@@ -1,0 +1,213 @@
+{
+  "id": 191,
+  "slug": "deli-7506-foliador-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "fechadores-y-numeradores",
+  "title": "Deli 7506: Análisis del Numerador Foliador Automático Económico",
+  "metaDescription": "Evaluamos el foliador metálico Deli 7506 de 6 dígitos en Amazon: calidad de las ruedas metálicas, tinta incluida y cuándo compensa frente a KW-Trio.",
+  "primaryKeyword": "deli 7506 numerador",
+  "secondaryKeywords": [
+    "numerador deli 7506",
+    "foliador automatico economico",
+    "sello paginador facturas"
+  ],
+  "searchIntentSummary": "Análisis comercial del Deli 7506.",
+  "amazonBrandsModels": [
+    "Deli 7506",
+    "KW-Trio 20600",
+    "Rexel Unistat"
+  ],
+  "stampSpecBadge": {
+    "category": "Numerador Foliador Automático de 6 Dígitos",
+    "impressionSize": "6 dígitos (~5 mm de altura × 26 mm de ancho)",
+    "replacementPad": "Almohadilla interna reemplazable Deli 7506 + tinta negra base aceite/agua",
+    "idealSurface": "Facturas, talonarios de rifas, albaranes, expedientes y boletos",
+    "keyAlert": "Usa únicamente tinta específica para numeradores metálicos; la tinta estándar de caucho seca mal y oxida o atasca las ruedas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1264,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Deli 7506 es el numerador foliador automático de 6 dígitos con mejor relación precio-prestaciones en Amazon para oficinas pequeñas, asociaciones y talleres que necesitan foliar facturas o talonarios sin gastar los más de 60 € de un Reiner alemán. Su cuerpo metálico y sus 7 modos de repetición (0, 1, 2, 3, 4, 6 y 12 veces) cumplen con solvencia en tiradas medias, aunque para miles de golpes diarios conviene subir al KW-Trio 20600.",
+  "comparisonTable": {
+    "caption": "Comparativa de numeradores metálicos de 6 dígitos: Deli 7506 vs. KW-Trio 20600 vs. Rexel Unistat",
+    "headers": [
+      "Modelo",
+      "Dígitos y altura",
+      "Repeticiones",
+      "Material ruedas",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Deli 7506",
+        "6 dígitos (~5 mm)",
+        "0, 1, 2, 3, 4, 6, 12",
+        "Aleación metálica cromada",
+        "Pymes, rifas, archivo ocasional y autónomos"
+      ],
+      [
+        "KW-Trio 20600",
+        "6 dígitos (~4,5–5 mm)",
+        "0, 1, 2, 3, 4, 6, 12",
+        "Acero/aleación reforzada",
+        "Gestorías, imprentas y uso diario medio-alto"
+      ],
+      [
+        "Rexel Unistat (6 dígitos)",
+        "6 dígitos (4,5 mm)",
+        "0, 1, 2, 3, 4, 6, 12",
+        "Metal troquelado clásico",
+        "Entorno corporativo tradicional"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Deli 7506 Numerador Foliador Automático (6 Dígitos)",
+      "badge": "Rey económico",
+      "bestFor": "Foliar talonarios, recibos, expedientes y boletos de rifas con presupuesto ajustado",
+      "category": "Foliador automático metálico",
+      "impressionSize": "6 dígitos numéricos (000001 a 999999)",
+      "inkOrMaterial": "Chasis metálico cromado con mango ergonómico plástico y almohadilla interna",
+      "priceRange": "15 € – 24 €",
+      "keySpecs": [
+        "7 posiciones de avance: 0 (fijo), 1 (consecutivo), 2, 3, 4, 6 y 12 repeticiones",
+        "Incluye bote de tinta, 2 almohadillas de fieltro de repuesto y punzón plástico de ajuste",
+        "Ceros iniciales ocultables (puedes bajar los ceros a la izquierda para imprimir «1» en lugar de «000001»)",
+        "Bloqueo lateral para fijar el mecanismo al guardar o entintar"
+      ],
+      "pros": [
+        "Precio muy inferior al de numeradores europeos (cuesta menos de la tercera parte)",
+        "Llega listo en caja con tinta, almohadillas extra y palillo de ajuste incluidos",
+        "Tacto sorprendentemente firme y legible sobre papel de 80 g/m²"
+      ],
+      "cons": [
+        "El trinquete de salto puede requerir un golpe algo más decidido que un Reiner o KW-Trio",
+        "Los muelles internos muestran fatiga antes si se usa en cadenas de imprenta intensivas"
+      ],
+      "analysis": "El Deli 7506 ha democratizado los foliadores metálicos en Amazon porque resuelve el trabajo de numeración correlativa por unos 20 euros sin recurrir a juguetes de plástico. Sus seis ruedas metálicas grabadas permiten tanto numerar consecutivamente (modo 1) como duplicar o triplicar cada número para facturas con copia (modos 2 y 3). Además, permite hundir las ruedas de los ceros a la izquierda mediante el punzón incluido si prefieres que las primeras páginas salgan limpias sin cinco ceros delante.",
+      "queryES": "Deli 7506 numerador foliador automatico",
+      "queryUS": "Deli 7506 6 digit automatic numbering machine"
+    },
+    {
+      "name": "KW-Trio 20600 (Foliador Metálico de 6 Dígitos)",
+      "badge": "Más robusto en muelles",
+      "bestFor": "Imprentas rápidas, gestorías y oficinas con lotes frecuentes de cientos de hojas",
+      "category": "Numerador automático profesional",
+      "impressionSize": "6 dígitos (~5 mm de altura)",
+      "inkOrMaterial": "Armazón metálico pesado con ruedas de acero de precisión",
+      "priceRange": "28 € – 42 €",
+      "keySpecs": [
+        "Mecanismo de avance por trinquete más suave y tolerante a golpes rápidos",
+        "7 modos de repetición estándar (0, 1, 2, 3, 4, 6, 12)",
+        "Base estable antideslizante que evita el doble salto accidental",
+        "Fácil reposición de almohadillas internas estándar"
+      ],
+      "pros": [
+        "Menor tasa de atascos cuando trabajas a ritmo rápido sobre talonarios gruesos",
+        "Números ligeramente más afilados y consistentes tras miles de ciclos"
+      ],
+      "cons": [
+        "Cuesta casi el doble que el Deli 7506",
+        "Pesa algo más en la mano si numeras durante una hora seguida"
+      ],
+      "analysis": "El KW-Trio 20600 es el escalón intermedio lógico cuando el Deli 7506 se queda corto por volumen de trabajo pero un Reiner B6K alemán (de más de 70 €) se sale de presupuesto. Su punto fuerte está en la suavidad del trinquete y la precisión del retorno del muelle, evitando que las ruedas salten dos números de golpe cuando sellas con prisa.",
+      "queryES": "KW-Trio 20600 numerador automatico",
+      "queryUS": "KW-Trio 20600 numbering machine 6 digit"
+    },
+    {
+      "name": "Rexel Unistat Numerador Automático 6 Dígitos",
+      "badge": "Clásico de oficina",
+      "bestFor": "Departamentos administrativos acostumbrados a consumibles Rexel",
+      "category": "Foliador metálico estándar",
+      "impressionSize": "6 dígitos (4,5 mm)",
+      "inkOrMaterial": "Cuerpo metálico esmaltado con empuñadura clásica",
+      "priceRange": "34 € – 48 €",
+      "keySpecs": [
+        "Tipografía administrativa clásica muy legible en copias autocopiantes",
+        "Selector frontal de repeticiones con bloqueo lateral",
+        "Construcción sólida de marca británica reconocida en papelería corporativa"
+      ],
+      "pros": [
+        "Buena presión sobre papel autocopiativo de dos hojas",
+        "Recambios de almohadilla disponibles en catálogos de material de oficina"
+      ],
+      "cons": [
+        "Precio elevado para ofrecer las mismas funciones básicas que el KW-Trio",
+        "Diseño de mango menos ergonómico que los modelos modernos"
+      ],
+      "analysis": "El Rexel Unistat es un veterano en suministros de oficina que compite por reputación de marca. Aunque su mecánica es fiable y marca con fuerza sobre juegos de albaranes autocopiantes, su precio suele situarse por encima del Deli 7506 y del KW-Trio 20600 sin aportar ventajas mecánicas decisivas para un uso moderado.",
+      "queryES": "Rexel Unistat numerador 6 digitos",
+      "queryUS": "Rexel Unistat 6 digit numbering machine"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-configurar-deli-7506",
+      "heading": "Cómo ajustar los dígitos, ceros iniciales y repeticiones en el Deli 7506",
+      "level": 2,
+      "paragraphs": [
+        "El Deli 7506 funciona mediante un trinquete interno que gira la rueda de las unidades cada vez que el cabezal sube tras estampar. Para ajustar el número de partida sin mancharte ni dañar los dientes metálicos, presiona el mango ligeramente y desliza el seguro rojo/negro lateral para dejar las ruedas visibles.",
+        "Utiliza exclusivamente el punzón de plástico incluido (nunca un destornillador metálico que mellaría los caracteres) para girar cada rueda hasta la cifra deseada. Si quieres ocultar los ceros de la izquierda, empuja esa rueda concreta ligeramente hacia dentro mientras la giras hasta que el cero quede hundido por debajo de la línea de impresión."
+      ],
+      "bullets": [
+        "Posición 0: repite siempre el mismo número indefinidamente (ideal para códigos de lote).",
+        "Posición 1: avanza un número en cada estampación (1, 2, 3, 4...).",
+        "Posición 2 o 3: repite cada cifra dos o tres veces antes de avanzar (ideal para facturas con original y copia)."
+      ]
+    },
+    {
+      "id": "tinta-correcta-y-mantenimiento",
+      "heading": "Qué tinta usar en el Deli 7506 (y el error que atasca las ruedas)",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un Trodat Printy cuya placa es de caucho blando, el Deli 7506 tiene ruedas de metal duro. Las tintas normales de oficina base agua (como Trodat 7011) tienden a escurrirse por el metal y secarse formando una costra pegajosa en los ejes.",
+        "Utiliza siempre la tinta específica incluida en la caja o tinta para numeradores metálicos (tinta grasa/oleosa de baja evaporación). Aplica solo 3 o 4 gotas sobre la almohadilla de fieltro interior cuando las cifras pierdan intensidad; si encharcas la esponja, la tinta goteará por los laterales de las ruedas."
+      ],
+      "callout": {
+        "label": "Superficie de apoyo obligatoria",
+        "text": "Un numerador metálico golpeando directamente contra una mesa de madera o cristal suena muy fuerte y desgasta los caracteres. Coloca siempre una alfombrilla de goma o un bloc de hojas debajo del documento que estás foliando."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: ¿cuándo elegir el Deli 7506 y cuándo pagar más?",
+    "paragraphs": [
+      "Compra el Deli 7506 si necesitas numerar talonarios, recibos, expedientes o papeletas de forma semanal o por campañas puntuales: por unos 20 euros te llevas un foliador metálico completo con tinta y recambios de sobra para años.",
+      "Si trabajas en una imprenta, notaría o departamento de archivo donde se folian cientos de documentos cada mañana, invierte en el KW-Trio 20600 o da el salto a un Reiner B6K alemán para disfrutar de un trinquete más suave y duradero."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Deli 7506 sirve para numerar papel autocopiativo (original + copia)?",
+      "answer": "Sí, al tener ruedas metálicas rígidas ejerce suficiente presión puntual para calcar en el juego autocopiativo superior e inferior, siempre que apoyes el talonario sobre una base firme."
+    },
+    {
+      "question": "¿Por qué a veces salta el número sin haber sellado bien o no avanza?",
+      "answer": "El trinquete avanza solo cuando completas el recorrido de bajada hasta el fondo y sueltas por completo el mango. Si haces pulsaciones cortas a medias, la rueda no llega a engranar."
+    },
+    {
+      "question": "¿Puedo ponerle tinta de sello automático Trodat 7011 al Deli 7506?",
+      "answer": "No es recomendable. La tinta estándar base agua está formulada para goma porosa y no se adhiere bien al metal cromado, generando impresiones con gotitas y acumulando residuos secos en el mecanismo."
+    },
+    {
+      "question": "¿Se venden almohadillas de repuesto sueltas para el Deli 7506?",
+      "answer": "Sí, en Amazon se venden packs de almohadillas compatibles de fieltro para numeradores de 6 dígitos (medida estándar ~38 × 14 mm de fieltro compacto)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-fechadores-automaticos",
+    "mejores-numeradores-automaticos-metalicos",
+    "reiner-b6k-numerador-analisis",
+    "como-configurar-saltos-repeticion-numerador-automatico"
+  ]
+}

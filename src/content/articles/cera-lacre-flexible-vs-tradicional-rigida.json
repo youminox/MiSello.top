@@ -1,0 +1,228 @@
+{
+  "id": 229,
+  "slug": "cera-lacre-flexible-vs-tradicional-rigida",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "sellos-de-lacre",
+  "title": "Cera de Lacre Flexible vs Tradicional Rígida: Diferencias para Envíos",
+  "metaDescription": "Cuál se fractura en pedazos al abrir (efecto histórico) y cuál resiste los rodillos de Correos sin romperse ni despegarse del sobre.",
+  "primaryKeyword": "lacre flexible vs lacre tradicional",
+  "secondaryKeywords": [
+    "lacre que no se rompe",
+    "cera flexible correo postal",
+    "diferencia ceras lacre"
+  ],
+  "searchIntentSummary": "Duelo directo entre formulaciones de cera de lacre.",
+  "amazonBrandsModels": [
+    "J. Herbin Cera Flexible",
+    "J. Herbin Lacre Tradicional"
+  ],
+  "stampSpecBadge": {
+    "category": "Ceras y Formulaciones de Lacre",
+    "impressionSize": "Sellos de latón de 20 a 35 mm de diámetro",
+    "replacementPad": "Pistola baja temperatura (11 mm) o cuchara de fundición",
+    "idealSurface": "Sobres de algodón 120–160 g/m², invitaciones y botellas de vidrio",
+    "keyAlert": "Nunca envíes por correo ordinario un sobre con lacre tradicional rígido en el exterior: las clasificadoras mecánicas lo pulverizan"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2027-03-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1539,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia clave está en la presencia de resina plástica (EVA) frente a goma laca natural: la cera de lacre flexible se dobla sin romperse, soporta los rodillos de clasificación de Correos y no salta en pedazos al abrir el sobre; el lacre tradicional rígido (a base de resina natural) es quebradizo, se fractura con un chasquido limpio al abrirlo y solo debe usarse para entrega en mano, botellas o sobres interiores.",
+  "comparisonTable": {
+    "caption": "Cara a cara: Cera de lacre flexible vs. Lacre tradicional rígido",
+    "headers": [
+      "Criterio técnico",
+      "Cera de Lacre Flexible (con EVA/polímeros)",
+      "Lacre Tradicional Rígido (resina natural)"
+    ],
+    "rows": [
+      [
+        "Composición base",
+        "Ceras + polímeros elásticos (EVA)",
+        "Goma laca, colofonia y pigmentos minerales"
+      ],
+      [
+        "Resistencia a envíos postales",
+        "Alta (se flexiona en las cintas de Correos)",
+        "Nula (se parte en esquirlas al doblarse)"
+      ],
+      [
+        "Comportamiento al abrir el sobre",
+        "Se despega entero o rasga el papel si pega fuerte",
+        "Se fractura en trozos (efecto histórico inviolable)"
+      ],
+      [
+        "Formato habitual de fundición",
+        "Barras para pistola de 11 mm o perlas modernas",
+        "Barras con mecha o barras rectangulares para cuchara"
+      ],
+      [
+        "Nitidez del relieve",
+        "Muy buena (acabado satinado suave)",
+        "Excelente (acabado vítreo muy nítido)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "J. Herbin Cera de Lacre Flexible (Barras para Pistola o Fundición)",
+      "badge": "Ganadora para envíos",
+      "bestFor": "Invitaciones de boda por correo postal, tarjetas y sobres que van a sufrir manipulación",
+      "category": "Cera de lacre flexible profesional",
+      "impressionSize": "Barras de ~11 mm × 10 cm (rinde 6–8 sellos de 25 mm por barra)",
+      "inkOrMaterial": "Fórmula francesa flexible resistente a impactos y torsión",
+      "priceRange": "14 € – 22 € (pack 4–6 barras)",
+      "keySpecs": [
+        "No se agrieta ni se desprende aunque el sobre se doble 90 grados",
+        "Compatible con pistolas termofusibles estándar de 11 mm de baja temperatura",
+        "Adherencia superior sobre papel texturizado, Kraft y algodón"
+      ],
+      "pros": [
+        "Llega intacta a destino incluso tras pasar por máquinas clasificadoras postales",
+        "No genera humo ni olor a resina quemada al fundirse en pistola"
+      ],
+      "cons": [
+        "Cuesta más por sello que las perlas genéricas a granel",
+        "No ofrece el chasquido quebradizo clásico si buscas sensación de lacre antiguo"
+      ],
+      "analysis": "La cera flexible de J. Herbin es el estándar europeo cuando necesitas que un sobre sellado con lacre sobreviva a un envío postal real. Al incorporar polímeros elásticos en su fórmula, el sello resultante tiene una consistencia firme pero maleable: puedes doblar la solapa del sobre sin que el disco de lacre salte ni se resquebraje. Además, al usarse en pistola de baja temperatura (unos 110–130 °C), permite producir decenas de invitaciones seguidas sin hollín ni quemaduras.",
+      "queryES": "J. Herbin cera lacre flexible",
+      "queryUS": "J. Herbin supple sealing wax"
+    },
+    {
+      "name": "J. Herbin Lacre Tradicional con Mecha (o Barra Rígida)",
+      "badge": "Autenticidad histórica",
+      "bestFor": "Botellas de vino, diplomas entregados en mano, caligrafía histórica y sellado de seguridad",
+      "category": "Lacre rígido tradicional quebradizo",
+      "impressionSize": "Barras con mecha o barras de 10 cm (6–8 sellos por barra)",
+      "inkOrMaterial": "Resina natural y goma laca tradicional",
+      "priceRange": "12 € – 19 €",
+      "keySpecs": [
+        "Acabado brillante vítreo con definición extrema de grabados finos",
+        "Se rompe limpiamente al intentar abrir la carta o el precinto",
+        "Olor característico a resina clásica al encender la mecha"
+      ],
+      "pros": [
+        "Muestra al instante si un documento o botella ha sido manipulado",
+        "El relieve queda más duro y definido que en ceras muy blandas"
+      ],
+      "cons": [
+        "Prohibido para envíos postales exteriores: se rompe en el buzón o en tránsito",
+        "La mecha puede manchar de hollín negro los tonos claros si no inclinas bien la barra"
+      ],
+      "analysis": "El lacre tradicional de J. Herbin respeta la receta histórica previa a los plásticos modernos. Es duro, brillante y quebradizo: cuando golpeas o doblas el sello ya frío, se parte en fragmentos limpios. Por esa razón, es la elección correcta si sellas botellas de aceite o licor artesanal, diplomas enrollados o cartas entregadas en mano dentro de un sobre exterior protector. En cambio, si lo pegas en la cara vista de un envío por Correos, llegará hecho polvo.",
+      "queryES": "J. Herbin lacre tradicional mecha",
+      "queryUS": "J. Herbin traditional sealing wax wick"
+    },
+    {
+      "name": "Perlas o Barras de Cera Flexible para Pistola (Packs Surtidos 11 mm)",
+      "badge": "Mejor relación cantidad-precio",
+      "bestFor": "Bodas de más de 80 invitados y producción rápida en serie",
+      "category": "Cera flexible económica para bodas",
+      "impressionSize": "Barras de 11 × 135 mm o perlas octogonales",
+      "inkOrMaterial": "Cera sintética con resina EVA flexible",
+      "priceRange": "10 € – 16 € (pack 15–20 barras o 300 perlas)",
+      "keySpecs": [
+        "Cada barra de 13,5 cm rinde entre 10 y 12 sellos de 25 mm",
+        "Amplia gama de colores metálicos (oro antiguo, champán, burdeos, eucalipto)",
+        "Punto de fusión bajo ideal para trabajar sin burbujas"
+      ],
+      "pros": [
+        "Coste por sello muy bajo para grandes tiradas de invitaciones",
+        "Soporta envíos postales sin romperse"
+      ],
+      "cons": [
+        "Los colores muy claros pueden quedar algo translúcidos si se sobrecalientan",
+        "Requiere pistola limpia para no mezclar residuos de cola termofusible"
+      ],
+      "analysis": "Para eventos grandes donde necesitas sellar entre 80 y 200 sobres, los packs de barras flexibles de 11 mm o perlas modernas ofrecen la mejor economía de escala. Comparten la misma base elástica EVA que evita fracturas en el correo, y permiten trabajar con fluidez usando una pistola dedicada exclusivamente a lacre (nunca reutilices una pistola que haya tenido barra de silicona transparente).",
+      "queryES": "barras cera lacre flexible pistola 11mm",
+      "queryUS": "flexible sealing wax sticks glue gun 11mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-quimica-y-mecanica",
+      "heading": "Por qué una se parte y la otra se dobla: la fórmula química",
+      "level": 2,
+      "paragraphs": [
+        "Aunque a simple vista dos sellos de lacre rojo parezcan idénticos, su comportamiento mecánico es opuesto. El lacre tradicional está formulado con goma laca y resinas naturales duras: al enfriarse cristaliza en una estructura rígida con cero elasticidad. Esa rigidez nació en la Edad Media precisamente como medida de seguridad para que nadie pudiera despegar el sello sin romperlo.",
+        "La cera de lacre flexible moderna sustituye parte de esa resina quebradiza por copolímeros de etileno-acetato de vinilo (EVA) y ceras microcristalinas. El resultado es un disco sólido al tacto pero capaz de flexionarse cuando el sobre pasa por los rodillos curvos de las máquinas clasificadoras postales."
+      ]
+    },
+    {
+      "id": "que-pasa-en-correos-con-cada-cera",
+      "heading": "Qué ocurre realmente en Correos si envías lacre tradicional",
+      "level": 2,
+      "paragraphs": [
+        "Las cartas estándar pasan por cintas transportadoras de alta velocidad que doblan los sobres alrededor de tambores y los apilan a presión. Si colocas un sello de lacre rígido en el exterior, no solo se partirá en pedazos dejando solo el anillo adherido al papel, sino que esos fragmentos duros pueden atascar o rasgar otros sobres.",
+        "Si por estética quieres usar lacre tradicional rígido en tus invitaciones de boda, tienes una única solución segura: sellar el sobre interior o una fajilla de papel vegetal con el lacre tradicional, y meter todo dentro de un segundo sobre exterior de envío sin lacre a la vista."
+      ],
+      "callout": {
+        "label": "Regla para envíos postales",
+        "text": "Si el sello de lacre va en la solapa exterior que verá el cartero, usa siempre cera flexible, pégala bien caliente sobre papel poroso (no satinado) y solicita en la oficina de Correos el matasellos manual para evitar el paso por máquina si el sobre lleva relieve grueso."
+      }
+    },
+    {
+      "id": "como-saber-si-tu-cera-es-flexible",
+      "heading": "Cómo comprobar en 5 segundos si una cera es flexible o rígida",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes barras o perlas en casa sin etiqueta clara, haz esta prueba rápida antes de sellar 100 sobres:"
+      ],
+      "bullets": [
+        "Prueba de la uña: presiona con la uña en el borde de la barra fría. La cera flexible cede ligeramente dejando una pequeña marca; la tradicional es dura como piedra o plástico rígido.",
+        "Prueba del sello en papel de desecho: haz un sello de prueba, espera 2 minutos a que enfríe y dobla el papel por la mitad justo por el centro del sello.",
+        "Resultado: si el lacre se dobla siguiendo el pliegue sin agrietarse, es apto para envío; si suena un clic seco y se parte o salta del papel, es lacre tradicional rígido."
+      ]
+    },
+    {
+      "id": "metodo-fundicion-pistola-vs-cuchara",
+      "heading": "Pistola frente a cuchara: qué método va mejor con cada tipo",
+      "level": 2,
+      "paragraphs": [
+        "La cera flexible en barra está optimizada para pistola termofusible de baja temperatura (10–20 W, 11 mm de diámetro). Permite dosificar la cantidad exacta en 2 segundos y es imprescindible cuando trabajas en serie. También existen perlas flexibles para cuchara sobre hornillo si te gusta mezclar dos o tres colores a la vez para lograr efecto mármol.",
+        "En cambio, el lacre tradicional rígido suele venir en barras con mecha (se encienden como una vela y se gotea) o barras gruesas para cuchara. Nunca metas una barra de lacre tradicional rígido en una pistola termofusible eléctrica: su punto de fusión es distinto, puede quemarse en la boquilla y obstruir el mecanismo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: cuándo comprar cera flexible y cuándo tradicional",
+    "paragraphs": [
+      "Elige cera de lacre flexible (como J. Herbin Supple o barras de 11 mm para pistola) en el 95 % de los casos actuales: invitaciones de boda enviadas por correo, tarjetas de agradecimiento, sobres de regalo y packaging de tienda online. Te ahorras disgustos y entregas el sobre impecable.",
+      "Reserva el lacre tradicional rígido únicamente para precintar botellas de cristal (donde la dureza y el brillo vítreo lucen espectaculares), documentos entregados en mano o proyectos de caligrafía histórica donde quieras que el destinatario rompa el sello al abrir."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La cera flexible se puede despegar sin romper el sobre?",
+      "answer": "Al ser elástica, si tiras despacio desde un borde sobre papel estucado o muy liso puede despegarse entera, pero sobre sobres de algodón o Kraft poroso suele rasgar la capa superficial del papel si se aplicó a la temperatura adecuada."
+    },
+    {
+      "question": "¿Puedo mezclar perlas de cera flexible con lacre tradicional en la cuchara?",
+      "answer": "No es buena idea. Tienen densidades y puntos de fusión distintos; al mezclarlas la cera resultante suele quedar opaca, con grumos o con zonas quebradizas."
+    },
+    {
+      "question": "¿Qué hago si el sello de latón se queda pegado a la cera flexible?",
+      "answer": "Deja que la cera enfríe unos 15–25 segundos antes de levantar el sello y apoya el sello de latón sobre un bloque frío o un acumulador de hielo envuelto en un paño seco entre estampación y estampación."
+    },
+    {
+      "question": "¿Cuántas perlas o barras necesito para 100 invitaciones?",
+      "answer": "Para un sello estándar de 25 mm de diámetro necesitas unas 3 a 4 perlas octogonales por sello (300–400 perlas en total) o unas 12 a 15 barras de pistola de 11 × 100 mm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-sellos-de-lacre-bodas",
+    "j-herbin-lacre-tradicional-y-flexible-analisis",
+    "mejores-pistolas-y-barras-cera-lacre",
+    "como-hacer-sellos-lacre-perfectos-paso-a-paso"
+  ]
+}

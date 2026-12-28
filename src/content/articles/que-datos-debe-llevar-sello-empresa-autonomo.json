@@ -1,0 +1,188 @@
+{
+  "id": 50,
+  "slug": "que-datos-debe-llevar-sello-empresa-autonomo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sellos-automaticos-oficina",
+  "title": "Qué Datos Debe Llevar un Sello de Empresa o Autónomo (España y Latam)",
+  "metaDescription": "Guía práctica con los datos fiscales recomendados para tu sello corporativo: razón social, CIF/NIF, RUC o RFC, domicilio y ejemplos de distribución.",
+  "primaryKeyword": "que datos debe llevar un sello de empresa",
+  "secondaryKeywords": [
+    "sello autonomo datos",
+    "sello empresa ruc cif",
+    "como hacer sello fiscal"
+  ],
+  "searchIntentSummary": "Intención informativa sobre qué información incluir en un sello de empresa.",
+  "amazonBrandsModels": [
+    "Trodat Printy 4912",
+    "Colop Printer 30"
+  ],
+  "stampSpecBadge": {
+    "category": "Diseño y Datos de Sellos Corporativos",
+    "impressionSize": "Estándar 47 × 18 mm (4–5 líneas) o 58 × 22 mm (5–6 líneas)",
+    "replacementPad": "Trodat 6/4912 / Colop E/30 (tinta documental negra o azul)",
+    "idealSurface": "Facturas, albaranes, contratos, recibos y sobres comerciales",
+    "keyAlert": "Evita incluir teléfonos móviles personales o precios que cambian a menudo si quieres que el sello dure años"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1057,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un sello de empresa o autónomo debe incluir como base cuatro datos esenciales: nombre comercial o razón social completa, número de identificación fiscal (NIF/CIF en España; RFC, RUC, NIT o CUIT en Latinoamérica), domicilio fiscal completo con código postal y localidad, y al menos un canal de contacto estable (teléfono fijo o correo corporativo). En tamaño estándar, todo ello encaja perfectamente en un sello automático de 47 × 18 mm (Trodat Printy 4912 o Colop Printer 30).",
+  "products": [
+    {
+      "name": "Trodat Printy 4912 Personalizado (47 × 18 mm)",
+      "badge": "Tamaño estándar empresa",
+      "bestFor": "Incluir logotipo a la izquierda + 4 o 5 líneas de datos fiscales completos",
+      "category": "Sello automático corporativo",
+      "impressionSize": "47 × 18 mm (4–5 líneas)",
+      "inkOrMaterial": "Carcasa Printy 4.0 + almohadilla documental 6/4912",
+      "priceRange": "17 € – 24 €",
+      "keySpecs": [
+        "Medida universal para sellos de empresa, S.L., S.A. y autónomos",
+        "Admite logotipo vectorial a la izquierda y texto fiscal alineado a la derecha",
+        "Tinta negra o azul certificada DIN ISO 14145-2 de validez legal",
+        "Ventana inferior transparente para cuadrar en el recuadro de facturas"
+      ],
+      "pros": [
+        "Equilibrio perfecto entre legibilidad de letra y espacio ocupado en papel",
+        "Repuestos 6/4912 disponibles en cualquier papelería"
+      ],
+      "cons": [
+        "Si tu dirección tiene más de 6 líneas largas, conviene subir al Trodat 4913 (58 × 22 mm)",
+        "No apto para bolsas plastificadas brillantes"
+      ],
+      "analysis": "El Trodat Printy 4912 es el formato por excelencia de los sellos fiscales en España y Latinoamérica. Sus 47 × 18 mm permiten distribuir sin apreturas la razón social en negrita arriba, el NIF/CIF/RUC debajo, la dirección fiscal en dos líneas y el teléfono o correo al pie, manteniendo una tipografía limpia de 8 puntos fácil de leer incluso en albaranes autocopiativos.",
+      "queryES": "Trodat Printy 4912 sello empresa personalizado",
+      "queryUS": "Trodat Printy 4912 custom business stamp"
+    },
+    {
+      "name": "Colop Printer 30 Personalizado (47 × 18 mm)",
+      "badge": "Alternativa directa 47 × 18 mm",
+      "bestFor": "Oficinas que prefieren carcasa Colop con visor superior amplio",
+      "category": "Sello automático corporativo",
+      "impressionSize": "47 × 18 mm (4–5 líneas)",
+      "inkOrMaterial": "Carcasa Colop ABS + almohadilla E/30",
+      "priceRange": "16 € – 23 €",
+      "keySpecs": [
+        "Mismas medidas exactas de 47 × 18 mm que el Trodat 4912",
+        "Tinta documental Colop 801 resistente a la luz y al agua",
+        "Amplia variedad de colores de carcasa para organizar departamentos"
+      ],
+      "pros": [
+        "Mecanismo muy suave para sellar decenas de albaranes seguidos",
+        "Cambio de almohadilla E/30 rápido y limpio"
+      ],
+      "cons": [
+        "Base menos transparente que la del Trodat Printy 4.0",
+        "Recambios E/30 propios de la marca"
+      ],
+      "analysis": "El Colop Printer 30 ofrece exactamente la misma superficie de 47 × 18 mm que el Printy 4912 con la reconocida calidad de fabricación austriaca. Es ideal si buscas diferenciar por color de carcasa el sello fiscal del sello de 'PAGADO' o 'RECIBIDO'.",
+      "queryES": "Colop Printer 30 personalizado",
+      "queryUS": "Colop Printer 30 custom stamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "datos-imprescindibles-y-opcionales",
+      "heading": "Datos obligatorios vs. opcionales en un sello fiscal",
+      "level": 2,
+      "paragraphs": [
+        "Desde el punto de vista legal, en España y la mayoría de países de Latinoamérica un sello físico no es obligatorio por ley para dar validez a una factura o contrato (basta con la firma o los datos impresos), pero en la práctica bancos, administraciones públicas, notarías y recepciones de mercancía siguen exigiéndolo para agilizar trámites.",
+        "Para que tu sello sirva en cualquier trámite sin quedarse obsoleto, estructura la información siguiendo esta tabla:"
+      ],
+      "table": {
+        "caption": "Estructura recomendada de datos para sellos de empresa y autónomos",
+        "headers": [
+          "Dato",
+          "España",
+          "Latinoamérica (MX, CO, AR, PE, CL)",
+          "Recomendación práctica"
+        ],
+        "rows": [
+          [
+            "Titular / Razón Social",
+            "Nombre + Apellidos (autónomo) o Razón Social (S.L. / S.A.)",
+            "Nombre completo o Razón Social (S.A. de C.V., S.A.S., S.R.L.)",
+            "Primera línea en negrita y 1–2 puntos mayor"
+          ],
+          [
+            "Identificador Fiscal",
+            "NIF / CIF (ej. B-12345678)",
+            "RFC (MX), NIT (CO), CUIT (AR), RUC (PE/EC), RUT (CL)",
+            "Imprescindible en la segunda línea"
+          ],
+          [
+            "Domicilio Fiscal",
+            "Calle, n.º, CP, Localidad (Provincia)",
+            "Calle, n.º, Colonia/Barrio, CP, Ciudad",
+            "Evita abreviaturas confusas"
+          ],
+          [
+            "Contacto estable",
+            "Teléfono fijo / Email corporativo / Web",
+            "Teléfono / WhatsApp comercial / Email",
+            "Pon solo datos que no vayas a cambiar en años"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ejemplos-plantillas-segun-perfil",
+      "heading": "3 plantillas listas para copiar según tu actividad",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a encargar tu sello en Amazon ahora mismo, puedes usar cualquiera de estas tres estructuras probadas que encajan perfectamente en un 47 × 18 mm:"
+      ],
+      "bullets": [
+        "Autónomo / Freelance (4 líneas): CARLOS PÉREZ GÓMEZ / NIF: 12345678A / C/ Mayor 45, 2.º B · 28013 Madrid / Tel. 600 000 000 · info@carlosperez.es",
+        "Sociedad Mercantil con Logotipo (5 líneas): [LOGO] TALLERES NORTE, S.L. / CIF: B-98765432 / Pol. Ind. El Viso, Nave 12 / 29006 Málaga / administracion@talleresnorte.es",
+        "Profesional Colegiado (3 líneas, cabe en Trodat 4911): Dra. Marta Ruiz Sánchez / Médica de Familia · Col. 28/45120 / Clínica Centro · Madrid"
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-disenar-sello-empresa",
+      "heading": "4 errores comunes que arruinan un sello de empresa",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más caro es incluir datos volátiles: por ejemplo, poner un código de cuenta bancaria (IBAN) o un número de móvil provisional que cambias a los seis meses. También es un error intentar meter 7 líneas de texto en un sello pequeño de 38 × 14 mm: las letras salen diminutas y se empastan en papel autocopiativo.",
+        "Por último, recuerda que si vas a incluir un logotipo con degradados o sombras grises, los sellos de caucho solo imprimen en tinta sólida plana (sin tonos medios). Convierte siempre tu logotipo a blanco y negro puro antes de enviarlo."
+      ],
+      "callout": {
+        "label": "Qué color de tinta elegir para empresa",
+        "text": "Para documentos legales, contratos y notarías, elige tinta negra o azul oscura certificada DIN ISO 14145-2. El azul tiene una ventaja práctica muy valorada en despachos: permite distinguir de un vistazo si un documento firmado y sellado es el original o una fotocopia en blanco y negro."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es obligatorio poner el número de teléfono o el correo electrónico en el sello?",
+      "answer": "No es obligatorio por ley, pero resulta muy práctico en albaranes y presupuestos. Si temes cambiar de teléfono, puedes poner únicamente el correo electrónico corporativo o la web."
+    },
+    {
+      "question": "¿Qué tamaño de sello necesito si llevo logotipo además de los datos fiscales?",
+      "answer": "Como mínimo un 47 × 18 mm (Trodat Printy 4912 o Colop Printer 30). Si el logotipo es muy ancho o tienes más de 5 líneas de texto, sube al formato 58 × 22 mm (Trodat Printy 4913)."
+    },
+    {
+      "question": "¿Puedo poner el nombre comercial si soy autónomo en lugar de mi nombre y apellidos?",
+      "answer": "Puedes poner el nombre comercial en grande en la primera línea, pero es muy recomendable añadir tu nombre fiscal completo o tu NIF en la segunda línea para que el sello tenga validez identificativa en facturas y trámites bancarios."
+    },
+    {
+      "question": "¿Es mejor un sello automático o uno de madera para la oficina?",
+      "answer": "Para el día a día de una empresa o autónomo, un sello automático autoentintable (Trodat Printy o Colop Printer) es mucho más rápido, limpio y portátil que andar con un sello de madera y un tampón externo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-automaticos-personalizados",
+    "trodat-printy-4912-analisis",
+    "trodat-professional-5204-analisis",
+    "mejores-sellos-imprentilla-diy-componibles"
+  ]
+}

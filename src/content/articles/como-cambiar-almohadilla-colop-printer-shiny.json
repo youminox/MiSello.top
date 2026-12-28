@@ -1,0 +1,219 @@
+{
+  "id": 59,
+  "slug": "como-cambiar-almohadilla-colop-printer-shiny",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tintas-y-almohadillas",
+  "title": "Cómo Cambiar la Almohadilla de un Sello Colop Printer y Shiny Paso a Paso",
+  "metaDescription": "Instrucciones claras para extraer e insertar recambios Colop E/20-E/30 y Shiny S-842-7 sin romper los rieles laterales.",
+  "primaryKeyword": "como cambiar almohadilla colop printer",
+  "secondaryKeywords": [
+    "sacar cartucho colop",
+    "cambiar repuesto shiny",
+    "almohadilla colop atascada"
+  ],
+  "searchIntentSummary": "Tutorial específico para monturas Colop y Shiny.",
+  "amazonBrandsModels": [
+    "Colop E/30",
+    "Shiny S-843"
+  ],
+  "stampSpecBadge": {
+    "category": "Mantenimiento Colop Printer y Shiny S-8xx",
+    "impressionSize": "Colop Printer 10 a 60 | Shiny S-841 a S-845 / S-826 a S-830",
+    "replacementPad": "Colop serie E/xx (E/20, E/30, E/40) | Shiny serie S-8xx-7 (S-842-7, S-843-7)",
+    "idealSurface": "Mesa de trabajo despejada",
+    "keyAlert": "No fuerces el cartucho si el bloqueo está puesto demasiado abajo: en Colop y Shiny las guías laterales son finas y pueden partirse"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1254,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cambiar la almohadilla de un sello Colop Printer o Shiny sin dañar los rieles laterales, presiona la carcasa hacia abajo apenas 3 o 4 milímetros hasta liberar la tensión entre el caucho y la esponja, bloquea los pestillos laterales (en Colop) o el botón frontal (en Shiny) y empuja el cartucho viejo hacia fuera desde un extremo. Introduce el recambio nuevo con la esponja hacia abajo hasta notar el tope y pulsa el sello para desbloquearlo.",
+  "products": [
+    {
+      "name": "Colop E/30 Almohadilla de Repuesto (Pack 2 unidades)",
+      "badge": "Original Colop Printer 30",
+      "bestFor": "Renovar sellos Colop Printer 30 y Printer C30 (47 × 18 mm)",
+      "category": "Cartucho de tinta Colop serie E",
+      "impressionSize": "47 × 18 mm",
+      "inkOrMaterial": "Fieltro de alta densidad + tinta documental Colop 801",
+      "priceRange": "7 € – 10 €",
+      "keySpecs": [
+        "Compatible con Colop Printer 30, Printer C30 y Printer 30/1 Set",
+        "Tinta certificada indeleble según norma DIN ISO 14145-2",
+        "Carcasa rígida con rieles biselados para deslizamiento suave",
+        "Disponible en negro, azul, rojo, verde, violeta y seco sin tinta"
+      ],
+      "pros": [
+        "Encaja con precisión en las guías de Colop sin holguras",
+        "Mantiene la humedad estable incluso tras meses de poco uso"
+      ],
+      "cons": [
+        "No tiene asas sobresalientes tan largas como Trodat; conviene empujar desde el borde plástico",
+        "No es intercambiable con cartuchos Shiny ni Trodat aunque midan igual"
+      ],
+      "analysis": "El cartucho Colop E/30 es el recambio exacto para el modelo más popular de Colop en oficinas (el Printer 30 de 47 × 18 mm). Aunque mide exactamente lo mismo que un Trodat 6/4912, el perfil de sus rieles laterales es distinto, por lo que intentar forzar una marca en otra siempre acaba rompiendo la carcasa. Su fieltro compacto entrega tinta muy uniforme desde la primera impresión.",
+      "queryES": "Colop E/30 almohadilla repuesto",
+      "queryUS": "Colop E/30 replacement ink pad"
+    },
+    {
+      "name": "Shiny S-843-7 Almohadilla de Repuesto Original",
+      "badge": "Original Shiny S-843",
+      "bestFor": "Sellos Shiny S-843, S-853 y S-883 de 47 × 18 mm",
+      "category": "Cartucho de tinta Shiny serie S",
+      "impressionSize": "47 × 18 mm",
+      "inkOrMaterial": "Esponja de poliuretano + tinta base agua Shiny",
+      "priceRange": "6 € – 9 €",
+      "keySpecs": [
+        "Referencia exacta S-843-7 (el sufijo -7 identifica el cartucho de tinta)",
+        "Carcasa con pestaña frontal ergonómica para extraer sin tocar la esponja",
+        "Secado rápido sobre papel estándar de 80–100 g/m²",
+        "Disponible en colores básicos de oficina y versión sin entintar"
+      ],
+      "pros": [
+        "Muy económico y fácil de localizar en packs de 2 o 3 unidades",
+        "Cambio directo desde la ranura lateral sin desmontar la ventana"
+      ],
+      "cons": [
+        "La carcasa plástica es ligeramente más fina que la de Trodat; evita forzar en ángulo",
+        "Conviene comprobar si tu Shiny antiguo es serie S-823 o S-843 antes de pedir"
+      ],
+      "analysis": "Los sellos Shiny utilizan el código de modelo seguido de «-7» para designar sus almohadillas de recambio (por ejemplo, el sello S-843 lleva la almohadilla S-843-7). Su sistema de inserción lateral es muy limpio si se respeta la regla de bajar el carro unos milímetros antes de deslizar el cartucho viejo.",
+      "queryES": "Shiny S-843-7 almohadilla recambio",
+      "queryUS": "Shiny S-843-7 replacement ink pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-cambiar-almohadilla-colop-printer",
+      "heading": "Cómo cambiar la almohadilla en Colop Printer (modelos 10, 20, 30, 40, 50, 60)",
+      "level": 2,
+      "paragraphs": [
+        "Los sellos Colop Printer tienen dos pequeños botones o pestillos de bloqueo situados en los laterales izquierdo y derecho de la carcasa superior. Muchas personas intentan apretar el sello hasta la mitad para bloquearlo, pero si bajas demasiado la placa giratoria se interpone en el hueco del cartucho.",
+        "Para hacerlo bien en el primer intento, sigue esta secuencia:"
+      ],
+      "bullets": [
+        "1. Presiona suavemente la parte superior del Colop solo 3 o 4 milímetros: verás que el cartucho de tinta se separa apenas un par de milímetros de la goma.",
+        "2. Empuja hacia dentro los dos botones laterales (en modelos Printer Compact C20/C30/C40 basta deslizar el pestillo lateral de bloqueo).",
+        "3. Con el cartucho libre, presiona con un dedo desde el borde de plástico de un lateral para que asome por el lado contrario, y tira de él por la carcasa plástica sin tocar la esponja.",
+        "4. Introduce el recambio Colop E/xx nuevo con la tinta mirando hacia abajo hasta que quede completamente enrasado con los laterales de la carcasa.",
+        "5. Aprieta el sello hacia abajo hasta el fondo sobre un folio de prueba: los botones laterales saltarán automáticamente a su posición de trabajo."
+      ]
+    },
+    {
+      "id": "como-cambiar-almohadilla-shiny",
+      "heading": "Cómo cambiar el cartucho en sellos Shiny (series S-842, S-843, S-844 y S-82x)",
+      "level": 2,
+      "paragraphs": [
+        "En los sellos Shiny modernos de la serie S-840 (como el S-842, S-843 o S-844) el sistema es aún más rápido gracias a su botón de bloqueo rojo o negro en el frontal:",
+        "Baja la carcasa superior unos 4 milímetros hasta que la almohadilla quede visible y sin presión contra el caucho, y presiona el botón de bloqueo lateral o frontal. Empuja la almohadilla vieja por un extremo (o tira de la pequeña pestaña saliente) e introduce el recambio S-8xx-7 nuevo con la esponja hacia abajo. Al finalizar, pulsa el sello hacia abajo para liberar el seguro."
+      ],
+      "callout": {
+        "label": "Truco si la almohadilla está atascada",
+        "text": "Si el cartucho lleva años sin cambiarse y se ha pegado por tinta seca en los bordes, nunca hagas palanca con un destornillador contra el plástico fino de la carcasa. Baja el sello esos 4 mm, bloquéalo y empuja suavemente con el extremo plano de una goma de borrar o un palillo de madera desde el lado opuesto."
+      }
+    },
+    {
+      "id": "tabla-codigos-colop-y-shiny",
+      "heading": "Tabla de equivalencias: qué recambio necesita tu Colop o Shiny",
+      "level": 2,
+      "paragraphs": [
+        "Aunque un Colop Printer 30 y un Shiny S-843 estampan exactamente la misma medida (47 × 18 mm), sus cartuchos de tinta no son intercambiables entre sí. Comprueba la referencia exacta en esta tabla:"
+      ],
+      "table": {
+        "caption": "Referencias exactas de almohadillas Colop Printer y Shiny",
+        "headers": [
+          "Medida placa (mm)",
+          "Modelo Colop",
+          "Recambio Colop",
+          "Modelo Shiny",
+          "Recambio Shiny"
+        ],
+        "rows": [
+          [
+            "26 × 10 mm",
+            "Printer 10 / C10",
+            "E/10",
+            "S-841 / S-851",
+            "S-841-7"
+          ],
+          [
+            "38 × 14 mm",
+            "Printer 20 / C20",
+            "E/20",
+            "S-842 / S-852",
+            "S-842-7"
+          ],
+          [
+            "47 × 18 mm",
+            "Printer 30 / C30",
+            "E/30",
+            "S-843 / S-853",
+            "S-843-7"
+          ],
+          [
+            "58 × 22 mm",
+            "Printer 40 / C40",
+            "E/40",
+            "S-844 / S-854",
+            "S-844-7"
+          ],
+          [
+            "69 × 30 mm",
+            "Printer 50 / C50",
+            "E/50",
+            "S-845 / S-825",
+            "S-845-7 / S-825-7"
+          ],
+          [
+            "76 × 37 mm",
+            "Printer 60 / C60",
+            "E/60",
+            "S-830",
+            "S-830-7"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-frecuentes-al-insertar-cartucho",
+      "heading": "Errores comunes al insertar el cartucho nuevo (y por qué sale media huella)",
+      "level": 2,
+      "paragraphs": [
+        "Si tras cambiar la almohadilla notas que el sello imprime solo la mitad superior del texto o hace un ruido raro al bajar, comprueba dos cosas: primero, que no hayas metido el cartucho boca arriba (con el plástico duro hacia la goma y la esponja hacia el techo); segundo, que el cartucho haya entrado recto por los dos rieles internos.",
+        "A veces una de las esquinas del cartucho entra por encima del riel en lugar de por dentro de la guía. Saca el cartucho, mira con una linterna el carril interior a ambos lados y deslízalo paralelo a la mesa sin inclinarlo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve una almohadilla Colop E/30 para un sello Shiny S-843 o Trodat 4912?",
+      "answer": "No. Aunque los tres modelos tienen una placa de 47 × 18 mm, cada fabricante diseña las guías plásticas y los topes laterales con medidas distintas para evitar compatibilidad cruzada."
+    },
+    {
+      "question": "¿Cómo sé qué modelo exacto de Colop o Shiny tengo si se borró la etiqueta?",
+      "answer": "Mide con una regla el tamaño aproximado de la impresión en un folio (por ejemplo, 38 × 14 mm o 47 × 18 mm) y comprueba el código grabado en relieve en el plástico de la almohadilla vieja al sacarla."
+    },
+    {
+      "question": "¿Puedo sacar la almohadilla con el sello bloqueado abajo del todo (posición de viaje)?",
+      "answer": "No. La posición de bloqueo inferior está pensada para guardar el sello compacto en un cajón o bolsillo, pero en esa posición el carro giratorio ocupa el espacio del cartucho. Para cambiar la almohadilla debes bajarlo solo 3–4 mm."
+    },
+    {
+      "question": "¿Cuántas impresiones dura una almohadilla nueva Colop E/30 o Shiny S-843-7?",
+      "answer": "Entre 3.000 y 5.000 impresiones claras sobre papel de oficina estándar, dependiendo de cuánta superficie sólida (fondos negros o logotipos gruesos) tenga el diseño de tu sello."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tintas-indelebles-y-secado-rapido-sellos",
+    "tsukineko-stazon-tinta-solvente-analisis",
+    "mejores-tampones-almohadillas-sobremesa-sellos",
+    "trodat-7011-tinta-oficina-analisis"
+  ]
+}

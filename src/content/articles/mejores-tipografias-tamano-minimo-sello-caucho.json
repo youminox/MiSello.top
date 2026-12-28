@@ -1,0 +1,195 @@
+{
+  "id": 86,
+  "slug": "mejores-tipografias-tamano-minimo-sello-caucho",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sellos-automaticos-oficina",
+  "title": "Tipografías y Tamaño Mínimo de Letra (pt) para Sellos de Caucho",
+  "metaDescription": "Qué fuentes sans, serif y script se graban limpias en goma sin empastarse, grosor mínimo de línea en mm y límite real de cuerpo en puntos.",
+  "primaryKeyword": "tipografias para sellos de caucho",
+  "secondaryKeywords": [
+    "tamaño minimo letra sello",
+    "fuentes recomendadas sello",
+    "grosor trazo sello caucho"
+  ],
+  "searchIntentSummary": "Tutorial de diseño tipográfico para grabado de sellos.",
+  "amazonBrandsModels": [
+    "Trodat Printy 4912",
+    "Trodat Printy 4913"
+  ],
+  "stampSpecBadge": {
+    "category": "Diseño Gráfico y Preimpresión de Sellos",
+    "impressionSize": "Cuerpo mínimo recomendado: 6,5–7 pt (sans) / 8 pt (serif)",
+    "replacementPad": "Grosor mínimo de trazo: 0,25 mm (0,7 pt) en positivo y 0,35 mm en negativo",
+    "idealSurface": "Papel oficina 80 g/m², cartulina lisa y sobres kraft",
+    "keyAlert": "Nunca uses fuentes Ultra Light / Hairline ni fondos negros invertidos con texto pequeño: la tinta cierra los huecos de las letras"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1250,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El tamaño mínimo recomendable para texto en un sello de caucho grabado por láser es de 6,5 a 7 puntos en tipografías palo seco (sans-serif) limpias como Helvetica, Arial, Montserrat o Roboto, y de 8 puntos en tipografías con remates (serif) o manuscritas. El grosor mínimo de cualquier línea o filete no debe bajar de 0,25 mm (0,7 pt) para que no se doble al estampar ni se pierda al grabar.",
+  "products": [
+    {
+      "name": "Trodat Printy 4912 (47 × 18 mm - 4 líneas)",
+      "badge": "Estándar oficina",
+      "bestFor": "Sellos de empresa o autónomo con 3 a 4 líneas legibles a 8–10 puntos",
+      "category": "Sello automático de texto",
+      "impressionSize": "47 × 18 mm",
+      "inkOrMaterial": "Caucho grabado por láser de alta definición (600 ppp)",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "Admite 4 líneas cómodas a 8–9 pt sin apelmazar caracteres",
+        "Recambio 6/4912 con tinta calibrada para papel de 80 g/m²",
+        "Ideal para fuentes sans-serif de oficina (Arial, Calibri, Open Sans)"
+      ],
+      "pros": [
+        "Presión uniforme automática que evita aplastar las letras pequeñas",
+        "Buen equilibrio entre tamaño de bolsillo de escritorio y legibilidad"
+      ],
+      "cons": [
+        "Si intentas meter 6 líneas o un logotipo muy detallado, bajarás de los 6 puntos",
+        "No apto para textos legales largos"
+      ],
+      "analysis": "El Trodat Printy 4912 es el banco de pruebas perfecto para entender los límites tipográficos de un sello. Con 47 × 18 mm, 4 líneas de datos fiscales en Montserrat o Arial a 8,5 pt se leen con total nitidez incluso en copias escaneadas. Cuando un usuario intenta meter 6 líneas en este mismo tamaño, se ve obligado a reducir a 5,5 pt y las 'e', 'a' y 's' acaban convirtiéndose en manchas borrosas.",
+      "queryES": "Trodat Printy 4912 sello personalizado",
+      "queryUS": "Trodat Printy 4912 custom stamp"
+    },
+    {
+      "name": "Trodat Printy 4913 (58 × 22 mm - 5 líneas)",
+      "badge": "Más aire tipográfico",
+      "bestFor": "Diseños con tipografía serif elegante, logotipos con detalle o 5 líneas cómodas",
+      "category": "Sello automático grande",
+      "impressionSize": "58 × 22 mm",
+      "inkOrMaterial": "Caucho láser + carcasa P4 con ventana panorámica",
+      "priceRange": "20 € – 28 €",
+      "keySpecs": [
+        "58 × 22 mm permite mantener 9–10 pt incluso en 5 líneas completas",
+        "Margen suficiente para fuentes serif (Georgia, Garamond) sin perder remates",
+        "Compatible con cartucho 6/4913"
+      ],
+      "pros": [
+        "Evita tener que abreviar calles o usar cuerpos inferiores a 7 pt",
+        "Mucho mejor para logotipos con texto curvo alrededor"
+      ],
+      "cons": [
+        "Carcasa un 20 % más grande sobre la mesa",
+        "Algo más caro que el 4912"
+      ],
+      "analysis": "Siempre que tu diseño incluya tipografías con serifas finas, manuscritas de boda o más de 4 líneas de texto, subir del 4912 al Trodat Printy 4913 (58 × 22 mm) resuelve el 90 % de los problemas de legibilidad. Esos 11 mm extra de ancho y 4 mm de alto permiten aumentar el cuerpo de letra 1,5 puntos y abrir el interlineado para que la tinta respire.",
+      "queryES": "Trodat Printy 4913 sello personalizado",
+      "queryUS": "Trodat Printy 4913 custom stamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-pantalla-engana-en-caucho",
+      "heading": "Por qué una fuente que se ve nítida en pantalla se empasta al estampar en caucho",
+      "level": 2,
+      "paragraphs": [
+        "En la pantalla del ordenador o en una impresora láser de oficina, los píxeles de tóner son rígidos y no se expanden. En un sello de caucho ocurren dos fenómenos físicos simultáneos: primero, la goma es elástica y se ensancha ligeramente (entre 0,08 y 0,15 mm por lado) al presionarla contra el papel; segundo, la tinta líquida penetra por capilaridad en las fibras de la celulosa (ganancia de punto o dot gain).",
+        "Como resultado, todo trazo negro se engrosa ligeramente sobre el papel y todo hueco blanco interior (como el ojo de la 'e', la 'a', la 'g' o el '8') se estrecha. Por eso las fuentes diseñadas para pantallas o revistas de lujo con contrastes extremos entre trazos gruesos y finos fallan estrepitosamente en sellos pequeños."
+      ]
+    },
+    {
+      "id": "tabla-fuentes-y-tamanos-minimos",
+      "heading": "Guía de tamaños mínimos y tipografías recomendadas por estilo",
+      "level": 2,
+      "paragraphs": [
+        "Antes de enviar tu archivo PDF o SVG al fabricante de sellos, comprueba estas métricas reales de taller según la familia tipográfica:"
+      ],
+      "table": {
+        "headers": [
+          "Familia tipográfica",
+          "Cuerpo mínimo (pt)",
+          "Fuentes que graban limpias",
+          "Fuentes a evitar en tamaño pequeño"
+        ],
+        "rows": [
+          [
+            "Sans-serif (Palo seco)",
+            "6,5 – 7 pt",
+            "Arial, Helvetica, Roboto, Montserrat, Open Sans, Futura",
+            "Versiones Ultra Light, Hairline o Condensed extremas"
+          ],
+          [
+            "Serif (Con remates)",
+            "8 – 8,5 pt",
+            "Georgia, Cambria, Rockwell (Slab),Merriweather",
+            "Didot, Bodoni (remates demasiado finos que desaparecen)"
+          ],
+          [
+            "Script / Caligráfica",
+            "10 – 12 pt",
+            "Pacifico, Lobster, Great Vibes (en tamaños ≥14 pt)",
+            "Caligrafías de trazo finísimo tipo pluma inglesa a <12 pt"
+          ],
+          [
+            "Monoespaciada / Técnica",
+            "7,5 – 8 pt",
+            "Courier Prime, Roboto Mono, Consolas",
+            "Courier New muy fina sin negrita"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "reglas-grosor-lineas-e-invertidos",
+      "heading": "Grosor mínimo de líneas, marcos y textos invertidos en negativo",
+      "level": 2,
+      "paragraphs": [
+        "Además del texto, muchos logotipos llevan filetes separadores, iconos o pastillas negras con texto blanco dentro (texto calado o invertido). En grabado láser de goma, una línea positiva (negra) inferior a 0,25 mm (aproximadamente 0,7 pt) tiene una base tan estrecha que se dobla al primer golpe o directamente se vaporiza durante el grabado.",
+        "En sentido inverso, los textos calados en blanco sobre fondo negro sufren el doble de ganancia de tinta: la masa negra circundante exprime tinta hacia dentro de las letras blancas y las cierra. Si quieres usar un recuadro negro con texto blanco en un sello, sube el cuerpo de la letra blanca a un mínimo de 9–10 pt en negrita (Bold) y aumenta el tracking (espaciado entre letras) un +5 %."
+      ],
+      "callout": {
+        "label": "Convierte siempre tus textos a curvas/trazados",
+        "text": "Si envías un archivo SVG o PDF personalizado a un vendedor de Amazon o imprenta, convierte todas las fuentes a contornos (Create Outlines / Path) antes de exportar. Si no lo haces y el taller no tiene instalada tu tipografía, el programa la sustituirá automáticamente por Arial o Times New Roman."
+      }
+    },
+    {
+      "id": "checklist-preimpresion-sellos",
+      "heading": "Checklist rápido antes de encargar tu sello personalizado",
+      "level": 2,
+      "paragraphs": [
+        "Aplica estas cuatro comprobaciones rápidas en tu archivo de diseño (a escala real 1:1 en milímetros) para garantizar una estampación nítida desde el primer día:"
+      ],
+      "bullets": [
+        "Imprime el diseño en tu impresora a tamaño real (100 % sin ajustar a página) sobre un folio normal y míralo a distancia normal de lectura: si ya cuesta leerlo impreso en tóner, en sello de goma saldrá ilegible.",
+        "Asegúrate de que el archivo está en negro puro 100 % (RGB 0,0,0) sin grises ni sombras paralelas: el láser de sellos graba en blanco y negro binario.",
+        "Deja al menos 1,5 mm de margen interior respecto al borde máximo de la placa (por ejemplo, en un 47 × 18 mm, diseña dentro de 44 × 15 mm).",
+        "Aumenta ligeramente el interlineado (115–125 %) y el espaciado entre caracteres (+20 o +30 en textos pequeños de mayúsculas)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es el tamaño mínimo de letra legible en un sello de caucho?",
+      "answer": "En condiciones óptimas sobre papel liso con una fuente palo seco limpia como Arial o Roboto, el límite práctico es 6,5 puntos (unos 1,6 mm de altura de mayúscula). Por debajo de 6 puntos la tinta empieza a rellenar los huecos internos."
+    },
+    {
+      "question": "¿Sirven las fuentes finas tipo Light o Thin para un sello elegante?",
+      "answer": "No en tamaños de texto pequeños. Las variantes Light o Thin suelen tener trazos por debajo de 0,20 mm que se rompen o doblan en la goma. Usa la variante Regular o Medium y gana elegancia con el espaciado entre letras, no adelgazando el trazo."
+    },
+    {
+      "question": "¿Por qué no debo poner degradados ni fotos en un sello de goma?",
+      "answer": "Un sello tradicional solo transfiere tinta o no transfiere tinta (1 bit: blanco o negro). Los grises y degradados deben tramarse en puntitos (halftone), y en sellos pequeños esos puntos se empastan formando manchas oscuras."
+    },
+    {
+      "question": "¿Qué resolución debe tener un logotipo PNG o JPG si no tengo vector?",
+      "answer": "Si no dispones de SVG o PDF vectorial, exporta el logotipo en PNG o BMP en blanco y negro puro a un mínimo de 600 ppp (idealmente 1.200 ppp) al tamaño real en milímetros que tendrá el sello."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-automaticos-personalizados",
+    "trodat-printy-4912-analisis",
+    "trodat-professional-5204-analisis",
+    "mejores-sellos-imprentilla-diy-componibles"
+  ]
+}

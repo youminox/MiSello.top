@@ -1,0 +1,188 @@
+{
+  "id": 46,
+  "slug": "como-empezar-carvar-sellos-goma-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maquinas-y-fabricacion-de-sellos",
+  "title": "Cómo Empezar a Carvar Sellos de Goma Paso a Paso (Guía Principiantes)",
+  "metaDescription": "Desde transferir el dibujo en espejo con lápiz 2B hasta tallar a 45° en forma de pirámide para que los trazos finos no se doblen al estampar.",
+  "primaryKeyword": "como carvar sellos de goma paso a paso",
+  "secondaryKeywords": [
+    "tallar sellos artesanales",
+    "tecnica corte 45 grados sello",
+    "tutorial carvado sellos"
+  ],
+  "searchIntentSummary": "Guía pilar en tendencia DIY en Google Trends.",
+  "amazonBrandsModels": [
+    "Speedball Speedy-Carve",
+    "Mikisyo Power Grip Gubias"
+  ],
+  "stampSpecBadge": {
+    "category": "Carvado Manual de Sellos (Stamp Carving)",
+    "impressionSize": "Planchas desde 10 × 15 cm hasta bloques pequeños de 5 × 5 cm",
+    "replacementPad": "Plancha blanda (Speedy-Carve / Factis) + gubias en V y U",
+    "idealSurface": "Papel artesanal, tela (con tinta textil), sobres y etiquetas",
+    "keyAlert": "Talla siempre alejando la cuchilla de tu mano de sujeción y gira la goma, no la muñeca"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1143,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para empezar a carvar sellos de goma sin frustración, evita el linóleo rígido tradicional y utiliza una plancha blanda de goma sintética (como Speedball Speedy-Carve o Essdee SoftCut) junto con dos gubias básicas: una en 'V' fina para perfilar contornos y una en 'U' para vaciar el fondo. Transfiere tu dibujo en espejo, perfila primero el contorno girando la goma con la mano libre y vacía el resto con cortes suaves hacia fuera.",
+  "products": [
+    {
+      "name": "Speedball Speedy-Carve Plancha de Goma Rosa",
+      "badge": "La mejor goma para empezar",
+      "bestFor": "Principiantes y diseños detallados que requieren cortes suaves como mantequilla",
+      "category": "Plancha de carvado flexible",
+      "impressionSize": "Disponibles en 10 × 15 cm, 15 × 20 cm y 23 × 30 cm",
+      "inkOrMaterial": "Goma elastómera libre de látex de ~6 mm de grosor",
+      "priceRange": "8 € – 15 €",
+      "keySpecs": [
+        "Textura blanda similar a una goma de borrar escolar pero sin desmigajarse",
+        "Admite transferencia directa con lápiz grafito o plancha de tóner láser",
+        "Cero resistencia al corte: reduce el riesgo de que la gubia resbale"
+      ],
+      "pros": [
+        "Ideal para estampar a mano incluso en papeles con textura ligera gracias a su flexibilidad",
+        "Permite hacer curvas muy cerradas con facilidad"
+      ],
+      "cons": [
+        "Más cara por centímetro que el linóleo gris clásico",
+        "Si aprietas demasiado al carvar letras diminutas, la goma blanda puede ceder un poco"
+      ],
+      "analysis": "La plancha rosa Speedball Speedy-Carve es el material más recomendado en talleres de iniciación al carvado de sellos. A diferencia del linóleo marrón tradicional que está duro y resbala si no lo calientas, la Speedy-Carve se corta sin esfuerzo con gubias básicas, no se agrieta en los bordes finos y recoge la tinta de forma uniforme sin necesidad de montar el sello en madera.",
+      "queryES": "Speedball Speedy-Carve plancha goma",
+      "queryUS": "Speedball Speedy-Carve block"
+    },
+    {
+      "name": "Mikisyo Power Grip Set de 5 o 7 Gubias Japonesas",
+      "badge": "Filo profesional duradero",
+      "bestFor": "Quienes buscan gubias afiladas de acero japonés que no se desafilen al tercer sello",
+      "category": "Juego de gubias de carvado",
+      "impressionSize": "Incluye gubia en V, U pequeña, U ancha, plana y cuchilla",
+      "inkOrMaterial": "Acero laminado japonés con mango ergonómico de madera",
+      "priceRange": "24 € – 36 €",
+      "keySpecs": [
+        "Filo de fábrica listo para cortar sin esfuerzo desde el primer minuto",
+        "Mango corto acampanado pensado para apoyar en la palma con control milimétrico",
+        "Incluye gubia en V fina imprescindible para letras y detalles botánicos"
+      ],
+      "pros": [
+        "No desgarra ni mastica la goma como las gubias escolares baratas",
+        "Duran años si las proteges en su caja y las asientas con cuero"
+      ],
+      "cons": [
+        "Al ser acero muy afilado, requiere respetar la regla de mantener los dedos detrás del filo",
+        "Precio superior a los kits de mango plástico intercambiables"
+      ],
+      "analysis": "El 90 % de los principiantes que abandonan el carvado lo hacen por usar gubias escolares sin filo que empujan y desgarran la goma en lugar de cortarla. El set japonés Mikisyo Power Grip es una inversión moderada que marca un antes y un después: la gubia en V desliza limpia alrededor de hojas y letras pequeñas sin esfuerzo.",
+      "queryES": "Mikisyo Power Grip gubias carvado",
+      "queryUS": "Mikisyo Power Grip carving tools"
+    }
+  ],
+  "sections": [
+    {
+      "id": "materiales-basicos-sin-gastar-de-mas",
+      "heading": "Qué necesitas realmente para tu primer sello (sin comprar un taller entero)",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas un maletín de 20 herramientas para hacer sellos bonitos. Con cuatro elementos básicos puedes empezar hoy mismo en cualquier mesa de casa:"
+      ],
+      "table": {
+        "caption": "Lista mínima recomendada para empezar a carvar sellos de goma",
+        "headers": [
+          "Herramienta / Material",
+          "Función exacta",
+          "Recomendación práctica"
+        ],
+        "rows": [
+          [
+            "Plancha de goma blanda",
+            "Soporte donde se talla el relieve",
+            "Speedball Speedy-Carve o Essdee SoftCut (6 mm)"
+          ],
+          [
+            "Gubia en 'V' (triángulo fino)",
+            "Perfilar el contorno exterior de letras y dibujos",
+            "Mikisyo Power Grip o cuchilla N.º 1"
+          ],
+          [
+            "Gubia en 'U' (media caña)",
+            "Vaciar el fondo y las zonas grandes que no deben imprimir",
+            "Medida media (3–4 mm) + ancha (6 mm)"
+          ],
+          [
+            "Lápiz blando 2B/4B + papel vegetal",
+            "Transferir el dibujo invertido a la goma",
+            "Imprescindible para textos en espejo"
+          ],
+          [
+            "Tampón de tinta pigmentada",
+            "Probar avances y estampar el sello terminado",
+            "Versafine Clair o tampón textil/craft"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cinco-pasos-carvar-primer-sello",
+      "heading": "Los 5 pasos para carvar tu primer sello sin errores",
+      "level": 2,
+      "paragraphs": [
+        "Para tu primer proyecto elige un diseño sencillo con líneas gruesas y pocos recovecos (una hoja de monstera, una estrella o tus iniciales grandes). Sigue este orden:"
+      ],
+      "bullets": [
+        "1. Dibuja y transfiere en espejo: dibuja el motivo en papel vegetal con lápiz 2B, dale la vuelta boca abajo sobre la goma y frota por detrás para transferirlo invertido.",
+        "2. Perfila el contorno con la gubia en V: crea un 'foso' de seguridad rodeando todo el dibujo a 1 mm de distancia del trazo de lápiz. Hazlo girando la goma con tu mano izquierda mientras la gubia avanza casi recta.",
+        "3. Vacía las zonas interiores pequeñas: retira los huecos cerrados (como el interior de una 'O' o entre pétalos) con la gubia en V o una U estrecha.",
+        "4. Rebaja el fondo exterior con la gubia en U: vacía todo lo que rodea al dibujo a unos 1,5–2 mm de profundidad para que no recoja tinta del tampón.",
+        "5. Recorta y prueba: recorta el exceso de goma alrededor del sello con un cúter y regla metálica (en corte ligeramente biselado hacia fuera), entinta con el tampón y haz una prueba en papel para limpiar cualquier rebaba que haya quedado alta."
+      ]
+    },
+    {
+      "id": "reglas-seguridad-y-tecnica-de-corte",
+      "heading": "Técnica de manos y seguridad para no cortarte nunca",
+      "level": 2,
+      "paragraphs": [
+        "La regla número uno del carvado es tan simple como vital: tu mano libre (la que sujeta la goma) debe estar siempre DETRÁS de la punta de la gubia o a un lado, nunca en la trayectoria del corte.",
+        "Además, en las curvas cerradas no intentes girar la muñeca de la mano que lleva la gubia; mantén la gubia en un ángulo constante de unos 20–30 grados respecto a la goma y ve rotando la plancha sobre la mesa con la otra mano. Así conseguirás curvas suaves sin dientes de sierra."
+      ],
+      "callout": {
+        "label": "Truco para detectar zonas sin vaciar antes de entintar",
+        "text": "Si quieres ver qué partes del fondo siguen demasiado altas antes de manchar tu tampón definitivo, pasa suavemente una almohadilla de tinta clara o frota un poco de tiza por encima y estampa en un papel sucio: cualquier punto que manche el fondo necesita un pase rápido de gubia en U."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo empezar carvando gomas de borrar escolares Milan o Staedtler?",
+      "answer": "Sí, las gomas de borrar blancas escolares sirven perfectamente para practicar diseños pequeños de 2 × 2 cm y comprobar si te gusta la técnica antes de comprar planchas grandes."
+    },
+    {
+      "question": "¿Hace falta pegar el sello carvado en un taco de madera?",
+      "answer": "No es obligatorio. Las planchas de 6 mm como Speedy-Carve tienen grosor suficiente para sujetarlas directamente con los dedos, aunque montarlas sobre un bloque de madera con cola de contacto o cinta doble cara facilita aplicar presión uniforme en sellos grandes."
+    },
+    {
+      "question": "¿Por qué me salen rayas o manchas alrededor del dibujo al estampar?",
+      "answer": "Es el efecto llamado 'chatter' (ruido de fondo) y es muy típico al empezar. Ocurre porque las crestas que deja la gubia en U en el fondo están casi tan altas como el sello, o porque presionas el tampón demasiado fuerte. Rebaja 1 mm más esas crestas y entinta dando toques suaves."
+    },
+    {
+      "question": "¿Cómo limpio el sello carvado después de usarlo?",
+      "answer": "Con tinta base agua o pigmentada estándar, limpia la goma con una toallita húmeda sin alcohol o bajo el grifo con agua tibia y un poco de jabón neutro. Sécalo bien antes de guardarlo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-carvado-sellos-gubias-goma",
+    "silhouette-mint-maquina-sellos-analisis",
+    "mejores-maquinas-hacer-sellos-caucho-negocio",
+    "omtech-k40-plus-laser-co2-sellos-analisis"
+  ]
+}

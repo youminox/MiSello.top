@@ -1,0 +1,195 @@
+{
+  "id": 252,
+  "slug": "diferencia-tinta-base-agua-aceite-solvente",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tintas-y-almohadillas",
+  "title": "Tinta Base Agua vs Base Aceite vs Solvente: Guía Química para Sellos",
+  "metaDescription": "Cómo seca cada tinta (absorción vs evaporación), olor, mantenimiento del sello y por qué jamás deben mezclarse dos químicas en el mismo tampón.",
+  "primaryKeyword": "diferencia tinta base agua aceite y solvente",
+  "secondaryKeywords": [
+    "tipos de tinta para sellos",
+    "tinta al agua o al aceite",
+    "quimica tintas estampado"
+  ],
+  "searchIntentSummary": "Guía educativa pilar sobre química de tintas.",
+  "amazonBrandsModels": [
+    "Trodat 7011",
+    "Tsukineko StazOn",
+    "Noris Color 191"
+  ],
+  "stampSpecBadge": {
+    "category": "Química y Compatibilidad de Tintas",
+    "impressionSize": "Aplicable a tampones de fieltro, microporosos y sellos automáticos",
+    "replacementPad": "Almohadilla limpia dedicada por cada familia química",
+    "idealSurface": "Base agua: papel/cartón | Base aceite: archivo/pre-entintados | Solvente: plástico/metal",
+    "keyAlert": "Nunca mezcles tintas de distinta base en la misma almohadilla: coagulan y obstruyen los poros"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "5 min de lectura",
+  "wordCount": 1035,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia clave está en su vehículo líquido y método de secado: las tintas base agua secan por absorción en el papel y no dañan gomas ni fotopolímeros; las de base aceite secan lento pero resisten el agua una vez curadas y nutren los sellos flash; las tintas solventes (base alcohol o cetona) secan en segundos por evaporación para fijarse sobre plástico, metal o vidrio, aunque requieren almohadillas de fieltro y limpieza específica.",
+  "products": [
+    {
+      "name": "Trodat 7011 Tinta para Sellos Base Agua (28 ml)",
+      "badge": "Referencia base agua",
+      "bestFor": "Recargar sellos automáticos de oficina sobre papel y cartulina porosa",
+      "category": "Tinta documental base agua",
+      "impressionSize": "Botella con boquilla dosificadora de 28 ml",
+      "inkOrMaterial": "Vehículo acuoso con glicerina y colorante documental DIN ISO 14145-2",
+      "priceRange": "5 € – 8 €",
+      "keySpecs": [
+        "Secado por absorción en 2–4 segundos sobre folio estándar de 80 g/m²",
+        "Sin olor penetrante y libre de disolventes agresivos",
+        "Compatible con goma natural, caucho láser y fotopolímero"
+      ],
+      "pros": [
+        "No se seca dentro del sello automático aunque pases semanas sin taparlo",
+        "Se limpia fácilmente de las manos y de la mesa con agua y jabón"
+      ],
+      "cons": [
+        "No adhiere ni seca sobre plásticos brillantes, bolsas laminadas o metal"
+      ],
+      "analysis": "La Trodat 7011 ejemplifica la química clásica de oficina: agua purificada mezclada con humectantes como la glicerina para que la almohadilla interna del sello no se endurezca al contacto con el aire. Al estampar sobre papel sin estucar, la celulosa chupa el vehículo líquido al instante y deja el pigmento anclado en la fibra.",
+      "queryES": "Trodat 7011 tinta sellos 28 ml",
+      "queryUS": "Trodat 7011 stamp ink 28ml"
+    },
+    {
+      "name": "Tsukineko StazOn Tinta Solvente (Tampón)",
+      "badge": "Referencia solvente",
+      "bestFor": "Estampar sobre plástico, vidrio, metal, acetato y papel couché",
+      "category": "Tinta permanente de secado por evaporación",
+      "impressionSize": "Almohadilla de fieltro de 96 × 63 mm con tapa interior",
+      "inkOrMaterial": "Base alcohol/solvente de secado rápido (3–15 s en no porosos)",
+      "priceRange": "10 € – 14 €",
+      "keySpecs": [
+        "Incluye tapa plástica interna para frenar la evaporación del disolvente",
+        "Resiste agua y roce en superficies no porosas tras secar completamente",
+        "Requiere limpiador StazOn Cleaner para retirar residuos del caucho"
+      ],
+      "pros": [
+        "Fija trazos nítidos en materiales donde cualquier tinta al agua resbalaría",
+        "Secado casi instantáneo sobre envases barnizados"
+      ],
+      "cons": [
+        "Puede resecar o deformar sellos transparentes de silicona barata si no se limpian rápido"
+      ],
+      "analysis": "Tsukineko StazOn demuestra cómo trabaja una tinta solvente: en lugar de esperar a que el papel absorba el líquido, el disolvente volátil se evapora al aire dejando una película de resina pigmentada pegada a la superficie lisa. Por eso exige cerrar siempre su tapa protectora interna y limpiar la goma tras la sesión.",
+      "queryES": "Tsukineko StazOn tampón tinta permanente",
+      "queryUS": "Tsukineko StazOn solvent ink pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-seca-cada-tinta",
+      "heading": "Absorción frente a evaporación: el mecanismo de secado",
+      "level": 2,
+      "paragraphs": [
+        "Entender por qué una tinta funciona en un sobre kraft y fracasa en una bolsa de polipropileno empieza por su mecanismo físico de secado. Las tintas base agua (como Trodat 7011 o Colop 801) contienen humectantes que impiden que se evaporen en el tampón; dependen al 100 % de que las fibras del papel absorban el líquido por capilaridad.",
+        "Las tintas solventes (como Noris 191 o Tsukineko StazOn) siguen el camino opuesto: utilizan alcoholes o ésteres volátiles que se evaporan en contacto con el aire en 3 a 20 segundos, depositando una resina adherente sobre vidrio, metal o plástico. Por su parte, las tintas base aceite (como las de sellos pre-entintados flash o pigmentadas de archivo) penetran lentamente en la fibra o curan por oxidación, ofreciendo gran resistencia al agua y a la luz sin evaporar disolventes fuertes."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-quimica-tintas",
+      "heading": "Comparativa técnica: base agua, base aceite y base solvente",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar un bote de recarga o un tampón nuevo, revisa esta tabla para emparejar la química de la tinta con tu soporte y el material de tu sello:"
+      ],
+      "table": {
+        "headers": [
+          "Propiedad",
+          "Tinta Base Agua",
+          "Tinta Base Aceite",
+          "Tinta Base Solvente"
+        ],
+        "rows": [
+          [
+            "Mecanismo de secado",
+            "Absorción en papel poroso",
+            "Penetración lenta / oxidación",
+            "Evaporación rápida al aire"
+          ],
+          [
+            "Superficies compatibles",
+            "Papel, cartón, madera cruda",
+            "Papel, cartulina, documentos archivo",
+            "Plástico, metal, vidrio, couché"
+          ],
+          [
+            "Olor y ventilación",
+            "Inodora",
+            "Olor muy leve",
+            "Olor químico marcado (ventilar)"
+          ],
+          [
+            "Almohadilla adecuada",
+            "Espuma microcelular o fieltro",
+            "Fieltro o espuma flash dedicada",
+            "Solo fieltro o almohadilla especial"
+          ],
+          [
+            "Compatibilidad con fotopolímero",
+            "Totalmente segura",
+            "Segura en caucho; revisar clear",
+            "Puede atacar silicona/fotopolímero blando"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-no-mezclar-tintas",
+      "heading": "Por qué jamás debes mezclar dos químicas en la misma almohadilla",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más costosos en oficina y taller es rellenar una almohadilla seca de tinta base agua con tinta solvente (o viceversa). Cuando el vehículo acuoso entra en contacto con resinas de base solvente o aceites, se produce una separación de fases inmediata: el pigmento coagula formando grumos gomosos que taponan los microporos de la esponja.",
+        "Además, las almohadillas internas de los sellos automáticos estándar están fabricadas con espuma de poliuretano diseñada para base agua. Si viertes tinta solvente de secado rápido como Noris 191 sobre una espuma estándar, el disolvente ablanda y deforma la esponja en cuestión de horas, inutilizando el cartucho."
+      ],
+      "callout": {
+        "label": "Protocolo si cambias de tinta",
+        "text": "Si quieres pasar un sello de tinta normal a tinta indeleble, no recargues la almohadilla usada. Compra un cartucho virgen sin entintar (almohadilla blanca de fieltro o espuma resistente) y limpia a fondo la goma del sello antes de entintarla."
+      }
+    },
+    {
+      "id": "mantenimiento-y-limpieza-sello",
+      "heading": "Mantenimiento del caucho y limpieza según la base química",
+      "level": 2,
+      "paragraphs": [
+        "La vida útil de la placa de texto depende de cómo la limpies. Los sellos utilizados exclusivamente con tinta base agua apenas necesitan mantenimiento: basta una pasada por una bayeta húmeda o papel absorbente si acumulan pelusa de cartón.",
+        "Con tintas base aceite, retira el exceso estampando dos o tres veces sobre papel reciclado antes de guardar el sello. En cambio, con tintas solventes es obligatorio limpiar el caucho justo al terminar la tirada usando un limpiador específico (como StazOn Cleaner o el disolvente recomendado por el fabricante), ya que la resina seca dentro de los huecos de las letras pequeñas y borra los detalles en pocos usos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar tinta de impresora inkjet para recargar un tampón de sellos?",
+      "answer": "No es recomendable. La tinta de impresora es demasiado fluida (baja viscosidad), se desparrama por los bordes de las letras dejando halo borroso y no contiene los humectantes adecuados para mantenerse estable en una almohadilla abierta."
+    },
+    {
+      "question": "¿Qué tinta debo usar con rotuladores de acuarela encima del sello?",
+      "answer": "Necesitas una tinta resistente al agua una vez seca: una tinta híbrida o pigmentada de archivo (como VersaFine Clair) o una tinta solvente (como StazOn), ya que la tinta base agua se correría al tocarla con el pincel húmedo."
+    },
+    {
+      "question": "¿Cuánto tarda en secar una tinta base aceite frente a una solvente?",
+      "answer": "En papel estándar, una tinta base aceite tarda entre 10 y 30 segundos en fijar sin manchar al tacto, mientras que una tinta solvente seca en 3 a 10 segundos tanto en papel satinado como en plástico."
+    },
+    {
+      "question": "¿Las tintas solventes dañan los sellos transparentes (clear stamps)?",
+      "answer": "Las tintas con solventes fuertes pueden hinchar o volver quebradizos los sellos de silicona económica y algunos fotopolímeros si se dejan puestas. Úsalas preferiblemente con sellos de caucho rojo vulcanizado o limpia el sello transparente de inmediato."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tintas-indelebles-y-secado-rapido-sellos",
+    "tsukineko-stazon-tinta-solvente-analisis",
+    "mejores-tampones-almohadillas-sobremesa-sellos",
+    "trodat-7011-tinta-oficina-analisis"
+  ]
+}

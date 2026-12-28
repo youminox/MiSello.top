@@ -1,0 +1,221 @@
+{
+  "id": 99,
+  "slug": "noris-color-117-tinta-alimentaria-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "tintas-y-almohadillas",
+  "title": "Noris Color 117 / Coloris: Análisis de la Tinta Grado Alimentario",
+  "metaDescription": "Analizamos la tinta certificada UE/FDA para marcar cáscaras de huevo, quesos, carne y panadería sin toxicidad, junto a tampones vírgenes.",
+  "primaryKeyword": "tinta alimentaria noris 117",
+  "secondaryKeywords": [
+    "tinta para sellar huevos",
+    "tinta comestible sellos",
+    "tinta grado alimentario"
+  ],
+  "searchIntentSummary": "Análisis comercial de tinta alimentaria Noris 117.",
+  "amazonBrandsModels": [
+    "Noris Color 117",
+    "Trodat 9052 Virgen",
+    "Coloris Tinta Alimentaria"
+  ],
+  "stampSpecBadge": {
+    "category": "Tinta Certificada Grado Alimentario (UE / FDA)",
+    "impressionSize": "Botellas de 50 ml, 250 ml y 1 L para tampones vírgenes",
+    "replacementPad": "Tampón virgen exclusivo (ej. Trodat 9052 Virgen o almohadilla sin tinta)",
+    "idealSurface": "Cáscara de huevo, cortezas de queso, canales cárnicas, panadería y envases directos",
+    "keyAlert": "NUNCA reutilices un tampón que haya tenido tinta de oficina: usa siempre un tampón virgen nuevo reservado solo para uso alimentario"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1404,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Noris Color 117 (comercializada también bajo la marca hermana Coloris) es la tinta de grado alimentario de referencia en Europa para marcar directamente cáscaras de huevo, quesos, productos cárnicos, panadería y envases en contacto con comida. Formulada exclusivamente con colorantes autorizados por la normativa UE y FDA, seca en 15–30 segundos y debe aplicarse siempre con un tampón virgen sin estrenar y un sello limpio de caucho.",
+  "comparisonTable": {
+    "caption": "Solución alimentaria comparada: Noris 117 vs. Coloris Alimentaria vs. Trodat 9052 Virgen",
+    "headers": [
+      "Producto",
+      "Función",
+      "Certificación / Compatibilidad",
+      "Secado / Capacidad",
+      "Uso principal"
+    ],
+    "rows": [
+      [
+        "Noris Color 117 (50 ml)",
+        "Tinta líquida grado alimentario",
+        "Reglamento UE 1333/2008 y FDA",
+        "15–30 s en cáscara de huevo / queso",
+        "Granjas avícolas, queserías, carnicerías"
+      ],
+      [
+        "Coloris Tinta Alimentaria",
+        "Tinta líquida alimentaria (mismo fabricante)",
+        "Colorantes alimentarios certificados",
+        "15–30 s según humedad del alimento",
+        "Marcado sanitario, huevos camperos, pan"
+      ],
+      [
+        "Trodat 9052 Tampón Virgen",
+        "Almohadilla seca sin entintar (110 × 70 mm)",
+        "Fieltro virgen libre de tintas previas",
+        "Recargable con Noris 117 / Coloris",
+        "Depósito higiénico obligatorio para la tinta"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Noris Color 117 Tinta Alimentaria Certificada (50 ml)",
+      "badge": "Estándar alimentario UE",
+      "bestFor": "Marcar códigos de granja en huevos, sellos veterinarios en queso/carne y panadería",
+      "category": "Tinta comestible / grado alimentario",
+      "impressionSize": "Botella de 50 ml (miles de marcados)",
+      "inkOrMaterial": "Colorantes alimentarios aprobados en base agua/etanol apto",
+      "priceRange": "15 € – 22 €",
+      "keySpecs": [
+        "Formulada con colorantes aprobados para contacto directo con alimentos (UE / FDA)",
+        "Disponible habitualmente en Rojo, Azul, Negro, Marrón y Verde alimentario",
+        "Secado rápido en cáscaras de huevo (aprox. 15–30 segundos) para evitar manchas al encajar",
+        "Olor suave y sabor neutro sin disolventes industriales tóxicos"
+      ],
+      "pros": [
+        "Cumple con las inspecciones sanitarias de granjas avícolas, queserías y obradores",
+        "No atraviesa la cáscara porosa del huevo alterando el interior",
+        "Compatible con sellos de caucho natural blando especiales para superficies curvas"
+      ],
+      "cons": [
+        "Al llevar ingredientes aptos para consumo, tiene menor durabilidad extrema al roce que una tinta solvente industrial",
+        "Requiere comprar un tampón virgen limpio aparte y renovar la tinta periódicamente por higiene"
+      ],
+      "analysis": "Para cualquier productor artesanal de huevos camperos, quesería o panadería que necesite estampar su registro sanitario, fecha de puesta o logotipo directamente sobre el alimento, usar una tinta de papelería normal es ilegal y potencialmente tóxico. Noris Color 117 (fabricada en Alemania por Noris-Color GmbH) está diseñada específicamente para cumplir el Reglamento europeo de aditivos alimentarios. Sus colores más demandados en España son el rojo (tradicional en huevos y canales cárnicas) y el negro o azul (en huevos camperos y envases de cartón alimentario).",
+      "queryES": "Noris Color 117 tinta alimentaria",
+      "queryUS": "Noris Color 117 food grade ink"
+    },
+    {
+      "name": "Trodat 9052 Tampón Virgen Sin Entintar (110 × 70 mm)",
+      "badge": "Depósito higiénico obligatorio",
+      "bestFor": "Cargar tinta alimentaria Noris 117 desde cero sin contaminación química",
+      "category": "Almohadilla seca de sobremesa",
+      "impressionSize": "110 × 70 mm",
+      "inkOrMaterial": "Caja plástica con fieltro virgen blanco libre de tinta",
+      "priceRange": "8 € – 12 €",
+      "keySpecs": [
+        "Fieltro blanco totalmente virgen sin colorantes industriales previos",
+        "Tamaño 110 × 70 mm cómodo para sellos de huevo, fechadores manuales y logos",
+        "Tapa con cierre sólido para proteger de polvo e insectos en obrador"
+      ],
+      "pros": [
+        "Garantiza que la tinta alimentaria no se mezcla con restos de tinta de oficina",
+        "Fieltro de buena densidad que dosifica la cantidad justa sin encharcar el sello"
+      ],
+      "cons": [
+        "Viene completamente seco: hay que comprar la botella Noris 117 aparte",
+        "Conviene sustituir el tampón cada cierto tiempo por higiene alimentaria"
+      ],
+      "analysis": "El error más peligroso al empezar con tinta alimentaria es aprovechar un tampón viejo lavado bajo el grifo. Por mucho que laves una esponja que tuvo tinta azul Trodat 7011 o StazOn, siempre quedan restos químicos atrapados en el fondo. El Trodat 9052 en su versión virgen (sin entintar) ofrece una base impoluta para estrenar con Noris 117.",
+      "queryES": "Trodat 9052 tampon virgen sin tinta",
+      "queryUS": "Trodat 9052 uninked stamp pad"
+    },
+    {
+      "name": "Coloris Tinta Grado Alimentario (Línea Profesional)",
+      "badge": "Misma calidad alemana",
+      "bestFor": "Quienes buscan formatos alternativos de 50 ml o 250 ml bajo la marca Coloris",
+      "category": "Tinta alimentaria certificada",
+      "impressionSize": "Botellas de 50 ml / 250 ml",
+      "inkOrMaterial": "Fórmula alimentaria equivalente de Noris-Color",
+      "priceRange": "15 € – 24 €",
+      "keySpecs": [
+        "Fabricada por el mismo grupo alemán con idénticos estándares sanitarios UE/FDA",
+        "Excelente adherencia en cáscara de huevo, cortezas secas de queso y oblea",
+        "Disponible en negro, rojo, azul y marrón"
+      ],
+      "pros": [
+        "Alternativa idéntica en calidad si Noris 117 está temporalmente agotada en tu color",
+        "Fichas técnicas de seguridad alimentaria disponibles para auditorías"
+      ],
+      "cons": [
+        "Mismo requisito de tampón virgen y sello limpio",
+        "En superficies muy húmedas (queso fresco recién desuerado) tarda más en fijar"
+      ],
+      "analysis": "En Amazon ES y tiendas de suministros verás a menudo los nombres Noris 117 y Coloris indistintamente o juntos, ya que Coloris es la marca comercial de Noris-Color GmbH. Ambas garantizan la misma seguridad alimentaria y rendimiento en obrador.",
+      "queryES": "Coloris tinta alimentaria sellar huevos",
+      "queryUS": "Coloris food grade stamp ink"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-sellar-huevos-sin-romperlos",
+      "heading": "Cómo sellar huevos camperos con Noris 117 sin agrietar la cáscara",
+      "level": 2,
+      "paragraphs": [
+        "El uso estrella de Noris Color 117 en Amazon es el marcado de huevos de granja con el código de explotación o el logotipo del productor. Sin embargo, si intentas estampar un huevo con un sello automático de oficina o un sello de goma dura sobre madera plana, solo tocará un punto minúsculo de la curva (o peor, romperás la cáscara).",
+        "Para sellar huevos de forma limpia necesitas un sello manual con base de espuma gruesa amortiguadora (de 5 a 8 mm de espesor bajo la goma blanda). Al apoyar suavemente el sello sobre la cáscara curva, la espuma cede y permite que la goma abrace la curvatura del huevo sin ejercer presión puntual excesiva. Entinta ligeramente en el tampón virgen Trodat 9052, apoya con un movimiento suave de balanceo y deja secar 20 segundos en el cartón antes de tapar."
+      ],
+      "callout": {
+        "label": "Higiene en granja y obrador",
+        "text": "Guarda siempre el tampón entintado con Noris 117 bien cerrado en un lugar fresco y seco, y renueva el tampón virgen cada pocos meses en producción alimentaria intensiva para evitar proliferación bacteriana o contaminación cruzada con polvo de granja."
+      }
+    },
+    {
+      "id": "otros-usos-quesos-carnes-panaderia",
+      "heading": "Aplicaciones en queserías, carnes, panadería y envases",
+      "level": 2,
+      "paragraphs": [
+        "Además de los huevos, Noris 117 se utiliza ampliamente para marcar cortezas naturales de queso curado o semicurado (asegurándote de que la corteza esté seca al tacto antes de sellar), sellos veterinarios en canales cárnicas, panes artesanales de corteza enharinada o base de oblea, e incluso vasos de cartón o servilletas donde exista contacto directo con la boca o alimentos.",
+        "Ten en cuenta que la tinta alimentaria no es un barniz plástico: si estampas sobre un queso muy húmedo o grasiento, la tinta puede expandirse ligeramente por capilaridad. Seca primero la superficie con papel alimentario si es necesario."
+      ],
+      "bullets": [
+        "Para huevos marrones camperos: el color Negro o Rojo oscuro ofrece mejor contraste que el azul claro.",
+        "Para cáscaras blancas o cortezas de queso claras: el Rojo, Azul y Negro lucen igual de nítidos.",
+        "Para fechadores de caducidad en alimentos: usa un fechador manual de bandas (tipo Trodat 1010 nuevo) entintado exclusivamente en el tampón virgen con Noris 117."
+      ]
+    },
+    {
+      "id": "preparacion-del-tampon-virgen",
+      "heading": "Cómo estrenar y mantener el tampón virgen con Noris 117",
+      "level": 2,
+      "paragraphs": [
+        "Al abrir tu Trodat 9052 Virgen, vierte la tinta Noris 117 poco a poco trazando líneas paralelas sobre el fieltro blanco (aproximadamente 3–5 ml la primera vez para cubrir la zona de trabajo) y deja que se absorba durante 10 minutos antes de empezar.",
+        "Si ves que la tapa empieza a costar cerrarse o el fieltro acumula restos de harina o polvo de cáscara de huevo, no intentes limpiarlo con disolventes: sustituye la almohadilla por una nueva."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: qué comprar exactamente para empezar a sellar alimentos",
+    "paragraphs": [
+      "El paquete básico obligatorio consta de dos elementos: una botella de tinta certificada Noris Color 117 (o Coloris alimentaria) en color negro o rojo según tu producto, y un tampón virgen sin estrenar como el Trodat 9052 Virgen.",
+      "Si vas a marcar huevos, añade a tu pedido un sello manual con goma blanda y base de espuma acolchada especial para superficies curvas; con ese trío tendrás un sistema higiénico, legal y rápido listo para usar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es realmente comestible la tinta Noris Color 117?",
+      "answer": "Está formulada con colorantes alimentarios aprobados por la Unión Europea y la FDA para contacto directo con alimentos sin toxicidad. No está pensada para beberse, pero las trazas transferidas al marcar huevos, quesos o pan son totalmente seguras para el consumo humano."
+    },
+    {
+      "question": "¿Puedo usar Noris 117 en un sello automático Trodat Printy nuevo?",
+      "answer": "Solo si compras el sello automático con una almohadilla blanca virgen sin entintar (6/4912 virgen, etc.) y limpias bien el caucho antes. Aun así, para huevos o alimentos curvos un sello manual con espuma blanda funciona muchísimo mejor."
+    },
+    {
+      "question": "¿Cuánto tarda en secar sobre la cáscara de un huevo?",
+      "answer": "En condiciones normales seca al tacto en 15 a 30 segundos, lo suficiente para no manchar los dedos ni la huevera."
+    },
+    {
+      "question": "¿Caduca la tinta alimentaria Noris 117?",
+      "answer": "Sí, al ser un producto apto para uso alimentario suele tener una vida útil recomendada de entre 12 y 24 meses si se conserva bien cerrada en un lugar fresco y alejado de la luz solar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tintas-indelebles-y-secado-rapido-sellos",
+    "tsukineko-stazon-tinta-solvente-analisis",
+    "como-cambiar-almohadilla-trodat-printy",
+    "como-cambiar-almohadilla-colop-printer-shiny"
+  ]
+}

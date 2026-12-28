@@ -1,0 +1,227 @@
+{
+  "id": 51,
+  "slug": "guia-medidas-sellos-automaticos-lineas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sellos-automaticos-oficina",
+  "title": "Guía de Medidas de Sellos Automáticos: Cuántas Líneas Caben en Cada uno",
+  "metaDescription": "Tabla completa en milímetros desde 26x9 mm hasta 75x38 mm y diámetros redondos para saber cuántas líneas y caracteres caben sin empastar.",
+  "primaryKeyword": "medidas de sellos automaticos",
+  "secondaryKeywords": [
+    "tabla medidas sellos",
+    "tamaños sellos trodat colop",
+    "cuantas lineas sello 4912"
+  ],
+  "searchIntentSummary": "Guía de cálculo y tabla maestra de dimensiones de sellos.",
+  "amazonBrandsModels": [
+    "Trodat Printy 4911",
+    "Trodat Printy 4912",
+    "Trodat Printy 4913"
+  ],
+  "stampSpecBadge": {
+    "category": "Dimensionado de Placas de Texto",
+    "impressionSize": "Rectangulares: 26×9 mm a 75×38 mm | Redondos: Ø 12 a 50 mm",
+    "replacementPad": "6/4911, 6/4912, 6/4913 (Trodat) | E/20, E/30, E/40 (Colop)",
+    "idealSurface": "Papel de oficina de 80–120 g/m², albaranes y sobres",
+    "keyAlert": "No bajes de 7 pt en tipografía ni de 0,25 mm en trazos si usas caucho sobre tinta base agua"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1573,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La capacidad de un sello automático depende de la altura útil de su placa de goma y del tamaño de letra mínimo legible (7 a 8 puntos). En un sello estándar de 38×14 mm (Trodat 4911) caben cómodamente 3 líneas de 25 caracteres; en el popular 47×18 mm (Trodat 4912) entran 4 líneas con soltura; y para incluir logotipo más CIF, dirección y teléfono sin empastar la tinta necesitas al menos 58×22 mm (Trodat 4913) o superior.",
+  "products": [
+    {
+      "name": "Trodat Printy 4912 (47 × 18 mm)",
+      "badge": "Medida estándar oficina",
+      "bestFor": "Autónomos y pymes que necesitan 4 líneas claras (nombre, NIF, dirección y correo)",
+      "category": "Sello automático rectangular mediano",
+      "impressionSize": "47 × 18 mm",
+      "inkOrMaterial": "Carcasa ABS reciclado + almohadilla 6/4912 base agua",
+      "priceRange": "14 € – 22 €",
+      "keySpecs": [
+        "Capacidad óptima: 4 líneas de texto a 8–9 pt (hasta 5 líneas sin negritas gruesas)",
+        "Aproximadamente 30–34 caracteres por línea en fuente sans-serif limpia",
+        "Ventana panorámica inferior para alinear sobre casillas de albaranes",
+        "Recambio de tinta limpio Click-Out referencia 6/4912"
+      ],
+      "pros": [
+        "Equilibrio perfecto entre tamaño compacto en mano y legibilidad de datos fiscales",
+        "Admite un icono o logotipo sencillo a la izquierda manteniendo 3–4 líneas a la derecha"
+      ],
+      "cons": [
+        "Se queda justo si la razón social supera los 35 caracteres y exige dos líneas",
+        "No recomendable para sellar códigos QR complejos con mucha URL"
+      ],
+      "analysis": "El Trodat Printy 4912 de 47 × 18 mm es la medida más vendida en España y Latinoamérica porque resuelve el 80 % de los sellos fiscales de autónomos y pequeñas empresas sin resultar aparatoso. Con cuatro líneas a cuerpo de 8 puntos deja suficiente aire entre renglones para que las letras ascendentes y descendentes no se toquen cuando la almohadilla está recién entintada. Si además añades un logotipo cuadrado de 15 × 15 mm en el lateral izquierdo, te quedan unos 30 mm de ancho útil para el texto, suficiente para líneas cortas pero justo para direcciones largas con código postal y provincia.",
+      "queryES": "Trodat Printy 4912 personalizado",
+      "queryUS": "Trodat Printy 4912 custom stamp"
+    },
+    {
+      "name": "Trodat Printy 4913 (58 × 22 mm)",
+      "badge": "Ideal con logotipo",
+      "bestFor": "Empresas con nombre largo, logotipo detallado, dirección completa y teléfono",
+      "category": "Sello automático rectangular grande",
+      "impressionSize": "58 × 22 mm",
+      "inkOrMaterial": "Carcasa compacta + almohadilla 6/4913 de larga duración",
+      "priceRange": "19 € – 28 €",
+      "keySpecs": [
+        "Capacidad óptima: 5 líneas cómodas (hasta 6 líneas en cuerpo de 7,5 pt)",
+        "Hasta 40–42 caracteres por línea sin comprimir la tipografía",
+        "Espacio holgado para logotipo de 20 × 20 mm más bloque fiscal a la derecha",
+        "Recambio estándar Trodat 6/4913 disponible en negro, azul, rojo, verde y violeta"
+      ],
+      "pros": [
+        "Evita tener que abreviar el nombre de la calle o el correo electrónico",
+        "Mantiene una impresión nítida gracias a la base estable de 58 mm de ancho"
+      ],
+      "cons": [
+        "No cabe en casillas estrechas de recibos bancarios o formularios antiguos",
+        "Requiere apoyar con firmeza en el centro para no dejar un lado más flojo"
+      ],
+      "analysis": "Cuando un cliente intenta meter cinco datos distintos más un logotipo corporativo en un sello 4912, el resultado casi siempre sale apelotonado y borroso al cabo de cien sellados. El Trodat Printy 4913 amplía la placa a 58 × 22 mm, ganando 11 mm de ancho y 4 mm de alto respecto al 4912. Ese margen extra marca la diferencia entre una tipografía comprimida a 6,5 puntos —que se empasta en papel poroso— y una composición respirada a 8,5 o 9 puntos con el logotipo bien separado por una línea vertical.",
+      "queryES": "Trodat Printy 4913 personalizado",
+      "queryUS": "Trodat Printy 4913 custom stamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-maestra-medidas-sellos",
+      "heading": "Tabla maestra de medidas de sellos automáticos y capacidad real",
+      "level": 2,
+      "paragraphs": [
+        "Antes de elegir carcasa, conviene medir el hueco disponible en tus facturas, albaranes o etiquetas y contar las líneas reales que necesitas. Los fabricantes como Trodat, Colop y Shiny comparten prácticamente los mismos tamaños estándar en milímetros, aunque cambie la referencia comercial.",
+        "La siguiente tabla recoge las medidas oficiales de placa útil (descontando los 1–1,5 mm de margen de seguridad que exige el grabado láser del caucho) junto con el número de líneas recomendadas para mantener una lectura limpia sin empastamiento."
+      ],
+      "table": {
+        "caption": "Medidas estándar de sellos automáticos: equivalencias Trodat / Colop / Shiny y líneas",
+        "headers": [
+          "Medida placa (mm)",
+          "Equivalencia Trodat / Colop / Shiny",
+          "Líneas recomendadas",
+          "Caracteres por línea",
+          "Uso habitual"
+        ],
+        "rows": [
+          [
+            "26 × 9 mm",
+            "Printy 4910 / Printer 10 / S-841",
+            "2 líneas (máx. 3)",
+            "16 – 18",
+            "Nombre y número de colegiado o visto bueno"
+          ],
+          [
+            "38 × 14 mm",
+            "Printy 4911 / Printer 20 / S-842",
+            "3 líneas (máx. 4)",
+            "24 – 28",
+            "Nombre, NIF y teléfono; sellos de profesor"
+          ],
+          [
+            "47 × 18 mm",
+            "Printy 4912 / Printer 30 / S-843",
+            "4 líneas (máx. 5)",
+            "30 – 34",
+            "Autónomo o pyme: razón social, CIF, dirección"
+          ],
+          [
+            "58 × 22 mm",
+            "Printy 4913 / Printer 40 / S-844",
+            "5 líneas (máx. 6)",
+            "38 – 42",
+            "Empresa con logotipo lateral y 4–5 líneas de datos"
+          ],
+          [
+            "70 × 25 mm",
+            "Printy 4915 / Printer 50 / S-845",
+            "6 líneas (máx. 7)",
+            "45 – 50",
+            "Bancos, reseñas largas o avisos legales"
+          ],
+          [
+            "75 × 38 mm",
+            "Printy 4927 / Printer 60 / S-830",
+            "8 líneas (máx. 9)",
+            "50 – 55",
+            "Tablas de control de calidad, recepción de almacén"
+          ],
+          [
+            "Ø 30 mm / Ø 40 mm",
+            "Printy 4630 / 4642 / Printer R30 / R40",
+            "Texto circular + centro",
+            "25 – 32 en arco",
+            "Sellos de farmacia, notarías, cafeterías y packaging"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-calcular-caracteres-y-tipografia",
+      "heading": "Cómo calcular el tamaño de letra y los caracteres sin que se empaste la tinta",
+      "level": 2,
+      "paragraphs": [
+        "Cada línea de texto en un sello automático necesita aproximadamente 3,2 a 3,8 milímetros de altura vertical, sumando el cuerpo de la letra (entre 7,5 y 9 puntos) y el interlineado mínimo para que la tinta no forme puentes entre renglones. Si intentas meter 5 líneas en un sello de 14 mm de alto (como el Trodat 4911), cada renglón queda reducido a 2,6 mm, lo que obliga a usar una fuente de 6 puntos que se volverá ilegible en papel reciclado o cartón kraft.",
+        "La elección de la tipografía también altera el número de caracteres por línea. Una fuente de palo seco con ancho moderado como Arial, Helvetica, Roboto o Montserrat permite encajar un 15 % más de texto que una tipografía ancha o con serifas finas (como Times New Roman o Garamond), cuyos remates tienden a desaparecer tras miles de presiones sobre el papel."
+      ],
+      "callout": {
+        "label": "Regla práctica de diseño para caucho",
+        "text": "Evita siempre las fuentes por debajo de 7 puntos y las líneas decorativas de menos de 0,25 mm de grosor. Si tu texto principal está en mayúsculas sostenidas, necesitarás un 20 % más de ancho de placa que si escribes en minúsculas."
+      }
+    },
+    {
+      "id": "cuanto-espacio-ocupa-un-logotipo",
+      "heading": "Cuánto espacio resta un logotipo en la placa del sello",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy frecuente al encargar un sello personalizado es calcular las líneas pensando en el ancho total de la carcasa y luego añadir un logotipo. Un icono cuadrado estándar ocupa entre 15 y 22 mm de ancho, más 2 o 3 mm de separación respecto al bloque de texto.",
+        "En un Trodat 4912 (47 mm), restar 18 mm para el logotipo deja solo 29 mm para la dirección y el correo electrónico; una dirección como «Avda. de la Constitución 148, 28001 Madrid» tendrá que partirse en dos líneas o reducirse demasiado. Por eso, siempre que el sello incluya logotipo y más de tres líneas de datos, conviene saltar directamente al formato 58 × 22 mm (Printy 4913 o Colop Printer 40) o a un sello cuadrado de 40 × 40 mm."
+      ]
+    },
+    {
+      "id": "sellos-redondos-y-cuadrados-cuando-elegirlos",
+      "heading": "Sellos redondos y cuadrados: medidas útiles para packaging y códigos QR",
+      "level": 2,
+      "paragraphs": [
+        "Los sellos circulares (Ø 25, 30, 40 y 45 mm) siguen otra lógica geométrica: el texto perimetral aprovecha la circunferencia completa, dejando el centro libre para un icono, un año o iniciales. Para un texto circular legible en dos arcos (empresa arriba y población abajo), el diámetro mínimo aconsejable es Ø 30 mm (Trodat 4630), mientras que para incluir dirección web o tres palabras largas en el borde es preferible Ø 40–42 mm (Trodat 4642 o Colop R40).",
+        "Para códigos QR o logotipos altos de cafeterías y bolsas de papel kraft, los formatos cuadrados como 30 × 30 mm (Printy 4923) o 43 × 43 mm (Colop Q43 / Trodat 4924) aprovechan mucho mejor la superficie que un rectángulo alargado y distribuyen la presión de la mano de forma homogénea."
+      ],
+      "bullets": [
+        "Ø 12–17 mm: solo iniciales, iconos pequeños o tarjetas de fidelización.",
+        "Ø 25–30 mm: sellos escolares, ex libris sencillos y logotipos minimalistas.",
+        "Ø 40–45 mm: sellos oficiales, farmacias, notarías y packaging artesanal.",
+        "40 × 40 mm / 43 × 43 mm: medida mínima segura para códigos QR escaneables."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas líneas caben en un Trodat Printy 4912?",
+      "answer": "En el Trodat Printy 4912 (47 × 18 mm) caben de forma óptima 4 líneas de texto bien legibles. Si la tipografía es limpia y no lleva logotipo grande, puede albergar hasta 5 líneas en un cuerpo de 7,5–8 puntos."
+    },
+    {
+      "question": "¿La medida que anuncia el fabricante es exacta para el diseño?",
+      "answer": "No conviene apurar al milímetro exacto. Si la placa mide 47 × 18 mm, diseña tu composición dentro de un área de seguridad de 45 × 16 mm para evitar que el borde de goma choque o marque líneas fantasma alrededor."
+    },
+    {
+      "question": "¿Qué tamaño de sello necesito para poner mi nombre, DNI y número de colegiado?",
+      "answer": "Para 3 líneas cortas (nombre y apellidos, profesión/especialidad y número de colegiado o NIF), el tamaño estándar es 38 × 14 mm (Trodat Printy 4911 o Colop Printer 20)."
+    },
+    {
+      "question": "¿Puedo usar un sello de 58 × 22 mm en cualquier tipo de papel?",
+      "answer": "En papel de oficina de 80–120 g/m² funciona sin problemas. En cartón corrugado o sobres acolchados irregulares, cuanto más grande es la placa, más difícil es lograr un apoyo plano en toda la superficie; en esos casos rinde mejor un sello de madera con base de espuma amortiguadora."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-automaticos-personalizados",
+    "trodat-printy-4912-analisis",
+    "trodat-professional-5204-analisis",
+    "mejores-sellos-imprentilla-diy-componibles"
+  ]
+}

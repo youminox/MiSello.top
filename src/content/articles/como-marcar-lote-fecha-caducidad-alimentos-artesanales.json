@@ -1,0 +1,193 @@
+{
+  "id": 152,
+  "slug": "como-marcar-lote-fecha-caducidad-alimentos-artesanales",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fechadores-y-numeradores",
+  "title": "Cómo Marcar Lote y Fecha de Caducidad en Envases de Alimentos Artesanales",
+  "metaDescription": "Sistema económico para pequeños obradores, café y cosmética: combinación de fechador manual + tinta secado rápido para bolsas, frascos y cajas.",
+  "primaryKeyword": "como marcar fecha caducidad envases",
+  "secondaryKeywords": [
+    "sello fecha vencimiento bolsas",
+    "marcar lotes emprendedores",
+    "tinta envases alimentarios"
+  ],
+  "searchIntentSummary": "Guía en tendencia para pequeños productores y marcas artesanales.",
+  "amazonBrandsModels": [
+    "Trodat 1020",
+    "Noris Color 191"
+  ],
+  "stampSpecBadge": {
+    "category": "Marcado de Lotes y Caducidad",
+    "impressionSize": "Fechador manual 3–5 mm (formato LOTE + DD MM AAAA)",
+    "replacementPad": "Tampón metálico virgen para tinta solvente + Noris Color 191",
+    "idealSurface": "Bolsas doypack laminadas, etiquetas barnizadas, tarros de vidrio y plástico PE/PP",
+    "keyAlert": "Nunca viertas tinta de secado rápido Noris 191 dentro de un sello automático estándar sin almohadilla especial"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1203,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para marcar lotes y fechas de caducidad en envases artesanales sin comprar impresoras industriales de chorro térmico, combina un fechador o numerador manual de bandas de goma (como el Trodat Classic 1020) con un tampón metálico virgen cargado con tinta de secado rápido Noris Color 191. Esta pareja seca en 10–15 segundos sobre bolsas laminadas, etiquetas satinadas, vidrio o plástico sin borrarse al manipular el producto.",
+  "products": [
+    {
+      "name": "Fechador Manual Trodat Classic 1020 (4 mm)",
+      "badge": "Sello manual resistente",
+      "bestFor": "Marcar fechas sobre envases con tinta solvente externa",
+      "category": "Fechador manual de bandas",
+      "impressionSize": "Altura de fecha 4 mm (ancho ~25 mm)",
+      "inkOrMaterial": "Armazón metálico y bandas de goma vulcanizada",
+      "priceRange": "12 € – 18 €",
+      "keySpecs": [
+        "Bandas giratorias de goma resistentes a tintas base alcohol y solvente",
+        "12 años consecutivos en la banda del año para larga amortización",
+        "Diseño compacto que cabe dentro de frascos bajos o bolsas abiertas",
+        "Requiere tampón externo aparte (ideal para tintas especiales)"
+      ],
+      "pros": [
+        "No tiene carcasa de plástico que se atasque ni almohadilla interna que se seque",
+        "Mucho más fácil de limpiar con disolvente que un sello autoentintable"
+      ],
+      "cons": [
+        "No incluye placa de texto fija (solo fecha; para LOTE + fecha usa un modelo alfanumérico)",
+        "Más lento que un automático en tiradas de más de 500 envases seguidos"
+      ],
+      "analysis": "El Trodat Classic 1020 es la base más fiable para pequeños obradores, tostadores de café y talleres de cosmética natural que necesitan cambiar la fecha a diario usando tinta indeleble. Al ser un sello manual sin carcasa cerrada, la tinta de secado rápido no se evapora dentro del mecanismo ni corroe esponjas de plástico estándar. Sus bandas de goma vulcanizada soportan sin deformarse el contacto periódico con alcohol o limpiadores técnicos.",
+      "queryES": "Trodat Classic 1020 fechador manual",
+      "queryUS": "Trodat 1020 manual date stamp"
+    },
+    {
+      "name": "Tinta Secado Rápido Noris Color 191 (25 ml / 50 ml)",
+      "badge": "Secado en plástico y barniz",
+      "bestFor": "Bolsas de café, etiquetas barnizadas, tarros de cristal y metal",
+      "category": "Tinta técnica indeleble",
+      "impressionSize": "Bote aplicador con gotero de 25 o 50 ml",
+      "inkOrMaterial": "Tinta base alcohol/solvente para superficies no absorbentes",
+      "priceRange": "14 € – 22 €",
+      "keySpecs": [
+        "Secado al tacto en 10–15 segundos sobre plástico, metal y papel estucado",
+        "Alta adherencia en bolsas doypack mate, PP, PE y vidrio",
+        "Disponible en negro, azul, rojo y blanco opaco para envases oscuros",
+        "Compatible con tampones metálicos de fieltro hermético (como Trodat 9051M)"
+      ],
+      "pros": [
+        "Evita que el código de lote se corra con el roce del transporte o la nevera",
+        "Un bote de 50 ml rinde miles de estampaciones de fecha"
+      ],
+      "cons": [
+        "Se evapora en pocas horas si dejas el tampón abierto sin tapa hermética",
+        "Requiere reentintar el tampón con frecuencia antes de cada tanda de producción"
+      ],
+      "analysis": "La tinta Noris Color 191 es el estándar europeo para marcado manual sobre envases no porosos. A diferencia de la tinta de oficina convencional —que resbala y se borra con el dedo sobre cualquier etiqueta plastificada o bolsa metalizada—, la fórmula de Noris 191 se adhiere por evaporación rápida del disolvente. Para sacarle partido sin desperdiciar producto, úsala siempre en un tampón con caja metálica o tapa de cierre muy ajustado y añade solo unas gotas en la esquina que vayas a utilizar en esa jornada.",
+      "queryES": "tinta Noris Color 191 secado rapido",
+      "queryUS": "Noris 191 fast drying stamp ink"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-fallan-los-sellos-de-oficina",
+      "heading": "Por qué falla un fechador de oficina normal en envases y bolsas",
+      "level": 2,
+      "paragraphs": [
+        "Si intentas marcar la fecha de consumo preferente sobre una bolsa de café laminada o una etiqueta barnizada con un fechador automático estándar (como un Trodat 4810 con tinta de oficina), la tinta formará gotitas y tardará minutos en secar o se borrará al primer roce.",
+        "El motivo es químico: las tintas estándar de oficina son base agua y necesitan fibras de papel abiertas para absorberse. Los envases alimentarios, en cambio, llevan barreras antihumedad (polipropileno, PET, aluminio o barniz UV) completamente impermeables."
+      ]
+    },
+    {
+      "id": "combinacion-correcta-segun-envase",
+      "heading": "Qué combinación de sello y tinta usar según el tipo de envase",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar, identifica la superficie exacta donde vas a estampar. No es lo mismo sellar una caja de cartón kraft sin tratar que un tarro de cristal o una bolsa refrigerada."
+      ],
+      "table": {
+        "caption": "Guía rápida de marcado de lotes según el material del envase",
+        "headers": [
+          "Superficie del envase",
+          "Tinta recomendada",
+          "Tiempo de secado",
+          "Observación clave"
+        ],
+        "rows": [
+          [
+            "Cartón kraft y etiquetas de papel sin barniz",
+            "Tinta estándar oficina (Trodat 7011)",
+            "2 – 4 segundos",
+            "Puedes usar fechador automático clásico sin problemas"
+          ],
+          [
+            "Etiquetas satinadas o estucadas mate",
+            "Noris Color 191 o StazOn",
+            "8 – 12 segundos",
+            "Usa sello manual y tampón metálico hermético"
+          ],
+          [
+            "Bolsas doypack PP/PE y aluminio",
+            "Noris Color 191 (o 199 para plásticos difíciles)",
+            "12 – 20 segundos",
+            "Apoya la bolsa vacía sobre goma EVA plana antes de sellar"
+          ],
+          [
+            "Tarros de vidrio o tapas metálicas",
+            "Noris Color 191 (negro o blanco)",
+            "10 – 15 segundos",
+            "Sella sobre la etiqueta o usa base plana para no patinar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-incluir-numero-de-lote-y-fecha",
+      "heading": "Cómo estampar «LOTE» y «CAD» juntos sin comprar una máquina cara",
+      "level": 2,
+      "paragraphs": [
+        "La normativa alimentaria exige habitualmente indicar tanto la fecha de duración mínima como el código de lote (salvo excepciones en que la propia fecha con día y mes actúa como lote). Si necesitas marcar un código alfanumérico como «L2604» junto a la fecha, tienes dos opciones económicas:",
+        "La primera es usar un sello manual de bandas alfanuméricas de 8 o 10 ruedas (por ejemplo, Colop Classic 04008 o Trodat 1548), donde giras manualmente letras y números. La segunda consiste en imprimir las palabras fijas «LOTE / CONS. PREF.:» en tu etiqueta de diseño y dejar un recuadro blanco sin barniz para estampar únicamente la fecha con el fechador."
+      ],
+      "callout": {
+        "label": "Truco de diseño en etiquetas",
+        "text": "Si encargas etiquetas adhesivas a imprenta, pide un recuadro reservado sin plastificado ni barniz brillante justo donde irá el sello. En papel mate sin barniz podrás usar cualquier fechador automático con tinta normal y ahorrarás tiempo en cada lote."
+      }
+    },
+    {
+      "id": "mantenimiento-tampon-secado-rapido",
+      "heading": "Protocolo de taller para que el tampón no se seque en dos días",
+      "level": 2,
+      "paragraphs": [
+        "El mayor gasto innecesario al trabajar con tintas rápidas como Noris 191 es dejar el tampón destapado durante el envasado. Al llevar alcoholes volátiles, la superficie se endurece en menos de una hora si queda expuesta al aire.",
+        "Usa un tampón con caja metálica o junta de goma y ciérralo cada vez que hagas una pausa de más de cinco minutos. Al empezar la jornada, echa solo entre 10 y 15 gotas en la zona central que vas a pisar con el fechador. Si notas que el fieltro se vuelve rígido tras semanas de uso, unas gotas de diluyente específico de la misma marca (Noris 191 Thinner) devuelven la fluidez sin dañar el sello."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La tinta Noris 191 es apta para tocar directamente el alimento?",
+      "answer": "No. Noris 191 es una tinta técnica para marcar la cara exterior de envases, bolsas o etiquetas (contacto indirecto). Si necesitas sellar directamente sobre cáscara de huevo, queso o pan, debes usar tinta alimentaria certificada como Noris Color 117."
+    },
+    {
+      "question": "¿Puedo usar un fechador automático Trodat Printy 4810 con tinta de secado rápido?",
+      "answer": "No es recomendable. La almohadilla de espuma estándar 6/4910 se deshace o se seca en horas con tintas solventes, y el mecanismo automático mantiene la goma presionada contra la almohadilla pudiendo pegarse."
+    },
+    {
+      "question": "¿Cómo borro una fecha mal estampada en un envase de plástico o vidrio?",
+      "answer": "Mientras está fresca o recién seca, la tinta Noris 191 se retira fácilmente pasando un algodón con alcohol isopropílico o acetona por el envase antes de volver a sellar."
+    },
+    {
+      "question": "¿Qué altura de dígito es mejor para bolsas pequeñas de café o especias?",
+      "answer": "Una altura de 3 mm o 4 mm (como el Trodat 1020) es la más legible y compacta, ya que ocupa apenas 25 mm de ancho y cabe en casi cualquier etiqueta trasera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-fechadores-automaticos",
+    "mejores-numeradores-automaticos-metalicos",
+    "reiner-b6k-numerador-analisis",
+    "trodat-printy-4810-analisis"
+  ]
+}

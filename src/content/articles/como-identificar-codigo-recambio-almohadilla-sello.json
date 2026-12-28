@@ -1,0 +1,222 @@
+{
+  "id": 290,
+  "slug": "como-identificar-codigo-recambio-almohadilla-sello",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tintas-y-almohadillas",
+  "title": "Cómo Saber Qué Código de Almohadilla Usa tu Sello Trodat, Colop o Shiny",
+  "metaDescription": "Dónde viene impreso el código exacto en la parte trasera del cartucho viejo y tabla rápida para no equivocarse al pedir recambios en Amazon.",
+  "primaryKeyword": "como saber que almohadilla usa mi sello",
+  "secondaryKeywords": [
+    "codigo almohadilla trodat",
+    "numero repuesto colop",
+    "buscar recambio sello"
+  ],
+  "searchIntentSummary": "Guía práctica de identificación de recambios.",
+  "amazonBrandsModels": [
+    "Trodat 6/4912",
+    "Colop E/30",
+    "Shiny S-843-7"
+  ],
+  "stampSpecBadge": {
+    "category": "Identificación de Recambios de Tinta",
+    "impressionSize": "Códigos universales Trodat (6/xxxx), Colop (E/xx) y Shiny (S-xxx-7)",
+    "replacementPad": "Trodat 6/4912 | Colop E/30 | Shiny S-843-7",
+    "idealSurface": "Sellos automáticos de las tres marcas principales",
+    "keyAlert": "No midas solo la goma del texto para pedir la almohadilla: el cartucho de plástico siempre es varios milímetros más grande y lleva pestañas específicas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-22",
+  "publishedAt": "2027-04-22",
+  "updatedAt": "2027-04-22",
+  "readTime": "5 min de lectura",
+  "wordCount": 984,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber qué almohadilla usa tu sello sin equivocarte, saca el cartucho viejo y mira la parte trasera del plástico: los tres fabricantes graban en relieve el código exacto (por ejemplo, '6/4912' en Trodat, 'E/30' en Colop o 'S-843-7' en Shiny). Si la carcasa externa aún conserva la etiqueta, también puedes buscar directamente el modelo del sello (Printy 4912, Printer 30, S-843).",
+  "products": [
+    {
+      "name": "Trodat 6/4912 (Cartucho Original Trodat)",
+      "badge": "Más buscado en Amazon",
+      "bestFor": "Sellos Trodat Printy 4912, 4912 Typomatic y 4952",
+      "category": "Almohadilla de recambio Trodat",
+      "impressionSize": "Para placa de 47 × 18 mm",
+      "inkOrMaterial": "Cartucho plástico con tinta base agua Trodat",
+      "priceRange": "4 € – 7 €",
+      "keySpecs": [
+        "Código grabado en el plástico trasero: 6/4912",
+        "Válido tanto para Printy generación 3 como Printy 4.0",
+        "Disponible en negro, azul, rojo, verde, violeta y sin tinta",
+        "Se instala comprimiendo el sello 3 mm y deslizando por la ranura"
+      ],
+      "pros": [
+        "Sistema de pestañas laterales que evita mancharse los dedos",
+        "Amplia disponibilidad en packs individuales o de 2–3 unidades"
+      ],
+      "cons": [
+        "No sirve para Colop Printer 30 ni Shiny S-843 aunque compartan medida de texto"
+      ],
+      "analysis": "El código 6/4912 es el recambio más vendido de Trodat porque corresponde al modelo estrella de 47 × 18 mm. Un detalle útil que muchos desconocen es que la mayoría de almohadillas Trodat Printy actuales son retrocompatibles con carcasas antiguas del mismo número, y todas llevan el código '6/4912' moldeado en el reverso del cajetín.",
+      "queryES": "Trodat 6/4912 almohadilla recambio",
+      "queryUS": "Trodat 6/4912 replacement ink pad"
+    },
+    {
+      "name": "Colop E/30 (Almohadilla Original Colop)",
+      "badge": "Recambio estándar Colop",
+      "bestFor": "Sellos Colop Printer 30, Printer C30 y Green Line 30",
+      "category": "Almohadilla de recambio Colop",
+      "impressionSize": "Para placa de 47 × 18 mm",
+      "inkOrMaterial": "Cartucho plástico con tinta Colop base agua",
+      "priceRange": "4 € – 7 €",
+      "keySpecs": [
+        "Código grabado en la parte trasera del cartucho: E/30",
+        "Compatible con todas las versiones recientes de Printer 30",
+        "Disponible en colores estándar y versión bicolor rojo/azul",
+        "Fácil extracción por presión lateral"
+      ],
+      "pros": [
+        "Ajuste perfecto sin vibraciones dentro de la carcasa Colop",
+        "Tinta de secado limpio sobre folios y albaranes"
+      ],
+      "cons": [
+        "Incompatible con Trodat 4912 o Shiny S-843"
+      ],
+      "analysis": "En Colop la nomenclatura cambia respecto al número del sello: un Printer 20 usa la almohadilla E/20, un Printer 30 usa la E/30 y un Printer 40 usa la E/40. Comprobar esa letra 'E/' seguida del número en el reverso del cartucho viejo elimina cualquier duda antes de hacer el pedido.",
+      "queryES": "Colop E/30 almohadilla recambio",
+      "queryUS": "Colop E/30 replacement ink pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "donde-buscar-codigo-en-el-sello",
+      "heading": "Dónde mirar exactamente para encontrar el código en 10 segundos",
+      "level": 2,
+      "paragraphs": [
+        "No intentes adivinar la almohadilla midiendo la huella estampada sobre el papel: dos sellos de marcas distintas pueden estampar 47 × 18 mm y llevar cartuchos incompatibles entre sí.",
+        "Para identificar el recambio exacto sigue estos dos pasos: primero, busca el número de modelo en el frontal o en la ventana transparente de la carcasa (por ejemplo, '4912', 'Printer 30' o 'S-843'). Segundo, presiona ligeramente el sello, saca la almohadilla gastada y dale la vuelta: en el plástico trasero viene grabado en relieve el código oficial de fábrica."
+      ]
+    },
+    {
+      "id": "tabla-equivalencias-trodat-colop-shiny",
+      "heading": "Tabla rápida de códigos de almohadilla por marca y modelo",
+      "level": 2,
+      "paragraphs": [
+        "Guarda esta tabla de equivalencias con los modelos de oficina y fechadores más comunes vendidos en Amazon:"
+      ],
+      "table": {
+        "caption": "Códigos exactos de almohadilla de recambio en Trodat, Colop y Shiny",
+        "headers": [
+          "Marca",
+          "Modelo de sello",
+          "Medida texto",
+          "Código de almohadilla"
+        ],
+        "rows": [
+          [
+            "Trodat",
+            "Printy 4910 / 4810",
+            "26 × 9 mm / Fecha",
+            "6/4910"
+          ],
+          [
+            "Trodat",
+            "Printy 4911",
+            "38 × 14 mm",
+            "6/4911"
+          ],
+          [
+            "Trodat",
+            "Printy 4912 / 4952",
+            "47 × 18 mm",
+            "6/4912"
+          ],
+          [
+            "Trodat",
+            "Printy 4913",
+            "58 × 22 mm",
+            "6/4913"
+          ],
+          [
+            "Trodat",
+            "Professional 5204",
+            "56 × 26 mm",
+            "6/56"
+          ],
+          [
+            "Colop",
+            "Printer 20 / S120",
+            "38 × 14 mm / Fecha",
+            "E/20 (Printer) · E/10 (S120)"
+          ],
+          [
+            "Colop",
+            "Printer 30 / Green 30",
+            "47 × 18 mm",
+            "E/30"
+          ],
+          [
+            "Colop",
+            "Printer 40",
+            "59 × 23 mm",
+            "E/40"
+          ],
+          [
+            "Shiny",
+            "S-842 / S-843 / S-844",
+            "38×14 / 47×18 / 58×22",
+            "S-842-7 / S-843-7 / S-844-7"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "reglas-nomenclatura-cada-marca",
+      "heading": "Cómo descifrar la lógica de cada fabricante",
+      "level": 2,
+      "paragraphs": [
+        "Cada fabricante sigue un patrón fácil de recordar: Trodat antepone siempre '6/' al número del modelo en toda la serie Printy (6/4911, 6/4912, 6/4642). Colop utiliza 'E/' seguido del número de la serie Printer (E/20, E/30, E/40) o 'E/R' para sellos redondos (E/R40).",
+        "Shiny añade el sufijo '-7' al código completo del sello (un Shiny S-843 usa la almohadilla S-843-7; un redondo R-542 usa la R-542-7)."
+      ],
+      "callout": {
+        "label": "Ojo con los sellos de marca blanca",
+        "text": "Si tu sello no tiene marca visible (regalo promocional o bazar) y no lleva código grabado en el cartucho, mide exactamente el largo y ancho exterior de la cajita de plástico de la almohadilla en milímetros antes de buscar compatibles, o recárgala con unas gotas de tinta Trodat 7011."
+      }
+    },
+    {
+      "id": "errores-comunes-al-pedir-almohadilla",
+      "heading": "Tres errores habituales al comprar el recambio en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "El primer fallo es confundir la generación antigua del sello con la moderna en modelos muy viejos (de hace más de 15 años): aunque Trodat y Colop mantienen compatibilidad en la mayoría de Printy y Printer, comprueba siempre las fotos del vendedor para confirmar la forma de las pestañas laterales.",
+        "El segundo error es pedir una almohadilla bicolor cuando tu sello lleva una placa de texto normal de un solo color: la línea divisoria entre rojo y azul partirá tus letras por la mitad. Por último, verifica que no estás comprando un cartucho 'seco' (dry pad) si lo que quieres es sacarlo de la caja y estampar al instante."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar una almohadilla Shiny S-843-7 en un Trodat 4912 si miden igual?",
+      "answer": "No encajará. Aunque ambos estampan 47 × 18 mm, el grosor del cajetín plástico y la posición de las pestañas de bloqueo son diferentes."
+    },
+    {
+      "question": "¿Qué significa el código '6/4912/2'?",
+      "answer": "El '/2' al final indica una almohadilla bicolor (normalmente azul y rojo, o negro y rojo) pensada para fechadores como el Trodat 4912 o 4850/4750 donde la fecha va en un color y el texto en otro."
+    },
+    {
+      "question": "¿Qué significa 'sin tinta' o 'dry pad' en los recambios?",
+      "answer": "Son cartuchos blancos vírgenes sin tinta de fábrica, diseñados para que tú los cargues con tinta especial (por ejemplo, tinta textil o tinta fluorescente UV)."
+    },
+    {
+      "question": "¿Es mejor comprar almohadilla original o compatible barata?",
+      "answer": "Por la poca diferencia de precio (1–2 euros), la original garantiza espuma de doble densidad y tinta que no reseca ni daña la goma de caucho."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tintas-indelebles-y-secado-rapido-sellos",
+    "tsukineko-stazon-tinta-solvente-analisis",
+    "mejores-tampones-almohadillas-sobremesa-sellos",
+    "trodat-7011-tinta-oficina-analisis"
+  ]
+}

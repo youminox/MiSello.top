@@ -1,0 +1,194 @@
+{
+  "id": 98,
+  "slug": "tecnica-estampado-acuarela-watercolor-stamping",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "estampado-creativo-y-scrapbooking",
+  "title": "Técnica de Estampado Efecto Acuarela (Watercolor Stamping) con Tintas Dye",
+  "metaDescription": "Cómo aplicar rotuladores acuarelables o tintas Distress directamente sobre el sello, pulverizar niebla de agua y estampar sobre papel 300 g.",
+  "primaryKeyword": "tecnica watercolor stamping sellos",
+  "secondaryKeywords": [
+    "pintar sellos con agua",
+    "efecto acuarela sin pincel",
+    "tarjetas florales sellos"
+  ],
+  "searchIntentSummary": "Tutorial creativo en tendencia.",
+  "amazonBrandsModels": [
+    "Ranger Distress Ink",
+    "Ranger Distress Oxide"
+  ],
+  "stampSpecBadge": {
+    "category": "Técnica Creativa de Estampado Acuarelado",
+    "impressionSize": "Sellos sólidos o de silueta floral/paisaje (caucho o fotopolímero)",
+    "replacementPad": "Tintas dye reactivas al agua (Ranger Distress Ink / Oxide) + pulverizador fino",
+    "idealSurface": "Papel de acuarela prensado en frío o prensado en caliente de 300 g/m²",
+    "keyAlert": "Pulveriza la niebla de agua a 25–30 cm de distancia (1 o 2 toques): si encharcas el sello el dibujo se convierte en un borrón sin forma"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "6 min de lectura",
+  "wordCount": 1211,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La técnica de watercolor stamping consiste en entintar un sello directamente con tintas dye reactivas al agua (como Ranger Distress Ink o rotuladores acuarelables Tombow/Zig), rociar una finísima niebla de agua a 25–30 cm sobre la goma ya entintada y estampar de inmediato sobre papel de acuarela de 300 g/m². El agua reactiva los pigmentos y crea degradados suaves pintados a mano sin necesidad de saber dibujar.",
+  "products": [
+    {
+      "name": "Ranger Distress Ink Mini Pads / Estándar",
+      "badge": "La más reactiva al agua",
+      "bestFor": "Lograr efectos acuarela translúcidos con fusión orgánica de colores sobre papel 300 g",
+      "category": "Tinta dye reactiva al agua",
+      "impressionSize": "Mini pads 2,5 × 2,5 cm o estándar 75 × 75 mm",
+      "inkOrMaterial": "Tinta dye hidrosoluble formulada para reaccionar con agua",
+      "priceRange": "7 € – 18 € (según formato o set de 4 minis)",
+      "keySpecs": [
+        "Se reactiva al instante al contacto con gotitas de agua pulverizada",
+        "Acabado translúcido que deja ver el grano natural del papel de acuarela",
+        "Los mini pads permiten entintar pétalos y tallos de distintos colores en un mismo sello"
+      ],
+      "pros": [
+        "Produce degradados suaves y auténticos de acuarela clásica",
+        "Se limpia del sello con una simple pasada de paño húmedo"
+      ],
+      "cons": [
+        "En cartulina normal de oficina (<200 g) el papel se ondula o empapa",
+        "No cubre bien sobre cartulinas oscuras por ser translúcida"
+      ],
+      "analysis": "Ranger Distress Ink (diseñada por Tim Holtz) es la tinta perfecta para watercolor stamping porque su química está pensada precisamente para moverse y degradarse cuando entra en contacto con el agua. Comprar sets de 4 mini pads te permite aplicar verde salvia en el tallo, rosa en los pétalos y un toque de marrón en el centro directamente sobre el mismo sello floral antes de pulverizar.",
+      "queryES": "Ranger Distress Ink mini pads tintas",
+      "queryUS": "Ranger Distress Ink mini pads set"
+    },
+    {
+      "name": "Ranger Distress Oxide Ink Pad",
+      "badge": "Acabado cremoso opaco",
+      "bestFor": "Estampado acuarelado sobre papeles de colores o efectos con textura empolvada",
+      "category": "Tinta híbrida dye + pigmento reactiva",
+      "impressionSize": "Tampón 75 × 75 mm",
+      "inkOrMaterial": "Fusión de tinta dye y pigmento opaco reactivo al agua",
+      "priceRange": "8 € – 11 €",
+      "keySpecs": [
+        "Mayor opacidad que Distress Ink gracias a su parte de pigmento",
+        "Al rociar agua crea un característico efecto oxidado ligeramente tiza",
+        "Mantiene bordes un poco más definidos al estampar con niebla de agua"
+      ],
+      "pros": [
+        "Se ve increíble incluso sobre cartulina kraft o gris",
+        "Más fácil de controlar para principiantes porque corre un poco menos que la dye pura"
+      ],
+      "cons": [
+        "El acabado mate empolvado es distinto a la transparencia pura de la acuarela",
+        "Tarda unos segundos más en secar que Distress Ink"
+      ],
+      "analysis": "Si quieres probar el watercolor stamping con menos riesgo de que el dibujo se desdibuje por exceso de agua, Distress Oxide es una gran aliada. Su mezcla de dye y pigmento reacciona con el pulverizador pero conserva un cuerpo más cremoso que define mejor las hojas y flores sobre papel de acuarela o kraft.",
+      "queryES": "Ranger Distress Oxide tampon tinta",
+      "queryUS": "Ranger Distress Oxide ink pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "materiales-necesarios-acuarela-sellos",
+      "heading": "Qué sellos y qué papel funcionan (y cuáles arruinan la técnica)",
+      "level": 2,
+      "paragraphs": [
+        "No todos los sellos sirven para el watercolor stamping. Si usas un sello de texto fino o un grabado con cientos de rayitas juntas, al pulverizar agua los trazos se fusionarán en una mancha ilegible. Los mejores sellos para esta técnica son los sellos sólidos o de silueta (flores de pétalos anchos, hojas botánicas, montañas, mariposas o manchas artísticas) y los sellos de goma montados en madera o cling.",
+        "El segundo requisito innegociable es el papel: necesitas papel de acuarela de 300 g/m² (prensado en caliente si quieres algo más de definición, o grano fino prensado en frío para textura orgánica). Si estampas sobre cartulina normal de papelería de 180 g/m², el agua formará cercos duros y alabeará la tarjeta al instante."
+      ]
+    },
+    {
+      "id": "paso-a-paso-watercolor-stamping",
+      "heading": "Paso a paso: cómo estampar efecto acuarela sin pincel en 4 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Prepara un pulverizador de niebla fina (mister), tu papel de 300 g/m², una plataforma de estampación o bloque acrílico y tus tintas dye o rotuladores acuarelables base agua:"
+      ],
+      "bullets": [
+        "1. Entinta por zonas de claro a oscuro: aplica el color más claro primero sobre todo el sello (por ejemplo, amarillo o rosa suave) y luego da toques en los bordes o tallos con un mini pad verde o rojo, o pinta directamente sobre la goma con rotuladores acuarelables Tombow / Zig Clean Color.",
+        "2. Pulveriza niebla de agua: sostén el sello boca arriba y dispara 1 o 2 pulsaciones de agua desde 25–30 cm de distancia. Debes ver microgotas brillantes sobre la tinta, nunca un charco corriendo por el bloque acrílico.",
+        "3. Estampa y deja actuar 5 segundos: apoya el sello en vertical sobre el papel de acuarela y mantén una presión suave durante 4–5 segundos para que el papel absorba el agua coloreada antes de levantar recto.",
+        "4. (Opcional) Retoque de primera generación: mientras el sello sigue húmedo, vuelve a estamparlo al lado sin reentintar para obtener una segunda flor más pálida en el fondo, y usa un pincel fino limpio con agua para suavizar algún borde si lo deseas."
+      ],
+      "callout": {
+        "label": "Usa una plataforma MISTI para combinar contorno nítido + acuarela",
+        "text": "Si quieres un resultado todavía más profesional, coloca el sello en una plataforma MISTI, realiza primero el watercolor stamping con tintas claras y deja secar 2 minutos. Después limpia el sello, vuelve a entintar solo con VersaFine Clair Nocturne o tinta oscura y estampa encima (o usa un sello de contorno a juego) para enmarcar la acuarela."
+      }
+    },
+    {
+      "id": "comparativa-medios-acuarelables",
+      "heading": "Tintas Distress vs. Rotuladores acuarelables vs. Tintas Dye normales",
+      "level": 2,
+      "paragraphs": [
+        "Puedes practicar esta técnica con tres tipos de producto distintos según lo que ya tengas en casa:"
+      ],
+      "table": {
+        "headers": [
+          "Medio utilizado",
+          "Facilidad de mezcla por zonas",
+          "Fluidez con el agua",
+          "Resultado visual"
+        ],
+        "rows": [
+          [
+            "Ranger Distress Ink (Mini Pads)",
+            "Media-alta (por toques con esquinas)",
+            "Muy alta (degradado clásico)",
+            "Acuarela transparente luminosa"
+          ],
+          [
+            "Ranger Distress Oxide",
+            "Media",
+            "Media (cremosa)",
+            "Acabado mate aterciopelado, ideal kraft"
+          ],
+          [
+            "Rotuladores acuarelables (Tombow / Zig)",
+            "Máxima (pintas cada pétalo a mano)",
+            "Alta",
+            "Control total en sellos pequeños"
+          ],
+          [
+            "Tintas Dye estándar (Memento)",
+            "Media",
+            "Media-baja (tiende a dejar bordes)",
+            "Efecto suave pero menos orgánico"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-frecuentes-agua",
+      "heading": "Cómo corregir si te pasas de agua o queda demasiado seco",
+      "level": 2,
+      "paragraphs": [
+        "Si al levantar el sello ves que el color se ha quedado en la superficie sin fundirse y muestra los bordes duros de la goma, faltó humedad: en la siguiente prueba da una pulsación más de pulverizador o acerca el spray a 20 cm. Si por el contrario el dibujo salió como una mancha amorfa irreconocible, pusiste demasiada agua o usaste un pulverizador de gota gruesa en lugar de niebla fina."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirven las tintas pigmentadas como VersaFine o las tintas permanentes como StazOn para watercolor stamping?",
+      "answer": "No. Tanto VersaFine Clair como StazOn o Archival Ink son tintas resistentes al agua con base aceite o solvente: si les pulverizas agua encima, el agua formará bolitas repelidas y no se mezclará con el pigmento."
+    },
+    {
+      "question": "¿Se dañan los rotuladores acuarelables al pintar directamente sobre un sello?",
+      "answer": "No se dañan si usas pinceles de nailon flexibles como Tombow ABT o Zig Clean Color y no aprietas la punta contra relieves afilados. Evita usar rotuladores de punta rígida de fieltro sobre goma sucia de tinta negra permanente."
+    },
+    {
+      "question": "¿Puedo usar papel normal de 160 g o 200 g para ahorrar papel de acuarela?",
+      "answer": "En papel liso normal el agua no penetra bien y se queda encharcada arriba creando cercos duros al secar. El papel de acuarela de 300 g/m² marca el 70 % de la calidad final de esta técnica."
+    },
+    {
+      "question": "¿Cómo limpio la goma si he mezclado tres colores de tinta encima del sello?",
+      "answer": "En el caso de tintas Distress o rotuladores base agua, basta pasar una gamuza húmeda o toallita sin alcohol tras cada estampación. Además, recuerda limpiar el sello antes de volver a apoyarlo en un tampón claro como el amarillo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plataformas-estampacion-scrapbooking",
+    "vaessen-creative-stamp-easy-analisis",
+    "mejores-tintas-scrapbooking-cardmaking",
+    "misti-original-mini-stamp-tool-analisis"
+  ]
+}

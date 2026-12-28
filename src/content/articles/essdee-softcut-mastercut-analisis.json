@@ -1,0 +1,229 @@
+{
+  "id": 107,
+  "slug": "essdee-softcut-mastercut-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "maquinas-y-fabricacion-de-sellos",
+  "title": "Essdee SoftCut y MasterCut: Análisis de Planchas Económicas de Carvado",
+  "metaDescription": "Evaluamos los bloques británicos Essdee SoftCut (blanca) y MasterCut (crema) en Amazon: suavidad de corte, resistencia y precio por plancha.",
+  "primaryKeyword": "essdee softcut sellos",
+  "secondaryKeywords": [
+    "essdee mastercut opiniones",
+    "plancha carvado barata",
+    "linoleo blando sellos"
+  ],
+  "searchIntentSummary": "Reseña comercial de Essdee SoftCut/MasterCut.",
+  "amazonBrandsModels": [
+    "Essdee MasterCut SoftCut",
+    "Speedball Speedy-Carve",
+    "Goma Carvar Factis"
+  ],
+  "stampSpecBadge": {
+    "category": "Planchas de Carvado Manual",
+    "impressionSize": "A6 (150 × 100 mm), A5 (200 × 150 mm) y A4 (300 × 200 mm)",
+    "replacementPad": "Grosor: SoftCut 3 mm | MasterCut 4 mm",
+    "idealSurface": "Gubias en V y U (Mikisyo Power Grip o Essdee)",
+    "keyAlert": "No uses tintas con disolvente fuerte (acetona/xileno) sobre SoftCut porque hinchan el polímero"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "8 min de lectura",
+  "wordCount": 1497,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las planchas británicas Essdee SoftCut (blanca, 3 mm) y MasterCut (crema, 4 mm) son la mejor opción económica en Amazon para carvar sellos artesanales y grabados en relieve sin dejarte las manos. MasterCut ofrece un tacto ligeramente más blando y esponjoso parecido al Speedy-Carve para principiantes, mientras que SoftCut mantiene bordes algo más firmes para detalles finos a menos de la mitad de precio por centímetro cuadrado.",
+  "comparisonTable": {
+    "caption": "Comparativa de planchas de carvado: Essdee SoftCut/MasterCut vs. rivales en Amazon",
+    "headers": [
+      "Plancha",
+      "Grosor y color",
+      "Dureza de corte",
+      "Detalle fino",
+      "Relación precio/superficie"
+    ],
+    "rows": [
+      [
+        "Essdee SoftCut",
+        "3 mm (blanco)",
+        "Media-blanda (se corta sin esfuerzo)",
+        "Bueno en líneas ≥ 1 mm",
+        "Excelente (packs A5/A4 muy baratos)"
+      ],
+      [
+        "Essdee MasterCut",
+        "4 mm (crema)",
+        "Muy blanda (como goma de borrar densa)",
+        "Medio-alto en curvas suaves",
+        "Muy buena (ideal escolares y talleres)"
+      ],
+      [
+        "Speedball Speedy-Carve",
+        "6 mm (rosa)",
+        "Muy blanda y elástica",
+        "Bueno, no se desmorona al girar",
+        "Cara (hasta 3× más por cm²)"
+      ],
+      [
+        "Goma de carvar Factis",
+        "7–10 mm (verde/blanca)",
+        "Muy blanda (goma escolar)",
+        "Excelente en bloques pequeños",
+        "Económica en piezas sueltas pequeñas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Essdee SoftCut y MasterCut (Packs A6 / A5 / A4)",
+      "badge": "Mejor precio por cm²",
+      "bestFor": "Practicar carvado en serie, sellos grandes de tela y talleres escolares",
+      "category": "Plancha de polímero blando para grabado",
+      "impressionSize": "150 × 100 mm, 200 × 150 mm o 300 × 200 mm (recortable con cúter)",
+      "inkOrMaterial": "Polímero vinílico flexible libre de ftalatos (3 mm o 4 mm)",
+      "priceRange": "9 € – 18 € (packs de 2 a 10 planchas)",
+      "keySpecs": [
+        "Superficie lisa por ambas caras (se pueden carvar los dos lados para pruebas)",
+        "Se corta fácilmente con tijeras fuertes o cúter para sacar 6–12 sellos por hoja A5",
+        "Compatible con transferencia de lápiz grafito, papel carbón y acetona suave (con precaución)"
+      ],
+      "pros": [
+        "Coste por sello bajísimo frente a Speedball Speedy-Carve",
+        "No requiere calentar la plancha como el linóleo gris tradicional",
+        "MasterCut (4 mm) perdona mucho la presión excesiva en principiantes"
+      ],
+      "cons": [
+        "Al medir solo 3–4 mm de grosor, los sellos pequeños conviene pegarlos a un taco de madera",
+        "Si la gubia está roma, puede desgarrar ligeramente los bordes en curvas cerradas"
+      ],
+      "analysis": "Fabricadas en el Reino Unido por Essdee, tanto SoftCut como MasterCut nacieron como alternativa segura y blanda al linóleo tradicional de yute que se astilla y exige mucha fuerza. La diferencia práctica entre ambas es sutil pero importante: SoftCut (color blanco, 3 mm) tiene una densidad ligeramente mayor, lo que permite apoyar mejor la gubia sin que el material se hunda en trazos rectos; MasterCut (color crema, 4 mm) es más elástica y suave, muy parecida a una goma de borrar firme, y resulta comodísima para carvar durante horas sin fatiga en el pulgar. En Amazon suelen venderse en packs de 2, 5 o 10 planchas A5 o A4 que permiten sacar decenas de sellos por menos de un euro cada uno.",
+      "queryES": "Essdee SoftCut MasterCut planchas grabado",
+      "queryUS": "Essdee SoftCut MasterCut carving block"
+    },
+    {
+      "name": "Speedball Speedy-Carve (Bloque Rosa 6 mm)",
+      "badge": "Referencia elástica",
+      "bestFor": "Sellos sin taco de madera y detalles curvos muy limpios",
+      "category": "Bloque de goma sintética",
+      "impressionSize": "10 × 15 cm o 15 × 30 cm (6 mm grosor)",
+      "inkOrMaterial": "Goma látex sintética rosa",
+      "priceRange": "12 € – 24 € (por 1 bloque)",
+      "keySpecs": [
+        "Grosor de 6 mm que permite sujetar el sello directamente con los dedos",
+        "Elasticidad superior que no se desgrana ni en puntas muy agudas",
+        "Admite transferencia térmica con plancha desde impresora láser"
+      ],
+      "pros": [
+        "Corte sedoso incluso con gubias económicas tipo Speedball",
+        "Se adapta bien a superficies ligeramente irregulares al estampar"
+      ],
+      "cons": [
+        "Precio por centímetro cuadrado considerablemente más alto que Essdee"
+      ],
+      "analysis": "Speedball Speedy-Carve es el rival directo de gama alta frente a Essdee. Su ventaja principal es el grosor de 6 mm y una cohesión molecular algo más elástica que resiste muy bien los giros bruscos de la gubia en V. Sin embargo, para proyectos grandes de estampado textil o para aprender, las planchas Essdee ofrecen el 90 % de la experiencia por una fracción del precio.",
+      "queryES": "Speedball Speedy-Carve bloque sellos",
+      "queryUS": "Speedball Speedy-Carve block"
+    },
+    {
+      "name": "Goma de Carvar Factis (Bloques Rectangulares)",
+      "badge": "Para sellos mini",
+      "bestFor": "Sellos pequeños de 2 × 2 cm a 5 × 5 cm con detalle fino",
+      "category": "Goma de borrar técnica para carvado",
+      "impressionSize": "50 × 50 mm o 90 × 60 mm (8–10 mm de espesor)",
+      "inkOrMaterial": "Resina plástica blanda sin PVC",
+      "priceRange": "4 € – 8 €",
+      "keySpecs": [
+        "Espesor grueso de 8–10 mm que no necesita base de madera",
+        "Textura homogénea sin vetas ni fibras internas",
+        "Muy fácil de transferir con lápiz blando 2B o 4B"
+      ],
+      "pros": [
+        "Comodísima de sostener para sellos de bolsillo y ex-libris pequeños",
+        "Se corta con precisión milimétrica con gubias japonesas Mikisyo"
+      ],
+      "cons": [
+        "No existe en formatos grandes tipo A4 para sellos de bolsas o tela"
+      ],
+      "analysis": "Las gomas de carvar Factis son el complemento natural cuando haces sellos diminutos de calendario, iconos de bullet journal o ex-libris de 4 × 4 cm. Su grosor de casi un centímetro evita tener que montar el sello en madera, algo que sí conviene hacer con las planchas Essdee de 3 mm.",
+      "queryES": "goma carvar sellos Factis",
+      "queryUS": "Factis carving block rubber stamps"
+    }
+  ],
+  "sections": [
+    {
+      "id": "softcut-vs-mastercut-diferencias",
+      "heading": "Essdee SoftCut vs. Essdee MasterCut: en qué se diferencian exactamente",
+      "level": 2,
+      "paragraphs": [
+        "Muchos compradores confunden ambas referencias porque comparten fabricante, formato y precio parecido. SoftCut es de color blanco puro y tiene 3 mm de espesor; está formulada como un sustituto limpio del linóleo tradicional, con una superficie muy lisa y una firmeza media que responde bien a líneas rectas y tramas geométricas.",
+        "MasterCut es de color crema cálido y mide 4 mm de grosor. Es un poco más blanda y gomosa bajo la cuchilla, reduciendo la resistencia al empujar gubias anchas en U para vaciar fondos grandes. Si tienes muñecas sensibles o trabajas con niños y principiantes, MasterCut resulta más agradable; si buscas bordes algo más rígidos al estampar con tintas fluidas, quédate con SoftCut."
+      ]
+    },
+    {
+      "id": "como-transferir-dibujo-a-essdee",
+      "heading": "Cómo transferir tu diseño en espejo sobre planchas Essdee",
+      "level": 2,
+      "paragraphs": [
+        "Tanto SoftCut como MasterCut tienen una superficie ligeramente satinada que acepta muy bien la transferencia por grafito. Dibuja tu diseño sobre papel vegetal o folio normal con un lápiz blando (4B o 6B), colócalo boca abajo sobre la plancha y frota el reverso con una plegadera de hueso o el lomo de una cuchara.",
+        "También puedes usar papel de calco amarillo o azul, o imprimir tu diseño en modo espejo con impresora láser (tóner) y transferirlo aplicando un algodón apenas humedecido en acetona pura o quitaesmalte. Ojo: si usas acetona, da una pasada rápida y seca al momento porque un exceso de disolvente reblandece la superficie del polímero Essdee."
+      ],
+      "callout": {
+        "label": "Montaje sobre madera para sellos duraderos",
+        "text": "Como las planchas Essdee miden solo 3 o 4 mm, si recortas un sello pequeño de 3 × 3 cm te costará sujetarlo sin mancharte los dedos con el tampón. Pega la pieza carvada sobre un taco de madera de pino o DM de 18 mm usando cola de contacto o cinta doble cara fuerte."
+      }
+    },
+    {
+      "id": "gubias-y-tintas-compatibles",
+      "heading": "Qué gubias y tintas funcionan mejor con Essdee SoftCut",
+      "level": 2,
+      "paragraphs": [
+        "Aunque cualquier set básico de gubias escolares corta Essdee sin problema, notarás un salto enorme en limpieza de bordes si usas gubias japonesas afiladas de fábrica como las Mikisyo Power Grip (perfiles de 1,5 mm en V y 3 mm en U). Una hoja afilada corta el polímero como mantequilla en lugar de empujarlo.",
+        "En cuanto a tintas, las planchas Essdee funcionan perfectamente con tintas base agua, pigmentadas (Versafine Clair, Versacraft para tela, Distress) y tintas de linograbado base agua. Evita limpiarlas con aguarrás o disolventes agresivos tras usar tintas oleosas: usa agua tibia y jabón neutro para tintas al agua o aceite mineral suave para tintas grasas."
+      ]
+    },
+    {
+      "id": "errores-al-carvar-essdee",
+      "heading": "Errores habituales al empezar con planchas blandas",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común en planchas blandas de 3–4 mm es clavar la gubia demasiado profunda (atravesando casi hasta la base) al intentar vaciar zonas blancas. Eso debilita la plancha y hace que se curve al estampar. Basta con rebajar 1,5 mm de profundidad en las zonas negativas.",
+        "Otro error frecuente es vaciar los bordes exteriores dejando crestas altas sin cortar alrededor del dibujo: cuando presiones contra la almohadilla de tinta, esas crestas se entintarán y mancharán el papel. Recorta siempre el sobrante exterior con cúter en bisel o rebájalo por completo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué pack de Essdee comprar en Amazon según tu proyecto",
+    "paragraphs": [
+      "Si estás empezando a carvar sellos personalizados para tu tienda o bullet journal, un pack de 5 planchas Essdee MasterCut o SoftCut tamaño A5 (200 × 150 mm) es el punto dulce perfecto: de cada hoja sacas entre 8 y 12 sellos medianos por un coste mínimo.",
+      "Reserva el formato grande A4 (300 × 200 mm) si vas a hacer sellos gigantes de tela o láminas de linograbado artístico, y acompáñalo siempre de un rodillo de entintar o tampones de tinta pigmentada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se pueden usar las planchas Essdee SoftCut por las dos caras?",
+      "answer": "Sí, ambas caras tienen el mismo acabado liso. Muchos artistas practican un diseño en una cara y, si se equivocan, giran la plancha para aprovechar la otra antes de recortarla."
+    },
+    {
+      "question": "¿Sirve Essdee SoftCut para estampar tela con tinta Versacraft?",
+      "answer": "Sí, de hecho es uno de los materiales favoritos para estampar bolsas tote de algodón y camisetas con tinta textil Versacraft o Speedball Fabric Block Printing Ink."
+    },
+    {
+      "question": "¿Por qué a veces quedan pelusas o rebabas en el corte?",
+      "answer": "Suele ocurrir cuando la gubia ha perdido el filo o intentas hacer un giro muy cerrado sin sacar la cuchilla. Repasa los cortes con una gubia bien afilada o pasa una lija finísima (grano 600) muy suave por el fondo rebajado."
+    },
+    {
+      "question": "¿Se deforman con el calor si las guardo en verano?",
+      "answer": "Guárdalas siempre en plano dentro de una carpeta lejos de radiadores o luz solar directa. Al ser termoplásticas, si se almacenan inclinadas con calor pueden coger algo de curvatura."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-carvado-sellos-gubias-goma",
+    "silhouette-mint-maquina-sellos-analisis",
+    "como-empezar-carvar-sellos-goma-paso-a-paso",
+    "como-transferir-dibujo-espejo-goma-carvar"
+  ]
+}

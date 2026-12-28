@@ -1,0 +1,188 @@
+{
+  "id": 120,
+  "slug": "formato-fecha-espanol-vs-iso-sellos-fechadores",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fechadores-y-numeradores",
+  "title": "Formato de Fecha Español (DD MMM AAAA) vs Numérico (DD.MM.AA) e ISO",
+  "metaDescription": "Cómo comprobar antes de comprar en Amazon que el fechador trae los meses abreviados en español (ENE, ABR, AGO, DIC) y no en inglés o alemán.",
+  "primaryKeyword": "formato fecha sello fechador",
+  "secondaryKeywords": [
+    "fechador meses en español",
+    "fechador iso numerico",
+    "error meses ingles fechador"
+  ],
+  "searchIntentSummary": "Guía preventiva sobre idiomas de bandas en Amazon.",
+  "amazonBrandsModels": [
+    "Trodat Printy 4810",
+    "Colop S120 Mini Dater"
+  ],
+  "stampSpecBadge": {
+    "category": "Formatos de Fechadores",
+    "impressionSize": "3,8 mm a 4 mm de altura (12 años de vigencia en banda)",
+    "replacementPad": "Trodat 6/4910 · Colop E/10",
+    "idealSurface": "Albaranes, facturas, caducidades y registros de archivo",
+    "keyAlert": "Revisa siempre la foto de impresión o el código de idioma (ES) en Amazon: muchos vendedores envían stock con meses en inglés o alemán"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "readTime": "5 min de lectura",
+  "wordCount": 1046,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Antes de comprar un sello fechador en Amazon, verifica si necesitas el formato alfanumérico en español (ej. 28 DIC 2026 con ENE, ABR, AGO, DIC) o el formato numérico universal (28.12.2026) o ISO (2026-12-28). Muchos fechadores vendidos en Amazon Europa proceden de almacenes alemanes o británicos y traen los meses en inglés (JAN, APR, AUG, DEC) o alemán (JÄN, MÄR, OKT, DEZ); si quieres evitar sorpresas idiomáticas, elige la versión numérica o confirma 'Idioma Español (ES)' en el título.",
+  "products": [
+    {
+      "name": "Trodat Printy 4810 Fechador Automático (3,8 mm)",
+      "badge": "Estándar de oficina",
+      "bestFor": "Sellado diario de fechas en documentos, recibos y registros",
+      "category": "Fechador autoentintable compacto",
+      "impressionSize": "20 × 3,8 mm",
+      "inkOrMaterial": "Carcasa ABS reciclado / Almohadilla Trodat 6/4910",
+      "priceRange": "11 € – 17 €",
+      "keySpecs": [
+        "Disponible en formato español (DD MMM AAAA) y formato ISO numérico (AAAA-MM-DD)",
+        "Banda de años con 12 años consecutivos de vigencia",
+        "Ruedas cubiertas para girar los dígitos sin mancharte los dedos"
+      ],
+      "pros": [
+        "Muy compacto y ligero para llevar en el bolsillo o tener junto al teclado",
+        "Recambios Trodat 6/4910 económicos y fáciles de encontrar"
+      ],
+      "cons": [
+        "En Amazon ES conviven fichas con meses en español, inglés y alemán bajo el mismo número de modelo 4810"
+      ],
+      "analysis": "El Trodat Printy 4810 es el fechador puro más vendido en oficinas y comercios. Su tamaño de 3,8 mm encaja en casi cualquier casilla de albarán o factura, pero conviene revisar con lupa la descripción del vendedor en Amazon para confirmar que la banda de meses corresponde a 'Español (ENE-DIC)' o bien optar directamente por la variante ISO numérica si buscas compatibilidad internacional sin letras.",
+      "queryES": "Trodat Printy 4810 fechador español",
+      "queryUS": "Trodat Printy 4810 dater stamp"
+    },
+    {
+      "name": "Colop S120 Mini Dater (3,8 mm)",
+      "badge": "Alternativa Colop",
+      "bestFor": "Oficinas que prefieren formato numérico o español en carcasa Colop",
+      "category": "Fechador autoentintable compacto",
+      "impressionSize": "20 × 3,8 mm",
+      "inkOrMaterial": "Polímero resistente / Almohadilla Colop E/10",
+      "priceRange": "11 € – 16 €",
+      "keySpecs": [
+        "Disponible en formato DD MMM AAAA (español) y DD.MM.AAAA (numérico)",
+        "Base estable con ventana transparente para encuadrar la fecha",
+        "Cartucho de tinta Colop E/10 con hasta 3.000 impresiones"
+      ],
+      "pros": [
+        "Ruedas dentadas de giro suave muy cómodas de ajustar cada mañana",
+        "Buena visibilidad de la casilla antes de estampar"
+      ],
+      "cons": [
+        "Al igual que Trodat, exige comprobar el idioma del mes en la ficha del producto"
+      ],
+      "analysis": "El Colop S120 Mini Dater compite de tú a tú con el Trodat 4810 en tamaño, precio y facilidad de uso. Destaca por ofrecer variantes numéricas limpias (DD.MM.AAAA) muy demandadas en empresas de exportación, laboratorios y control de calidad.",
+      "queryES": "Colop S120 Mini Dater fechador",
+      "queryUS": "Colop S120 Mini Dater stamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-entre-formatos-de-fecha",
+      "heading": "Los 4 formatos de fecha que existen en sellos fechadores",
+      "level": 2,
+      "paragraphs": [
+        "Aunque por fuera todos los sellos fechadores parecen idénticos, las cuatro bandas centrales de goma determinan el formato que quedará impreso en tus documentos. Elegir mal el formato puede provocar confusiones entre el día y el mes o rechazos en auditorías de calidad:"
+      ],
+      "table": {
+        "caption": "Comparativa de formatos de fecha en sellos Trodat, Colop y Shiny",
+        "headers": [
+          "Formato",
+          "Ejemplo impreso",
+          "Ventaja principal",
+          "Inconveniente / Precaución"
+        ],
+        "rows": [
+          [
+            "Español alfanumérico (DD MMM AAAA)",
+            "28 DIC 2026",
+            "Cero confusión entre día y mes; lectura instantánea",
+            "Comprobar que los meses vengan en español (ENE, ABR, AGO, DIC)"
+          ],
+          [
+            "Numérico europeo (DD.MM.AAAA)",
+            "28.12.2026",
+            "Válido en cualquier idioma sin letras; compacto",
+            "En EE. UU. pueden confundir 04.07.2026 (4 julio vs 7 abril)"
+          ],
+          [
+            "ISO 8601 internacional (AAAA-MM-DD)",
+            "2026-12-28",
+            "Ordenación alfabética/cronológica perfecta en archivos",
+            "Menos intuitivo para clientes en comercio minorista"
+          ],
+          [
+            "Anglosajón US (MMM DD YYYY)",
+            "DEC 28 2026",
+            "Estándar en empresas norteamericanas",
+            "Mes en inglés y orden invertido respecto a España/Latam"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "trampa-meses-ingles-aleman-amazon",
+      "heading": "La trampa de Amazon: por qué llegan fechadores con meses en inglés o alemán",
+      "level": 2,
+      "paragraphs": [
+        "Trodat y Colop son fabricantes austriacos que distribuyen sus sellos en toda Europa a través de Amazon logística paneuropea. Cuando un vendedor alemán o británico sube el Trodat 4810 estándar sin especificar idioma en el título, la banda de meses viene grabada como 'JAN, FEB, MAR, APR, MAY, JUN, JUL, AUG, SEP, OCT, NOV, DEC' (inglés) o 'JÄN, FEB, MÄR, OKT, DEZ' (alemán).",
+        "En ocho meses del año apenas se nota o coincide, pero en enero (ENE vs JAN), abril (ABR vs APR), agosto (AGO vs AUG) y diciembre (DIC vs DEC) queda muy poco profesional en documentos oficiales en español."
+      ],
+      "callout": {
+        "label": "Checklist antes de pulsar Comprar",
+        "text": "1) Busca explícitamente 'Español' o '(ES)' en el título y la descripción. 2) Revisa las preguntas y reseñas de compradores españoles en la ficha. 3) Si tienes prisa y no quieres arriesgarte, compra el formato numérico 'DD.MM.AAAA' o el formato 'ISO AAAA-MM-DD', que no llevan letras."
+      }
+    },
+    {
+      "id": "cuando-elegir-formato-iso-o-numerico",
+      "heading": "Cuándo conviene elegir formato numérico (DD.MM.AAAA) o ISO (AAAA-MM-DD)",
+      "level": 2,
+      "paragraphs": [
+        "El formato numérico europeo (28.12.2026) o el estándar ISO 8601 (2026-12-28) son la mejor elección para laboratorios, almacenes de exportación, control de lotes alimentarios y logística internacional. Al sustituir las tres letras del mes por dos cifras del 01 al 12, eliminas cualquier barrera idiomática y ahorras unos milímetros de ancho.",
+        "Además, el formato ISO (año-mes-día) es obligatorio o muy valorado en sistemas de gestión de calidad (ISO 9001) porque permite ordenar lotes y registros cronológicamente sin ambigüedades."
+      ]
+    },
+    {
+      "id": "cuantos-anos-dura-la-banda-de-anos",
+      "heading": "Vigencia de la banda de años y cómo comprobar la fecha de inicio",
+      "level": 2,
+      "paragraphs": [
+        "La cuarta banda de un fechador trae impresos normalmente 12 años consecutivos (por ejemplo, de 2025 a 2036). Si compras un fechador en oferta de un vendedor que lleva tres años con el stock parado en almacén, podrías recibir un sello que empieza en 2022 y al que solo le quedan ocho años útiles. Aunque sigue siendo mucho tiempo, revisa siempre que el año actual esté cerca del principio de la banda."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede cambiar solo la banda de goma de los meses si me llegó en inglés?",
+      "answer": "No merece la pena: desmontar el eje interno de un fechador automático es muy complejo y el fabricante no vende bandas sueltas al usuario final. Es mejor devolver el sello en Amazon y pedir la versión española o numérica."
+    },
+    {
+      "question": "¿Qué significan las abreviaturas en español en los sellos Trodat y Colop?",
+      "answer": "Los doce meses oficiales en español son: ENE, FEB, MAR, ABR, MAY, JUN, JUL, AGO, SEP (o SET), OCT, NOV y DIC."
+    },
+    {
+      "question": "¿Hay fechadores con 2 dígitos para el año (ej. 28.12.26) en lugar de 4?",
+      "answer": "Sí, existen versiones compactas abreviadas (como algunos modelos numéricos cortos), aunque en documentos legales y contables se recomienda el año completo de 4 dígitos (2026) para evitar confusiones con el día."
+    },
+    {
+      "question": "¿Cómo se cambia la fecha sin mancharse los dedos?",
+      "answer": "Gira las ruedas dentadas de plástico laterales (nunca toques la goma central con los dedos); tanto el Trodat 4810 como el Colop S120 llevan protectores plásticos alrededor de las bandas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-fechadores-automaticos",
+    "mejores-numeradores-automaticos-metalicos",
+    "reiner-b6k-numerador-analisis",
+    "trodat-printy-4810-analisis"
+  ]
+}

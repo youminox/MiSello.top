@@ -1,0 +1,188 @@
+{
+  "id": 204,
+  "slug": "como-cambiar-color-tinta-sello-automatico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tintas-y-almohadillas",
+  "title": "Cómo Cambiar el Color de Tinta de un Sello Automático sin Contaminar",
+  "metaDescription": "Protocolo de limpieza profunda de la goma antes de insertar un cartucho de otro color (especialmente al pasar de negro a rojo o azul).",
+  "primaryKeyword": "como cambiar el color de tinta de un sello",
+  "secondaryKeywords": [
+    "cambiar tinta negra a azul sello",
+    "limpiar goma cambiar color",
+    "mezcla colores almohadilla"
+  ],
+  "searchIntentSummary": "Tutorial de cambio de color en sellos autoentintables.",
+  "amazonBrandsModels": [
+    "Trodat 6/4912",
+    "Colop E/30"
+  ],
+  "stampSpecBadge": {
+    "category": "Mantenimiento y Cambio de Color",
+    "impressionSize": "Válido para cualquier sello automático de oficina",
+    "replacementPad": "Cartucho nuevo del color deseado (Trodat 6/4912, Colop E/30, Shiny)",
+    "idealSurface": "Goma vulcanizada o caucho láser (nunca usar disolventes agresivos)",
+    "keyAlert": "Nunca eches tinta roja o azul sobre una almohadilla usada con tinta negra: saldrá marrón o gris sucio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "publishedAt": "2027-03-10",
+  "updatedAt": "2027-03-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1128,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cambiar el color de tinta de un sello automático sin contaminar el nuevo cartucho, retira primero la almohadilla vieja, descarga la goma estampando en papel absorbente hasta que no marque, lávala con agua tibia y jabón neutro usando un cepillo suave y sécala por completo antes de insertar un cartucho nuevo del color deseado.",
+  "products": [
+    {
+      "name": "Recambio Trodat 6/4912 (Negro, Azul, Rojo, Verde o Violeta)",
+      "badge": "Cartucho limpio sellado",
+      "bestFor": "Cambiar de color en Trodat Printy 4912 / 4912 Typo de forma limpia",
+      "category": "Almohadilla de repuesto original",
+      "impressionSize": "47 × 18 mm",
+      "inkOrMaterial": "Fieltro microporoso con tinta documental base agua",
+      "priceRange": "5 € – 8 € (pack 2 uds.)",
+      "keySpecs": [
+        "Encaje directo mediante pestañas laterales sin mancharse los dedos",
+        "Disponible en cinco colores estándar de oficina",
+        "Tinta certificada según norma DIN ISO 14145-2 (en negro, azul y verde)"
+      ],
+      "pros": [
+        "Sustitución limpia en 10 segundos",
+        "Garantiza un color puro desde la primera estampación tras limpiar la goma"
+      ],
+      "cons": [
+        "Cada referencia sirve solo para su modelo exacto de carcasa"
+      ],
+      "analysis": "La única forma segura de cambiar el color de un sello automático es sustituir la almohadilla completa por un cartucho nuevo como el Trodat 6/4912 en el tono elegido. Intentar lavar una almohadilla negra para rellenarla de tinta roja siempre deja pigmento residual atrapado en el núcleo del fieltro, arruinando el color nuevo durante meses.",
+      "queryES": "Trodat 6/4912 recambio almohadilla colores",
+      "queryUS": "Trodat 6/4912 replacement ink pad"
+    },
+    {
+      "name": "Recambio Colop E/30 (Gama Printer 30)",
+      "badge": "Repuesto oficial Colop",
+      "bestFor": "Cambiar de color en sellos Colop Printer 30, C30 y Printer IQ 30",
+      "category": "Almohadilla de repuesto original",
+      "impressionSize": "47 × 18 mm",
+      "inkOrMaterial": "Almohadilla con tinta no tóxica base agua",
+      "priceRange": "5 € – 8 €",
+      "keySpecs": [
+        "Fieltro de alta densidad para contorno nítido sin sangrado",
+        "Colores disponibles: negro, azul, rojo, verde y violeta",
+        "Fácil agarre lateral para extraer sin tocar la superficie entintada"
+      ],
+      "pros": [
+        "Color vivo y uniforme desde el primer uso",
+        "Compatible con toda la familia Colop Printer 30 antigua y actual"
+      ],
+      "cons": [
+        "No compatible con carcasas Trodat ni Shiny pese a medir lo mismo"
+      ],
+      "analysis": "Si tu sello es un Colop Printer 30, el cartucho E/30 te permite pasar de negro a azul corporativo o rojo de 'PAGADO' en segundos. Al combinarlo con una limpieza previa de la goma vulcanizada, evitarás que los restos de negro oscurezcan el rojo durante las primeras veinte impresiones.",
+      "queryES": "Colop E/30 recambio almohadilla colores",
+      "queryUS": "Colop E/30 replacement ink pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-necesitas-cartucho-nuevo",
+      "heading": "Por qué nunca debes rellenar una almohadilla usada con otro color",
+      "level": 2,
+      "paragraphs": [
+        "Una almohadilla de sello automático parece una simple esponja, pero en realidad contiene pigmentos concentrados en suspensión dentro de un fieltro de doble capa. Aunque la laves bajo el grifo durante diez minutos, el núcleo interno seguirá reteniendo partículas de tinta negra o azul oscura.",
+        "Si viertes tinta roja o verde encima de una almohadilla negra lavada, obtendrás un marrón apagado o un gris sucio. Además, si la goma del sello sigue impregnada de tinta negra seca y metes directamente el cartucho rojo nuevo, la goma transferirá restos negros al fieltro limpio en cada rebote, contaminando el cartucho nuevo."
+      ],
+      "table": {
+        "caption": "Nivel de riesgo de contaminación al cambiar de color sin limpiar la goma",
+        "headers": [
+          "Cambio de color",
+          "Riesgo de contaminación",
+          "Efecto si no limpias la goma"
+        ],
+        "rows": [
+          [
+            "De negro a rojo o verde",
+            "Muy alto",
+            "El cartucho rojo se tiñe de marrón oscuro en pocas horas"
+          ],
+          [
+            "De negro a azul",
+            "Alto",
+            "Azul marino turbio durante semanas"
+          ],
+          [
+            "De azul a rojo",
+            "Alto",
+            "Tono morado o burdeos en el centro de las letras"
+          ],
+          [
+            "De rojo o azul a negro",
+            "Bajo",
+            "El negro tapa rápido, aunque conviene limpiar residuos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "protocolo-paso-a-paso-limpieza-goma",
+      "heading": "Protocolo en 6 pasos para limpiar la goma y cambiar de color",
+      "level": 2,
+      "paragraphs": [
+        "Dedica cinco minutos a este protocolo antes de abrir el cartucho nuevo. Funciona exactamente igual en Trodat Printy, Colop Printer y Shiny:"
+      ],
+      "bullets": [
+        "1. Bloquea el sello a media altura: presiona ligeramente la carcasa (unos 5 mm) y desliza los botones laterales de bloqueo para dejar la almohadilla accesible y la goma expuesta abajo.",
+        "2. Retira la almohadilla vieja: empújala desde el lateral opuesto o tira de las pestañas de plástico sin tocar el fieltro.",
+        "3. Descarga la tinta en papel: sin almohadilla puesta, estampa el sello 15 o 20 veces seguidas sobre un folio o papel de cocina hasta que apenas deje rastro.",
+        "4. Lava el relieve con agua tibia y jabón neutro: humedece un bastoncillo de algodón o un cepillo dental muy suave con agua tibia y una gota de jabón lavavajillas, frota suavemente las letras y aclara con un paño húmedo limpio (nunca sumerjas la carcasa metálica ni mojes el adhesivo de la goma).",
+        "5. Seca por completo: pasa papel absorbente dando toques y deja el sello abierto 10 minutos para que no quede humedad en los surcos.",
+        "6. Inserta el cartucho nuevo y desbloquea: introduce la almohadilla del nuevo color hasta oír clic, presiona el sello para liberar los pestillos y haz 3 pruebas en papel."
+      ]
+    },
+    {
+      "id": "productos-prohibidos-sobre-goma",
+      "heading": "Qué líquidos NO debes usar para limpiar un sello automático",
+      "level": 2,
+      "paragraphs": [
+        "La impaciencia lleva a veces a usar acetona, quitaesmaltes, aguarrás o alcohol puro para disolver tinta vieja. Esos disolventes atacan tanto el plástico ABS de la carcasa como el adhesivo doble cara que sujeta la goma a la placa oscilante, haciendo que la goma se despegue a los pocos días.",
+        "Tampoco conviene meter todo el sello debajo del chorro del grifo porque el agua se cuela en el eje metálico del muelle y puede oxidar las piezas internas o reblandecer el pegamento. Si la tinta antigua está muy incrustada en los huecos de las letras tras años de uso, basta repetir dos veces la limpieza con paño húmedo y jabón neutro."
+      ],
+      "callout": {
+        "label": "Alternativa rápida sin agua",
+        "text": "Si tienes un limpiador de sellos base agua de scrapbooking (tipo Stamp Cleaner sin alcohol) o toallitas húmedas sin aceite ni colonia, puedes usarlos para limpiar la goma expuesta y secar después con un paño de microfibra."
+      }
+    },
+    {
+      "id": "consejo-para-tinta-bicolor-o-cambios-frecuentes",
+      "heading": "Si cambias de color cada semana, ¿compensa tener un solo sello?",
+      "level": 2,
+      "paragraphs": [
+        "Si solo necesitas cambiar de negro a azul una vez porque ha cambiado la normativa de tu empresa o prefieres otro color corporativo, este procedimiento deja el sello impecable para años.",
+        "En cambio, si alternas entre rojo ('ANULADO' o 'URGENTE') y azul cada semana, estar sacando cartuchos y lavando la goma constantemente acabará desgastando las guías plásticas. Para esos casos resulta mucho más práctico y económico tener un segundo sello automático dedicado o un fechador bicolor específico."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo guardar el cartucho de tinta viejo por si vuelvo al color anterior?",
+      "answer": "Sí. Si lo guardas envuelto en film transparente o en una bolsa hermética tipo zip bien cerrada y en posición horizontal, conservará la humedad varios meses, aunque al volver a ponerlo deberás limpiar otra vez la goma."
+    },
+    {
+      "question": "¿Por qué las primeras estampaciones tras cambiar de color salen un poco desiguales?",
+      "answer": "La goma recién lavada está completamente seca y tarda 3 o 4 ciclos de presión en impregnarse de manera homogénea con la tinta del cartucho nuevo."
+    },
+    {
+      "question": "¿Sirve este método para cambiar de tinta normal a tinta textil o indeleble?",
+      "answer": "No. Las tintas solventes e indelebles necesitan almohadillas vírgenes especiales (sin tinta de fábrica) porque secan al aire y endurecen los fieltros estándar de oficina."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tintas-indelebles-y-secado-rapido-sellos",
+    "tsukineko-stazon-tinta-solvente-analisis",
+    "mejores-tampones-almohadillas-sobremesa-sellos",
+    "trodat-7011-tinta-oficina-analisis"
+  ]
+}

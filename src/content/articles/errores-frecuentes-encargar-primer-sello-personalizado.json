@@ -1,0 +1,192 @@
+{
+  "id": 298,
+  "slug": "errores-frecuentes-encargar-primer-sello-personalizado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sellos-automaticos-oficina",
+  "title": "7 Errores Frecuentes al Encargar tu Primer Sello Personalizado Online",
+  "metaDescription": "De elegir texto demasiado pequeño a usar tinta base agua en tarjetas plastificadas: lista de comprobación antes de enviar tu diseño a grabar.",
+  "primaryKeyword": "errores al encargar sello personalizado",
+  "secondaryKeywords": [
+    "consejos comprar sello",
+    "fallos diseno sello",
+    "revisar sello antes grabar"
+  ],
+  "searchIntentSummary": "Checklist educativo pre-compra para evitar devoluciones y fallos.",
+  "amazonBrandsModels": [
+    "Trodat Printy 4912",
+    "Colop Printer 30"
+  ],
+  "stampSpecBadge": {
+    "category": "Guía Pre-Compra de Sellos Personalizados",
+    "impressionSize": "Mínimo recomendable 47 × 18 mm para datos completos de empresa",
+    "replacementPad": "Trodat 6/4912 | Colop E/30",
+    "idealSurface": "Papel offset, facturas, albaranes y cartón poroso",
+    "keyAlert": "Un sello personalizado grabado a medida no suele admitir devolución si el fallo está en tus datos o en un archivo de baja resolución"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-26",
+  "publishedAt": "2027-04-26",
+  "updatedAt": "2027-04-26",
+  "readTime": "5 min de lectura",
+  "wordCount": 1026,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los errores más caros al encargar un sello personalizado online son meter demasiadas líneas en un sello pequeño (texto por debajo de 6 puntos), subir un logotipo con grises o degradados sin convertirlo a blanco y negro puro, olvidar comprobar que la tinta estándar no seca en bolsas plásticas o tarjetas brillantes, y no imprimir el diseño al 100 % en un folio antes de confirmar el pedido.",
+  "products": [
+    {
+      "name": "Trodat Printy 4912 (Personalizado 47 × 18 mm)",
+      "badge": "Tamaño más seguro para empezar",
+      "bestFor": "Primer sello de autónomo, pyme o comercio con 4–5 líneas claras",
+      "category": "Sello automático estándar",
+      "impressionSize": "47 × 18 mm",
+      "inkOrMaterial": "Plástico reciclado CO2 neutro + caucho grabado láser",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "Espacio equilibrado para nombre fiscal, NIF, dirección, teléfono y web",
+        "Permite incluir un icono o logotipo sencillo junto al texto",
+        "Almohadilla 6/4912 reemplazable sin mancharse",
+        "Personalización directa en Amazon con vista previa aproximada"
+      ],
+      "pros": [
+        "Evita el error clásico de comprar un sello demasiado pequeño donde todo queda ilegible",
+        "Fácil de alinear sobre facturas gracias a su base transparente"
+      ],
+      "cons": [
+        "Si necesitas meter más de 5 líneas o un logo complejo, sube al Trodat 4913 (58×22 mm)"
+      ],
+      "analysis": "Para quien encarga su primer sello de empresa online, el Trodat Printy 4912 es el punto de partida más seguro porque sus 47 × 18 mm ofrecen margen suficiente para cinco líneas legibles sin quedarse corto ni resultar enorme en un albarán. Si tienes dudas entre el 4911 (38×14 mm) y el 4912, elige siempre el 4912 para ganar aire entre líneas.",
+      "queryES": "Trodat Printy 4912 personalizado",
+      "queryUS": "Trodat Printy 4912 custom stamp"
+    },
+    {
+      "name": "Colop Printer 30 (Personalizado 47 × 18 mm)",
+      "badge": "Alternativa con visor amplio",
+      "bestFor": "Empresas que quieren identificar el diseño arriba y personalizar en minutos",
+      "category": "Sello automático estándar",
+      "impressionSize": "47 × 18 mm",
+      "inkOrMaterial": "Plástico ABS con visor panorámico XL",
+      "priceRange": "17 € – 24 €",
+      "keySpecs": [
+        "Misma medida universal de 47 × 18 mm para datos fiscales completos",
+        "Ventana superior grande para ver el diseño exacto antes de estampar",
+        "Base estable con gomas antideslizantes",
+        "Recambio Colop E/30 disponible en varios colores"
+      ],
+      "pros": [
+        "Muy fácil de manejar para usuarios sin experiencia previa con sellos",
+        "Excelente relación calidad-precio en Amazon"
+      ],
+      "cons": [
+        "Al igual que cualquier sello automático estándar, solo sirve para papel y cartón poroso"
+      ],
+      "analysis": "El Colop Printer 30 comparte la versatilidad del formato 47 × 18 mm y añade una ventana superior panorámica muy útil si más adelante compras otros sellos de texto fijo para tu oficina. Recuerda revisar la ortografía de tu texto en el personalizador antes de pulsar comprar.",
+      "queryES": "Colop Printer 30 personalizado",
+      "queryUS": "Colop Printer 30 custom stamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-errores-precompra",
+      "heading": "Los 7 errores que arruinan tu primer sello (y cómo evitarlos)",
+      "level": 2,
+      "paragraphs": [
+        "Como los sellos personalizados se graban bajo demanda, una vez fabricada la goma no hay marcha atrás. Repasa esta tabla antes de confirmar tu pedido:"
+      ],
+      "table": {
+        "caption": "Checklist de errores frecuentes al encargar sellos online",
+        "headers": [
+          "Error frecuente",
+          "Consecuencia sobre el papel",
+          "Cómo evitarlo"
+        ],
+        "rows": [
+          [
+            "1. Tipografía menor de 6–7 puntos",
+            "Letras empastadas e ilegibles (ej. 'e', 'a', '8')",
+            "No metas más de 5 líneas en 18 mm de alto"
+          ],
+          [
+            "2. Subir logo a color o con degradados",
+            "El láser elimina los grises o quema el diseño",
+            "Convierte el archivo a blanco y negro puro (300–600 DPI)"
+          ],
+          [
+            "3. Tinta de oficina para bolsas/tarjetas brillo",
+            "La tinta resbala y se borra con el dedo",
+            "Para plástico o cuché usa sello manual + StazOn / Noris 191"
+          ],
+          [
+            "4. Líneas demasiado finas (<0,25 mm)",
+            "El relieve se dobla al presionar o desaparece",
+            "Engrosa trazos y marcos finos antes de enviar"
+          ],
+          [
+            "5. Grandes masas negras rellenas",
+            "Estampado moteado y mucha tinta en papel fino",
+            "Usa ilustraciones de contorno abierto o trama limpia"
+          ],
+          [
+            "6. No imprimir prueba al 100 %",
+            "El sello llega más pequeño o grande de lo esperado",
+            "Dibuja un rectángulo de 47×18 mm en papel antes"
+          ],
+          [
+            "7. Errata en NIF, teléfono o IBAN",
+            "Sello inutilizable desde el primer día",
+            "Revisa dígito a dígito en voz alta antes de pagar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "prueba-del-folio-100",
+      "heading": "La prueba definitiva antes de pagar: imprime tu diseño al 100 %",
+      "level": 2,
+      "paragraphs": [
+        "En la pantalla del móvil o del ordenador, un diseño de 47 × 18 mm ampliado con zoom parece enorme y clarísimo. Pero en la vida real mide menos de cinco centímetros de ancho por menos de dos de alto.",
+        "Antes de enviar tu archivo, dibuja un rectángulo con las medidas exactas del sello sobre un folio o imprime tu diseño a escala real (100 %). Si te cuesta leer el correo electrónico o el código postal en esa impresión en papel, la tinta sobre caucho se leerá aún peor. Reduce líneas o elige una carcasa más grande como 58 × 22 mm (Trodat 4913 / Colop Printer 40)."
+      ],
+      "callout": {
+        "label": "Ojo con los sellos para cajas de cartón grandes",
+        "text": "Si tu objetivo es estampar tu logotipo en cajas de envío de e-commerce, no compres un sello automático pequeño de oficina: un logotipo de 47×18 mm se pierde en una caja mediana. Para packaging usa un sello manual de madera grande (80×50 mm o 100×70 mm) con tampón de mesa."
+      }
+    },
+    {
+      "id": "preparar-archivo-logotipo",
+      "heading": "Cómo preparar tu logotipo para grabado láser sin fallos",
+      "level": 2,
+      "paragraphs": [
+        "Las máquinas láser CO2 que graban el caucho solo entienden dos estados: blanco (el láser quema y rebaja el fondo) y negro (la goma queda en relieve para recoger tinta). Si envías un PNG con fondo gris, sombras paralelas o colores pastel, la conversión automática puede comerse partes del logotipo.",
+        "Exporta siempre tu diseño en PNG o PDF vectorial en negro 100 % sólido (#000000) sobre fondo blanco puro (#FFFFFF), sin transparencias ni degradados."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué datos obligatorios debe llevar un sello de empresa o autónomo?",
+      "answer": "No existe una obligación legal única, pero en la práctica suele incluir: nombre o razón social, NIF/CIF, domicilio fiscal o comercial y un teléfono o correo electrónico de contacto."
+    },
+    {
+      "question": "¿Puedo poner un código QR dentro de un sello automático?",
+      "answer": "Sí, pero necesita un tamaño mínimo de unos 20 × 20 mm y un QR corto (URL acortada) para que los cuadros no sean minúsculos y el móvil pueda leerlo tras estampar."
+    },
+    {
+      "question": "¿Qué pasa si me equivoco al escribir un dato y ya me llegó el sello?",
+      "answer": "No hace falta tirar la carcasa de plástico: puedes pedir solo una placa de goma nueva grabada con el texto corregido, despegar la vieja y pegar la nueva."
+    },
+    {
+      "question": "¿Es mejor tinta negra o azul para documentos oficiales?",
+      "answer": "Ambas son válidas legalmente. El azul suele preferirse en contratos y copias para distinguir al instante un sello original de una fotocopia en blanco y negro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-automaticos-personalizados",
+    "trodat-printy-4912-analisis",
+    "trodat-professional-5204-analisis",
+    "mejores-sellos-imprentilla-diy-componibles"
+  ]
+}

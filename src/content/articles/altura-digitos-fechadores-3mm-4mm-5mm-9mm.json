@@ -1,0 +1,179 @@
+{
+  "id": 168,
+  "slug": "altura-digitos-fechadores-3mm-4mm-5mm-9mm",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fechadores-y-numeradores",
+  "title": "Altura de Dígitos en Fechadores y Numeradores: 3 mm, 4 mm, 5 mm o 9 mm",
+  "metaDescription": "Guía dimensional para elegir el tamaño de carácter exacto según selles casillas pequeñas de factura, recibos, tickets o cajas grandes de cartón.",
+  "primaryKeyword": "altura numeros sello fechador",
+  "secondaryKeywords": [
+    "tamaño letra fechador",
+    "fechador numeros grandes",
+    "altura digitos numerador"
+  ],
+  "searchIntentSummary": "Guía dimensional para elegir altura de caracteres.",
+  "amazonBrandsModels": [
+    "Trodat Printy 4810",
+    "Trodat 1020"
+  ],
+  "stampSpecBadge": {
+    "category": "Dimensionado de Fechadores y Numeradores",
+    "impressionSize": "Alturas estándar: 3 mm · 3,8/4 mm · 5 mm · 7–9 mm · 15–18 mm",
+    "replacementPad": "Según modelo (6/4910 para 3,8 mm o tampón externo para manuales XL)",
+    "idealSurface": "Desde casillas estrechas de albarán hasta cajas de cartón de palé",
+    "keyAlert": "Una fecha en 4 mm ocupa ~20–24 mm de ancho; en 9 mm supera los 55 mm de ancho"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "5 min de lectura",
+  "wordCount": 1045,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Elige 3 mm o 3,8–4 mm (como el Trodat Printy 4810 o Trodat 1020) si sellas casillas estrechas de facturas, recibos o etiquetas pequeñas; sube a 5 mm para albaranes, libros de registro y cajas pequeñas donde necesites lectura rápida; y reserva los 9 mm o más para embalajes de cartón, sacos y palés de almacén que deben leerse a distancia.",
+  "products": [
+    {
+      "name": "Trodat Printy 4810 (Mini Fechador Automático 3,8 mm)",
+      "badge": "Medida estándar de oficina",
+      "bestFor": "Facturas, recibos, formularios impresos y etiquetas de producto",
+      "category": "Mini fechador automático",
+      "impressionSize": "Altura 3,8 mm × ancho ~20 mm",
+      "inkOrMaterial": "Carcasa compacta + almohadilla Trodat 6/4910",
+      "priceRange": "12 € – 18 €",
+      "keySpecs": [
+        "Altura de 3,8 mm equivalente a una fuente impresa de ~11–12 puntos",
+        "Ancho total compacto de unos 20 mm que cabe en casi cualquier recuadro",
+        "Ideal para sellar documentos de archivo diario sin tapar el texto impreso",
+        "Recambio limpio 6/4910 con miles de estampaciones"
+      ],
+      "pros": [
+        "El equilibrio más universal entre legibilidad y tamaño reducido",
+        "No invade columnas contiguas en tablas de contabilidad o albaranes"
+      ],
+      "cons": [
+        "Demasiado pequeño si necesitas ver la fecha desde 1 metro en cajas de almacén"
+      ],
+      "analysis": "Los 3,8 mm del Trodat Printy 4810 representan la medida reina de la oficina moderna. En una hoja DIN A4, una tipografía de 10–11 puntos mide unos 3,5 mm de alto, de modo que la fecha del 4810 encaja de forma natural en cualquier casilla de «Fecha de recepción» o «Vencimiento» sin salirse de los márgenes.",
+      "queryES": "Trodat Printy 4810 fechador",
+      "queryUS": "Trodat Printy 4810 date stamp"
+    },
+    {
+      "name": "Trodat Classic 1020 / 1030 (Fechador Manual 4 mm y 5 mm)",
+      "badge": "Para envases y almacén",
+      "bestFor": "Bolsas, cajas, tarros y formularios que requieren mayor visibilidad",
+      "category": "Fechador manual de bandas",
+      "impressionSize": "1020: 4 mm (~25 mm ancho) | 1030: 5 mm (~32 mm ancho)",
+      "inkOrMaterial": "Armazón metálico y bandas de goma vulcanizada",
+      "priceRange": "12 € – 20 €",
+      "keySpecs": [
+        "Disponible en múltiples alturas reales dentro de la misma gama Classic (3, 4, 5, 7 y 9 mm)",
+        "Compatible con tampones externos de tinta estándar o secado rápido (Noris 191)",
+        "Estructura abierta que permite ver exactamente dónde apoyan los números",
+        "Bandas de goma resistentes para uso intensivo en almacén"
+      ],
+      "pros": [
+        "Permite elegir exactamente 4 mm o 5 mm (o subir al modelo 1040 de 9 mm)",
+        "Mucho más resistente a golpes y caídas que un sello plástico barato"
+      ],
+      "cons": [
+        "Requiere un tampón de tinta aparte sobre la mesa"
+      ],
+      "analysis": "La serie manual Trodat Classic (1000, 1010, 1020, 1030, 1040) es la referencia cuando necesitas elegir la altura exacta del carácter según tu aplicación. Mientras el 1020 (4 mm) es el todoterreno para etiquetas y bolsas artesanales, dar el salto al 1030 (5 mm) mejora notablemente la lectura rápida en albaranes de logística, y el 1040 (9 mm) pasa directamente al marcado visible de cajas.",
+      "queryES": "Trodat Classic 1020 1030 fechador manual",
+      "queryUS": "Trodat 1020 1030 manual date stamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "equivalencia-real-mm-y-ancho-huella",
+      "heading": "Tabla dimensional: qué altura y ancho total ocupa cada fechador",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy frecuente al comprar un fechador es fijarse solo en la altura del dígito (por ejemplo «9 mm») sin calcular cuánto crece también el ancho total de la fecha completa («20 FEB 2027»). Al duplicar la altura, el ancho de la huella también se duplica.",
+        "Usa esta tabla de referencia antes de hacer tu pedido para comprobar que la huella cabe físicamente en tu etiqueta, casilla o caja:"
+      ],
+      "table": {
+        "caption": "Dimensiones aproximadas de huella completa (formato DD MES AAAA)",
+        "headers": [
+          "Altura de dígito",
+          "Ancho aprox. de fecha",
+          "Equivalente tipográfico",
+          "Uso ideal recomendado"
+        ],
+        "rows": [
+          [
+            "3 mm (ej. Shiny S-300)",
+            "18 – 20 mm",
+            "~9 – 10 pt",
+            "Casillas muy estrechas, tickets, etiquetas pequeñas"
+          ],
+          [
+            "3,8 – 4 mm (ej. Trodat 4810 / 1020)",
+            "20 – 25 mm",
+            "~11 – 12 pt",
+            "Facturas, recibos, bolsas de café, uso general oficina"
+          ],
+          [
+            "5 mm (ej. Trodat 1030 / Reiner B6K)",
+            "30 – 35 mm",
+            "~14 – 16 pt",
+            "Albaranes, folios de control, numeración de expedientes"
+          ],
+          [
+            "9 mm (ej. Trodat 1040)",
+            "55 – 62 mm",
+            "~26 – 28 pt",
+            "Cajas de cartón, embalajes, palés y sacos de almacén"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "altura-en-numeradores-automaticos",
+      "heading": "Qué altura elegir en numeradores automáticos (foliadores)",
+      "level": 2,
+      "paragraphs": [
+        "En los numeradores automáticos metálicos (como el Reiner B6K o el KW-Trio 20600), los dígitos estándar miden 4,5 mm o 5,5 mm. Esa medida equivale a una fuente negrita de unos 14–16 puntos, perfecta para destacar un número de expediente, factura o lote en la esquina superior de un documento sin resultar tosca.",
+        "Si necesitas numerar talonarios pequeños de lotería, tickets de guardarropa o tarjetas de inventario diminutas, busca modelos de 3,5 mm o 4 mm; en cambio, para numerar cajas de mudanza o estanterías de almacén existen numeradores manuales de bandas de 9 mm y hasta 15 mm."
+      ]
+    },
+    {
+      "id": "como-medir-tu-casilla-antes-de-comprar",
+      "heading": "Cómo comprobar en 10 segundos si el fechador cabe en tu documento",
+      "level": 2,
+      "paragraphs": [
+        "Coge una regla milimetrada y mide la altura libre interior del recuadro donde vas a sellar. Deja siempre al menos 2 mm de margen vertical libre (1 mm arriba y 1 mm abajo): es decir, si tu casilla mide 6 mm de alto, compra un fechador de 3 mm o 4 mm, nunca uno de 5 mm porque el menor desvío de la mano hará que los números pisen las líneas impresas.",
+        "Recuerda también que en los sellos automáticos hay una base de plástico alrededor de la goma: aunque el texto mida 20 × 4 mm, el marco de la carcasa que apoya sobre el papel ocupa unos 35 × 20 mm, así que asegúrate de no chocar contra espirales de cuadernos o tapas de frascos."
+      ],
+      "callout": {
+        "label": "Regla para etiquetas pequeñas",
+        "text": "Si vas a marcar la fecha de caducidad en tarros pequeños o bolsitas con una etiqueta de 30 × 20 mm, quédate en 3 mm o 4 mm. Un fechador de 5 mm (32 mm de ancho) se saldría por los lados de la etiqueta."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la altura más vendida y versátil para una oficina?",
+      "answer": "Sin duda 3,8 mm o 4 mm (el tamaño del Trodat Printy 4810, Colop S120 o Trodat 1020). Es perfectamente legible a simple vista y cabe en prácticamente todos los formularios administrativos."
+    },
+    {
+      "question": "¿Existen fechadores automáticos con números de 9 mm o más?",
+      "answer": "Los fechadores automáticos estándar suelen llegar hasta 4–5 mm en texto puro. Para alturas de 9 mm, 12 mm o 18 mm se utilizan fechadores manuales de bandas (como Trodat Classic 1040) o grandes sellos industriales de armazón metálico con tampón externo."
+    },
+    {
+      "question": "¿Por qué algunos numeradores dicen 4,5 mm y otros 5,5 mm?",
+      "answer": "Depende de la tipografía interna de las ruedas metálicas (estilo gótico estrecho frente a bloque romano). La diferencia de 1 mm apenas afecta al ancho total de 6 dígitos (unos 22–26 mm), pero los de 5,5 mm destacan algo más en documentos legales y notariales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-fechadores-automaticos",
+    "mejores-numeradores-automaticos-metalicos",
+    "reiner-b6k-numerador-analisis",
+    "trodat-printy-4810-analisis"
+  ]
+}

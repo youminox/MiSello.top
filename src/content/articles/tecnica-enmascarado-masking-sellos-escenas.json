@@ -1,0 +1,209 @@
+{
+  "id": 114,
+  "slug": "tecnica-enmascarado-masking-sellos-escenas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "estampado-creativo-y-scrapbooking",
+  "title": "Técnica de Enmascarado (Masking) para Crear Escenas en Capas con Sellos",
+  "metaDescription": "Cómo estampar un personaje delante de un bosque o fondo usando papel masking adhesivo o notas Post-it sin que se superpongan las líneas.",
+  "primaryKeyword": "tecnica masking sellos scrapbooking",
+  "secondaryKeywords": [
+    "enmascarar sellos tutorial",
+    "superponer sellos tarjetas",
+    "papel masking scrap"
+  ],
+  "searchIntentSummary": "Técnica profesional de composición en cardmaking.",
+  "amazonBrandsModels": [
+    "MISTI Original Stamp Tool",
+    "Tsukineko Memento"
+  ],
+  "stampSpecBadge": {
+    "category": "Composición en Cardmaking",
+    "impressionSize": "Escenas combinadas en tarjetas A2, A6 y Slimline",
+    "replacementPad": "Papel masking adhesivo o notas Post-it + tijeras de precisión",
+    "idealSurface": "Cartulina lisa de 250–300 g/m² (Neenah Solar White o Bristol)",
+    "keyAlert": "Estampa siempre primero el elemento que va EN PRIMER PLANO (delante) y por último el fondo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 1194,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La técnica de enmascarado (masking) permite crear profundidad estrellando sellos unos detrás de otros sin que las líneas se crucen. El orden es inverso al que imaginas: estampa primero el elemento que va delante, vuelve a estamparlo sobre papel masking adhesivo (o un Post-it), recórtalo justo por la línea negra, pégalo tapando la figura original y estampa entonces el fondo o el segundo personaje encima. Al retirar la máscara, parecerá una ilustración de una sola pieza.",
+  "products": [
+    {
+      "name": "MISTI Original Stamp Tool (My Sweet Petunia)",
+      "badge": "Aliada en escenas",
+      "bestFor": "Repetir estampaciones limpias sobre el escalón del papel masking",
+      "category": "Plataforma de estampación de precisión",
+      "impressionSize": "21,6 × 16,5 cm",
+      "inkOrMaterial": "Acrílico rígido con bisagra de acero",
+      "priceRange": "58 € – 72 €",
+      "keySpecs": [
+        "Permite reentintar el sello del fondo si el escalón del papel masking deja un hueco blanco",
+        "Mantiene la cartulina fija con imán mientras colocas y quitas máscaras",
+        "Ideal para escenas panorámicas en tarjetas A5 y slimline"
+      ],
+      "pros": [
+        "Elimina el riesgo de mover el sello al estampar encima de varias máscaras",
+        "Facilita crear escenas complejas con 4 o 5 planos de profundidad"
+      ],
+      "cons": [
+        "Inversión inicial más alta que un bloque acrílico simple"
+      ],
+      "analysis": "Cuando estampas un sello de fondo encima de una máscara recortada, el grosor del papel de la máscara crea un pequeño escalón de 0,1 mm donde a veces falta tinta justo pegado al contorno. Con la MISTI puedes volver a presionar exactamente en el mismo sitio tras pasar la plegadera o apretar con el dedo sobre ese borde para cerrar la línea sin efecto fantasma.",
+      "queryES": "MISTI Original Stamp Tool scrapbooking",
+      "queryUS": "MISTI Original Stamp Tool"
+    },
+    {
+      "name": "Tampón Tsukineko Memento Tuxedo Black",
+      "badge": "Apto para Copic/Alcohol",
+      "bestFor": "Estampar escenas que luego vas a colorear con rotuladores de alcohol",
+      "category": "Tinta dye de secado rápido",
+      "impressionSize": "96 × 63 mm",
+      "inkOrMaterial": "Tinta base agua resistente a rotuladores de alcohol",
+      "priceRange": "7 € – 11 €",
+      "keySpecs": [
+        "No se corre al pintar encima con Copic, Ohuhu o Spectrum Noir",
+        "Secado muy rápido para que el papel masking no arranque ni manche la tinta",
+        "Negro definido en sellos de contorno fino"
+      ],
+      "pros": [
+        "Permite trabajar escenas con múltiples capas sin esperar minutos entre máscaras",
+        "Fácil de limpiar de los sellos y las manos"
+      ],
+      "cons": [
+        "No es resistente al agua: si vas a pintar con acuarela, usa Versafine Clair o Archival Ink"
+      ],
+      "analysis": "La tinta Memento Tuxedo Black es la compañera habitual de la técnica masking porque seca en cuestión de segundos sobre cartulina lisa y no sangra cuando aplicas rotuladores de alcohol sobre la escena terminada. Al secar rápido, también evita que el adhesivo de la máscara se manche o transfiera tinta al papel de base.",
+      "queryES": "Tsukineko Memento Tuxedo Black tampon",
+      "queryUS": "Tsukineko Memento Tuxedo Black ink pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-de-oro-del-orden-inverso",
+      "heading": "La regla de oro del masking: estampa de delante hacia atrás",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al empezar con el enmascarado es estampar primero el paisaje de fondo y luego intentar poner al personaje delante. En papel, la tinta negra del fondo siempre se verá a través del personaje aunque intentes taparlo.",
+        "La lógica del masking funciona al revés: siempre se estampa primero lo que está más cerca del espectador (el personaje, el jarrón o la casa) y se va tapando con máscaras sucesivas mientras avanzas hacia el plano más lejano (árboles, montañas, nubes o fondos difuminados con tintas Distress)."
+      ]
+    },
+    {
+      "id": "paso-a-paso-tecnica-masking",
+      "heading": "Cómo hacer masking paso a paso sin huecos blancos alrededor",
+      "level": 2,
+      "paragraphs": [
+        "Prepara unas tijeras pequeñas de punta fina (de corte de precisión) y sigue esta secuencia:"
+      ],
+      "bullets": [
+        "1. Estampa el elemento en primer plano sobre tu tarjeta definitiva y deja secar la tinta unos segundos.",
+        "2. Estampa exactamente el mismo sello sobre una hoja de papel masking adhesivo (o sobre la zona adhesiva de un Post-it ancho).",
+        "3. Recorta la máscara por el interior de la línea negra (cortando justo sobre la tinta negra o 0,2 mm por dentro, nunca dejando borde blanco fuera) para evitar halos blancos alrededor de la figura.",
+        "4. Pega la máscara recortada perfectamente alineada encima del dibujo de tu tarjeta.",
+        "5. Estampa el segundo elemento (o difumina el cielo/suelo con tintas y brochas) pisando sin miedo por encima de la máscara.",
+        "6. Retira la máscara con unas pinzas o la uña con suavidad: las líneas del fondo quedarán cortadas limpiamente detrás de la figura principal."
+      ]
+    },
+    {
+      "id": "comparativa-materiales-para-mascaras",
+      "heading": "Papel masking profesional vs. notas Post-it vs. papel pergamino",
+      "level": 2,
+      "paragraphs": [
+        "No todos los papeles adhesivos tienen la misma adherencia ni el mismo grosor. Elegir bien el soporte de la máscara evita que se levante el papel de la tarjeta o que quede un escalón muy grueso:"
+      ],
+      "table": {
+        "caption": "Comparativa de materiales para hacer máscaras de sellos",
+        "headers": [
+          "Material",
+          "Grosor / Escalón",
+          "Adhesivo",
+          "Reutilizable",
+          "Ideal para"
+        ],
+        "rows": [
+          [
+            "Papel Masking (Gina K / Simon Says / Inkadinkado)",
+            "Ultrafino (~0,06 mm)",
+            "Adhesivo completo reposicionable suave",
+            "Sí (3–5 usos)",
+            "Escenas detalladas y tintas difuminadas sin halo"
+          ],
+          [
+            "Notas Post-it (Full Adhesive)",
+            "Medio (~0,09 mm)",
+            "Adhesivo suave en casi toda la cara",
+            "Sí (2–3 usos)",
+            "Alternativa económica y fácil de conseguir"
+          ],
+          [
+            "Post-it clásico (solo banda superior)",
+            "Medio (~0,09 mm)",
+            "Solo una tira en un borde",
+            "Limitado",
+            "Máscaras rápidas si fijas las esquinas sueltas con washi"
+          ],
+          [
+            "Acetato fino con pegamento temporal",
+            "Fino (~0,10 mm)",
+            "Requiere adhesivo reposicionable",
+            "Infinito (lavable)",
+            "Máscaras geométricas (lunas, colinas, marcos)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "truco-para-evitar-el-halo-blanco",
+      "heading": "Cómo evitar el halo blanco justo donde se unen dos sellos",
+      "level": 2,
+      "paragraphs": [
+        "Incluso usando papel masking fino, el grosor del papel levanta ligeramente la goma del segundo sello justo en el milímetro pegado al borde recortado, dejando una microfranja sin tinta. Para cerrarla, usa una plataforma como la MISTI y presiona con la punta del dedo directamente sobre la línea de unión entre la máscara y el papel.",
+        "Si aun así queda algún milímetro abierto después de retirar la máscara, repásalo con un rotulador calibrado negro resistente al agua (tipo Micron 01 o 02) para unir las líneas de forma invisible."
+      ],
+      "callout": {
+        "label": "Guarda tus máscaras",
+        "text": "No tires las máscaras recortadas después de usarlas: pégalas en el plástico trasero del propio set de sellos al que pertenecen. Así las tendrás listas y ya recortadas para tus próximos proyectos."
+      }
+    },
+    {
+      "id": "masking-inverso-y-marcos",
+      "heading": "Masking inverso para crear ventanas y marcos limpios",
+      "level": 2,
+      "paragraphs": [
+        "El enmascarado también funciona al revés (reverse masking): troquela un círculo o un rectángulo en el centro de un trozo de papel masking, pega la parte exterior alrededor de tu tarjeta dejando el hueco abierto en el centro y estampa o difumina tinta solo dentro de esa ventana. Al retirar la máscara tendrás un marco blanco impecable sin haber troquelado la tarjeta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué el Post-it se lleva fibras de mi cartulina al despegarlo?",
+      "answer": "Puede pasar en papeles blandos de acuarela de algodón o si acabas de aplicar mucha tinta húmeda. Antes de pegar la máscara en tu tarjeta, pégala y despégala una vez en el dorso de tu mano o en unos vaqueros para quitarle un poco de fuerza al adhesivo."
+    },
+    {
+      "question": "¿Sirve la cinta de carrocero para enmascarar sellos?",
+      "answer": "Para tapar bordes rectos o crear colinas y horizontes funciona muy bien (siempre rebajando el pegamento en la mano antes), pero es demasiado gruesa y opaca para recortar personajes detallados."
+    },
+    {
+      "question": "¿Qué tinta debo usar si voy a difuminar Distress Oxide encima de la máscara?",
+      "answer": "Estampa el personaje con tinta resistente al agua (como Versafine Clair o Archival Ink) o Memento bien seca antes de aplicar Distress Oxide con brocha, para que el pigmento húmedo no emborrone las líneas negras."
+    },
+    {
+      "question": "¿Puedo recortar las máscaras con troqueles en lugar de tijeras?",
+      "answer": "Sí, si tienes el troquel coordinador del sello, ten en cuenta que suele dejar un margen blanco exterior. Para masking sin halo, recorta a tijera por dentro de la línea negra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plataformas-estampacion-scrapbooking",
+    "vaessen-creative-stamp-easy-analisis",
+    "mejores-tintas-scrapbooking-cardmaking",
+    "misti-original-mini-stamp-tool-analisis"
+  ]
+}

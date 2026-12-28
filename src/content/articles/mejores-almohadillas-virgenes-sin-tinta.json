@@ -1,0 +1,257 @@
+{
+  "id": 211,
+  "slug": "mejores-almohadillas-virgenes-sin-tinta",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "tintas-y-almohadillas",
+  "title": "Mejores Almohadillas Vírgenes sin Tinta para Tintas Especiales y Solventes",
+  "metaDescription": "Cuándo necesitas un tampón seco sin entintar (fieltro vs espuma microporosa) para usar tintas Noris, alimentarias, UV o textiles sin mezclas.",
+  "primaryKeyword": "almohadillas virgenes sin tinta",
+  "secondaryKeywords": [
+    "tampon seco sin tinta",
+    "almohadilla para tinta solvente",
+    "tampon fieltro virgen"
+  ],
+  "searchIntentSummary": "Guía comercial de tampones secos para tintas técnicas.",
+  "amazonBrandsModels": [
+    "Trodat 9052 Virgen",
+    "Colop Micro 2 Sin Tinta",
+    "Noris Almohadilla Especial Top-Pad"
+  ],
+  "stampSpecBadge": {
+    "category": "Almohadillas Vírgenes / Tampones Secos",
+    "impressionSize": "90 × 50 mm (Micro 1) y 110 × 70 mm (Micro 2 / 9052)",
+    "replacementPad": "Compatible con tintas Noris, Coloris, UV, alimentarias y textiles",
+    "idealSurface": "Depende de la tinta cargada: plástico, metal, piel, huevos o tejido",
+    "keyAlert": "Para tintas de secado rápido (<30 s) usa almohadilla hermética de fieltro industrial, nunca espuma sintética blanda"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "8 min de lectura",
+  "wordCount": 1654,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores almohadillas vírgenes sin tinta se dividen según la base química de tu tinta técnica: para tintas estándar, UV fluorescentes o alimentarias base agua/glicerina, el Trodat 9052 Virgen o el Colop Micro 2 sin tinta ofrecen un fieltro uniforme y económico; pero si vas a cargar tintas solventes agresivas de secado rápido (Noris 191, 199 o Coloris), necesitas una almohadilla hermética de fieltro especial como la Noris Top-Pad para que el disolvente no derrita la esponja ni se evapore en horas.",
+  "comparisonTable": {
+    "caption": "Comparativa de tampones secos sin tinta en Amazon según compatibilidad química",
+    "headers": [
+      "Modelo",
+      "Dimensiones útiles",
+      "Material del núcleo",
+      "Cierre hermético",
+      "Tintas recomendadas"
+    ],
+    "rows": [
+      [
+        "Trodat 9052 Virgen (Sin Tinta)",
+        "110 × 70 mm",
+        "Fieltro sintético microporoso",
+        "Tapa estándar",
+        "Base agua, UV (invisible), alimentaria, textil"
+      ],
+      [
+        "Colop Micro 2 / Micro 1 Sin Tinta",
+        "110×70 / 90×50 mm",
+        "Fieltro doble capa",
+        "Tapa abatible",
+        "Base agua, glicerina, tintas escolares y UV"
+      ],
+      [
+        "Noris Almohadilla Especial Top-Pad",
+        "90 × 50 mm / 110 × 70 mm",
+        "Fieltro resistente a solventes",
+        "Sí (junta hermética)",
+        "Noris 191, 199, Coloris y secado rápido"
+      ],
+      [
+        "Ranger Inkssentials Cut-n-Dry / Tampón DIY",
+        "75 × 50 mm (o recortable)",
+        "Fieltro denso",
+        "Caja plástica",
+        "Tintas pigmentadas craft y mezclas de color"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Trodat 9052 Almohadilla Virgen sin Tinta (110 × 70 mm)",
+      "badge": "Estándar versátil",
+      "bestFor": "Tintas UV para discotecas, tintas alimentarias para cáscara de huevo y tintas textiles",
+      "category": "Tampón de sobremesa virgen",
+      "impressionSize": "110 × 70 mm (tamaño mediano universal)",
+      "inkOrMaterial": "Caja ABS con fieltro seco sin entintar",
+      "priceRange": "7 € – 11 €",
+      "keySpecs": [
+        "Superficie amplia de 110 × 70 mm válida para sellos de madera medianos y fechadores",
+        "Fieltro plano de porosidad media que dosifica la tinta de forma homogénea",
+        "Caja rígida con indicador de color lateral personalizable",
+        "Disponible también en versión 9051 (90 × 50 mm) y 9053 XL (160 × 90 mm)"
+      ],
+      "pros": [
+        "Precio muy accesible y disponibilidad inmediata en Amazon",
+        "Excelente retención para tintas base agua, alcohol suave o glicerina",
+        "Base estable que no se mueve sobre la mesa al entintar"
+      ],
+      "cons": [
+        "La tapa no es 100 % estanca para tintas solventes muy volátiles (acetona/MEK)",
+        "No incluye tinta: debes comprar el frasco técnico aparte"
+      ],
+      "analysis": "El Trodat 9052 en su versión virgen (uninked) es la opción predeterminada cuando necesitas estrenar una tinta especial sin contaminarla con el color de fábrica. Resulta perfecto para cargar tinta alimentaria en granjas avícolas (marcado de huevos), tinta UV invisible para control de accesos en eventos, o tinta textil en talleres de ropa. Al tener 110 × 70 mm, admite tanto sellos de madera de tamaño estándar como fechadores manuales grandes.",
+      "queryES": "Trodat 9052 almohadilla sin tinta virgen",
+      "queryUS": "Trodat 9052 dry uninked stamp pad"
+    },
+    {
+      "name": "Noris Almohadilla Especial Top-Pad (Para Tintas Solventes)",
+      "badge": "Mejor para secado rápido",
+      "bestFor": "Tintas indelebles base alcohol/solvente (Noris 191, 199, 196, StazOn)",
+      "category": "Tampón hermético resistente a solventes",
+      "impressionSize": "90 × 50 mm o 110 × 70 mm",
+      "inkOrMaterial": "Fieltro técnico de fibras resistentes + carcasa con cierre estanco",
+      "priceRange": "12 € – 18 €",
+      "keySpecs": [
+        "Diseñada específicamente para soportar disolventes industriales sin degradarse",
+        "Tapa con ajuste hermético que frena la evaporación entre usos",
+        "Evita que la superficie del tampón se endurezca creando costra en pocos días",
+        "Compatible con sellos manuales de caucho natural y bandas de fechadores"
+      ],
+      "pros": [
+        "Ahorra muchísimo dinero en tinta solvente porque no se evapora tan rápido",
+        "El fieltro no se deshace ni suelta pelusa al contacto con tintas agresivas",
+        "Imprescindible en líneas de envasado de plástico, vidrio o metal"
+      ],
+      "cons": [
+        "Cuesta casi el doble que una almohadilla virgen normal",
+        "Si la dejas abierta toda la noche, cualquier tinta rápida acabará secando igual"
+      ],
+      "analysis": "Cuando cargas una tinta solvente de secado rápido en una almohadilla escolar o de oficina barata, ocurren dos desastres: el disolvente ablanda el pegamento que sujeta la esponja y la tapa deja escapar los vapores en 48 horas. La Noris Top-Pad está fabricada con materiales químicamente inertes frente al alcohol y las cetonas moderadas, y cierra a presión para mantener la tinta fresca durante semanas de trabajo intermitente.",
+      "queryES": "Noris almohadilla especial Top Pad sin tinta",
+      "queryUS": "Noris Top-Pad uninked solvent stamp pad"
+    },
+    {
+      "name": "Colop Micro 2 / Micro 1 Sin Tinta (Uninked)",
+      "badge": "Alternativa fiable",
+      "bestFor": "Tintas pigmentadas densas, tintas blancas opacas y usos educativos/craft",
+      "category": "Tampón de sobremesa virgen",
+      "impressionSize": "110 × 70 mm (Micro 2) / 90 × 50 mm (Micro 1)",
+      "inkOrMaterial": "Carcasa ABS con almohadilla de fieltro microporoso seco",
+      "priceRange": "7 € – 12 €",
+      "keySpecs": [
+        "Núcleo microporoso de textura muy fina que evita acumular exceso de tinta en huecos",
+        "Tapa con bisagra robusta y apertura sencilla con una mano",
+        "Ideal para sellos de madera con tipografía fina o logotipos detallados",
+        "Disponible en tres formatos (Micro 1, Micro 2 y Micro 3 XL)"
+      ],
+      "pros": [
+        "Transferencia muy limpia sin encharcar los bordes del sello",
+        "Buena durabilidad mecánica de la bisagra tras miles de aperturas",
+        "Fácil de encontrar en Amazon ES y papelerías técnicas"
+      ],
+      "cons": [
+        "Tampoco es apta para disolventes industriales extremos",
+        "Con tintas blancas pigmentadas muy espesas requiere agitar y limpiar periódicamente"
+      ],
+      "analysis": "La serie Colop Micro sin tinta destaca por la densidad superficial de su fieltro. Mientras que las esponjas blandas se hunden al presionar el sello y manchan el fondo de la goma, el fieltro firme del Colop Micro 2 mantiene la tinta en la capa superior, logrando contornos nítidos en logotipos de packaging sobre papel kraft o cartulina.",
+      "queryES": "Colop Micro 2 almohadilla sin tinta",
+      "queryUS": "Colop Micro 2 dry uninked stamp pad"
+    },
+    {
+      "name": "Cartuchos Vírgenes para Sellos Automáticos (Trodat 6/4912V / Shiny S-843-7 Dry)",
+      "badge": "Para sellos automáticos",
+      "bestFor": "Convertir un sello automático en sello UV, textil o de color corporativo exacto",
+      "category": "Cartucho interno sin entintar",
+      "impressionSize": "Según modelo de sello (38×14, 47×18, 58×22 mm)",
+      "inkOrMaterial": "Cartucho plástico con fieltro virgen seco",
+      "priceRange": "5 € – 9 €",
+      "keySpecs": [
+        "Permite cargar tinta especial directamente en tu sello automático Trodat, Colop o Shiny",
+        "Evita tener que lavar un cartucho preentintado (algo imposible sin contaminar)",
+        "Válido para tintas base agua, UV invisibles y tintas textiles específicas",
+        "No recomendado para tintas solventes de secado <30 segundos"
+      ],
+      "pros": [
+        "Mantiene la comodidad del mecanismo automático con tu propia tinta especial",
+        "Sustitución rápida y limpia por código exacto"
+      ],
+      "cons": [
+        "Debes buscar la referencia exacta de tu carcasa con sufijo 'virgen' o 'dry'"
+      ],
+      "analysis": "No solo existen almohadillas vírgenes de sobremesa: marcas como Trodat, Colop y Shiny venden sus cartuchos internos completamente secos (por ejemplo, Trodat 6/4912 sin tinta). Son la solución correcta si quieres usar tinta fluorescente UV o una tinta de color Pantone base agua dentro de un sello automático convencional.",
+      "queryES": "Trodat 6/4912 almohadilla sin tinta",
+      "queryUS": "Trodat 6/4912 dry uninked replacement pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fieltro-vs-espuma-microporosa",
+      "heading": "Fieltro firme frente a espuma blanda: cuál elegir según tu tinta",
+      "level": 2,
+      "paragraphs": [
+        "Aunque por fuera parezcan iguales, el material interno del tampón define qué tintas soporta y cómo transfiere el dibujo. Los tampones de espuma sintética blanda son habituales en tintas craft económicas, pero se hunden con facilidad cuando presionas un sello de madera grande y se disuelven literalmente si viertes tinta solvente encima.",
+        "Las almohadillas de fieltro firme (como Trodat 9052, Colop Micro 2 y Noris Top-Pad) ofrecen una superficie plana y resistente. Para tintas líquidas fluidas (UV, alimentarias, base agua o alcohol) el fieltro evita el encharcamiento; además, en versiones industriales como Noris Top-Pad las fibras resisten disolventes sin deshacerse."
+      ]
+    },
+    {
+      "id": "como-entintar-una-almohadilla-virgen-por-primera-vez",
+      "heading": "Cómo cargar una almohadilla virgen por primera vez sin desperdiciar tinta",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico al estrenar un tampón seco es vaciar medio bote de tinta en el centro y empezar a sellar a los diez segundos. La tinta queda encharcada en la superficie, mancha toda la goma y deja el dibujo emborronado.",
+        "Aplica la tinta dibujando un patrón en zigzag o espiral por toda la superficie del fieltro (unos 3–5 ml para un tampón 9051 o 6–8 ml para un 9052, salvo en tintas solventes donde conviene cargar menos cantidad cada vez). Extiende la tinta suavemente con una espátula plástica o el propio gotero y deja reposar el tampón cerrado entre 20 y 30 minutos para que la tinta penetre de forma uniforme."
+      ],
+      "callout": {
+        "label": "Consejo para tintas solventes rápidas",
+        "text": "Si cargas Noris 191, 199 o StazOn en una almohadilla virgen, no la satures pensando en todo el mes. Carga solo lo necesario para la jornada de trabajo y guarda la almohadilla cerrada dentro de una bolsa hermética tipo zip."
+      }
+    },
+    {
+      "id": "que-tamano-de-tampon-necesitas",
+      "heading": "Qué tamaño comprar: 90×50 mm, 110×70 mm o 160×90 mm",
+      "level": 2,
+      "paragraphs": [
+        "Mide siempre el ancho y alto de la goma de tu sello antes de elegir tampón. Un tampón de 90 × 50 mm (Trodat 9051 / Colop Micro 1) sirve para fechadores manuales, sellos médicos o ex libris pequeños. El formato intermedio de 110 × 70 mm (Trodat 9052 / Colop Micro 2) cubre el 85 % de los sellos de empresa y packaging mediano.",
+        "Si estampas sellos XL para bolsas de papel kraft o cajas de envío de 10 × 8 cm, necesitarás obligatoriamente el formato grande de 160 × 90 mm (Trodat 9053 o Colop Micro 3). Aunque puedes entintar un sello grande a toques sobre un tampón pequeño, es fácil dejar zonas secas o bordes cortados."
+      ]
+    },
+    {
+      "id": "etiquetar-y-mantener-almohadillas-tecnicas",
+      "heading": "Cómo identificar y mantener varias almohadillas técnicas en taller",
+      "level": 2,
+      "paragraphs": [
+        "Cuando trabajas con tinta alimentaria, tinta textil y tinta solvente en el mismo taller, confundir dos almohadillas vírgenes arruina tanto el sello como el producto. Pega siempre una etiqueta adhesiva en la tapa indicando el código exacto de tinta (por ejemplo: 'Noris 191 Negra - Plásticos' o 'Tinta UV Azul - Eventos') y la fecha de la primera carga.",
+        "Nunca mezcles dos marcas o químicas distintas en el mismo fieltro (por ejemplo, tinta base agua sobre tinta base aceite): se cortan formando grumos gelatinosos que inutilizan la almohadilla."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen de compra: qué almohadilla virgen elegir",
+    "paragraphs": [
+      "Si vas a usar tintas base agua, UV fluorescentes, tintas textiles suaves o tintas alimentarias, compra el Trodat 9052 Virgen o el Colop Micro 2 sin tinta según tu preferencia de tamaño (110 × 70 mm cubre casi todo).",
+      "Si tu objetivo es marcar plásticos, metal, vidrio o etiquetas barnizadas con tintas de secado rápido base solvente (Noris 191/199), invierte directamente en la Noris Almohadilla Especial Top-Pad: su cierre hermético y fieltro resistente amortizan la diferencia de precio evitando que la tinta se evapore."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo lavar una almohadilla normal con tinta negra para usarla como almohadilla virgen?",
+      "answer": "No es recomendable. El pigmento negro queda atrapado en el fondo del fieltro y contaminará cualquier tinta clara o técnica que pongas encima, además de alterar la química si cambias a tinta alimentaria o UV."
+    },
+    {
+      "question": "¿Cuánto dura cargada una almohadilla virgen con tinta solvente?",
+      "answer": "Depende de cuántas veces la abras y de la temperatura del taller. En una Noris Top-Pad bien cerrada tras cada uso puede aguantar fresca de 2 a 4 semanas antes de necesitar unas gotas de recarga o reactivador."
+    },
+    {
+      "question": "¿Las almohadillas vírgenes sirven para sellos de madera y sellos acrílicos?",
+      "answer": "Sí, sirven para cualquier sello manual (madera, acrílico, fechador de bandas o numerador manual), siempre que la goma sea compatible con la tinta que cargues en la almohadilla."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tintas-indelebles-y-secado-rapido-sellos",
+    "tsukineko-stazon-tinta-solvente-analisis",
+    "como-cambiar-almohadilla-trodat-printy",
+    "como-cambiar-almohadilla-colop-printer-shiny"
+  ]
+}

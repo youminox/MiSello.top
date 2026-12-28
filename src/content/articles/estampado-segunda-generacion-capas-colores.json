@@ -1,0 +1,191 @@
+{
+  "id": 130,
+  "slug": "estampado-segunda-generacion-capas-colores",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "estampado-creativo-y-scrapbooking",
+  "title": "Estampado en Segunda Generación y Sellos por Capas (Layering Stamps)",
+  "metaDescription": "Cómo obtener tres tonos distintos con una sola almohadilla y alinear sellos florales de 3 capas sin fallar un milímetro usando una plataforma.",
+  "primaryKeyword": "estampado en segunda generacion",
+  "secondaryKeywords": [
+    "sellos por capas como alinear",
+    "degradado con una tinta",
+    "layering stamps trucos"
+  ],
+  "searchIntentSummary": "Guía técnica de aprovechamiento de tintas y plataformas.",
+  "amazonBrandsModels": [
+    "Vaessen Creative Stamp Easy",
+    "Ranger Distress Oxide"
+  ],
+  "stampSpecBadge": {
+    "category": "Técnica de Estampación Creativa",
+    "impressionSize": "Sellos de fotopolímero transparente o caucho sólido",
+    "replacementPad": "Tintas dye o híbridas (Versafine Clair / Distress Oxide)",
+    "idealSurface": "Cartulina lisa de 250–300 g/m² para tarjetería",
+    "keyAlert": "Usa una plataforma con bisagra para sellos de 3 capas; a mano alzada es casi imposible alinear centros y nervios"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1105,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El estampado en segunda y tercera generación consiste en entintar el sello una sola vez y estamparlo varias veces seguidas sin volver al tampón para lograr tres intensidades de color distintas con una única almohadilla. Combinado con sellos por capas (layering stamps) sobre una plataforma con bisagra, permite crear flores, hojas y fondos con volumen profesional sin gastar dinero en decenas de tintas.",
+  "products": [
+    {
+      "name": "Vaessen Creative Stamp Easy (Plataforma de Estampación)",
+      "badge": "Alineación milimétrica",
+      "bestFor": "Alinear sellos de 2, 3 o 4 capas de color sin efecto fantasma ni desplazamientos",
+      "category": "Plataforma de estampación con bisagra",
+      "impressionSize": "Área de trabajo de 16 × 16 cm",
+      "inkOrMaterial": "Base magnética con tapa acrílica cuadriculada e imanes",
+      "priceRange": "22 € – 30 €",
+      "keySpecs": [
+        "Tapa transparente con rejilla de centrado para posicionar cada capa",
+        "Incluye dos imanes para fijar la cartulina en la esquina en L",
+        "Compatible con sellos transparentes clear y sellos cling"
+      ],
+      "pros": [
+        "Permite repetir exactamente el mismo golpe si una capa sale clara",
+        "Precio muy accesible para iniciarse en sellos por capas"
+      ],
+      "cons": [
+        "Área de 16 × 16 cm algo justa para tarjetas slimline alargadas",
+        "Requiere cuidado al limpiar la tapa si usas tintas solventes"
+      ],
+      "analysis": "Para dominar los sellos por capas (layering stamps), una plataforma con esquina en L como la Vaessen Creative Stamp Easy ahorra horas de frustración. Al fijar la cartulina con los imanes en el tope, puedes colocar la capa base del sello en la tapa, estampar en segunda generación para obtener un tono suave, retirar ese sello y alinear visualmente la segunda capa encima del dibujo ya impreso sin que el papel se mueva un milímetro.",
+      "queryES": "Vaessen Creative Stamp Easy plataforma sellos",
+      "queryUS": "Vaessen Creative Stamp Easy stamping platform"
+    },
+    {
+      "name": "Ranger Distress Oxide Ink Pad",
+      "badge": "Degradados cremosos",
+      "bestFor": "Estampado en primera y segunda generación con cobertura uniforme en sellos sólidos",
+      "category": "Tampón tinta híbrida dye + pigmento",
+      "impressionSize": "Almohadilla elevada de fieltro 75 × 75 mm",
+      "inkOrMaterial": "Fórmula híbrida reactiva al agua de secado medio",
+      "priceRange": "7 € – 10 €",
+      "keySpecs": [
+        "Combinación de tinta dye y pigmento que evita manchas granuladas en sellos grandes",
+        "Excelente diferencia tonal entre la 1.ª, 2.ª y 3.ª generación",
+        "Fieltro elevado ideal para entintar sellos de cualquier tamaño"
+      ],
+      "pros": [
+        "Imprime sólidos muy limpios incluso en la primera generación",
+        "Los colores claros se mantienen opacos sobre cartulinas de tono medio"
+      ],
+      "cons": [
+        "Tarda unos segundos más en secar que una tinta dye pura",
+        "Si aplicas agua encima, el color se reactiva y se difumina"
+      ],
+      "analysis": "Las tintas Ranger Distress Oxide funcionan especialmente bien para estampado en segunda generación porque su carga de pigmento aporta una segunda impresión sorprendentemente uniforme, sin el aspecto lavado o parcheado que dejan algunas tintas dye muy líquidas. Con un solo tampón coral o azul pizarra puedes resolver los tres tonos de una flor por capas.",
+      "queryES": "Ranger Distress Oxide almohadilla tinta",
+      "queryUS": "Ranger Distress Oxide ink pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-segunda-tercera-generacion",
+      "heading": "Qué es el estampado en segunda y tercera generación",
+      "level": 2,
+      "paragraphs": [
+        "Cada vez que presionas un sello recién entintado sobre el papel, depositas aproximadamente entre el 60 % y el 75 % de la tinta que había sobre la goma. A esa primera impresión intensa y saturada la llamamos primera generación.",
+        "Si sin volver a tocar la almohadilla estampas de nuevo ese mismo sello al lado o en otra zona del proyecto, obtendrás una versión más suave, translúcida y pastel del mismo color: esa es la segunda generación. Y si repites una vez más, conseguirás una tercera generación muy sutil, ideal para crear sensación de profundidad atmosférica en paisajes o fondos de tarjetas."
+      ]
+    },
+    {
+      "id": "combinar-segunda-generacion-y-capas",
+      "heading": "Cómo usar una sola tinta para sellos florales de 3 capas",
+      "level": 2,
+      "paragraphs": [
+        "Los sets de sellos por capas (layering stamps) suelen incluir tres piezas separadas para el mismo motivo: una silueta sólida de fondo, una capa intermedia de sombras y una capa fina de detalles o nervios. Aunque están pensados para usar tres tonos distintos de tinta, puedes resolverlos con una única almohadilla aplicando generaciones inversas:"
+      ],
+      "bullets": [
+        "Capa 1 (silueta base más grande): entinta el sello, descarga la primera generación en un papel borrador y estampa inmediatamente sobre tu tarjeta (segunda generación suave).",
+        "Capa 2 (sombras intermedias): entinta el segundo sello y estampa directamente en primera generación sobre la base anterior.",
+        "Capa 3 (detalles y contorno fino): estampa en primera generación con el mismo color (si es oscuro) o con un negro intenso como Versafine Clair para definir el dibujo."
+      ]
+    },
+    {
+      "id": "comparativa-tintas-generacion",
+      "heading": "Qué tintas responden mejor al estampado en varias generaciones",
+      "level": 2,
+      "paragraphs": [
+        "No todas las tintas se comportan igual cuando intentas estampar dos o tres veces sin reentintar. Esta tabla te ayuda a elegir según el tipo de sello."
+      ],
+      "table": {
+        "caption": "Comportamiento de las tintas en 1.ª, 2.ª y 3.ª generación",
+        "headers": [
+          "Tipo de tinta",
+          "Aspecto en 2.ª generación",
+          "¿Llega a 3.ª generación?",
+          "Recomendación de uso"
+        ],
+        "rows": [
+          [
+            "Tinta Dye (ej. Altenew, Memento)",
+            "Tono limpio, liso y más claro",
+            "Sí, muy suave para fondos",
+            "Ideal para sellos de fotopolímero por capas"
+          ],
+          [
+            "Híbrida (Distress Oxide)",
+            "Tono pastel ligeramente empolvado",
+            "Sí, con cobertura uniforme",
+            "Excelente en sellos sólidos y cartulina lisa"
+          ],
+          [
+            "Pigmento denso (Versafine Clair)",
+            "Sigue muy oscura en 2.ª generación",
+            "Sí, apenas pierde intensidad",
+            "Mejor para detalles o siluetas, menos contraste entre capas"
+          ],
+          [
+            "Solvente (StazOn)",
+            "Seca demasiado rápido en el sello",
+            "No recomendable",
+            "Solo para 1.ª generación sobre superficies no porosas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "trucos-alinear-capas-sin-fallar",
+      "heading": "Trucos infalibles para alinear sellos por capas al milímetro",
+      "level": 2,
+      "paragraphs": [
+        "El mayor temor al usar sellos por capas es que la segunda capa quede desplazada un milímetro y deje un hueco blanco extraño. Para evitarlo, busca en el propio sello de fotopolímero las marcas de registro del fabricante (triángulos, muescas o esquinas características de un pétalo) y utilízalas como ancla visual.",
+        "Un truco muy práctico antes de estampar la segunda capa es colocar un trozo de acetato transparente sobre la tarjeta ya estampada dentro de tu plataforma. Coloca la segunda capa encima del acetato, baja la tapa para recoger el sello, haz una impresión de prueba sobre el acetato para comprobar la alineación exacta, limpia el acetato, retíralo y estampa ya seguro sobre la cartulina."
+      ],
+      "callout": {
+        "label": "Prepara los sellos nuevos antes",
+        "text": "Los sellos de fotopolímero nuevos a veces repelen la tinta dye y dejan gotitas en la primera capa. Pasa suavemente una goma de borrar blanca limpia o frota la superficie con la yema del dedo antes del primer uso (priming) para lograr una segunda generación homogénea."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi segunda generación sale a manchas o con burbujitas?",
+      "answer": "Suele ocurrir cuando usas sellos transparentes nuevos sin acondicionar (priming) o cuando la almohadilla de tinta tiene exceso de líquido. Descarga la primera generación con presión suave y uniforme antes de pasar a la tarjeta."
+    },
+    {
+      "question": "¿Puedo hacer estampado en segunda generación con sellos de madera o caucho?",
+      "answer": "Sí, de hecho el caucho rojo transfiere la tinta de forma muy uniforme en primera y segunda generación. La única dificultad es que al no ser transparente cuesta más alinear sellos por capas sin usar una lámina de acetato de guía."
+    },
+    {
+      "question": "¿Qué papel funciona mejor para capas y segunda generación?",
+      "answer": "Cartulina lisa satinada o de acabado suave de al menos 250 g/m² (como Neenah Classic Crest o cartulina Bristol). Los papeles muy rugosos rompen la uniformidad de la segunda generación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plataformas-estampacion-scrapbooking",
+    "vaessen-creative-stamp-easy-analisis",
+    "mejores-tintas-scrapbooking-cardmaking",
+    "misti-original-mini-stamp-tool-analisis"
+  ]
+}

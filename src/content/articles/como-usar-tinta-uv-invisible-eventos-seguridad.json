@@ -1,0 +1,171 @@
+{
+  "id": 188,
+  "slug": "como-usar-tinta-uv-invisible-eventos-seguridad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tintas-y-almohadillas",
+  "title": "Cómo Usar Tinta UV Invisible para Control de Entradas en Fiestas y Eventos",
+  "metaDescription": "Longitud de onda ideal de la linterna (365 nm vs 395 nm), seguridad dermatológica en la piel y duración frente a sudor o lavado de manos.",
+  "primaryKeyword": "como funciona tinta uv invisible eventos",
+  "secondaryKeywords": [
+    "sello discoteca luz ultravioleta",
+    "linterna 365nm tinta invisible",
+    "control acceso pulsera vs sello"
+  ],
+  "searchIntentSummary": "Guía práctica para organizadores de eventos.",
+  "amazonBrandsModels": [
+    "Noris Tinta UV Invisible",
+    "Trodat 7011 UV"
+  ],
+  "stampSpecBadge": {
+    "category": "Control de Acceso UV en Eventos",
+    "impressionSize": "Sellos de goma manuales o automáticos con cartucho sin tinta (38×14 a 47×18 mm)",
+    "replacementPad": "Noris 110 UV (piel/papel) o Trodat 7011 UV en tampón virgen",
+    "idealSurface": "Dorso de la mano, muñeca y entradas impresas (seguridad antifalsificación)",
+    "keyAlert": "Usa linternas de 365 nm en puerta; las linternas baratas de 395 nm emiten demasiada luz morada y dificultan ver el sello"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "readTime": "5 min de lectura",
+  "wordCount": 965,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La tinta UV invisible permite controlar el reingreso en discotecas, festivales y fiestas privadas estampando una marca transparente en el dorso de la mano que solo brilla bajo luz ultravioleta. Para que sea nítida incluso en exteriores con farolas, utiliza una linterna LED de 365 nm (evitando las de 395 nm) y elige tintas dermatológicamente testadas para piel como Noris UV o Trodat 7011 UV aplicadas sobre un tampón limpio.",
+  "products": [
+    {
+      "name": "Noris Tinta UV Invisible (Fluorescente para Piel y Papel)",
+      "badge": "Estándar en eventos",
+      "bestFor": "Discotecas, salas de conciertos y control de reentrada sobre la piel",
+      "category": "Tinta invisible fluorescente UV",
+      "impressionSize": "Bote de 25 ml / 50 ml / 250 ml",
+      "inkOrMaterial": "Fórmula base agua/alcohol suave testada dermatológicamente",
+      "priceRange": "11 € – 19 €",
+      "keySpecs": [
+        "Totalmente invisible a plena luz del día y bajo iluminación normal de sala",
+        "Fluorescencia azulada intensa al enfocar con luz UV de 365 nm",
+        "Secado en 5–10 segundos sobre piel seca sin sensación pegajosa",
+        "Apta para rellenar almohadillas sin tinta de sellos automáticos o tampones manuales"
+      ],
+      "pros": [
+        "No irrita la piel y cumple normativa cosmética/dermatológica europea",
+        "Resiste sudor moderado durante toda la noche sin desaparecer"
+      ],
+      "cons": [
+        "Si el asistente se lava las manos con jabón frotando el dorso, pierde intensidad",
+        "Se evapora rápido si dejas el tampón abierto toda la noche sin tapar"
+      ],
+      "analysis": "Noris es el fabricante alemán de referencia en tintas técnicas para sellos, y su gama UV invisible está pensada específicamente para no provocar alergias en el contacto directo con la muñeca o el dorso de la mano. Frente a tintas industriales UV pensadas solo para metal o cartón, la fórmula de Noris seca rápido sobre la dermis y emite un brillo limpio y fácil de verificar en puerta.",
+      "queryES": "Noris tinta UV invisible sellos piel",
+      "queryUS": "Noris UV invisible stamp ink skin safe"
+    },
+    {
+      "name": "Trodat 7011 UV (Tinta Invisible Fluorescente para Sellos)",
+      "badge": "Para papel y entradas",
+      "bestFor": "Autenticar tickets en papel, vales de consumición y sellos automáticos Trodat",
+      "category": "Tinta UV de seguridad documental",
+      "impressionSize": "Frasco de 28 ml con boquilla dosificadora",
+      "inkOrMaterial": "Tinta base agua fluorescente compatible con cartuchos Trodat",
+      "priceRange": "9 € – 15 €",
+      "keySpecs": [
+        "Compatible con cartuchos sin tinta Trodat (6/4911, 6/4912, etc.) sin dañar la espuma",
+        "Brilla bajo luz negra UV estándar",
+        "Ideal para marcar entradas impresas contra fotocopias fraudulentas"
+      ],
+      "pros": [
+        "Boquilla precisa que dosifica sin derrames sobre almohadillas vírgenes",
+        "Excelente permanencia en papel y cartulina de entradas"
+      ],
+      "cons": [
+        "En piel suda o se borra antes que las tintas específicas de club nocturno",
+        "Requiere un cartucho nuevo blanco sin tinta previa (nunca mezclar con tinta negra)"
+      ],
+      "analysis": "La tinta Trodat 7011 UV es perfecta cuando quieres añadir una capa de seguridad invisible a tus entradas de papel, pases VIP o tarjetas de guardarropa para evitar falsificaciones con impresora doméstica. Al cargarla en un cartucho virgen Trodat sin tinta, el portero o taquillero puede sellar cientos de tickets por hora con un gesto mecánico rápido.",
+      "queryES": "Trodat 7011 tinta UV invisible",
+      "queryUS": "Trodat 7011 UV invisible ink"
+    }
+  ],
+  "sections": [
+    {
+      "id": "linterna-365nm-vs-395nm",
+      "heading": "Linterna de 365 nm vs. 395 nm: por qué importa tanto en la puerta",
+      "level": 2,
+      "paragraphs": [
+        "Muchos organizadores compran la tinta correcta pero fallan en la linterna de comprobación. La mayoría de linternas LED «ultravioleta» económicas de Amazon emiten a 395 nm, una longitud de onda que produce muchísima luz violeta visible. Bajo esa luz morada intensa, las marcas de tinta UV en la piel quedan lavadas y obligan al portero a acercar mucho la mano.",
+        "En cambio, una linterna de 365 nm (idealmente con filtro negro ZWB2 en la lente) apenas emite luz visible morada y excita de forma pura los pigmentos fluorescentes. El resultado es un contraste espectacular incluso en terrazas con farolas o vestíbulos iluminados."
+      ],
+      "table": {
+        "caption": "Comparativa de linternas UV y sistemas de control de acceso en eventos",
+        "headers": [
+          "Elemento",
+          "Ventaja principal",
+          "Limitación real",
+          "Cuándo elegirlo"
+        ],
+        "rows": [
+          [
+            "Linterna UV 365 nm (con filtro)",
+            "Máximo contraste y cero halo morado",
+            "Algo más cara (15–25 €)",
+            "Siempre que haya luz ambiental en puerta o patio"
+          ],
+          [
+            "Linterna UV 395 nm (estándar)",
+            "Muy barata (6–10 €) y fácil de encontrar",
+            "Mucha luz violeta que oculta sellos tenues",
+            "Solo en interiores muy oscuros de discoteca"
+          ],
+          [
+            "Sello tinta UV en la mano",
+            "Coste por persona casi nulo (~0,01 €)",
+            "Se atenúa tras varios lavados con jabón",
+            "Fiestas de 1 noche, bares y discotecas"
+          ],
+          [
+            "Pulseras Tyvek numeradas",
+            "Resiste piscina, lluvia y 3 días de festival",
+            "Mayor coste por asistente y más lento de poner",
+            "Festivales de varios días o eventos con piscina"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "seguridad-dermatologica-y-duracion",
+      "heading": "Seguridad en la piel, dónde sellar y cuánto aguanta el sudor",
+      "level": 2,
+      "paragraphs": [
+        "Nunca uses tinta solvente industrial (como StazOn UV o tintas de marcaje de piezas) sobre la piel humana: contienen disolventes irritantes y resinas no aptas para uso dérmico. Asegúrate siempre de que el envase especifique uso cutáneo / piel o base agua atóxica.",
+        "Estampa preferiblemente en la parte superior del antebrazo o en el dorso de la mano entre el pulgar y el índice (evitando la palma, donde el roce y el sudor borran el dibujo en 20 minutos). En condiciones normales de fiesta, la marca dura toda la noche y resiste varios lavados rápidos con agua; solo desaparece al frotar con jabón."
+      ],
+      "callout": {
+        "label": "Consejo para sellar en serie toda la noche",
+        "text": "Si usas un sello automático con cartucho sin tinta relleno de tinta UV, ciérralo con su tapa o bloqueador entre oleadas de público. Como muchas tintas UV para piel contienen alcohol ligero para secar rápido, si dejas la almohadilla expuesta al aire 3 horas se secará antes de medianoche."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede traspasar un sello de tinta UV de una mano a otra frotando?",
+      "answer": "No una vez que han pasado 10 segundos y la tinta ha secado sobre la piel. Solo podría transferirse en los primeros 3 segundos mientras sigue húmeda."
+    },
+    {
+      "question": "¿Por qué mi sello UV ha dejado de verse brillante a mitad de la noche?",
+      "answer": "Probablemente el tampón se ha quedado seco por evaporación o la pila de la linterna UV ha bajado de voltaje. Lleva siempre el bote de recarga y pilas de repuesto en taquilla."
+    },
+    {
+      "question": "¿Puedo usar un sello que ya tenía tinta negra lavándolo e introduciendo tinta UV?",
+      "answer": "No es recomendable: siempre quedan restos de colorante negro en la espuma que ensucian la fluorescencia. Compra un cartucho blanco virgen sin tinta para tu sello."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tintas-indelebles-y-secado-rapido-sellos",
+    "tsukineko-stazon-tinta-solvente-analisis",
+    "mejores-tampones-almohadillas-sobremesa-sellos",
+    "trodat-7011-tinta-oficina-analisis"
+  ]
+}

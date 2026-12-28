@@ -1,0 +1,231 @@
+{
+  "id": 213,
+  "slug": "pistola-de-lacre-vs-cuchara-y-horno",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "sellos-de-lacre",
+  "title": "Pistola de Lacre vs Cuchara y Horno: Qué Sistema Elegir para tu Boda",
+  "metaDescription": "Comparamos velocidad por hora, limpieza sin hollín, posibilidad de mezclar colores marmoleados y costo total para 50, 150 y 300 invitaciones.",
+  "primaryKeyword": "pistola de lacre vs cuchara y horno",
+  "secondaryKeywords": [
+    "derretir lacre pistola o cuchara",
+    "mas rapido sellos lacre",
+    "ventajas pistola cera"
+  ],
+  "searchIntentSummary": "Comparativa decisoria entre los dos métodos de fundición.",
+  "amazonBrandsModels": [
+    "Pistola Lacre Baja Temperatura 20W",
+    "CRASPIRE Kit Lacre Completo"
+  ],
+  "stampSpecBadge": {
+    "category": "Comparativa Sistemas de Fundición de Lacre",
+    "impressionSize": "Sellos de latón de 25 mm a 30 mm (3–4 perlas o 2 pulsaciones)",
+    "replacementPad": "Barras de 11 mm (pistola 20W) vs Perlas de cera (cuchara y horno)",
+    "idealSurface": "Sobres de boda 120–160 g/m² y tapete de silicona para prefabricar",
+    "keyAlert": "Para más de 100 invitaciones en un solo color, la pistola de baja temperatura ahorra más del 60 % de tiempo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "readTime": "8 min de lectura",
+  "wordCount": 1501,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Elige la pistola de lacre de baja temperatura (20 W) si vas a sellar entre 80 y 300 invitaciones de boda en un solo color, ya que produce de 60 a 90 sellos por hora sin hollín ni esperas entre dosis. Elige cuchara y horno con perlas si haces menos de 60 invitaciones, quieres mezclar dos o tres colores en efecto marmoleado o buscas disfrutar del ritual artesanal con inversión inicial mínima.",
+  "comparisonTable": {
+    "caption": "Cara a cara: Pistola de baja temperatura vs. Cuchara y horno para bodas",
+    "headers": [
+      "Factor de decisión",
+      "Pistola de Lacre (20 W)",
+      "Cuchara y Horno (con perlas)"
+    ],
+    "rows": [
+      [
+        "Velocidad real por hora",
+        "60 a 90 sellos / hora",
+        "20 a 30 sellos / hora"
+      ],
+      [
+        "Mezcla de colores marmoleados",
+        "No (un color por barra)",
+        "Sí (2–4 colores en la misma cuchara)"
+      ],
+      [
+        "Limpieza y hollín",
+        "Muy limpia, cero humo",
+        "La vela deja hollín (horno eléctrico lo evita)"
+      ],
+      [
+        "Dosificación uniforme",
+        "Muy alta (por pulsaciones)",
+        "Depende de contar 3–4 perlas exactas"
+      ],
+      [
+        "Coste para 150 invitaciones",
+        "~28 € – 38 € (pistola + barras)",
+        "~22 € – 32 € (kit + perlas extra)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pistola de Lacre Baja Temperatura 20W + Barras Flexibles 11 mm",
+      "badge": "Ganadora en bodas +100 sobres",
+      "bestFor": "Bodas medianas y grandes (100 a 300+ invitaciones) en un solo tono corporativo",
+      "category": "Sistema rápido por pistola",
+      "impressionSize": "Barras de 11 mm (rinde 10–12 sellos por barra)",
+      "inkOrMaterial": "Pistola 20 W (~110 °C) + barras de cera flexible",
+      "priceRange": "15 € – 24 € (pistola) + barras",
+      "keySpecs": [
+        "Flujo continuo sin esperar 90 segundos a que funda cada dosis",
+        "Cero llama abierta ni hollín negro en la mesa de trabajo",
+        "Dosificación repetible: 2 pulsaciones = 1 sello de 25 mm perfecto",
+        "Cera flexible resistente al envío postal"
+      ],
+      "pros": [
+        "Multiplica por tres la velocidad frente a la cuchara tradicional",
+        "No quema la cera si es realmente de baja temperatura (20 W)",
+        "Ideal para hacer sellos en serie sobre tapete de silicona"
+      ],
+      "cons": [
+        "No permite efectos marmoleados combinando colores",
+        "Cambiar de color obliga a purgar media barra de transición"
+      ],
+      "analysis": "Cuando tienes 180 sobres de boda encima de la mesa un domingo por la tarde, la diferencia entre la pistola de 20 W y la cuchara se mide en horas de trabajo. Con la pistola precalentada en 5 minutos, vas depositando discos de cera cada pocos segundos y sellando en cadena con dos sellos de latón alternos (uno enfría sobre hielo mientras estampas con el otro). Es el método estándar de las papelerías de bodas profesionales.",
+      "queryES": "pistola lacre baja temperatura barras 11mm",
+      "queryUS": "low temperature wax seal gun sticks 11mm"
+    },
+    {
+      "name": "CRASPIRE Kit Lacre Completo (Horno, Cuchara, Perlas y Sello)",
+      "badge": "Ganador en creatividad y marmoleado",
+      "bestFor": "Bodas íntimas (<60 sobres), efectos bicolor y amantes del ritual artesanal",
+      "category": "Sistema tradicional cuchara y horno",
+      "impressionSize": "3–4 perlas octogonales por sello de 25 mm",
+      "inkOrMaterial": "Horno de madera/metal + cuchara antiadherente + perlas",
+      "priceRange": "18 € – 28 €",
+      "keySpecs": [
+        "Permite combinar perlas de oro viejo, blanco y verde salvia en cada sello",
+        "Cuchara con pico vertedor para controlar la forma redonda de la gota",
+        "Incluye normalmente 200–600 perlas de varios colores y pinzas",
+        "Compatible con cualquier tipo de perla o trozo de barra sobrante"
+      ],
+      "pros": [
+        "Libertad total para crear sellos marmoleados únicos en cada invitación",
+        "Aprovecha hasta el último gramo de cera sin desperdicios en boquillas",
+        "Inversión inicial muy completa en una sola caja de regalo"
+      ],
+      "cons": [
+        "Cada sello exige 60–90 segundos de espera mientras funden las perlas",
+        "Las velas de té manchan de hollín la parte inferior de la cuchara"
+      ],
+      "analysis": "El kit clásico de cuchara y horno de marcas como CRASPIRE sigue siendo el favorito cuando el volumen no supera las 50 o 60 invitaciones o cuando quieres jugar con tonos marmoleados (por ejemplo, 2 perlas burdeos + 1 perla dorada). El único inconveniente frente a la pistola es el tiempo de espera por cada dosis y la limpieza del hollín de la vela si no usas un calentador eléctrico.",
+      "queryES": "CRASPIRE kit sello lacre horno cuchara perlas",
+      "queryUS": "CRASPIRE wax seal kit warmer spoon beads"
+    },
+    {
+      "name": "Horno Eléctrico de Lacre (Alternativa sin hollín para cuchara)",
+      "badge": "Mejora clave para perlas",
+      "bestFor": "Quienes aman las perlas de colores pero odian el humo y las velas",
+      "category": "Calentador eléctrico de cera",
+      "impressionSize": "Admite cucharas estándar de 25–30 ml",
+      "inkOrMaterial": "Base eléctrica termostática + cuchara metálica",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "Elimina por completo las velas de té, el humo y el hollín negro",
+        "Mantiene la temperatura estable sin recalentar la cera en exceso",
+        "Más seguro en mesas llenas de papel y sobres delicados",
+        "Permite usar cucharas grandes para verter 2 o 3 sellos seguidos"
+      ],
+      "pros": [
+        "Mantiene la cuchara limpia por debajo durante toda la sesión",
+        "Calentamiento más uniforme que una llama de vela oscilante",
+        "Ideal para trabajar con perlas sin riesgo de incendio"
+      ],
+      "cons": [
+        "Sigue siendo más lento que una pistola de 20 W",
+        "Requiere enchufe cerca de la mesa de trabajo"
+      ],
+      "analysis": "Si ya has decidido que prefieres usar perlas de lacre por la variedad de colores y el efecto marmoleado, sustituir el hornillo de vela por un pequeño horno eléctrico específico mejora muchísimo la experiencia. Evitas el olor a parafina quemada, no manchas tus dedos con el hollín negro de la base de la cuchara y puedes usar cucharas de mayor capacidad para fundir material para dos o tres sellos de una sola vez.",
+      "queryES": "horno electrico fundir lacre cuchara",
+      "queryUS": "electric wax seal warmer melting pot"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calculo-tiempo-y-coste-50-150-300-invitaciones",
+      "heading": "Tiempo real y presupuesto según el tamaño de tu boda (50, 150 y 300 sobres)",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al planificar los detalles de una boda es subestimar cuánto tarda fundir cera con cuchara. Con un hornillo de vela y una sola cuchara, entre contar 4 perlas, esperar 60 segundos a que fundan, verter, esperar 15 segundos a que enfríe el sello y limpiar la cuchara, el ritmo real ronda los 20 a 25 sellos por hora.",
+        "Para 50 invitaciones son unas 2 horas agradables. Pero para 150 o 300 invitaciones hablamos de 6 a 12 horas de trabajo manual frente a una vela. Con una pistola de baja temperatura de 20 W, 150 invitaciones se resuelven en apenas 2 horas, y 300 sobres en una tarde."
+      ],
+      "callout": {
+        "label": "Ahorro de material en tiradas grandes",
+        "text": "Calcula 1 barra de 11 mm por cada 10–12 sellos de 25 mm (unos 15 € en barras para 150 sellos), o unas 450–600 perlas octogonales para la misma cantidad."
+      }
+    },
+    {
+      "id": "calidad-del-acabado-y-burbujas",
+      "heading": "Acabado del relieve: ¿hay diferencia estética entre pistola y cuchara?",
+      "level": 2,
+      "paragraphs": [
+        "A simple vista, un sello bien hecho con pistola de baja temperatura (20 W) y uno hecho con cuchara de perlas tienen exactamente la misma nitidez de grabado, porque el acabado depende de la calidad de la cera flexible y de la temperatura del cuño de latón, no de cómo se derritió.",
+        "La única diferencia visual aparece si usas una pistola de silicona normal de alta temperatura (que llena la cera de burbujas) o si buscas deliberadamente vetas de dos colores mezclados, algo exclusivo de la cuchara con perlas."
+      ]
+    },
+    {
+      "id": "truco-doble-sello-y-tapete-silicona",
+      "heading": "Cómo duplicar la velocidad con cualquier sistema: tapete de silicona y frío",
+      "level": 2,
+      "paragraphs": [
+        "Tanto si eliges pistola como cuchara, nunca lacres directamente sobre el sobre si es tu primera vez ni esperes con el sello en la mano sobre el papel. Trabaja sobre un tapete de silicona antiadherente para prefabricar los sellos en serie y pégalos después a los sobres con círculos adhesivos 3M de doble cara.",
+        "Ten un bloque de hielo envuelto en un paño seco (o una placa fría de mármol) junto a ti: apoya la cabeza de latón del sello sobre el frío 3 segundos entre uso y uso y sécala bien. El metal frío solidifica la cera al instante y evita que se quede pegada en las letras."
+      ],
+      "bullets": [
+        "Con pistola 20 W: deposita 4 o 5 charcos seguidos sobre silicona y ve sellando en cadena.",
+        "Con cuchara: usa una cuchara XL (capacidad 6–8 perlas) para verter dos sellos por cada fundido.",
+        "No limpies la cuchara con agua: caliéntala un segundo y limpia el resto líquido con papel de cocina."
+      ]
+    },
+    {
+      "id": "compatibilidad-envios-postales",
+      "heading": "¿Qué cera aguanta mejor el envío por correo postal?",
+      "level": 2,
+      "paragraphs": [
+        "Independientemente de si fundes con pistola o cuchara, si vas a enviar tus invitaciones por correo ordinario es obligatorio usar cera flexible (resina polimérica mezclada con cera), nunca lacre tradicional rígido de resina pura o goma laca.",
+        "Las barras de 11 mm para pistola casi siempre son de fórmula flexible por defecto, mientras que en perlas conviene verificar siempre que indiquen 'flexible' y evitar las baratas quebradizas que se rompen en las máquinas clasificadoras de Correos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: pistola o cuchara para tu boda",
+    "paragraphs": [
+      "Compra la pistola de baja temperatura (20 W) con barras flexibles de 11 mm si tienes más de 80 invitaciones, quieres un color uniforme limpio (oro viejo, blanco, verde oliva o burdeos) y valoras terminar en una sola tarde sin humos.",
+      "Elige el kit de cuchara y horno (o mejor aún, un horno eléctrico sin hollín) con perlas de cera si tienes menos de 60 invitaciones, quieres combinar perlas de dos o tres colores en cada sello o disfrutas del proceso artesanal pausado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo derretir perlas de lacre dentro de una pistola?",
+      "answer": "No, la pistola solo admite barras cilíndricas continuas que empujan el material hacia la boquilla caliente. Si metes perlas sueltas se quedarán atascadas en el tubo trasero."
+    },
+    {
+      "question": "¿Cuántas barras o perlas necesito para 100 invitaciones?",
+      "answer": "Para un sello estándar de 25 mm necesitas unas 9 a 10 barras de 11 mm (o unas 18–20 barras mini de 7 mm), o bien entre 350 y 400 perlas octogonales contando un pequeño margen de pruebas."
+    },
+    {
+      "question": "¿Cómo quito el hollín negro de la cuchara tras usar velas?",
+      "answer": "Frota la base fría con un estropajo suave o una esponja mágica húmeda; si usas horno eléctrico en lugar de vela, nunca aparecerá hollín."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-sellos-de-lacre-bodas",
+    "j-herbin-lacre-tradicional-y-flexible-analisis",
+    "mejores-pistolas-y-barras-cera-lacre",
+    "como-hacer-sellos-lacre-perfectos-paso-a-paso"
+  ]
+}

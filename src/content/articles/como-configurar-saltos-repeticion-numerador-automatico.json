@@ -1,0 +1,198 @@
+{
+  "id": 43,
+  "slug": "como-configurar-saltos-repeticion-numerador-automatico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fechadores-y-numeradores",
+  "title": "Cómo Configurar los Saltos de Repetición (0, 1, 2, 3, 6, 12) en un Foliador",
+  "metaDescription": "Guía paso a paso para ajustar el selector de repetición, poner a cero los dígitos sin forzar los engranajes y hundir ceros a la izquierda.",
+  "primaryKeyword": "como configurar un numerador automatico",
+  "secondaryKeywords": [
+    "ajustar foliador automatico",
+    "poner en cero numerador",
+    "quitar ceros izquierda foliador"
+  ],
+  "searchIntentSummary": "Tutorial imprescindible de configuración mecánica de foliadores.",
+  "amazonBrandsModels": [
+    "Reiner B6K",
+    "KW-Trio 20600"
+  ],
+  "stampSpecBadge": {
+    "category": "Configuración de Numeradores Automáticos",
+    "impressionSize": "6 a 8 dígitos (altura estándar 4,5 mm o 5,5 mm)",
+    "replacementPad": "Tinta base aceite para metal (Reiner Color S / Noris 110)",
+    "idealSurface": "Talonarios autocopiativos, albaranes, entradas, expedientes y rifas",
+    "keyAlert": "Presiona y bloquea siempre el cabezal hacia abajo antes de mover la rueda selectora de saltos o dañarás el trinquete"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1189,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para configurar los saltos de repetición en un numerador automático metálico, presiona el mango ligeramente hacia abajo y activa el bloqueo lateral para liberar el mecanismo. A continuación, gira o desliza la rueda selectora hasta el número deseado: '0' mantiene el mismo número fijo, '1' avanza en cada golpe (1, 2, 3), '2' repite cada número dos veces (1, 1, 2, 2) y '3, 6 o 12' repiten esa misma cantidad de veces antes de avanzar.",
+  "products": [
+    {
+      "name": "Reiner B6K Numerador Automático Metálico (6 Ruedas)",
+      "badge": "Precisión alemana",
+      "bestFor": "Notarías, juzgados, archivos y uso diario intensivo con saltos 0–12",
+      "category": "Numerador foliador metálico",
+      "impressionSize": "6 dígitos × 4,5 mm de altura",
+      "inkOrMaterial": "Armazón de fundición de zinc + ruedas de aleación especial",
+      "priceRange": "58 € – 78 €",
+      "keySpecs": [
+        "7 posiciones de repetición: 0, 1, 2, 3, 4, 6 y 12 veces",
+        "Hundimiento sencillo de los ceros a la izquierda para imprimir sin ceros iniciales",
+        "Almohadilla Colorbox recargable exclusivamente con tinta base aceite",
+        "Incluye punzón plástico/madera para girar las ruedas sin mancharse"
+      ],
+      "pros": [
+        "Cambio de frecuencia de salto suave y preciso sin saltos falsos",
+        "Dura décadas en oficinas con miles de foliaciones mensuales"
+      ],
+      "cons": [
+        "Inversión inicial notable frente a foliadores plásticos",
+        "Exige tinta aceitosa específica para no oxidar las ruedas"
+      ],
+      "analysis": "El Reiner B6K es el estándar de referencia en despachos cuando necesitas configurar repeticiones por duplicado o triplicado sin fallos. Su selector de saltos encaja con un clic mecánico muy claro en cada posición (0, 1, 2, 3, 4, 6, 12) y sus ruedas permiten hundir los ceros iniciales con el punzón incluido para numerar desde el '1' limpio.",
+      "queryES": "Reiner B6K numerador automatico",
+      "queryUS": "Reiner B6K automatic numbering machine"
+    },
+    {
+      "name": "KW-Trio 20600 Numerador Metálico Económico",
+      "badge": "Mejor relación calidad/precio",
+      "bestFor": "Talonarios de rifas, facturas duplicadas y uso moderado de oficina",
+      "category": "Numerador foliador metálico",
+      "impressionSize": "6 dígitos × 4,5 mm de altura",
+      "inkOrMaterial": "Cuerpo metálico cromado + ruedas de aleación",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "Selector frontal con posiciones 0, 1, 2, 3, 4, 6 y 12",
+        "Incluye bote pequeño de tinta y varilla de ajuste",
+        "Botón lateral de bloqueo rápido para configurar número inicial y saltos"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que un Reiner manteniendo la estructura metálica",
+        "Muy fácil de ajustar para series de tickets o albaranes duplicados"
+      ],
+      "cons": [
+        "El selector de saltos requiere asegurarse de que encaja bien en la muesca",
+        "La tinta que incluyen algunos vendedores conviene sustituirla por tinta aceitosa de calidad"
+      ],
+      "analysis": "El KW-Trio 20600 ofrece todas las configuraciones de repetición estándar (0, 1, 2, 3, 4, 6 y 12) en un formato robusto y accesible. Es ideal si necesitas foliar varios talonarios por duplicado o triplicado de forma puntual sin gastar lo que cuesta un equipo alemán.",
+      "queryES": "KW-Trio 20600 numerador metalico",
+      "queryUS": "KW-Trio 20600 numbering machine"
+    }
+  ],
+  "sections": [
+    {
+      "id": "significado-numeros-selector-saltos",
+      "heading": "Qué significa cada número del selector (0, 1, 2, 3, 4, 6, 12)",
+      "level": 2,
+      "paragraphs": [
+        "En el frontal o lateral de casi todos los numeradores metálicos (Reiner, KW-Trio, Trodat 5756 o Shiny N-60) verás una pequeña rueda dentada o palanca con los números 0, 1, 2, 3, 4, 6 y 12. Ese dial determina cuántas veces se estampa el mismo número antes de que la rueda de unidades avance al dígito siguiente."
+      ],
+      "table": {
+        "caption": "Tabla de equivalencias del selector de saltos en un numerador automático",
+        "headers": [
+          "Posición del dial",
+          "Secuencia al estampar",
+          "Uso típico en oficina y taller"
+        ],
+        "rows": [
+          [
+            "0 (Fijo)",
+            "105, 105, 105, 105...",
+            "Repetir un código de lote, fecha numérica o referencia fija"
+          ],
+          [
+            "1 (Consecutivo)",
+            "105, 106, 107, 108...",
+            "Foliado de expedientes, páginas de libros de actas, entradas"
+          ],
+          [
+            "2 (Duplicado)",
+            "105, 105, 106, 106...",
+            "Original y copia de albaranes, facturas o recibos"
+          ],
+          [
+            "3 (Triplicado)",
+            "105, 105, 105, 106, 106, 106...",
+            "Documentos con matriz, copia cliente y copia contabilidad"
+          ],
+          [
+            "4 / 6 / 12",
+            "Repite 4, 6 o 12 veces cada número",
+            "Lotes de cajas, paquetes por media docena o docena"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pasos-para-cambiar-salto-sin-romper-engranajes",
+      "heading": "Pasos exactos para cambiar el salto y ajustar el número inicial",
+      "level": 2,
+      "paragraphs": [
+        "El error más grave al estrenar un foliador es intentar forzar la palanca de saltos o girar las ruedas de números con el aparato en reposo arriba. Con el cabezal arriba, la almohadilla presiona contra los dígitos y el trinquete está engranado.",
+        "Sigue siempre este procedimiento:"
+      ],
+      "bullets": [
+        "1. Baja el mango unos 10–15 mm (a mitad de recorrido) hasta que el cabezal quede separado de la almohadilla y desliza el seguro lateral para bloquearlo.",
+        "2. Mueve el selector de saltos hasta alinear el número deseado (0, 1, 2, 3, 4, 6 o 12) con la flecha o muesca indicadora.",
+        "3. Con el punzón de plástico o madera incluido (nunca uses un destornillador metálico ni las uñas), empuja suavemente las ruedas numéricas hasta colocar la cifra de inicio.",
+        "4. Desbloquea el seguro lateral y haz 3 estampaciones de prueba en un papel sucio para comprobar que avanza al ritmo correcto."
+      ]
+    },
+    {
+      "id": "como-ocultar-ceros-a-la-izquierda",
+      "heading": "Cómo bajar los ceros a la izquierda (imprimir '1' en vez de '000001')",
+      "level": 2,
+      "paragraphs": [
+        "Un foliador de 6 ruedas viene preparado para imprimir seis cifras, pero si empiezas un archivo desde el número 1, queda mucho más limpio imprimir '1' o '25' que '000001' o '000025'.",
+        "Para ocultar los ceros iniciales, bloquea el cabezal a media altura, gira las ruedas de la izquierda hasta el '0' y, con la punta del punzón, presiona el propio dígito '0' hacia dentro del eje (unos 2 mm) mientras lo giras ligeramente hasta notar que queda encajado por debajo del nivel de impresión. Cuando el contador llegue a la decena o centena (por ejemplo, al pasar de 9 a 10), la rueda siguiente saltará automáticamente hacia arriba."
+      ],
+      "callout": {
+        "label": "Regla de oro con el punzón",
+        "text": "Jamás utilices clips metálicos, bolígrafos ni puntas de tijera para mover las ruedas de un numerador: el acero raya el grabado de las cifras y puede doblar los pequeños muelles internos de avance."
+      }
+    },
+    {
+      "id": "que-hacer-si-salta-mal-en-modo-2-o-3",
+      "heading": "Por qué a veces el modo 2 o 3 parece desfasarse al empezar",
+      "level": 2,
+      "paragraphs": [
+        "Si estabas usando el modo '2' (duplicado), hiciste una sola estampación del número 50 y luego cambiaste el número manualmente, el trinquete interno del paso 2 puede quedarse a mitad de ciclo, haciendo que el nuevo número salga una vez antes de avanzar o tres veces la primera vez.",
+        "La solución es sencilla: siempre que cambies de modo o ajustes un número inicial nuevo, haz un par de golpes de prueba en un papel borrador hasta que veas que el ciclo se ha sincronizado, y entonces empieza a foliar el documento real."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no viene el número 5 en el selector de saltos?",
+      "answer": "Por diseño mecánico del trinquete de 12 dientes (la rueda de avance tiene 12 posiciones que solo son divisibles exactamente entre 1, 2, 3, 4, 6 y 12)."
+    },
+    {
+      "question": "¿Puedo hacer que el numerador cuente hacia atrás (cuenta regresiva)?",
+      "answer": "No. Los numeradores mecánicos estándar avanzan únicamente en sentido ascendente (+1). Para numeración descendente se requieren máquinas especiales bajo pedido o un sello electrónico programable como el Colop e-mark."
+    },
+    {
+      "question": "¿Qué hago si el cero hundido vuelve a salir solo?",
+      "answer": "Asegúrate de haberlo empujado hasta el fondo con el punzón hasta notar el pequeño clic de retención en la muesca inferior. Si no encaja, gira la rueda una vuelta completa y vuelve a intentarlo con el cabezal bloqueado."
+    },
+    {
+      "question": "¿Por qué las ruedas no avanzan automáticamente al golpear?",
+      "answer": "Si el selector está en '0', el cabezal está diseñado para no avanzar. Si está en '1' y aun así no gira, suele deberse a que usaron tinta base agua que ha oxidado y pegado el mecanismo, o a que no se presiona el mango hasta el final del recorrido."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-fechadores-automaticos",
+    "mejores-numeradores-automaticos-metalicos",
+    "reiner-b6k-numerador-analisis",
+    "trodat-printy-4810-analisis"
+  ]
+}

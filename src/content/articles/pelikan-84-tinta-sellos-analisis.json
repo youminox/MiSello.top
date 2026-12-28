@@ -1,0 +1,227 @@
+{
+  "id": 115,
+  "slug": "pelikan-84-tinta-sellos-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "tintas-y-almohadillas",
+  "title": "Pelikan 84: Análisis de la Tinta Clásica sin Aceite para Tampones",
+  "metaDescription": "Evaluamos el frasco clásico Pelikan 84 con aplicador de esponja/gotero: ideal para tampones metálicos de sobremesa y sellos manuales de oficina.",
+  "primaryKeyword": "pelikan 84 tinta sellos",
+  "secondaryKeywords": [
+    "tinta tampon pelikan",
+    "pelikan 84 sin aceite",
+    "recargar almohadilla oficina"
+  ],
+  "searchIntentSummary": "Análisis de modelo clásico Pelikan 84.",
+  "amazonBrandsModels": [
+    "Pelikan 84",
+    "Trodat 7011",
+    "Colop 801"
+  ],
+  "stampSpecBadge": {
+    "category": "Tinta de Oficina sin Aceite",
+    "impressionSize": "Frascos de 28 ml / 30 ml y 50 ml (aplicador roll-on / gotero)",
+    "replacementPad": "Compatible con tampones de fieltro y espuma microporosa",
+    "idealSurface": "Papel de oficina 80 g/m², cartón poroso y albaranes",
+    "keyAlert": "No usar en sellos preentintados flash (flash stamps) ni sobre plástico o metal"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1288,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Pelikan 84 es la tinta clásica alemana sin aceite más fiable para recargar tampones de sobremesa de fieltro y almohadillas de sellos automáticos estándar. Su tapón aplicador tipo roll-on de esponja reparte la tinta de forma uniforme sin formar charcos ni manchar el escritorio, secando en 2–4 segundos sobre papel poroso y protegiendo la goma del sello frente al resecamiento.",
+  "comparisonTable": {
+    "caption": "Comparativa de tintas de oficina sin aceite: Pelikan 84 vs. Trodat 7011 y Colop 801",
+    "headers": [
+      "Tinta",
+      "Formato y aplicador",
+      "Base química",
+      "Secado en papel 80 g/m²",
+      "Uso ideal"
+    ],
+    "rows": [
+      [
+        "Pelikan 84 (28 / 50 ml)",
+        "Frasco plástico con aplicador roll-on esponja",
+        "Base agua/glicerina sin aceite",
+        "2–4 segundos",
+        "Tampones de sobremesa metálicos/fieltro"
+      ],
+      [
+        "Trodat 7011 (28 ml)",
+        "Bote con boquilla gotero de precisión",
+        "Base agua documental ISO 14145-2",
+        "2–3 segundos",
+        "Almohadillas Trodat Printy y tampones 9051–9053"
+      ],
+      [
+        "Colop 801 (25 ml)",
+        "Bote con boquilla dosificadora fina",
+        "Base agua libre de aceite",
+        "2–3 segundos",
+        "Almohadillas Colop Printer y tampones Micro"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Tinta para Sellos Pelikan 84 (sin Aceite, 28 ml / 50 ml)",
+      "badge": "Aplicador roll-on limpio",
+      "bestFor": "Recargar tampones de sobremesa de fieltro y almohadillas grandes",
+      "category": "Tinta base agua para sellos de oficina",
+      "impressionSize": "Envases de 28 ml / 30 ml y 50 ml",
+      "inkOrMaterial": "Fórmula sin aceite soluble en agua (negro, azul, rojo, verde, violeta)",
+      "priceRange": "5 € – 9 €",
+      "keySpecs": [
+        "Aplicador superior de esponja (roll-on) que extiende la tinta sin gotear",
+        "Fórmula libre de aceite que no hincha ni ablanda el caucho natural",
+        "Colores intensos de alta legibilidad sobre papel blanco y reciclado",
+        "Tapón de rosca hermético que conserva la tinta fluida durante años"
+      ],
+      "pros": [
+        "El aplicador roll-on evita los charcos típicos de los goteros en tampones grandes",
+        "No daña ni endurece los tampones de fieltro clásicos de sobremesa",
+        "Muy económica y disponible en formatos de 28 ml, 50 ml y hasta 1 litro"
+      ],
+      "cons": [
+        "El aplicador de esponja es menos preciso si quieres rellenar una almohadilla pequeña 6/4911",
+        "No es permanente sobre papel satinado brillante, plástico ni vidrio"
+      ],
+      "analysis": "La Pelikan 84 es un clásico de papelería técnica que sigue vendiéndose en Amazon por un detalle de diseño que muchos competidores no tienen: su cabezal aplicador de esponja integrado. Cuando reentintas un tampón grande de sobremesa (como un Pelikan N.º 2 o un Trodat 9052), verter gotas de un bote normal suele dejar zonas encharcadas y otras secas. Con el aplicador de la Pelikan 84 simplemente deslizas el frasco en pasadas suaves por el fieltro, logrando una saturación uniforme al instante. Al estar formulada sin aceites minerales, respeta el caucho natural y el fotopolímero de cualquier sello manual o automático convencional.",
+      "queryES": "Pelikan 84 tinta sellos sin aceite",
+      "queryUS": "Pelikan 84 stamp pad ink"
+    },
+    {
+      "name": "Tinta Trodat 7011 para Sellos (28 ml)",
+      "badge": "Gotero de precisión",
+      "bestFor": "Recargar almohadillas pequeñas de sellos automáticos Printy/Professional",
+      "category": "Tinta base agua documental",
+      "impressionSize": "Bote de 28 ml con punta gotero",
+      "inkOrMaterial": "Tinta base agua certificada DIN ISO 14145-2",
+      "priceRange": "5 € – 8 €",
+      "keySpecs": [
+        "Punta estrecha ideal para dosificar 4–6 gotas en cartuchos pequeños",
+        "Tinta negra y azul con certificación documental indeleble en papel",
+        "Indicador lateral de nivel en el frasco"
+      ],
+      "pros": [
+        "Más fácil de dosificar dentro de cartuchos estrechos como 6/4911 o 6/4912",
+        "Secado rápido sin sangrado en folios de 80 g/m²"
+      ],
+      "cons": [
+        "En tampones gigantes cuesta más repartir la tinta de forma pareja"
+      ],
+      "analysis": "Si tu objetivo principal es rellenar almohadillas extraíbles de sellos automáticos Trodat Printy, la boquilla fina del bote Trodat 7011 resulta más cómoda que el cabezal ancho de la Pelikan 84. Por lo demás, ambas tintas comparten química libre de aceite y tiempos de secado equivalentes.",
+      "queryES": "Trodat 7011 tinta sellos 28ml",
+      "queryUS": "Trodat 7011 stamp ink 28ml"
+    },
+    {
+      "name": "Tinta Colop 801 para Sellos (25 ml)",
+      "badge": "Alternativa Colop",
+      "bestFor": "Almohadillas Colop Printer, Classic y tampones Micro",
+      "category": "Tinta base agua estándar",
+      "impressionSize": "Bote de 25 ml",
+      "inkOrMaterial": "Tinta base agua libre de aceite y no tóxica",
+      "priceRange": "5 € – 8 €",
+      "keySpecs": [
+        "Fórmula calibrada para espumas microporosas Colop",
+        "Disponible en negro, azul, rojo, verde y violeta",
+        "Certificación ISO para archivo documental"
+      ],
+      "pros": [
+        "Fluidez equilibrada que no empasta tipografías pequeñas",
+        "Tapón con cierre seguro antiderrames"
+      ],
+      "cons": [
+        "Envase ligeramente menor (25 ml) que el de Pelikan (28–50 ml)"
+      ],
+      "analysis": "La tinta Colop 801 completa el trío de tintas de oficina seguras para caucho. Funciona igual de bien en tampones de sobremesa como en almohadillas extraíbles de la gama Printer.",
+      "queryES": "Colop 801 tinta sellos 25ml",
+      "queryUS": "Colop 801 stamp ink 25ml"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-tinta-sin-aceite",
+      "heading": "Por qué la Pelikan 84 especifica 'sin aceite' en la etiqueta",
+      "level": 2,
+      "paragraphs": [
+        "Antiguamente existían tintas de tampón con base oleosa destinadas a sellos metálicos de numeración (foliadores tipo Reiner o Bates) que necesitan lubricar sus ruedas de acero al mismo tiempo que entintan. Sin embargo, si aplicas una tinta con aceite sobre un sello de goma de caucho normal o fotopolímero, el aceite penetra en la goma, la hincha como una esponja y termina destruyendo los bordes de las letras.",
+        "La Pelikan 84 es una tinta sin aceite (base agua y humectantes como glicerina) totalmente inocua para todo tipo de sellos de caucho, silicona y fotopolímero, manteniendo la goma elástica durante años."
+      ]
+    },
+    {
+      "id": "como-reentintar-tampon-con-pelikan-84",
+      "heading": "Cómo usar el aplicador roll-on de la Pelikan 84 sin encharcar el tampón",
+      "level": 2,
+      "paragraphs": [
+        "El aplicador de esponja de la Pelikan 84 funciona por presión suave, igual que un pegamento líquido escolar. Para no saturar en exceso el fieltro:"
+      ],
+      "bullets": [
+        "1. Quita la tapa de rosca y apoya suavemente la esponja en una esquina del tampón haciendo un par de toques hasta que baje la tinta.",
+        "2. Desliza el frasco en líneas paralelas de izquierda a derecha cubriendo toda la superficie del fieltro sin apretar fuerte el envase.",
+        "3. Deja reposar el tampón abierto boca arriba durante 10–15 minutos para que la tinta se distribuya por capilaridad hacia el interior de la almohadilla.",
+        "4. Limpia el exceso si ves brillo líquido con una esquina de papel absorbente antes de estampar."
+      ],
+      "callout": {
+        "label": "Incompatible con sellos Flash",
+        "text": "Nunca uses Pelikan 84 (ni ninguna tinta base agua estándar) para recargar sellos preentintados tipo Flash (como Brother, Modico o Colop EOS). Los sellos flash requieren tinta oleosa especial para sellos microporosos; la tinta al agua se separa y arruina el cartucho."
+      }
+    },
+    {
+      "id": "compatibilidad-de-colores-y-superficies",
+      "heading": "Colores disponibles y en qué papeles funciona mejor",
+      "level": 2,
+      "paragraphs": [
+        "Pelikan fabrica la tinta 84 en cinco colores clásicos de oficina: negro, azul, rojo, verde y violeta. El negro y el azul ofrecen el mayor contraste para documentos legales, facturas y sobres kraft porosos. El rojo y el verde son ideales para sellos de 'PAGADO', 'URGENTE' o 'REVISADO'.",
+        "Sobre papel estándar de 70 a 120 g/m² y cartón sin barnizar, seca en apenas 2 a 4 segundos sin traspasar al reverso de la hoja."
+      ]
+    },
+    {
+      "id": "pelikan-84-frente-a-tinta-indelible",
+      "heading": "¿Es indeleble la Pelikan 84?",
+      "level": 2,
+      "paragraphs": [
+        "En papel poroso de oficina resiste bien el paso del tiempo y la luz de archivo, pero no es una tinta solvente impermeable para plásticos o metales. Si la mojas directamente con agua abundante sobre el folio puede sangrar ligeramente, y sobre plástico brillante o envases laminados no se fijará. Para superficies no porosas debes recurrir a Noris 191 o Tsukineko StazOn."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo comprar Pelikan 84 frente a Trodat 7011",
+    "paragraphs": [
+      "Elige Pelikan 84 si tienes tampones de sobremesa medianos o grandes y sellos manuales de madera: su aplicador roll-on es el más cómodo del mercado para repartir tinta de forma homogénea en segundos.",
+      "Si en cambio solo necesitas recargar cartuchos estrechos de sellos automáticos Trodat Printy o Colop Printer, te resultará más limpio y preciso usar un bote con punta gotero como Trodat 7011 o Colop 801."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve la tinta Pelikan 84 para recargar un sello automático Trodat Printy?",
+      "answer": "Sí, es químicamente compatible (ambas son tintas base agua sin aceite). Solo ten cuidado de no apretar demasiado el aplicador sobre la esponja pequeña para no encharcarla."
+    },
+    {
+      "question": "¿Cuánto tiempo dura abierto un frasco de Pelikan 84 sin secarse?",
+      "answer": "Si cierras bien el tapón de rosca después de cada uso, la tinta se conserva en perfecto estado entre 3 y 5 años sin espesarse."
+    },
+    {
+      "question": "¿Puedo mezclar Pelikan 84 con tinta de impresora o tinta china?",
+      "answer": "No. La tinta china contiene goma laca que obstruye los poros de la almohadilla en pocos días, y la tinta de impresora es demasiado líquida y emborrona los bordes del sello."
+    },
+    {
+      "question": "¿Se quita de la ropa si cae una gota?",
+      "answer": "Al ser base agua sin aceite, si la lavas enseguida con agua fría y jabón neutro antes de que se seque suele salir de la mayoría de tejidos de algodón."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tintas-indelebles-y-secado-rapido-sellos",
+    "tsukineko-stazon-tinta-solvente-analisis",
+    "como-cambiar-almohadilla-trodat-printy",
+    "como-cambiar-almohadilla-colop-printer-shiny"
+  ]
+}

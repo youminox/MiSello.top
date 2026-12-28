@@ -1,0 +1,184 @@
+{
+  "id": 45,
+  "slug": "como-limpiar-destrabar-numerador-automatico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fechadores-y-numeradores",
+  "title": "Cómo Limpiar y Destrabar un Numerador Foliador que No Avanza de Número",
+  "metaDescription": "Solución paso a paso cuando el salto consecutivo falla: limpieza de tinta reseca en los trinquetes, lubricación segura y ajuste del muelle.",
+  "primaryKeyword": "como destrabar un foliador automatico",
+  "secondaryKeywords": [
+    "foliador no cambia numero",
+    "mantenimiento numerador",
+    "limpiar ruedas metalicas sello"
+  ],
+  "searchIntentSummary": "Tutorial de reparación y mantenimiento de foliadores.",
+  "amazonBrandsModels": [
+    "KW-Trio 20600",
+    "Reiner B6K"
+  ],
+  "stampSpecBadge": {
+    "category": "Mantenimiento de Numeradores Metálicos",
+    "impressionSize": "Foliadores de 6 a 8 ruedas metálicas",
+    "replacementPad": "Almohadilla nueva + tinta base aceite (Reiner Color S)",
+    "idealSurface": "Ruedas de aleación, trinquetes y ejes de acero",
+    "keyAlert": "No fuerces las ruedas con un destornillador ni sumerjas el cuerpo completo en agua: oxida los muelles internos"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1061,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando un numerador automático metálico no avanza de número o se queda trabado, la causa suele ser tinta seca acumulada entre las ruedas (especialmente por haber usado tinta base agua) o un selector de saltos mal encajado en '0'. Para destrabarlo sin dañar el trinquete, extrae la almohadilla, limpia las ruedas con alcohol isopropílico y un cepillo suave, lubrica ligeramente el eje con tinta base aceite o aceite fino de máquina y comprueba que el selector esté en '1'.",
+  "products": [
+    {
+      "name": "Reiner B6K Numerador Automático Metálico",
+      "badge": "Repuesto profesional duradero",
+      "bestFor": "Sustituir un foliador económico dañado por un equipo alemán de larga vida útil",
+      "category": "Numerador metálico de 6 dígitos",
+      "impressionSize": "6 dígitos × 4,5 mm",
+      "inkOrMaterial": "Fundición metálica de alta precisión",
+      "priceRange": "58 € – 78 €",
+      "keySpecs": [
+        "Mecanismo interno de trinquete mucho más tolerante al uso continuo",
+        "Selector de saltos 0, 1, 2, 3, 4, 6 y 12",
+        "Almohadilla frontal fácil de retirar para limpieza periódica"
+      ],
+      "pros": [
+        "No se desajusta tras miles de golpes diarios",
+        "Piezas y almohadillas de repuesto siempre disponibles"
+      ],
+      "cons": [
+        "Requiere mantenimiento exclusivo con tinta base aceite",
+        "Precio superior a los modelos básicos de papelería"
+      ],
+      "analysis": "Si tu foliador antiguo tiene dientes rotos por haber intentado forzar las ruedas sin desbloquear el cabezal, no merece la pena repararlo. El Reiner B6K es la actualización definitiva si folias expedientes o facturas a diario y buscas un mecanismo que no se atasque.",
+      "queryES": "Reiner B6K numerador",
+      "queryUS": "Reiner B6K numbering machine"
+    },
+    {
+      "name": "KW-Trio 20600 Numerador Metálico",
+      "badge": "Alternativa económica nueva",
+      "bestFor": "Reemplazar un foliador antiguo oxidado cuando la reparación supera su valor",
+      "category": "Numerador metálico estándar",
+      "impressionSize": "6 dígitos × 4,5 mm",
+      "inkOrMaterial": "Cuerpo metálico cromado",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "6 ruedas con saltos 0, 1, 2, 3, 4, 6 y 12",
+        "Incluye varilla de ajuste y almohadilla",
+        "Ideal para uso moderado si se usa tinta oleosa"
+      ],
+      "pros": [
+        "Precio bajo que facilita renovar el equipo si el anterior está oxidado",
+        "Fácil de desmontar la almohadilla para limpiar"
+      ],
+      "cons": [
+        "Más sensible que Reiner si se descuida la limpieza",
+        "El selector lateral requiere verificación visual al cambiar de salto"
+      ],
+      "analysis": "El KW-Trio 20600 es la opción más práctica si tu viejo numerador sufrió años de tinta al agua y tiene el eje corroído. Con un bote de tinta oleosa desde el primer día te ahorrarás futuros atascos.",
+      "queryES": "KW-Trio 20600 numerador",
+      "queryUS": "KW-Trio 20600 numbering machine"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diagnostico-rapido-foliador-no-avanza",
+      "heading": "Diagnóstico rápido: por qué tu numerador no cambia de número",
+      "level": 2,
+      "paragraphs": [
+        "Antes de desmontar nada, identifica qué síntoma exacto presenta tu foliador. No es lo mismo un bloqueo por suciedad que un ajuste incorrecto del selector de saltos o una pulsación incompleta."
+      ],
+      "table": {
+        "caption": "Guía de diagnóstico y solución para averías comunes en numeradores metálicos",
+        "headers": [
+          "Síntoma",
+          "Causa más probable",
+          "Solución directa"
+        ],
+        "rows": [
+          [
+            "Estampa siempre el mismo número",
+            "Selector de saltos en posición '0' o mal encajado entre dos muescas",
+            "Bloquear cabezal, mover selector a '1' y asegurarse de que hace clic"
+          ],
+          [
+            "La rueda de unidades gira pero las decenas se quedan pegadas",
+            "Residuos de tinta seca pegando dos ruedas contiguas entre sí",
+            "Limpiar las ranuras entre ruedas con alcohol isopropílico y cepillo"
+          ],
+          [
+            "El mango baja duro y no sube solo",
+            "Óxido en el vástago central por tinta al agua o falta de lubricación",
+            "Limpiar el eje vertical y aplicar 1 gota de aceite fino de máquina"
+          ],
+          [
+            "Avanza bien pero los números salen movidos o dobles",
+            "Muelle del trinquete fatigado o falta de presión hasta el tope inferior",
+            "Golpear con firmeza vertical hasta el fondo del recorrido"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-limpiar-destrabar-numerador",
+      "heading": "Cómo limpiar y destrabar un numerador paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Necesitarás alcohol isopropílico (o limpiador de contactos sin residuo), un cepillo de dientes viejo de cerdas suaves, bastoncillos de algodón, papel de cocina y aceite fino de máquina de coser (o aceite lubricante ligero).",
+        "Sigue este orden sobre una superficie protegida con papel de periódico:"
+      ],
+      "bullets": [
+        "1. Retira la almohadilla frontal: presiona el mango un poco hacia abajo, activa el seguro lateral y saca la cajita de la almohadilla para no mancharte ni dañar el fieltro con el alcohol.",
+        "2. Cepilla las ruedas en seco y con alcohol: moja ligeramente el cepillo de dientes en alcohol isopropílico y frota los dígitos y las rendijas laterales entre rueda y rueda mientras las giras poco a poco con el punzón.",
+        "3. Limpia el trinquete y el eje vertical: con un bastoncillo humedecido en alcohol, retira la pasta negra de tinta y pelusa de papel acumulada en el brazo articulado que mueve el trinquete.",
+        "4. Deja evaporar 10 minutos: asegúrate de que no queda nada de alcohol ni humedad entre las ruedas.",
+        "5. Lubrica con moderación: aplica una gota minúscula de aceite fino en el eje central donde desliza el mango y otra en los laterales de las ruedas (limpia el sobrante con papel para que no manche el papel al foliar)."
+      ]
+    },
+    {
+      "id": "cambio-almohadilla-y-prueba-final",
+      "heading": "Sustituye la almohadilla vieja si está endurecida",
+      "level": 2,
+      "paragraphs": [
+        "De nada sirve limpiar las ruedas metálicas si vuelves a meter la misma almohadilla vieja llena de tinta acuosa reseca o polvo de papel. Si el fieltro está duro como una piedra o manchado de óxido, cámbialo por una almohadilla nueva cargada exclusivamente con tinta base aceite (como Reiner Color S).",
+        "Una vez montada, desbloquea el seguro y realiza 10 o 15 golpes seguidos sobre un folio borrador en posición '1' para que el mecanismo recupere su ritmo y expulse cualquier resto de aceite limpio."
+      ],
+      "callout": {
+        "label": "Evita sumergir el foliador",
+        "text": "Nunca metas el numerador debajo del grifo ni en un vaso con disolvente: el líquido se queda atrapado dentro de los muelles internos de acero y acelerará la corrosión en cuestión de días."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar WD-40 para destrabar un foliador metálico?",
+      "answer": "Sirve puntualmente como aflojatodo si el eje está muy oxidado, pero después debes limpiar los restos y aplicar una gota de aceite fino lubricante, ya que el WD-40 es más disolvente que lubricante a largo plazo."
+    },
+    {
+      "question": "¿Por qué la rueda del 9 al pasar al 0 no arrastra a la rueda de al lado?",
+      "answer": "Cada rueda lleva una muesca más profunda en el número 9 para que el diente largo del trinquete enganche la rueda siguiente. Si ese hueco está lleno de tinta seca o pelusa de papel, el diente resbala y no arrastra la decena. Límpialo con el punzón y alcohol."
+    },
+    {
+      "question": "¿Cada cuánto tiempo conviene limpiar un numerador automático?",
+      "answer": "Con uso diario en oficina, una limpieza superficial de las ruedas con cepillo seco cada 3 meses y una limpieza profunda con alcohol una vez al año mantienen el aparato funcionando décadas."
+    },
+    {
+      "question": "¿Qué hago si falta un diente en el trinquete interno?",
+      "answer": "Si una pestaña metálica del trinquete se ha partido por forzar las ruedas sin bloquear el mango, la reparación suele costar más que un foliador nuevo; en ese caso conviene sustituir el aparato."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-fechadores-automaticos",
+    "mejores-numeradores-automaticos-metalicos",
+    "reiner-b6k-numerador-analisis",
+    "trodat-printy-4810-analisis"
+  ]
+}

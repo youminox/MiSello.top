@@ -1,0 +1,206 @@
+{
+  "id": 60,
+  "slug": "cuantas-gotas-tinta-echar-almohadilla-sello",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tintas-y-almohadillas",
+  "title": "Cuántas Gotas de Tinta Echar en un Sello Automático (y Cómo Recuperarlo)",
+  "metaDescription": "Dosis exacta según el tamaño de la almohadilla, tiempo de reposo boca abajo y cómo absorber el exceso con papel secante si te pasaste.",
+  "primaryKeyword": "cuantas gotas de tinta lleva un sello",
+  "secondaryKeywords": [
+    "recargar sello demasiada tinta",
+    "echar tinta almohadilla",
+    "sello chorrea tinta"
+  ],
+  "searchIntentSummary": "Guía práctica de dosificación de tinta líquida.",
+  "amazonBrandsModels": [
+    "Trodat 7011",
+    "Colop 801"
+  ],
+  "stampSpecBadge": {
+    "category": "Dosificación y Recarga de Tinta",
+    "impressionSize": "Almohadillas desde 26×9 mm hasta 75×38 mm",
+    "replacementPad": "Tinta base agua sin aceite (Trodat 7011 / Colop 801)",
+    "idealSurface": "Almohadillas de sellos automáticos y tampones de fieltro",
+    "keyAlert": "Saca siempre la almohadilla del sello para recargarla y espera 15 minutos antes de volver a montarla"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1293,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un sello automático estándar (como el Trodat 4912 de 47 × 18 mm) necesita entre 6 y 10 gotas de tinta repartidas en zigzag por toda la esponja, nunca en un solo punto. Saca siempre la almohadilla antes de recargar, espera 15 minutos boca arriba para que la tinta se absorba por capilaridad y, si te pasaste y el sello chorrea, presiona un papel secante o servilleta sobre la esponja durante 10 segundos.",
+  "products": [
+    {
+      "name": "Trodat 7011 Tinta para Sellos de Oficina (Bote 28 ml)",
+      "badge": "Estándar base agua",
+      "bestFor": "Recargar almohadillas Trodat, Colop y Shiny sobre papel de oficina",
+      "category": "Tinta líquida base agua con dosificador",
+      "impressionSize": "Bote de 28 ml (rinde más de 40 recargas completas)",
+      "inkOrMaterial": "Tinta pigmentada base agua indeleble ISO 14145-2",
+      "priceRange": "5 € – 8 €",
+      "keySpecs": [
+        "Boquilla gotero de precisión para contar gotas sin derrames",
+        "Fórmula higroscópica que no seca la esponja ni corroe el caucho",
+        "Disponible en negro, azul, rojo, verde y violeta",
+        "Apta para documentos oficiales, facturas y albaranes"
+      ],
+      "pros": [
+        "Un solo bote de 28 ml dura años en una oficina pequeña",
+        "Compatibilidad segura con todos los sellos automáticos estándar"
+      ],
+      "cons": [
+        "No sirve para sellos pre-entintados Flash ni para plástico o metal",
+        "Si la almohadilla lleva años seca y endurecida, es mejor cambiar el cartucho"
+      ],
+      "analysis": "La tinta Trodat 7011 es la referencia más segura para recargar sellos autoentintables de cualquier marca (incluidos Colop y Shiny) gracias a su boquilla gotero fina que evita verter un chorro accidental. Su densidad media permite que la gota penetre en el fieltro en pocos minutos sin encharcar la superficie, siempre que no se supere la dosis recomendada para cada tamaño de placa.",
+      "queryES": "Trodat 7011 tinta sellos 28 ml",
+      "queryUS": "Trodat 7011 stamp pad ink"
+    },
+    {
+      "name": "Colop 801 Tinta para Sellos de Caucho (Bote 25 ml)",
+      "badge": "Alternativa documental",
+      "bestFor": "Recargas en oficinas con sellos Colop Printer y tampones de mesa",
+      "category": "Tinta líquida base agua",
+      "impressionSize": "Bote de 25 ml con tapón dosificador",
+      "inkOrMaterial": "Tinta base agua libre de aceites y sustancias tóxicas",
+      "priceRange": "5 € – 8 €",
+      "keySpecs": [
+        "Cumple con la normativa documental DIN ISO 14145-2",
+        "Secado rápido en papel de 80–120 g/m² sin traspasar al reverso",
+        "Tapón de seguridad con gotero integrado",
+        "Compatible con almohadillas Colop serie E y tampones Micro"
+      ],
+      "pros": [
+        "Negro intenso y azul vivo muy nítidos en tipografías pequeñas",
+        "No apelmaza las fibras del fieltro tras varias recargas"
+      ],
+      "cons": [
+        "Incompatible con sellos pre-entintados Colop EOS (requieren tinta EOS Flash)",
+        "Tarda en secar en papeles estucados o satinados"
+      ],
+      "analysis": "La Colop 801 ofrece exactamente el mismo perfil químico de tinta base agua que traen de fábrica los cartuchos Colop serie E. Su gotero controla muy bien la caída gota a gota, reduciendo el riesgo de inundar la almohadilla. Como en cualquier recarga líquida, conviene aplicarla siempre con el cartucho fuera de la carcasa para evitar que el exceso gotee sobre el muelle interno.",
+      "queryES": "Colop 801 tinta sellos",
+      "queryUS": "Colop 801 stamp ink 25ml"
+    }
+  ],
+  "sections": [
+    {
+      "id": "dosis-exacta-segun-tamano-almohadilla",
+      "heading": "Tabla de dosis exacta: cuántas gotas echar según el tamaño del sello",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al recargar un sello es aplicar la tinta a ojo hasta que la esponja brilla como un charco. Una almohadilla sobrecargada produce letras gordas, borrosas y bordes manchados alrededor del sello durante cientos de impresiones.",
+        "Usa esta tabla como referencia máxima cuando la almohadilla esté pálida pero no completamente petrificada:"
+      ],
+      "table": {
+        "caption": "Número recomendado de gotas de tinta base agua según tamaño de almohadilla",
+        "headers": [
+          "Tamaño de placa",
+          "Modelos habituales",
+          "Gotas recomendadas",
+          "Tiempo de reposo"
+        ],
+        "rows": [
+          [
+            "Pequeño (26 × 9 mm / Ø 17)",
+            "Trodat 4910 / Colop 10",
+            "3 – 4 gotas",
+            "10 minutos"
+          ],
+          [
+            "Mediano-pequeño (38 × 14 mm)",
+            "Trodat 4911 / Colop 20 / Shiny S-842",
+            "5 – 7 gotas",
+            "15 minutos"
+          ],
+          [
+            "Estándar (47 × 18 mm)",
+            "Trodat 4912 / Colop 30 / Shiny S-843",
+            "7 – 10 gotas",
+            "15 minutos"
+          ],
+          [
+            "Grande (58 × 22 mm / Ø 40)",
+            "Trodat 4913 / Colop 40 / 4642",
+            "10 – 14 gotas",
+            "20 minutos"
+          ],
+          [
+            "Extra grande (70×25 / 75×38 mm)",
+            "Trodat 4915 / 4927 / Colop 60",
+            "15 – 20 gotas",
+            "20 – 30 minutos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-recargar-paso-a-paso-sin-desastres",
+      "heading": "Cómo aplicar las gotas correctamente sin sacar la tinta por los bordes",
+      "level": 2,
+      "paragraphs": [
+        "Nunca eches tinta directamente sobre la goma de texto ni con el cartucho metido dentro del sello: si cae una gota fuera del fieltro, manchará los rieles internos y ensuciará tus manos cada vez que cojas el aparato.",
+        "Extrae la almohadilla bloqueando el sello a mitad de recorrido, apóyala sobre un folio viejo con la esponja hacia arriba y reparte las gotas dibujando una línea en zigzag de extremo a extremo. No pases la boquilla rozando el fieltro sucio para no contaminar el bote. Deja reposar el cartucho 15 minutos al aire sobre la mesa para que la tinta baje al fondo del fieltro y después vuelve a montarlo."
+      ],
+      "callout": {
+        "label": "Regla de oro tras recargar",
+        "text": "Si nada más montar la almohadilla ves que el primer sellado sale algo flojo, no eches más tinta todavía. Haz 4 o 5 estampaciones en un papel borrador o deja el sello en reposo boca abajo (en su posición normal) durante una hora para que se iguale la humedad."
+      }
+    },
+    {
+      "id": "como-recuperar-un-sello-encharcado",
+      "heading": "Qué hacer si te pasaste con la tinta y el sello chorrea o emborrona",
+      "level": 2,
+      "paragraphs": [
+        "Si echaste demasiada tinta y ahora el sello deja letras empastadas, halos de líquido o gotea por la carcasa, no hace falta tirarlo. Puedes recuperarlo en tres minutos siguiendo este procedimiento de secado:"
+      ],
+      "bullets": [
+        "1. Saca la almohadilla del sello de inmediato para que no siga empapando la goma ni los mecanismos internos.",
+        "2. Coloca un trozo de papel de cocina doblado en cuatro capas sobre la esponja y presiona suavemente con un dedo durante 5–10 segundos (sin frotar) para absorber el exceso superficial. Repite con papel limpio hasta que no quede líquido brillante en superficie.",
+        "3. Limpia la goma de texto del sello estampando 10 o 15 veces seguidas sobre un folio absorbente hasta que deje de salir borroso.",
+        "4. Pasa un bastoncillo o papel seco por el interior de los rieles plásticos del sello si llegó a escurrir tinta dentro.",
+        "5. Vuelve a insertar la almohadilla y haz tres pruebas sobre papel normal antes de sellar documentos reales."
+      ]
+    },
+    {
+      "id": "cuando-no-conviene-recargar",
+      "heading": "Cuándo la recarga con gotas ya no funciona (almohadilla hundida o seca)",
+      "level": 2,
+      "paragraphs": [
+        "Recargar con bote de tinta funciona muy bien 2 o 3 veces, pero las almohadillas tienen una vida útil física. Si al mirar el fieltro ves un surco profundo marcado con la forma del texto o notas que la esponja está dura como el cartón tras años abandonada en un cajón, echar más gotas no devolverá la nitidez.",
+        "En un fieltro deformado, el caucho no apoya igual en el centro que en los bordes; y en una esponja reseca con tinta vieja cristalizada, la tinta nueva resbala por encima sin absorberse. En ambos casos, la solución definitiva y económica es sustituir el cartucho completo por uno nuevo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas gotas lleva un sello pre-entintado Flash (como Colop EOS)?",
+      "answer": "Los sellos pre-entintados Flash usan un sistema distinto: se echan entre 4 y 8 gotas de tinta oleosa específica Flash por los orificios de recarga tras quitar el tapón superior y se dejan reposar toda la noche (8–12 horas) para que la espuma microporosa absorba la tinta."
+    },
+    {
+      "question": "¿Puedo echar unas gotas de agua o alcohol si la almohadilla se secó?",
+      "answer": "No uses alcohol porque reseca aún más la esponja y puede endurecer el caucho. Si la tinta base agua se espesó por falta de uso, una sola gota de agua destilada puede reblandecerla temporalmente, aunque lo recomendable es añadir 4–5 gotas de tinta nueva Trodat 7011 o Colop 801."
+    },
+    {
+      "question": "¿Puedo mezclar tinta de otra marca dentro de mi almohadilla Trodat o Colop?",
+      "answer": "Sí, siempre que ambas sean tintas estándar base agua del mismo color (por ejemplo, tinta Colop 801 en almohadilla Trodat o viceversa). Lo que nunca debes mezclar es tinta base agua con tinta solvente o tinta oleosa Flash."
+    },
+    {
+      "question": "¿Por qué después de recargar mi sello salen las letras más gordas?",
+      "answer": "Porque has puesto demasiadas gotas o no has esperado los 15 minutos de reposo antes de estampar. La tinta acumulada en la superficie de la esponja inunda los huecos entre letras. Saca la almohadilla y absorbe el sobrante con papel de cocina."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tintas-indelebles-y-secado-rapido-sellos",
+    "tsukineko-stazon-tinta-solvente-analisis",
+    "mejores-tampones-almohadillas-sobremesa-sellos",
+    "trodat-7011-tinta-oficina-analisis"
+  ]
+}

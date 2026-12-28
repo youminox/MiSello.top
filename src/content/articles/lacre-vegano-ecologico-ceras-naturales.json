@@ -1,0 +1,178 @@
+{
+  "id": 300,
+  "slug": "lacre-vegano-ecologico-ceras-naturales",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sellos-de-lacre",
+  "title": "De Qué Está Hecha la Cera de Lacre Moderna (Resina, Cera y Polímeros)",
+  "metaDescription": "Composición real del lacre tradicional de goma laca frente al lacre flexible sintético actual, olor al fundir y opciones sin cera de abeja.",
+  "primaryKeyword": "de que esta hecha la cera de lacre",
+  "secondaryKeywords": [
+    "composicion cera lacre",
+    "lacre sin olor humo",
+    "diferencia goma laca cera"
+  ],
+  "searchIntentSummary": "Guía informativa sobre materiales y seguridad en interiores.",
+  "amazonBrandsModels": [
+    "J. Herbin Cera Flexible",
+    "Spellbinders Wax Seal Kit"
+  ],
+  "stampSpecBadge": {
+    "category": "Química y Materiales del Lacre",
+    "impressionSize": "Barras para pistola (7/11 mm), barras con mecha o perlas octogonales",
+    "replacementPad": "Cera flexible sintética (sin goma laca ni cera de abeja)",
+    "idealSurface": "Sobres de algodón, papel vegetal vellum, cartulina y vidrio",
+    "keyAlert": "El lacre tradicional antiguo lleva goma laca (origen insecto) y a veces cera de abeja; si buscas lacre vegano, elige perlas o barras flexibles modernas de polímero sintético"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-27",
+  "publishedAt": "2027-04-27",
+  "updatedAt": "2027-04-27",
+  "readTime": "5 min de lectura",
+  "wordCount": 1021,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El lacre tradicional histórico se fabrica con goma laca (una resina secretada por el insecto Kerria lacca), colofonia de pino y cargas minerales, por lo que no es vegano y se rompe al doblarse. En cambio, la cera de lacre flexible moderna (perlas y barras para pistola) está hecha de polímeros termoplásticos sintéticos (EVA), ceras minerales/vegetales y pigmentos: es 100 % vegana, no se quiebra en correos y apenas genera olor en interiores.",
+  "products": [
+    {
+      "name": "J. Herbin Cera Flexible (Barras para Pistola o Cuchara)",
+      "badge": "Referencia europea",
+      "bestFor": "Invitaciones de boda enviadas por correo postal que requieren flexibilidad",
+      "category": "Lacre flexible de calidad papelería",
+      "impressionSize": "Pack de barras para pistola de 11 mm o fusión en cuchara",
+      "inkOrMaterial": "Fórmula moderna de resinas sintéticas y ceras flexibles",
+      "priceRange": "12 € – 18 €",
+      "keySpecs": [
+        "Resiste golpes y flexión de sobres sin agrietarse ni saltar en pedazos",
+        "Acabado satinado clásico con colores profundos y pigmentación estable",
+        "Sin mecha incorporada: cero hollín negro al fundir en pistola o cuchara",
+        "Apta para pistola estándar de baja temperatura (~110–130 °C)"
+      ],
+      "pros": [
+        "Combina la estética elegante de J. Herbin con resistencia postal moderna",
+        "Muy poco olor al trabajar en habitaciones cerradas"
+      ],
+      "cons": [
+        "Más cara por sello que las bolsas grandes de perlas genéricas"
+      ],
+      "analysis": "J. Herbin fabrica tanto el lacre rígido tradicional francés (con resinas duras para romper el sello al abrir) como su gama moderna de cera flexible. Esta última sustituye las resinas quebradizas por polímeros flexibles que toleran perfectamente el paso por los rodillos postales y ofrecen un vertido limpio sin humo si se funden en pistola eléctrica o cuchara sobre vela.",
+      "queryES": "J Herbin cera lacre flexible",
+      "queryUS": "J Herbin supple sealing wax"
+    },
+    {
+      "name": "Spellbinders Wax Seal Kit (Perlas y Cuchara)",
+      "badge": "Fórmula limpia sin mecha",
+      "bestFor": "Proyectos de scrapbooking y tarjetería vegana en interiores",
+      "category": "Kit de perlas termoplásticas",
+      "impressionSize": "Perlas dosificables (3–4 por sello)",
+      "inkOrMaterial": "Polímeros sintéticos + ceras libres de ingredientes animales",
+      "priceRange": "22 € – 32 €",
+      "keySpecs": [
+        "Perlas formuladas para fundirse rápido a baja temperatura sin burbujas",
+        "Sin goma laca ni cera de abeja en su composición base",
+        "Fácil limpieza de la cuchara con papel seco tras cada sesión",
+        "Colores perlados modernos pensados para combinar con cartulinas craft"
+      ],
+      "pros": [
+        "Sin humo ni olores fuertes al fundir en cuchara",
+        "Excelente definición de bordes en relieves profundos"
+      ],
+      "cons": [
+        "El kit inicial es algo más caro que marcas genéricas, aunque la calidad es constante"
+      ],
+      "analysis": "Los kits de lacre pensados para scrapbooking moderno como el de Spellbinders utilizan resinas termoplásticas sintéticas puras que evitan tanto la fragilidad de la goma laca como el olor a vela de parafina quemada de las barras con mecha. Permiten trabajar cómodamente en un estudio doméstico con una ventilación normal.",
+      "queryES": "Spellbinders wax seal kit lacre",
+      "queryUS": "Spellbinders wax seal kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "goma-laca-tradicional-vs-flexible",
+      "heading": "Lacre tradicional de goma laca vs. lacre flexible sintético actual",
+      "level": 2,
+      "paragraphs": [
+        "La palabra 'lacre' proviene históricamente de la goma laca (shellac), una resina natural secretada por el insecto *Kerria lacca* sobre árboles de la India y el sudeste asiático. Durante siglos se mezcló con colofonia de pino, trementina, yeso o tiza y bermellón para sellar cartas reales y documentos notariales.",
+        "Ese lacre tradicional es rígido y cristalino: si intentas doblar el sobre, el sello se parte en esquirlas (precisamente para delatar si alguien había abierto la carta). Hoy en día, más del 90 % de las perlas y barras de lacre vendidas en Amazon están hechas con polímeros termoplásticos flexibles (copolímeros EVA similares a la silicona caliente refinada) mezclados con ceras sintéticas o vegetales y pigmentos minerales."
+      ],
+      "table": {
+        "caption": "Comparativa de composición: Lacre tradicional vs. Lacre flexible moderno",
+        "headers": [
+          "Propiedad",
+          "Lacre Tradicional (Goma laca)",
+          "Lacre Flexible Moderno (Perlas / Pistola)"
+        ],
+        "rows": [
+          [
+            "Base principal",
+            "Goma laca + colofonia + cargas minerales",
+            "Polímeros EVA + ceras sintéticas/vegetales"
+          ],
+          [
+            "¿Es apto vegano?",
+            "No (goma laca de origen insecto)",
+            "Sí (en la gran mayoría de perlas sintéticas)"
+          ],
+          [
+            "Comportamiento al doblar",
+            "Se quiebra en pedazos (efecto seguridad)",
+            "Flexible: se dobla sin romperse"
+          ],
+          [
+            "Olor y humo al fundir",
+            "Olor resinoso fuerte (y hollín si lleva mecha)",
+            "Muy bajo o neutro en cuchara / pistola"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "lacre-vegano-y-ceras-naturales",
+      "heading": "¿Cómo saber si un lacre es vegano y libre de cera de abeja?",
+      "level": 2,
+      "paragraphs": [
+        "Algunos fabricantes artesanales mezclan cera de abeja natural con colofonia de pino para abaratar o suavizar el lacre casero, lo que tampoco resulta apto para quienes buscan papelería 100 % vegana.",
+        "Si necesitas asegurarte de que no contiene ingredientes de origen animal (ni goma laca ni cera de abeja), opta por barras para pistola de silicona o perlas octogonales modernas basadas en resina EVA / polímeros sintéticos o ceras vegetales (soja/carnauba), evitando las etiquetas de 'lacre tradicional duro' o 'lacre de botella con goma laca'."
+      ]
+    },
+    {
+      "id": "seguridad-en-interiores-olor-y-humo",
+      "heading": "Seguridad en interiores: por qué las barras con mecha generan humo",
+      "level": 2,
+      "paragraphs": [
+        "El olor molesto y el hollín negro al hacer sellos de lacre en casa casi nunca vienen de la cera en sí, sino de dos fallos de técnica: usar barras con mecha incorporada (el algodón ardiendo dentro de la resina produce humo negro y suciedad) o sobrecalentar la cuchara por encima de 150 °C hasta quemar el polímero.",
+        "Para trabajar en interiores de forma limpia y prácticamente inodora, utiliza perlas en cuchara de latón sobre una vela de té sin perfume (o un calentador eléctrico de lacre) o barras sin mecha en pistola de silicona de baja temperatura, manteniendo siempre una ventilación suave en la habitación."
+      ],
+      "callout": {
+        "label": "Dato útil sobre los pigmentos metálicos",
+        "text": "El brillo perlado o dorado de las perlas modernas suele lograrse con mica mineral natural o sintética segura, no con plomo ni metales tóxicos antiguos como el cinabrio (mercurio) que se usaba en el siglo XVIII."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El lacre moderno de perlas es tóxico al fundirlo en casa?",
+      "answer": "No es tóxico en condiciones normales de uso si no se quema. Trabaja a temperatura moderada sin que llegue a humear y en una estancia ventilada."
+    },
+    {
+      "question": "¿Por qué algunas barras de lacre huelen a pegamento caliente?",
+      "answer": "Porque la base flexible moderna comparte copolímeros EVA con las barras termofusibles de manualidades, aunque con ceras y pigmentos añadidos para mejorar el desmoldeo del latón."
+    },
+    {
+      "question": "¿Se puede hacer lacre casero con cera de soja o vela normal?",
+      "answer": "La cera de vela pura (parafina o soja) es demasiado blanda y grasienta: mancha el papel de aceite y se deshace con el calor de la mano. Necesita resinas o polímeros para mantener el relieve."
+    },
+    {
+      "question": "¿Qué lacre es mejor para sellar botellas de vino o aceite?",
+      "answer": "Para cuellos de botella se sigue usando lacre específico de inmersión (mezcla de ceras y resinas de alta adherencia al vidrio) o lacre tradicional duro, ya que no va a sufrir dobleces postales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-sellos-de-lacre-bodas",
+    "j-herbin-lacre-tradicional-y-flexible-analisis",
+    "mejores-pistolas-y-barras-cera-lacre",
+    "mejores-perlas-cera-lacre-flexible-colores"
+  ]
+}

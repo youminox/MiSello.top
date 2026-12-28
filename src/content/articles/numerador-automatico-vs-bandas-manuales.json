@@ -1,0 +1,191 @@
+{
+  "id": 216,
+  "slug": "numerador-automatico-vs-bandas-manuales",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fechadores-y-numeradores",
+  "title": "Numerador Automático Metálico vs Numerador de Bandas Manuales",
+  "metaDescription": "Cuándo necesitas salto correlativo automático (facturas, rifas, expedientes) y cuándo conviene un sello de bandas fijas (números de lote y almacén).",
+  "primaryKeyword": "numerador automatico vs manual",
+  "secondaryKeywords": [
+    "diferencia foliador y numerador",
+    "elegir sello numeros",
+    "sello correlativo vs fijo"
+  ],
+  "searchIntentSummary": "Comparativa educativa de mecanismos de numeración.",
+  "amazonBrandsModels": [
+    "KW-Trio 20600",
+    "Trodat Printy 4846"
+  ],
+  "stampSpecBadge": {
+    "category": "Numeradores Automáticos vs Manuales",
+    "impressionSize": "6 a 8 dígitos de 4 a 5,5 mm de altura",
+    "replacementPad": "Almohadilla interna de fieltro (foliador metálico) o 6/4846 (bandas)",
+    "idealSurface": "Papel normal, formularios autocopiativos, talonarios y cajas de almacén",
+    "keyAlert": "Un numerador de bandas manuales NO avanza solo al presionar: debes girar las ruedas a mano cuando cambia el lote"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "readTime": "6 min de lectura",
+  "wordCount": 1096,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Elige un numerador automático metálico (foliador como KW-Trio 20600 o Reiner B6K) cuando necesites que el número avance solo de forma correlativa tras cada pulsación (o cada 2, 3, 4 o 6 repeticiones), ideal para facturas, expedientes y rifas. Elige un numerador de bandas manuales (como Trodat Printy 4846) cuando quieras estampar el mismo número fijo decenas de veces seguidas (códigos de lote, referencias o palés) cambiando la cifra a mano solo al cambiar de lote.",
+  "products": [
+    {
+      "name": "KW-Trio 20600 (Numerador Automático Metálico 6 Dígitos)",
+      "badge": "Salto correlativo automático",
+      "bestFor": "Foliar talonarios, entradas, expedientes judiciales y documentos secuenciales",
+      "category": "Numerador automático metálico (foliador)",
+      "impressionSize": "6 dígitos (~21 × 4,5 mm)",
+      "inkOrMaterial": "Chasis de acero con ruedas metálicas y almohadilla interna",
+      "priceRange": "18 € – 28 €",
+      "keySpecs": [
+        "Ruedas de acero inoxidable que avanzan +1 automáticamente al bajar el mango",
+        "Selector mecánico de repetición: 0 (fijo), 1 (correlativo), 2, 3, 4, 6 y 12 veces",
+        "Permite hundir los ceros iniciales para que no salgan a la izquierda",
+        "Incluye punzón plástico de ajuste y frasco de tinta de relleno"
+      ],
+      "pros": [
+        "Ahorra horas de trabajo al foliar centenares de páginas sin equivocarse de número",
+        "Golpe firme capaz de marcar incluso papel autocopiativo de varias hojas",
+        "Construcción metálica muy resistente"
+      ],
+      "cons": [
+        "Solo funciona con tintas especiales de foliador (base aceite/glicerina), nunca tinta solvente",
+        "Más pesado y ruidoso que un sello plástico de bandas"
+      ],
+      "analysis": "El KW-Trio 20600 es la puerta de entrada más popular al mundo de los foliadores automáticos metálicos. Su selector de repeticiones permite pasar de numeración correlativa pura (1001, 1002, 1003) a duplicados o triplicados (1001, 1001, 1002, 1002) para juegos de facturas con copia. Su chasis de acero aguanta miles de golpes sin perder alineación.",
+      "queryES": "KW-Trio 20600 numerador automatico",
+      "queryUS": "KW-Trio 20600 automatic numbering machine"
+    },
+    {
+      "name": "Trodat Printy 4846 (Numerador Automático de Bandas Manuales, 6 Dígitos)",
+      "badge": "Para lotes y códigos fijos",
+      "bestFor": "Almacenes, etiquetas de producción, códigos de artículo y precios",
+      "category": "Sello numerador de bandas manuales",
+      "impressionSize": "6 dígitos × 4 mm de altura (25 × 4 mm)",
+      "inkOrMaterial": "Carcasa plástica autoentintable con bandas de goma manuales",
+      "priceRange": "14 € – 20 €",
+      "keySpecs": [
+        "Seis bandas de goma independientes del 0 al 9 (más guión y barra según banda)",
+        "El número NO cambia al sellar: mantiene la cifra fija hasta que giras las ruedas",
+        "Almohadilla integrada recambiable Trodat 6/4911",
+        "Peso pluma y mecanismo silencioso"
+      ],
+      "pros": [
+        "Mucho más ligero, limpio y barato que un foliador metálico",
+        "Permite incluir letras o símbolos especiales en algunas versiones de bandas",
+        "Cero riesgo de que salte el número por error si sellas dos veces un papel"
+      ],
+      "cons": [
+        "Si necesitas numerar del 1 al 500, tendrías que girar las rueditas 500 veces a mano"
+      ],
+      "analysis": "Es muy frecuente confundir 'sello automático' (que se entinta solo al presionar) con 'numerador automático' (que avanza el número solo). El Trodat Printy 4846 es un sello autoentintable de bandas manuales: se entinta solo en su almohadilla 6/4911, pero sus 6 bandas se ajustan a mano con las ruedas laterales para repetir un código de lote o referencia tantas veces como necesites.",
+      "queryES": "Trodat Printy 4846 numerador 6 digitos",
+      "queryUS": "Trodat Printy 4846 6-band number stamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-clave-foliador-vs-bandas",
+      "heading": "La confusión más habitual: autoentintable no significa salto automático",
+      "level": 2,
+      "paragraphs": [
+        "En tiendas online se llaman 'sellos numeradores automáticos' a dos máquinas mecánicamente opuestas. Por un lado están los foliadores metálicos (KW-Trio, Reiner B6K, Trodat 5756): cada vez que bajas la palanca, un trinquete interno gira la rueda de las unidades para imprimir el número siguiente.",
+        "Por otro lado están los sellos autoentintables de bandas manuales (Trodat Printy 4846, Shiny N-58): son automáticos únicamente porque llevan la almohadilla dentro y no necesitan tampón externo, pero las bandas de goma permanecen fijas en el número que hayas marcado hasta que tú las gires con los dedos."
+      ],
+      "table": {
+        "caption": "Comparativa funcional: Foliador automático vs. Numerador de bandas manuales",
+        "headers": [
+          "Criterio",
+          "Foliador Automático Metálico",
+          "Numerador de Bandas Manuales"
+        ],
+        "rows": [
+          [
+            "¿Cambia el número solo?",
+            "Sí (0, 1, 2, 3, 4, 6 o 12 repeticiones)",
+            "No (cifra fija hasta giro manual)"
+          ],
+          [
+            "Material de los dígitos",
+            "Aleación metálica / acero",
+            "Caucho vulcanizado flexible"
+          ],
+          [
+            "Tinta compatible",
+            "Tinta aceitosa para foliador metálico",
+            "Tinta base agua (o solvente si es manual sin carcasa)"
+          ],
+          [
+            "Uso ideal",
+            "Facturas, rifas, actas, expedientes",
+            "Lotes de fábrica, códigos SKU, precios"
+          ],
+          [
+            "Peso y ruido",
+            "Pesado (~350–500 g), golpe sonoro",
+            "Ligero (~60 g), silencioso"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-necesitas-un-foliador-automatico",
+      "heading": "Cuándo es obligatorio comprar un numerador automático metálico",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes que numerar consecutivamente 200 papeletas de un sorteo, foliar las páginas de un libro de actas oficial o sellar albaranes con copia en orden ascendente, un numerador de bandas manuales sería una tortura lenta y propensa a errores humanos.",
+        "Los foliadores metálicos permiten programar el selector en posición '1' para avanzar en cada golpe, en posición '2' para imprimir dos veces cada número (original y copia) o en posición '0' cuando quieras bloquear puntualmente un número concreto sin que avance."
+      ],
+      "callout": {
+        "label": "Cuidado con la tinta del foliador metálico",
+        "text": "Nunca eches tinta normal de oficina (Trodat 7011 base agua) en un foliador metálico: el agua oxida los ejes de acero y hace que las ruedas se queden atascadas. Usa siempre tinta específica aceitosa para numeradores metálicos."
+      }
+    },
+    {
+      "id": "cuando-conviene-el-numerador-de-bandas-manuales",
+      "heading": "Cuándo rinde mejor un numerador de bandas manuales",
+      "level": 2,
+      "paragraphs": [
+        "En almacenes, talleres y obradores, casi nunca necesitas que cada caja lleve un número correlativo distinto; al contrario, necesitas que las 150 cajas fabricadas hoy lleven exactamente el mismo código de lote (por ejemplo, '270316').",
+        "Ahí es donde un sello de bandas como el Trodat Printy 4846 (o un numerador manual sin almohadilla si marcas plásticos con tinta rápida) gana por goleada: es ligero, cuesta menos de la mitad, no corre riesgo de saltar al siguiente dígito si tropiezas y se recarga con cartuchos estándar."
+      ]
+    },
+    {
+      "id": "elegir-numero-de-digitos-6-8-o-10",
+      "heading": "Cuántos dígitos elegir: 6, 8 o 10 bandas",
+      "level": 2,
+      "paragraphs": [
+        "Tanto en foliadores automáticos como en sellos de bandas, 6 dígitos (hasta 999.999) es el formato estándar más equilibrado en tamaño y precio. En un foliador metálico, los ceros a la izquierda que no necesites (por ejemplo para imprimir '45' en lugar de '000045') se pueden bajar con el punzón para que no manchen el papel.",
+        "Si necesitas estampar códigos postales largos, referencias alfanuméricas de almacén o números de serie internacionales, elige modelos de 8 o 10 bandas, teniendo en cuenta que la huella crecerá hasta unos 35–42 mm de ancho."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede poner un prefijo de texto personalizado antes del número en un foliador?",
+      "answer": "En modelos estándar económicos como el KW-Trio 20600 no; solo imprimen números. Existen foliadores profesionales con placa de texto superior (como Reiner B6K con placa) donde se graba un texto fijo encima del número automático."
+    },
+    {
+      "question": "¿Por qué mi numerador automático metálico se salta números o se queda atascado?",
+      "answer": "Suele ocurrir por usar tinta base agua que oxida el trinquete o por no bajar la palanca hasta el final del recorrido. Límpialo con un paño seco y aplica una gota mínima de aceite ligero en el eje lateral (nunca en la almohadilla)."
+    },
+    {
+      "question": "¿Cuánto mide cada dígito en estos numeradores?",
+      "answer": "La altura estándar tanto en el KW-Trio 20600 como en el Trodat 4846 es de 4 a 4,5 mm, muy similar a una tipografía de 12–14 puntos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-fechadores-automaticos",
+    "mejores-numeradores-automaticos-metalicos",
+    "reiner-b6k-numerador-analisis",
+    "trodat-printy-4810-analisis"
+  ]
+}

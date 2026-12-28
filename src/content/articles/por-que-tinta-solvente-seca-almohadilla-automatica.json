@@ -1,0 +1,192 @@
+{
+  "id": 124,
+  "slug": "por-que-tinta-solvente-seca-almohadilla-automatica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tintas-y-almohadillas",
+  "title": "¿Se Puede Usar Tinta Indeleble Solvente en un Sello Automático Normal?",
+  "metaDescription": "Por qué el solvente evapora en horas dentro de un Printy/Printer, qué ocurre con el fotopolímero y cuándo usar sellos de caucho natural + tampón hermético.",
+  "primaryKeyword": "se puede usar tinta permanente en sello automatico",
+  "secondaryKeywords": [
+    "tinta secado rapido sello automatico",
+    "daño fotopolimero solvente",
+    "sello goma para tinta indeleble"
+  ],
+  "searchIntentSummary": "Guía técnica preventiva sobre compatibilidad química.",
+  "amazonBrandsModels": [
+    "Noris Color 191",
+    "Trodat 9052 Virgen"
+  ],
+  "stampSpecBadge": {
+    "category": "Compatibilidad Química de Tintas",
+    "impressionSize": "Sellos manuales de caucho + tampón hermético",
+    "replacementPad": "Tampón virgen Trodat 9052 + tinta Noris Color 191",
+    "idealSurface": "Plástico, vidrio, metal, papel couché y envases laminados",
+    "keyAlert": "Nunca pongas tinta solvente de secado rápido en una almohadilla estándar ya entintada ni sobre placas de fotopolímero"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1097,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No debes usar tinta indeleble solvente de secado rápido (como Noris 191 o StazOn) dentro de un sello automático convencional (Trodat Printy, Colop Printer o Shiny). La carcasa abierta de estos sellos no es hermética: el disolvente se evapora en pocas horas dejando una costra dura en la esponja, y además el solvente ablanda o despega las placas de fotopolímero. La solución fiable es usar un sello manual de caucho natural vulcanizado con un tampón hermético aparte.",
+  "products": [
+    {
+      "name": "Tinta Técnica Noris Color 191 (Secado Rápido, 50 ml)",
+      "badge": "Indeleble industrial",
+      "bestFor": "Marcar plásticos, metales, vidrio, papel couché y envases brillantes",
+      "category": "Tinta solvente de secado rápido",
+      "impressionSize": "Frasco con dosificador de 50 ml",
+      "inkOrMaterial": "Base alcohol/solvente permanente (~15 seg. secado)",
+      "priceRange": "11 € – 18 €",
+      "keySpecs": [
+        "Secado en 10–20 segundos sobre superficies no porosas",
+        "Compatible con placas de caucho natural vulcanizado (no fotopolímero)",
+        "Alta resistencia al roce una vez seca sobre envases"
+      ],
+      "pros": [
+        "Agarra donde la tinta de oficina estándar se borra al pasar el dedo",
+        "Rinde para miles de estampaciones cargando un tampón poco a poco"
+      ],
+      "cons": [
+        "Se evapora rápido si dejas el tampón abierto entre usos"
+      ],
+      "analysis": "Noris Color 191 es la tinta técnica por excelencia cuando necesitas marcar lotes, fechas o logotipos sobre plástico, aluminio o papel estucado brillante. Al contener disolventes volátiles para secar rápido sin absorción, exige trabajar con un tampón de fieltro cerrado herméticamente y un sello de caucho natural resistente.",
+      "queryES": "Noris Color 191 tinta indeleble 50ml",
+      "queryUS": "Noris 191 fast dry permanent stamp ink"
+    },
+    {
+      "name": "Tampón Virgen Sin Tinta Trodat 9052 (110 × 70 mm)",
+      "badge": "Base para tinta especial",
+      "bestFor": "Cargar tintas solventes Noris 191 o tintas especiales sin mezclar químicas",
+      "category": "Almohadilla de sobremesa virgen",
+      "impressionSize": "110 × 70 mm (mediano estándar)",
+      "inkOrMaterial": "Fieltro de alta densidad seco sin tinta previa",
+      "priceRange": "8 € – 13 €",
+      "keySpecs": [
+        "Fieltro blanco virgen libre de glicerina y agua previa",
+        "Tamaño ideal para sellos manuales de madera de hasta 10 × 6 cm",
+        "Carcasa rígida fácil de guardar en bolsa zip tras cada tanda"
+      ],
+      "pros": [
+        "Evita la reacción química que ocurre al echar solvente sobre un tampón con agua",
+        "Permite dosificar solo la zona del fieltro que vas a usar esa tarde"
+      ],
+      "cons": [
+        "La caja estándar no es 100 % estanca a largo plazo: guárdala en bolsa hermética zip"
+      ],
+      "analysis": "El error número uno al usar tinta indeleble es verterla encima de un tampón de papelería que ya tenía tinta azul o negra base agua: ambas fórmulas se cortan y forman grumos. El Trodat 9052 Virgen te da un fieltro limpio listo para recibir Noris 191 en la dosis justa para tu jornada.",
+      "queryES": "Trodat 9052 tampon virgen sin tinta",
+      "queryUS": "Trodat 9052 uninked stamp pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tres-razones-tecnicas-incompatibilidad",
+      "heading": "3 razones físicas y químicas por las que falla en un sello automático",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios compran un sello automático personalizado en Amazon, compran aparte un bote de tinta indeleble y descubren al día siguiente que el sello está bloqueado como una piedra. Ocurre por tres motivos inevitables:"
+      ],
+      "bullets": [
+        "1. Evaporación ultrarrápida: un Trodat Printy o Colop Printer tiene ranuras abiertas para que entre la placa y gire el mecanismo. El alcohol o éster de la tinta solvente se evapora a través de esas aberturas en 4 a 12 horas, dejando el pigmento reseco y endurecido dentro de la espuma.",
+        "2. Incompatibilidad con la espuma de poliuretano: las almohadillas estándar de los sellos automáticos están pensadas para tinta base agua con glicerina; el solvente encoge y endurece esa esponja.",
+        "3. Daño a la placa de fotopolímero y al adhesivo: si tu sello automático lleva placa de resina fotopolímero (muy común en sellos baratos) en lugar de caucho natural vulcanizado, el disolvente la hincha y despega la cinta de doble cara del soporte."
+      ]
+    },
+    {
+      "id": "comparativa-sistemas-para-tinta-indelible",
+      "heading": "Qué sistema usar según cuánto necesites estampar con tinta indeleble",
+      "level": 2,
+      "paragraphs": [
+        "Si necesitas marcar superficies no porosas (plástico, metal, madera barnizada, bolsas laminadas), elige el equipo correcto en función de tu volumen diario:"
+      ],
+      "table": {
+        "caption": "Opciones reales para estampar con tinta solvente indeleble sin problemas",
+        "headers": [
+          "Sistema",
+          "Material del sello",
+          "Duración sin secarse",
+          "Recomendado para"
+        ],
+        "rows": [
+          [
+            "Sello automático normal + tinta solvente",
+            "Fotopolímero / Caucho",
+            "4 – 12 horas (se atasca)",
+            "NO recomendado (avería segura)"
+          ],
+          [
+            "Sello manual madera + tampón hermético",
+            "Caucho natural láser",
+            "Meses si se guarda en bolsa zip",
+            "Tiendas, cafeterías, talleres y envases"
+          ],
+          [
+            "Sello automático especial hermético (ej. Reiner / Colop EOS Flash / Trodat tampón especial)",
+            "Caucho especial resistente a solvente",
+            "Solo con mantenimiento diario + diluyente",
+            "Líneas industriales de marcado continuo"
+          ],
+          [
+            "Tampón preentintado Tsukineko StazOn",
+            "Caucho natural o clear limpio",
+            "6–12 meses con doble tapa puesta",
+            "Uso rápido en vasos, bolsas y manualidades"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-trabajar-con-caucho-y-tampon-virgen",
+      "heading": "Cómo montar un kit limpio de caucho + tampón virgen Trodat 9052",
+      "level": 2,
+      "paragraphs": [
+        "La combinación más fiable y barata para cualquier negocio es encargar un sello manual de madera con placa de caucho natural vulcanizado (asegúrate de pedir 'caucho láser', nunca fotopolímero) y comprar un tampón virgen Trodat 9052 más un bote de Noris Color 191.",
+        "En lugar de empapar todo el tampón de golpe, echa tinta solo en una esquina o franja del tamaño de tu sello para la tanda de ese día. Cuando termines, cierra la caja del tampón y métela dentro de una bolsa de plástico con cierre hermético zip: así evitarás que el disolvente se evapore durante semanas."
+      ],
+      "callout": {
+        "label": "Si la esponja ya se endureció",
+        "text": "Si tu tampón con Noris 191 se ha quedado seco al tacto, no añadas agua ni alcohol de limpieza de heridas. Utiliza unas gotas de reactivador/diluyente específico Noris 191 Solvent (o nueva tinta fresca) para reblandecer el fieltro antes de volver a estampar."
+      }
+    },
+    {
+      "id": "que-pasa-con-las-tintas-base-agua-pigmentadas",
+      "heading": "¿Existe alguna tinta para sello automático que aguante en papel satinado?",
+      "level": 2,
+      "paragraphs": [
+        "En papeles ligeramente satinados (tarjetas de visita con brillo medio o etiquetas mate), algunas tintas de secado medio sin disolventes agresivos pueden funcionar si dejas las hojas extendidas 30 segundos sin apilarlas. Sin embargo, sobre plástico puro, vidrio o barniz UV brillante, ninguna tinta sin solvente se fijará de verdad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo comprar una almohadilla virgen 6/4912 para mi Trodat Printy y ponerle Noris 191?",
+      "answer": "Aunque la almohadilla virgen absorbe la tinta, dentro de la carcasa abierta del Printy 4912 el solvente se evaporará en menos de un día y tendrás que reentintar o usar reactivador cada mañana."
+    },
+    {
+      "question": "¿Cómo sé si mi sello actual es de caucho natural o de fotopolímero?",
+      "answer": "El caucho natural grabado por láser suele ser gris oscuro, negro o rojo opaco y huele ligeramente a goma vulcanizada. El fotopolímero suele ser translúcido (ámbar, verde, azul o transparente) y más brillante."
+    },
+    {
+      "question": "¿La tinta Noris 191 borra las letras de un sello de madera con el tiempo?",
+      "answer": "No daña el caucho natural vulcanizado, pero sí puede disolver el pegamento si el fabricante pegó la goma a la madera con adhesivo débil en lugar de cinta técnica resistente."
+    },
+    {
+      "question": "¿Qué hago si ya metí tinta solvente en mi sello automático y se atascó?",
+      "answer": "Saca el cartucho viejo y tíralo, limpia la placa de goma con un poco de limpiador específico y coloca un recambio nuevo estándar si quieres volver a usarlo en papel normal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tintas-indelebles-y-secado-rapido-sellos",
+    "tsukineko-stazon-tinta-solvente-analisis",
+    "mejores-tampones-almohadillas-sobremesa-sellos",
+    "trodat-7011-tinta-oficina-analisis"
+  ]
+}

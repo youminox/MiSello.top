@@ -1,0 +1,176 @@
+{
+  "id": 190,
+  "slug": "que-tamano-cabezal-lacre-elegir-20-25-30mm",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sellos-de-lacre",
+  "title": "Tamaño de Sello de Lacre: 20 mm, 25 mm o 30 mm Según tu Sobre",
+  "metaDescription": "Proporciones visuales ideales para sobres C5/C6, tarjetas de menú, botellas de vino y cajas de regalo según el detalle del grabado.",
+  "primaryKeyword": "medidas sellos de lacre 25mm o 30mm",
+  "secondaryKeywords": [
+    "tamaño estandar sello lacre",
+    "25mm vs 30mm lacre",
+    "diametro sello boda"
+  ],
+  "searchIntentSummary": "Guía dimensional previa a la compra de cabezales.",
+  "amazonBrandsModels": [
+    "CRASPIRE Cabezales Iniciales Laton",
+    "CRASPIRE Kit Lacre Completo"
+  ],
+  "stampSpecBadge": {
+    "category": "Dimensionado de Cabezales de Lacre",
+    "impressionSize": "20 mm (mini) · 25 mm (estándar) · 30 mm (grande/3D)",
+    "replacementPad": "2 a 5 perlas octogonales según diámetro del cabezal",
+    "idealSurface": "Sobres C6, C5, DL, etiquetas colgantes, menús y botellas",
+    "keyAlert": "Ten en cuenta que la cera desborda 3–5 mm alrededor del cabezal: un sello de 25 mm genera una mancha final de 29–31 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "5 min de lectura",
+  "wordCount": 987,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El diámetro de 25 mm es el estándar universal para invitaciones de boda en sobres C5 o C6 y tarjetas de tamaño habitual, ya que equilibra presencia visual y un consumo moderado de 3 perlas por sello. Elige 20 mm solo para etiquetas pequeñas o iniciales muy simples, y sube a 30 mm si tu diseño incluye texto circular alrededor, grabados 3D complejos o si vas a sellar cajas grandes y botellas.",
+  "products": [
+    {
+      "name": "CRASPIRE Cabezales de Latón de 25 mm (Iniciales y Monogramas)",
+      "badge": "Medida estándar 25 mm",
+      "bestFor": "Invitaciones de boda en sobres C5/C6, cartas personales y tarjetas de mesa",
+      "category": "Cabezal de lacre estándar",
+      "impressionSize": "25 mm de diámetro (sello final ~30 mm con borde de cera)",
+      "inkOrMaterial": "Latón macizo con rosca universal M8 y mango de madera",
+      "priceRange": "10 € – 15 €",
+      "keySpecs": [
+        "Medida de 25 mm compatible con la mayoría de diseños de monograma",
+        "Requiere exactamente 3 perlas octogonales de cera por estampación",
+        "Proporción armónica en solapas de pico y cuadradas"
+      ],
+      "pros": [
+        "Mantiene costes de cera contenidos al sellar 100 o 150 invitaciones",
+        "Equilibrio perfecto entre legibilidad y delicadeza en sobres medianos"
+      ],
+      "cons": [
+        "Se queda algo justo si quieres incluir nombres completos + fecha + corona floral",
+        "En paquetes o cajas grandes puede verse algo pequeño"
+      ],
+      "analysis": "Los cabezales de 25 mm de CRASPIRE representan la medida clásica de correspondencia porque al verter 3 perlas de cera se obtiene un medallón final de unos 30 mm totales contando el reborde orgánico. Ese tamaño encaja con total naturalidad en la punta de una solapa de sobre C5 (162 × 229 mm) o C6 (114 × 162 mm) sin desbordar los márgenes.",
+      "queryES": "CRASPIRE sello lacre inicial 25mm",
+      "queryUS": "CRASPIRE 25mm initial wax seal stamp"
+    },
+    {
+      "name": "CRASPIRE Kit Lacre Completo (Cabezales 25 mm y 30 mm)",
+      "badge": "Opción para diseños 3D",
+      "bestFor": "Diseños botánicos detallados, escudos heráldicos, cajas de regalo y sobres grandes",
+      "category": "Kit de lacre con perlas y cuchara",
+      "impressionSize": "25 mm o 30 mm (sello final ~35 mm en formato 30 mm)",
+      "inkOrMaterial": "Latón grabado CNC + perlas de cera flexible + horno/cuchara",
+      "priceRange": "20 € – 32 €",
+      "keySpecs": [
+        "Disponible con cabezales de 30 mm para grabados complejos o en relieve 3D",
+        "Incluye cuchara de vertido amplio y perlas octogonales",
+        "Permite probar cuántas perlas necesita tu diseño antes de comprar cera al por mayor"
+      ],
+      "pros": [
+        "Los 30 mm dan aire suficiente para textos curvos y detalles finos sin empastarse",
+        "Gran presencia visual sobre botellas, pergaminos y cajas de presentación"
+      ],
+      "cons": [
+        "Un cabezal de 30 mm consume 4–5 perlas por sello (un 40 % más de cera)",
+        "En tarjetas pequeñas de asiento (place cards) puede resultar desproporcionado"
+      ],
+      "analysis": "Cuando tu diseño no es una simple inicial sino un escudo familiar, una fecha completa rodeando un dibujo o un grabado tridimensional, los 5 milímetros extra del cabezal de 30 mm suponen un aumento de superficie del 44 %. Ese espacio adicional permite que las fresas CNC tallen letras mucho más legibles y con mayor profundidad.",
+      "queryES": "CRASPIRE kit sello lacre completo 30mm",
+      "queryUS": "CRASPIRE 30mm wax seal stamp kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-proporciones-20-25-30mm",
+      "heading": "Guía visual de medidas: 20 mm vs. 25 mm vs. 30 mm",
+      "level": 2,
+      "paragraphs": [
+        "Al elegir el diámetro de un cabezal de latón suele olvidarse un detalle clave: el sello final sobre el sobre siempre mide entre 4 y 6 mm más que el metal porque la cera fundida sobresale formando un reborde alrededor. La siguiente tabla te ayuda a calcular el resultado real antes de comprar."
+      ],
+      "table": {
+        "caption": "Relación entre diámetro del cabezal, tamaño real en el sobre y consumo de cera",
+        "headers": [
+          "Diámetro del cabezal",
+          "Medida final aprox. con cera",
+          "Perlas necesarias",
+          "Soportes ideales",
+          "Complejidad de diseño"
+        ],
+        "rows": [
+          [
+            "20 mm (Mini)",
+            "24 – 25 mm",
+            "2 perlas",
+            "Etiquetas mini, tarjetas de asiento, sobres C6 pequeños",
+            "1 inicial simple o icono minimalista"
+          ],
+          [
+            "25 mm (Estándar)",
+            "29 – 31 mm",
+            "3 perlas",
+            "Sobres C5, C6, DL, menús de boda, cartas A5",
+            "Monograma de 2 iniciales, rama botánica, corona"
+          ],
+          [
+            "30 mm (Grande)",
+            "34 – 36 mm",
+            "4 – 5 perlas",
+            "Sobres C4/B5, cajas de regalo, botellas de vino, lacre 3D",
+            "Texto circular + fecha, escudos, grabados 3D complejos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-afecta-al-presupuesto-de-cera",
+      "heading": "Cómo cambia tu presupuesto de cera según el diámetro elegido",
+      "level": 2,
+      "paragraphs": [
+        "Si solo vas a sellar 10 regalos en Navidad, gastar una perla más o menos es irrelevante. Pero si estás organizando una boda con 150 invitaciones, la diferencia entre un cabezal de 25 mm y uno de 30 mm se nota directamente en el bolsillo y en el tiempo de fundición.",
+        "Con un sello de 25 mm (3 perlas por sobre) necesitarás 450 perlas para 150 sobres. Con un sello de 30 mm (4,5–5 perlas por sobre) subirás a unas 700–750 perlas, lo que implica comprar casi el doble de cera y tardar más en fundir cada cucharada."
+      ],
+      "callout": {
+        "label": "Regla de la moneda para decidir rápido",
+        "text": "Un sello de 25 mm con su borde de cera mide casi exactamente lo mismo que una moneda de 2 euros (25,75 mm) más un halo fino de 2 mm alrededor. Coloca una moneda encima de tu sobre de muestra para comprobar al instante cómo quedará la proporción."
+      }
+    },
+    {
+      "id": "detalles-grabado-y-legibilidad",
+      "heading": "Cuándo es obligatorio subir a 30 mm por el detalle del dibujo",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a encargar un sello personalizado con los nombres de los novios y la fecha escritos en arco alrededor de un dibujo central, descarta el tamaño de 20 mm y piensa dos veces el de 25 mm. En 25 mm, una corona exterior más un texto curvo dejan letras de apenas 1,5 mm de altura que se pierden si la cera tiene burbujas o efecto nacarado.",
+        "En esos casos, o cuando buscas cabezales con relieve tridimensional (como flores esculpidas o mapas), el diámetro de 30 mm garantiza que cada pétalo y cada letra respire con claridad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la medida más vendida y segura si es para un regalo?",
+      "answer": "Sin duda 25 mm. Es el estándar universal de casi todos los kits de Amazon, sirve para cualquier sobre estándar y no exige demasiada cera."
+    },
+    {
+      "question": "¿Los sellos de 30 mm son compatibles con los mismos mangos que los de 25 mm?",
+      "answer": "Sí, ambos suelen montar exactamente la misma rosca trasera M8, por lo que puedes enroscar un cabezal de 30 mm en el mismo mango de madera de 25 mm."
+    },
+    {
+      "question": "¿Qué tamaño queda mejor para cerrar una cinta de gasa o terciopelo en una invitación?",
+      "answer": "Si la cinta mide 10–15 mm de ancho, un cabezal de 25 mm o 30 mm la abraza perfectamente. Un sello de 20 mm se vería demasiado estrecho encima de una cinta ancha."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-sellos-de-lacre-bodas",
+    "j-herbin-lacre-tradicional-y-flexible-analisis",
+    "mejores-pistolas-y-barras-cera-lacre",
+    "mejores-perlas-cera-lacre-flexible-colores"
+  ]
+}

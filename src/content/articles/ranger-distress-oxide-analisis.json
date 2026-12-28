@@ -1,0 +1,227 @@
+{
+  "id": 121,
+  "slug": "ranger-distress-oxide-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "estampado-creativo-y-scrapbooking",
+  "title": "Ranger Tim Holtz Distress Oxide: Análisis de la Tinta Híbrida Óxido",
+  "metaDescription": "Probamos las almohadillas Distress Oxide (fusión de tinta dye y pigmento): difuminado cremoso, reacción con agua y estampado opaco sobre negro.",
+  "primaryKeyword": "ranger distress oxide",
+  "secondaryKeywords": [
+    "distress oxide colores basicos",
+    "efecto oxido scrapbooking",
+    "tinta tim holtz difuminar"
+  ],
+  "searchIntentSummary": "Reseña comercial de Distress Oxide.",
+  "amazonBrandsModels": [
+    "Ranger Distress Oxide",
+    "Ranger Distress Ink",
+    "Herramientas Blending Foam"
+  ],
+  "stampSpecBadge": {
+    "category": "Tinta Híbrida Dye + Pigmento",
+    "impressionSize": "Almohadilla estándar 76 × 76 mm (3 × 3 pulgadas)",
+    "replacementPad": "Reinkers Ranger Distress Oxide de 14 ml",
+    "idealSurface": "Cartulina lisa, papel acuarela, cartulina negra y papel kraft",
+    "keyAlert": "No es permanente sobre plástico ni resistente al lavado textil; es reactiva al agua"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1300,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las almohadillas Ranger Tim Holtz Distress Oxide son tintas híbridas que combinan tinta base agua (dye) con tinta pigmentada opaca. A diferencia de las Distress Ink clásicas, se difuminan sin esfuerzo sobre cartulina sin dejar marcas de esponja, estampan de forma cubriente incluso sobre cartulina negra o kraft y crean un efecto calcáreo oxidado al pulverizar gotas de agua encima.",
+  "comparisonTable": {
+    "caption": "Distress Oxide frente a Distress Ink clásica y herramientas de difuminado",
+    "headers": [
+      "Producto",
+      "Composición",
+      "Difuminado en papel liso",
+      "Opacidad en papel negro",
+      "Uso principal"
+    ],
+    "rows": [
+      [
+        "Ranger Distress Oxide",
+        "Híbrida (Dye + Pigmento)",
+        "Muy cremoso y rápido (sin cercos)",
+        "Alta (cubre cartulina negra)",
+        "Fondos difuminados, estarcido y sellos en capas"
+      ],
+      [
+        "Ranger Distress Ink",
+        "100 % Dye translúcida",
+        "Exige más trabajo en papel liso",
+        "Nula (desaparece sobre negro)",
+        "Acuarela transparente y envejecido vintage"
+      ],
+      [
+        "Herramientas Blending Foam / Brochas",
+        "Aplicadores de espuma o cerdas",
+        "Indispensable para degradados",
+        "No aplica",
+        "Aplicar Oxide sin manchar los dedos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ranger Tim Holtz Distress Oxide Ink Pad (76 × 76 mm)",
+      "badge": "La más versátil en scrap",
+      "bestFor": "Degradados cremosos, técnicas mix media con agua y estampado opaco",
+      "category": "Tampón de tinta híbrida",
+      "impressionSize": "76 × 76 mm (3 × 3 pulgadas) con esponja elevada",
+      "inkOrMaterial": "Fusión de tintas dye y pigmento reactivas al agua sin ácido",
+      "priceRange": "7 € – 10 € por color (packs desde 24 €)",
+      "keySpecs": [
+        "Almohadilla de fieltro elevado fácil de usar con sellos grandes",
+        "Tiempo de secado medio (~10–20 seg.) que facilita degradados suaves",
+        "Reacción química calcárea al rociar agua encima",
+        "Más de 70 colores coordinados con recargadores Oxide Reinker"
+      ],
+      "pros": [
+        "Se difumina con brochas o esponjas en la mitad de tiempo que las Distress Ink",
+        "Permite estampar colores claros (como azul hielo o amarillo) sobre cartulina negra",
+        "Retiene polvos de embossing transparente si espolvoreas rápido tras estampar"
+      ],
+      "cons": [
+        "El acabado mate tiza puede manchar un poco si frotas con la mano húmeda antes de secar",
+        "No sirve para estampar contornos que vayas a pintar con acuarela encima (se corre con el agua)"
+      ],
+      "analysis": "Ranger Distress Oxide revolucionó el cardmaking porque eliminó la frustración de los fondos difuminados con manchas circulares. Gracias a su parte de pigmento opaco, la tinta se queda un instante en la superficie de la cartulina en lugar de absorberse de golpe en el primer toque de esponja, permitiendo unir dos o tres colores en degradados sedosos. Además, al rociar gotas de agua y secar con papel absorbente, el pigmento sube a la superficie creando ese efecto envejecido y mate tan característico. También funciona sorprendentemente bien para estampar sellos sólidos de flores o fondos sobre cartulina negra o kraft.",
+      "queryES": "Ranger Distress Oxide tinta scrapbooking",
+      "queryUS": "Ranger Tim Holtz Distress Oxide ink pad"
+    },
+    {
+      "name": "Ranger Distress Ink Pad (Clásica)",
+      "badge": "Transparencia acuarela",
+      "bestFor": "Envejecer bordes de papel, técnicas de acuarela limpia y sellos sobre blanco",
+      "category": "Tampón de tinta dye reactiva al agua",
+      "impressionSize": "76 × 76 mm (3 × 3 pulgadas)",
+      "inkOrMaterial": "Tinta dye pura base agua",
+      "priceRange": "6 € – 9 €",
+      "keySpecs": [
+        "Fórmula 100 % translúcida que deja ver el papel o sello debajo",
+        "Ideal para pintar con pincel de agua sin dejar aspecto lechoso",
+        "Colores icónicos vintage como Vintage Photo y Walnut Stain"
+      ],
+      "pros": [
+        "No tapa las líneas negras de un sello ya estampado debajo",
+        "Seca algo más rápido y sin residuo calcáreo"
+      ],
+      "cons": [
+        "No se ve sobre cartulina oscura ni permite capas claras sobre oscuras"
+      ],
+      "analysis": "Aunque Distress Oxide acapara la atención para degradados y plantillas (stencils), la Distress Ink clásica sigue siendo mejor cuando quieres envejecer bordes de papel vintage sin volverlos opacos o cuando pintas acuarela translúcida sobre líneas negras sin apagar el contraste.",
+      "queryES": "Ranger Distress Ink Vintage Photo",
+      "queryUS": "Ranger Distress Ink pad"
+    },
+    {
+      "name": "Herramientas Blending Foam / Brochas de Difuminado",
+      "badge": "Accesorio obligatorio",
+      "bestFor": "Aplicar Distress Oxide sin marcas circulares sobre tarjetas y stencils",
+      "category": "Aplicadores de tinta para scrapbooking",
+      "impressionSize": "Diámetro 25–35 mm",
+      "inkOrMaterial": "Mango de madera/plástico con esponjas redondeadas o cerdas densas",
+      "priceRange": "8 € – 15 € (set)",
+      "keySpecs": [
+        "Esponjas abombadas (domed foam) o brochas de maquillaje de cerdas suaves",
+        "Permiten descargar el exceso en un papel antes de entrar a la tarjeta",
+        "Lavables con agua tibia y jabón neutro"
+      ],
+      "pros": [
+        "Multiplican la suavidad del degradado con Distress Oxide",
+        "Las brochas permiten trabajar sobre stencils delicados sin doblarlos"
+      ],
+      "cons": [
+        "Conviene dedicar una esponja o brocha por gama de color para no ensuciar tonos claros"
+      ],
+      "analysis": "Intentar difuminar Distress Oxide con bastoncillos o papel doblado desperdicia la mayor virtud de esta tinta. Un set de brochas densas o aplicadores de espuma abombada permite controlar la carga de pigmento desde el borde del papel hacia el centro con suavidad profesional.",
+      "queryES": "herramientas blending foam difuminar tintas scrapbooking",
+      "queryUS": "Ranger ink blending tool domed foam"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-tinta-hibrida-oxide",
+      "heading": "Qué hace única a Distress Oxide: la química Dye + Pigmento",
+      "level": 2,
+      "paragraphs": [
+        "Las tintas tradicionales se dividen en tintas dye (colorante líquido que tiñe la fibra al instante y es transparente) y tintas pigmento (partículas densas que se quedan encima del papel, secan lento y son opacas). Distress Oxide mezcla ambas en una emulsión reactiva al agua.",
+        "Al aplicar la tinta en la cartulina, la parte dye tiñe el papel con intensidad mientras la parte pigmentada aporta cuerpo cremoso y opacidad. Cuando pulverizas agua encima, ambos componentes se separan ligeramente y oxidan el color, generando un acabado mate aterciopelado que no existe en ninguna otra tinta del mercado."
+      ]
+    },
+    {
+      "id": "colores-basicos-para-empezar",
+      "heading": "Qué 6 colores básicos de Distress Oxide comprar primero sin gastar de más",
+      "level": 2,
+      "paragraphs": [
+        "Con más de 70 tonos en catálogo es fácil perderse. Si quieres empezar con una paleta versátil que cubra cielos, flores, fondos navideños y tarjetas masculinas o vintage, esta combinación de seis almohadillas cubre el 90 % de los proyectos:"
+      ],
+      "bullets": [
+        "Atardecer / Florales cálidos: Picked Raspberry (fucsia vivo) + Spiced Marmalade (naranja) + Mustard Seed (amarillo cálido).",
+        "Cielos, mar y fondos frescos: Salty Ocean o Mermaid Lagoon + Salvaged Patina (turquesa suave).",
+        "Bordes vintage y ramas: Vintage Photo (marrón neutro) o Walnut Stain + Peeled Paint (verde hoja).",
+        "Noche y galaxias: Chipped Sapphire (azul noche) + Wilted Violet (morado)."
+      ]
+    },
+    {
+      "id": "tecnicas-principales-con-sellos",
+      "heading": "Cómo usar Distress Oxide con sellos (y cuándo evitarla)",
+      "level": 2,
+      "paragraphs": [
+        "Para sellos de capas (layering stamps) o sellos sólidos de fondo sobre cartulina oscura, Distress Oxide estampa con una cobertura excelente. Si estampas primero con un tono oscuro y encima estampas detalles en un tono claro (como Salvaged Patina sobre azul marino), el pigmento se ve encima sin quedar transparente.",
+        "En cambio, nunca uses Distress Oxide para estampar el contorno de un dibujo que luego vas a colorear con acuarelas o rotuladores acuarelables: al ser reactiva al agua, la línea del sello se disolverá en cuanto la toques con el pincel húmedo."
+      ],
+      "callout": {
+        "label": "Usa reinker oficial para recargar",
+        "text": "Cuando recargues tu almohadilla con un bote Distress Oxide Reinker, agita muy bien el frasco durante 20 segundos antes de abrirlo para mezclar el pigmento decantado del fondo."
+      }
+    },
+    {
+      "id": "cuidado-de-esponjas-y-almacenamiento",
+      "heading": "Cómo guardar y limpiar las almohadillas Oxide",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de las almohadillas de fieltro duro, la espuma de las Distress Oxide es blanda y porosa. Presiona el sello suavemente con toques ligeros sin clavar los bordes del bloque acrílico en la esponja. Guarda siempre las cajas en posición horizontal (tumbadas, nunca de canto) para que el pigmento no se acumule en un solo lado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: ¿Distress Oxide o Distress Ink clásica?",
+    "paragraphs": [
+      "Si te dedicas al cardmaking, haces fondos con brochas y stencils o te encanta el efecto de salpicaduras de agua y el estampado sobre cartulina oscura, compra Distress Oxide sin dudarlo: es mucho más agradecida y fácil de difuminar.",
+      "Reserva las Distress Ink clásicas únicamente si tu estilo es 100 % acuarela translúcida o envejecido vintage ligero donde no quieras cubrir las líneas negras previas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve Distress Oxide para estampar sobre tela, madera o plástico?",
+      "answer": "En madera sin barnizar queda bonita como tinte mate si la sellas después con barniz, pero en tela se va al primer lavado y en plástico no seca porque es base agua."
+    },
+    {
+      "question": "¿Se puede hacer embossing en caliente con Distress Oxide?",
+      "answer": "Sí, al llevar componente pigmentado tarda entre 10 y 20 segundos en secar, dándote margen para echar polvo de embossing transparente (Clear) si estampas y espolvoreas rápido."
+    },
+    {
+      "question": "¿Qué diferencia hay entre los botes Reinker de Distress Ink y los de Distress Oxide?",
+      "answer": "No son intercambiables. El Reinker de Oxide es espeso y opaco (lleva pigmento blanco/color mezclado con dye); si pones Distress Ink líquida en una almohadilla Oxide perderá su efecto cremoso."
+    },
+    {
+      "question": "¿Es compatible con rotuladores de alcohol tipo Copic?",
+      "answer": "No se recomienda estampar líneas con Oxide para pintar encima con Copic porque la punta del rotulador arrastrará el pigmento superficial y puede manchar la punta del marcador."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plataformas-estampacion-scrapbooking",
+    "vaessen-creative-stamp-easy-analisis",
+    "guia-embossing-en-caliente-paso-a-paso-errores",
+    "por-que-sellos-transparentes-repelen-tinta-priming"
+  ]
+}

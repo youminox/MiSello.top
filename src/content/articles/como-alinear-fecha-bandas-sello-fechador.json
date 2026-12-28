@@ -1,0 +1,173 @@
+{
+  "id": 184,
+  "slug": "como-alinear-fecha-bandas-sello-fechador",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fechadores-y-numeradores",
+  "title": "Cómo Ajustar la Fecha en un Fechador sin Mancharte los Dedos",
+  "metaDescription": "Truco de los protectores de banda de Trodat/Colop, por qué las bandas se desnivelan y cómo limpiar los dígitos de goma para mantenerlos alineados.",
+  "primaryKeyword": "como ajustar bandas sello fechador",
+  "secondaryKeywords": [
+    "cambiar fecha sin manchar",
+    "bandas fechador desalineadas",
+    "limpiar fechador"
+  ],
+  "searchIntentSummary": "Guía práctica de uso diario de fechadores.",
+  "amazonBrandsModels": [
+    "Trodat Printy 4810",
+    "Trodat Professional 5430"
+  ],
+  "stampSpecBadge": {
+    "category": "Mantenimiento de Fechadores Automáticos",
+    "impressionSize": "Altura de fecha estándar de 3,8 mm o 4 mm (día, mes, año)",
+    "replacementPad": "Trodat 6/4810 (para 4810) · Trodat 6/50 (para 5430)",
+    "idealSurface": "Albaranes, facturas, registros de entrada y control de calidad",
+    "keyAlert": "Nunca gires las ruedas de fecha tirando directamente de la goma de los números: usa siempre las ruedas dentadas laterales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-28",
+  "publishedAt": "2027-02-28",
+  "updatedAt": "2027-02-28",
+  "readTime": "5 min de lectura",
+  "wordCount": 1036,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cambiar la fecha sin mancharte los dedos, bloquea el sello en posición de descanso (o ligeramente presionado según el modelo) y gira exclusivamente las ruedas dentadas de plástico laterales, nunca las bandas de goma entintadas. Si los números salen torcidos o desnivelados en la línea de impresión, limpia la tinta seca acumulada entre las bandas con agua tibia y verifica que cada diente haya encajado en su muesca.",
+  "products": [
+    {
+      "name": "Trodat Printy 4810 (Fechador Automático Compacto)",
+      "badge": "Estándar de oficina",
+      "bestFor": "Ajuste diario rápido de solo fecha (3,8 mm) en facturas y correspondencia",
+      "category": "Fechador automático compacto",
+      "impressionSize": "Fecha de 3,8 mm de alto × 20 mm de ancho",
+      "inkOrMaterial": "Carcasa ABS con ruedas dentadas protegidas y almohadilla 6/4810",
+      "priceRange": "11 € – 17 €",
+      "keySpecs": [
+        "Formato europeo DD MMM AAAA (ej. 15 ENE 2027) con 12 años de vigencia",
+        "Ruedas de ajuste amplias en la zona limpia superior de las bandas",
+        "Botones laterales de bloqueo para cambiar el cartucho sin contacto"
+      ],
+      "pros": [
+        "Muy ligero y rápido de girar cada mañana con el pulgar",
+        "Las bandas de goma vulcanizada resisten años sin estirarse"
+      ],
+      "cons": [
+        "No incluye placa de texto personalizada alrededor de la fecha",
+        "El ajuste exige mirar las bandas desde abajo o hacer una prueba en borrador"
+      ],
+      "analysis": "El Trodat Printy 4810 es el fechador básico más extendido en mesas administrativas porque sus cuatro ruedas dentadas sobresalen lo justo para girarlas con el dedo sin rozar la almohadilla de tinta. Al no tener texto fijo alrededor, el mantenimiento y la limpieza de sus cuatro bandas de goma se realiza en menos de un minuto.",
+      "queryES": "Trodat Printy 4810 fechador automatico",
+      "queryUS": "Trodat Printy 4810 date stamp"
+    },
+    {
+      "name": "Trodat Professional 5430 (Fechador Metálico con Texto)",
+      "badge": "Con protector de bandas",
+      "bestFor": "Uso intensivo diario en recepción, logística o notarías con texto personalizado",
+      "category": "Fechador profesional con núcleo de acero",
+      "impressionSize": "41 × 24 mm (fecha de 4 mm + 2 líneas de texto)",
+      "inkOrMaterial": "Chasis de acero cepillado con fundas protectoras de banda limpias",
+      "priceRange": "36 € – 49 €",
+      "keySpecs": [
+        "Protectores plásticos que cubren las bandas de goma donde apoyas los dedos",
+        "Núcleo de acero inoxidable diseñado para cientos de sellados diarios",
+        "Almohadilla 6/50 de gran formato con cambio limpio"
+      ],
+      "pros": [
+        "Imposible mancharse las yemas al cambiar el día gracias a las cubiertas protectoras",
+        "Alineación extremadamente precisa entre la fecha móvil y el texto fijo"
+      ],
+      "cons": [
+        "Precio más alto que los fechadores plásticos de gama básica",
+        "Requiere algo más de espacio en el escritorio"
+      ],
+      "analysis": "La línea Trodat Professional (como el 5430) incorpora una solución sencilla pero brillante: unas cubiertas de plástico transparente o gris que envuelven la parte superior de las bandas de goma. Gracias a ellas, giras las ruedas limpias sin tocar jamás la tinta residual de los laterales, mientras el chasis de acero garantiza que la fecha quede siempre alineada al milímetro con el texto de «RECIBIDO» o «PAGADO».",
+      "queryES": "Trodat Professional 5430 fechador personalizado",
+      "queryUS": "Trodat Professional 5430 custom date stamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "paso-a-paso-ajustar-fecha-sin-manchar",
+      "heading": "Método limpio para cambiar la fecha cada mañana",
+      "level": 2,
+      "paragraphs": [
+        "En la mayoría de fechadores automáticos, la goma de los números gira invertida respecto a la almohadilla cuando el sello está en reposo. Si intentas mover los dígitos empujando la goma por abajo, acabarás con tinta negra o azul en las uñas.",
+        "Para hacerlo limpio, presiona ligeramente la carcasa (unos 5 mm, lo justo para separar la goma del cartucho de tinta y liberar los engranajes) y fíjala con el pestillo lateral si tu modelo lo tiene. A continuación, gira las ruedas dentadas de plástico desde la zona superior protegida hasta que el número que queda arriba sea el correcto (recuerda que la lectura final en el papel será la que apunta hacia abajo en espejo)."
+      ]
+    },
+    {
+      "id": "por-que-se-desnivelan-las-bandas",
+      "heading": "Por qué las bandas se desalinean (unos números más altos que otros)",
+      "level": 2,
+      "paragraphs": [
+        "Es habitual ver sellados donde el «2027» sale más arriba que el «15», o donde el mes queda cortado por la mitad. Esto ocurre cuando una banda elástica pierde tensión por haber sido tirada desde la goma o cuando se acumula tinta reseca en los engranajes internos impidiendo que el diente asiente en su paso exacto."
+      ],
+      "table": {
+        "caption": "Diagnóstico y ajuste de bandas desalineadas en sellos fechadores",
+        "headers": [
+          "Problema en la fecha",
+          "Causa habitual",
+          "Solución práctica"
+        ],
+        "rows": [
+          [
+            "Un dígito queda medio cortado arriba o abajo",
+            "La rueda no terminó de encajar en su muesca de paso",
+            "Gira la rueda un punto adelante y atrás hasta notar el clic de centrado"
+          ],
+          [
+            "Toda la fecha marca más flojo que el texto fijo",
+            "Bandas de fecha hundidas respecto a la placa de caucho",
+            "Revisa si el puente de fecha tiene tornillo de altura (en modelos Professional) o cambia el cartucho"
+          ],
+          [
+            "La banda salta sola al estampar",
+            "Tinta pegajosa o pelusa bloqueando el eje de las ruedas",
+            "Limpia el eje y los laterales de las bandas con agua tibia y un cepillo suave"
+          ],
+          [
+            "El año ya ha caducado",
+            "Las bandas traen típicamente 10–12 años de vida útil",
+            "No se cambian solo las bandas en gamas Printy; conviene renovar el fechador"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-limpiar-bandas-fechador",
+      "heading": "Cómo limpiar las bandas de goma y devolverles su alineación",
+      "level": 2,
+      "paragraphs": [
+        "Cada 3 o 6 meses de uso diario en almacén o gestoría, conviene retirar el cartucho de tinta y limpiar las bandas de fecha. Bloquea el sello abierto, humedece un bastoncillo de algodón o un cepillo de cerdas suaves en agua tibia con una gota de jabón neutro y frota suavemente los huecos entre cada número.",
+        "Después, gira cada banda una vuelta completa para comprobar que rueda suave y sin tirones. Si notas que una banda de goma se ha quedado estirada y baila suelta en un fechador económico, no intentes pegarla: su elastómero ha cedido por fatiga."
+      ],
+      "callout": {
+        "label": "Regla de oro antes de sellar un documento importante",
+        "text": "Después de cambiar el día o el mes cada mañana, haz siempre una estampación rápida en un post-it o folio borrador: así compruebas de un vistazo que la fecha está recta y no has dejado el año equivocado."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué en los fechadores modernos la fecha se ve recta pero al estampar sale al revés si no miras bien?",
+      "answer": "Al mirar la base inferior del sello, los números se leen en espejo (de derecha a izquierda) para que al estampar queden legibles. Si tienes dudas, guíate por la ventana de lectura superior o haz una prueba rápida en papel."
+    },
+    {
+      "question": "¿Se puede usar tinta indeleble o de secado rápido en un fechador de goma?",
+      "answer": "Solo si usas tintas compatibles con caucho natural/vulcanizado (como algunas tintas Noris específicas) y un cartucho sin tinta. Muchas tintas solventes industriales endurecen y deforman las bandas elásticas de los fechadores estándar."
+    },
+    {
+      "question": "¿Cuánto duran los años en un fechador Trodat o Colop?",
+      "answer": "Los modelos estándar suelen incluir entre 10 y 12 años consecutivos en la banda del año antes de requerir sustitución."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sellos-fechadores-automaticos",
+    "mejores-numeradores-automaticos-metalicos",
+    "reiner-b6k-numerador-analisis",
+    "trodat-printy-4810-analisis"
+  ]
+}

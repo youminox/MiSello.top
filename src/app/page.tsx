@@ -10,6 +10,7 @@ import { SUBTYPE_LABELS } from "@/lib/types";
 import RavelStampScrollFilm from "@/components/home/RavelStampScrollFilm";
 import RavelStampFormatsSection from "@/components/home/RavelStampFormatsSection";
 import StampDesignSimulator from "@/components/StampDesignSimulator";
+import AmazonHomeShowcase from "@/components/AmazonHomeShowcase";
 
 export const revalidate = 86400;
 
@@ -99,6 +100,9 @@ export default function HomePage() {
 
       {/* 3. Interactive Custom Stamp Designer & Cost Calculator */}
       <StampDesignSimulator publishedSlugs={publishedSlugs} />
+
+      {/* 3b. Live Amazon ES Flagship Stamps Showcase */}
+      <AmazonHomeShowcase />
 
       {/* 4. Mandatory Visual Gallery: EXCLUSIVELY the 20 Day-1 Transactional Articles with Real WebP Photos */}
       {featuredWithPhotos.length > 0 && (
